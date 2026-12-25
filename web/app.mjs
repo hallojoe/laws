@@ -3,6 +3,9 @@ import { searchRecords, dailyRecord, neighborhood, normalize, dayKey } from "./s
 const main=document.querySelector("#main"), header=document.querySelector("#site-header"), footer=document.querySelector("#site-footer");
 const BASE=new URL(document.documentElement.dataset.root||"./",location.href);
 const DATA=new URL("assets/data/",BASE);
+// Resolve the favicon before history navigation changes the document URL.
+const favicon=document.querySelector('link[rel="icon"]');
+if(favicon)favicon.href=new URL("assets/favicon.svg",BASE).href;
 const SITE="The Laws of Things";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const human=s=>String(s??"").replace(/[_-]/g," ").replace(/\b\w/g,c=>c.toUpperCase());
