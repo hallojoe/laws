@@ -1,0 +1,50 @@
+{
+  "id": "law-ext-augustines-law-bad-ideas",
+  "slug": "augustines-law-bad-ideas",
+  "name": "Augustine's Law (bad ideas)",
+  "aliases": [
+    "Augustine's Law"
+  ],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "planning"
+  ],
+  "themes": [
+    "strategy",
+    "decision-making",
+    "execution"
+  ],
+  "statement": "Excellent execution cannot rescue a fundamentally misguided objective.",
+  "summary": "Choosing an appropriate goal is a separate problem from delivering it effectively.",
+  "limitations": [
+    "A weak initial idea may become useful if assumptions or objectives are revised."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-4b902ce1e9da1a9b",
+        "role": "attributed-to"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-ea428d2dd1b59297"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

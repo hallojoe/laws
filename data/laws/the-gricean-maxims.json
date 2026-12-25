@@ -1,0 +1,55 @@
+{
+  "id": "law-259",
+  "slug": "the-gricean-maxims",
+  "name": "The Gricean Maxims",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Conversation works because we assume each other to be cooperating.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-02a08f7b8b049da9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f8da08a6c0c60834",
+    "src-342a539adf63f5fc",
+    "src-3a17979f5932eb45"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cooperative_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "259",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "H. Paul Grice",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cooperative_principle",
+    "legacyUrl": "lawtome/laws/the-gricean-maxims/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gricean-maxims/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

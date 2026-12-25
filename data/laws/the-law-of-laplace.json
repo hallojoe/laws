@@ -1,0 +1,56 @@
+{
+  "id": "law-255",
+  "slug": "the-law-of-laplace",
+  "name": "The Law of Laplace",
+  "aliases": [
+    "The Young-Laplace law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "In a pressurised sphere or tube, wall tension rises with the radius.",
+  "origin": {
+    "year": 1806,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4d35fdb947fdd92f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cd36cc08900c405e",
+    "src-38bce472bdecc95c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Young%E2%80%93Laplace_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "255",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pierre-Simon Laplace",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Young%E2%80%93Laplace_equation",
+    "legacyUrl": "lawtome/laws/the-law-of-laplace/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-laplace/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

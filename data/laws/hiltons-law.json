@@ -1,0 +1,54 @@
+{
+  "id": "law-1176",
+  "slug": "hiltons-law",
+  "name": "Hilton's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "The nerve supplying a joint also supplies the muscles that move the joint and the skin over them.",
+  "origin": {
+    "year": 1863,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-bab055da5a07e820",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ddb334d98973bfbf",
+    "src-2269795cc359b716"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hilton%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1176",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "John Hilton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hilton%27s_law",
+    "legacyUrl": "lawtome/laws/hiltons-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hiltons-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-769",
+  "slug": "equal-temperament",
+  "name": "Equal Temperament",
+  "aliases": [
+    "12-tone equal temperament",
+    "12-TET",
+    "Equal-tempered tuning"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Split the octave into twelve identical steps and every key sounds equally, imperfectly, in tune.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3e4686565fe55ad8",
+    "src-a7d4e38bf5456b3d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/12_equal_temperament",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "769",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/12_equal_temperament",
+    "legacyUrl": "lawtome/laws/equal-temperament/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/equal-temperament/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-728",
+  "slug": "the-liquidity-trap",
+  "name": "The Liquidity Trap",
+  "aliases": [
+    "The zero lower bound trap",
+    "Pushing on a string"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "When interest rates hit zero, printing more money just gets hoarded and monetary policy stops working.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-93ac9c4712ff9b3d",
+    "src-969d0f1110c96b5f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Liquidity_trap",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "728",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Liquidity_trap",
+    "legacyUrl": "lawtome/laws/the-liquidity-trap/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-liquidity-trap/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

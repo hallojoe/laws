@@ -1,0 +1,49 @@
+{
+  "id": "law-1211",
+  "slug": "the-cnn-effect",
+  "name": "The CNN Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Real-time global news coverage of crises can pressure policymakers to act, especially on humanitarian intervention, though its power is disputed.",
+  "origin": {
+    "year": 1991,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6f62a4305657a8b6",
+    "src-d9a744be14eb6770"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/CNN_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1211",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/CNN_effect",
+    "legacyUrl": "lawtome/laws/the-cnn-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cnn-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

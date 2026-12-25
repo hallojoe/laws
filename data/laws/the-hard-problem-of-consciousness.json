@@ -1,0 +1,57 @@
+{
+  "id": "law-913",
+  "slug": "the-hard-problem-of-consciousness",
+  "name": "The Hard Problem of Consciousness",
+  "aliases": [
+    "Chalmers's hard problem",
+    "The problem of experience"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Why is any of the brain's physical activity accompanied by subjective experience at all?",
+  "origin": {
+    "year": 1995,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d0a49c00f4ab0df6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6b8c6aa40be9b716",
+    "src-e06259ced3ceda7c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "913",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "David Chalmers",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
+    "legacyUrl": "lawtome/laws/the-hard-problem-of-consciousness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hard-problem-of-consciousness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

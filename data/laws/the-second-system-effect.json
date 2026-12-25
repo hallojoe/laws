@@ -1,0 +1,54 @@
+{
+  "id": "law-1129",
+  "slug": "the-second-system-effect",
+  "name": "The Second-System Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The second-system effect holds that the second system an architect designs tends to be the most dangerous system they will ever design.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5003a70031f0bb1a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2b4b32cf98880025",
+    "src-48ff294570917077"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second-system_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1129",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Fred Brooks",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Second-system_effect",
+    "legacyUrl": "lawtome/laws/the-second-system-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-second-system-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

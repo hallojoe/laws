@@ -1,0 +1,57 @@
+{
+  "id": "law-434",
+  "slug": "heaps-law",
+  "name": "Heaps' Law",
+  "aliases": [
+    "Herdan's law",
+    "The Herdan-Heaps law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The number of distinct words in a text grows as a fractional power of its length.",
+  "origin": {
+    "year": 1978,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-37af4e9f338050b1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-14d997487452027a",
+    "src-d5c1a36b5c269221"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Heaps%27_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "434",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Harold Stanley Heaps and Gustav Herdan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Heaps%27_law",
+    "legacyUrl": "lawtome/laws/heaps-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/heaps-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

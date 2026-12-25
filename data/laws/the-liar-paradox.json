@@ -1,0 +1,57 @@
+{
+  "id": "law-355",
+  "slug": "the-liar-paradox",
+  "name": "The Liar Paradox",
+  "aliases": [
+    "The liar",
+    "The paradox of the liar"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "\"This sentence is false\" is false if true and true if false.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e7ada3f779e6b311",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-db4d7ab16ece6a5b",
+    "src-b0dc3daf88cb32fd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Liar_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "355",
+    "legacyCategory": "logic",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Eubulides of Miletus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Liar_paradox",
+    "legacyUrl": "lawtome/laws/the-liar-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-liar-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

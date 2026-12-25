@@ -1,0 +1,52 @@
+{
+  "id": "law-709",
+  "slug": "the-pratfall-effect",
+  "name": "The Pratfall Effect",
+  "aliases": [
+    "The blunder effect",
+    "Aronson's pratfall"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A small blunder makes a highly competent person more likable, but makes an average one less so.",
+  "origin": {
+    "year": 1966,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d89804a4fb82ed7a",
+    "src-eb8670e22f3ea4cc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pratfall_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "709",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pratfall_effect",
+    "legacyUrl": "lawtome/laws/the-pratfall-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pratfall-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

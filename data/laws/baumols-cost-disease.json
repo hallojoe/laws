@@ -1,0 +1,56 @@
+{
+  "id": "law-203",
+  "slug": "baumols-cost-disease",
+  "name": "Baumol's Cost Disease",
+  "aliases": [
+    "The Baumol effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Wages rise in jobs that never get more efficient, so their cost keeps climbing.",
+  "origin": {
+    "year": 1966,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-309009ca89bc1830",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c8c3eaea52f8bec4",
+    "src-74ad44ec492e4372"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Baumol%27s_cost_disease",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "203",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "William J. Baumol",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Baumol%27s_cost_disease",
+    "legacyUrl": "lawtome/laws/baumols-cost-disease/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/baumols-cost-disease/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

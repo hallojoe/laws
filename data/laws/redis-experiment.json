@@ -1,0 +1,57 @@
+{
+  "id": "law-865",
+  "slug": "redis-experiment",
+  "name": "Redi's Experiment",
+  "aliases": [
+    "Francesco Redi's experiment",
+    "Redi's meat and flies experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "By covering some meat and leaving other meat open, Redi showed maggots come from flies, not from rot itself.",
+  "origin": {
+    "year": 1668,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ef148b7d6e55d70b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e20b9c44e7a0199e",
+    "src-94b16654e6b9d50e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Francesco_Redi",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "865",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Francesco Redi",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Francesco_Redi",
+    "legacyUrl": "lawtome/laws/redis-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/redis-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

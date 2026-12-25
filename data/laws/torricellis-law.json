@@ -1,0 +1,57 @@
+{
+  "id": "law-365",
+  "slug": "torricellis-law",
+  "name": "Torricelli's Law",
+  "aliases": [
+    "Torricelli's theorem",
+    "Torricelli's principle"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Fluid escapes a hole at the speed it would reach falling from the surface above it.",
+  "origin": {
+    "year": 1643,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c985dc1bc941aef5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1b683c278ee2ad49",
+    "src-fd1ade971f5a0f11"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Torricelli%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "365",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Evangelista Torricelli",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Torricelli%27s_law",
+    "legacyUrl": "lawtome/laws/torricellis-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/torricellis-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

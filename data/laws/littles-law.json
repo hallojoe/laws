@@ -1,0 +1,55 @@
+{
+  "id": "law-182",
+  "slug": "littles-law",
+  "name": "Little's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "How crowded a system is equals how fast things arrive times how long they stay.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ea320ea5fec4fd6f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6d18ea50a658e57a",
+    "src-3b92635a78d867e0",
+    "src-50bdbc4bfdcd49a1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Little%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "182",
+    "legacyCategory": "planning",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John D. C. Little",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Little%27s_law",
+    "legacyUrl": "lawtome/laws/littles-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/littles-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

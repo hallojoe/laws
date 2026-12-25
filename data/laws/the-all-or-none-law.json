@@ -1,0 +1,54 @@
+{
+  "id": "law-256",
+  "slug": "the-all-or-none-law",
+  "name": "The All-or-None Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "A nerve or muscle fibre fires at full strength or not at all.",
+  "origin": {
+    "year": 1871,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-486a5597575cb9a1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bc4931c88ff7c15a",
+    "src-9efa2a0a2fc88a20"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/All-or-none_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "256",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Pickering Bowditch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/All-or-none_law",
+    "legacyUrl": "lawtome/laws/the-all-or-none-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-all-or-none-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

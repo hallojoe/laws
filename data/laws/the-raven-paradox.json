@@ -1,0 +1,57 @@
+{
+  "id": "law-696",
+  "slug": "the-raven-paradox",
+  "name": "The Raven Paradox",
+  "aliases": [
+    "Hempel's ravens",
+    "The paradox of confirmation"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Observing a green apple, which is a non-black non-raven, seems to confirm that all ravens are black.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-240888e8f793409e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-37135caded9f16cb",
+    "src-48b148fb3eac3119"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raven_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "696",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Carl Gustav Hempel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Raven_paradox",
+    "legacyUrl": "lawtome/laws/the-raven-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-raven-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

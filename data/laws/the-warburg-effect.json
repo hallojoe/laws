@@ -1,0 +1,54 @@
+{
+  "id": "law-1156",
+  "slug": "the-warburg-effect",
+  "name": "The Warburg Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Most cancer cells preferentially generate energy via glycolysis and lactate production even when sufficient oxygen is available for oxidative phosphorylation.",
+  "origin": {
+    "year": 1924,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-87a3c32b86b0f3d9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a65a48a8bc8aba66",
+    "src-c9caa0aff419d209"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Warburg_effect_(oncology)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1156",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Otto Heinrich Warburg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Warburg_effect_(oncology)",
+    "legacyUrl": "lawtome/laws/the-warburg-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-warburg-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

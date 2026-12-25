@@ -1,0 +1,58 @@
+{
+  "id": "law-405",
+  "slug": "mendelian-inheritance",
+  "name": "Mendelian Inheritance",
+  "aliases": [
+    "Mendel's laws",
+    "Mendelism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Traits pass to offspring as discrete factors that separate and recombine by simple rules.",
+  "origin": {
+    "year": 1866,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9cc53ee6b043c8a4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b7bf58fdae7bc19f",
+    "src-56fa0f349b024aea",
+    "src-84bc57664892e38c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "405",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gregor Mendel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mendelian_inheritance",
+    "legacyUrl": "lawtome/laws/mendelian-inheritance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mendelian-inheritance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

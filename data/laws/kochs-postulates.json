@@ -1,0 +1,57 @@
+{
+  "id": "law-409",
+  "slug": "kochs-postulates",
+  "name": "Koch's Postulates",
+  "aliases": [
+    "The Henle-Koch postulates"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Four tests to prove a specific microbe causes a specific disease.",
+  "origin": {
+    "year": 1884,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d6edaa0233d53288",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8b9f912c604d0092",
+    "src-0aa35d833222105d",
+    "src-9a65d56aacfc056c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koch%27s_postulates",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "409",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Koch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Koch%27s_postulates",
+    "legacyUrl": "lawtome/laws/kochs-postulates/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kochs-postulates/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

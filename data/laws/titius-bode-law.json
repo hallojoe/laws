@@ -1,0 +1,57 @@
+{
+  "id": "law-369",
+  "slug": "titius-bode-law",
+  "name": "The Titius-Bode Law",
+  "aliases": [
+    "Bode's law",
+    "The Titius-Bode rule"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The planets' distances from the Sun seem to follow a simple doubling pattern, until Neptune.",
+  "origin": {
+    "year": 1766,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-25b18043df279c6d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f1a6236326cd9d95",
+    "src-eff6835128f1c22b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Titius%E2%80%93Bode_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "369",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Johann Daniel Titius and Johann Elert Bode",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Titius%E2%80%93Bode_law",
+    "legacyUrl": "lawtome/laws/titius-bode-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/titius-bode-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

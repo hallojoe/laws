@@ -1,0 +1,56 @@
+{
+  "id": "law-207",
+  "slug": "wrights-law",
+  "name": "Wright's Law",
+  "aliases": [
+    "The learning curve"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Every time cumulative production doubles, the cost per unit falls by a constant percentage.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c746bcd602f6cb08",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fb1a538cfaa4f46a",
+    "src-630fb22157f855c3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Experience_curve_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "207",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Theodore Paul Wright",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Experience_curve_effect",
+    "legacyUrl": "lawtome/laws/wrights-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wrights-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

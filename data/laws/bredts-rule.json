@@ -1,0 +1,54 @@
+{
+  "id": "law-1170",
+  "slug": "bredts-rule",
+  "name": "Bredt's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A carbon-carbon double bond cannot form at the bridgehead of a small bridged bicyclic ring system without prohibitive strain.",
+  "origin": {
+    "year": 1924,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2aefd518790ced46",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1b0cb7ee46ecefe4",
+    "src-552d99df99890029"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bredt%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1170",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Julius Bredt",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bredt%27s_rule",
+    "legacyUrl": "lawtome/laws/bredts-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bredts-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

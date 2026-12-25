@@ -1,0 +1,52 @@
+{
+  "id": "law-732",
+  "slug": "the-two-step-flow",
+  "name": "The Two-Step Flow of Communication",
+  "aliases": [
+    "Two-step flow theory",
+    "Opinion-leader model"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Media ideas reach most people not directly but through opinion leaders who pass them on.",
+  "origin": {
+    "year": 1955,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f764f9e723d314f9",
+    "src-ffddd75b6ee5677d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Two-step_flow_of_communication",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "732",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Two-step_flow_of_communication",
+    "legacyUrl": "lawtome/laws/the-two-step-flow/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-two-step-flow/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

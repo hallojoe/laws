@@ -1,0 +1,57 @@
+{
+  "id": "law-516",
+  "slug": "fishers-fundamental-theorem",
+  "name": "Fisher's Fundamental Theorem of Natural Selection",
+  "aliases": [
+    "The fundamental theorem",
+    "Fisher's theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Selection lifts a population's fitness at a rate equal to the additive genetic variance in fitness it has to work with.",
+  "origin": {
+    "year": 1930,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-19b1d04ce3e2eb6e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-20c437e71b27ec11",
+    "src-c0e5f50f21c1a341"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fisher%27s_fundamental_theorem_of_natural_selection",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "516",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ronald Fisher",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fisher%27s_fundamental_theorem_of_natural_selection",
+    "legacyUrl": "lawtome/laws/fishers-fundamental-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fishers-fundamental-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

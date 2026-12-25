@@ -1,0 +1,58 @@
+{
+  "id": "law-476",
+  "slug": "the-fick-principle",
+  "name": "The Fick Principle",
+  "aliases": [
+    "Fick's principle",
+    "The Fick method for cardiac output",
+    "Fick's Principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "An organ's uptake of a substance equals blood flow times the difference in its arterial and venous concentrations.",
+  "origin": {
+    "year": 1870,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e34180c645c1b230",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7b8948a95064e347",
+    "src-4be1b486569d21a0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fick_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "476",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Adolf Fick",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fick_principle",
+    "legacyUrl": "lawtome/laws/the-fick-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fick-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

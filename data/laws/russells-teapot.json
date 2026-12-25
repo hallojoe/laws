@@ -1,0 +1,54 @@
+{
+  "id": "law-074",
+  "slug": "russells-teapot",
+  "name": "Russell's Teapot",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The burden of proof for an unfalsifiable claim lies with whoever asserts it.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d2f23e3b34ce16ad",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6f3565b5aed0aebb",
+    "src-fdbd9aa51028c25f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russell%27s_teapot",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "074",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Bertrand Russell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Russell%27s_teapot",
+    "legacyUrl": "lawtome/laws/russells-teapot/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/russells-teapot/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

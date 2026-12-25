@@ -1,0 +1,57 @@
+{
+  "id": "law-586",
+  "slug": "eulers-polyhedron-formula",
+  "name": "Euler's Polyhedron Formula",
+  "aliases": [
+    "Euler's formula for polyhedra",
+    "The Descartes-Euler formula"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "For any solid without holes, the vertices minus the edges plus the faces always equals two.",
+  "origin": {
+    "year": 1750,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b6d1edf399fa1c2d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-66b8022ff0d30d69",
+    "src-7e2c64837bf6e2e5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Euler_characteristic",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "586",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Leonhard Euler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Euler_characteristic",
+    "legacyUrl": "lawtome/laws/eulers-polyhedron-formula/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/eulers-polyhedron-formula/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

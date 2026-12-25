@@ -1,0 +1,57 @@
+{
+  "id": "law-506",
+  "slug": "the-butterfly-effect",
+  "name": "The Butterfly Effect",
+  "aliases": [
+    "Sensitive dependence on initial conditions",
+    "Deterministic chaos"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "In a chaotic system, a difference too small to measure grows until it swamps any long-range prediction.",
+  "origin": {
+    "year": 1963,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9a2b587661edb12c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-04e8f28e63bdd458",
+    "src-751ae0bb41059565"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Butterfly_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "506",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edward Lorenz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Butterfly_effect",
+    "legacyUrl": "lawtome/laws/the-butterfly-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-butterfly-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

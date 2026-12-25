@@ -1,0 +1,56 @@
+{
+  "id": "law-161",
+  "slug": "hesss-law",
+  "name": "Hess's Law",
+  "aliases": [
+    "The law of constant heat summation"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A reaction's total heat change is the same whatever path it takes.",
+  "origin": {
+    "year": 1840,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-44ee64b19c0d8e37",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8bcb40a6c213a778",
+    "src-1b0e84fe19f953a0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hess's_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "161",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Germain Hess",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hess's_law",
+    "legacyUrl": "lawtome/laws/hesss-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hesss-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-599",
+  "slug": "gauss-law",
+  "name": "Gauss's Law",
+  "aliases": [
+    "Gauss's flux theorem",
+    "Gauss's law for electricity"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The electric flux out of any closed surface equals the charge trapped inside it, divided by a constant.",
+  "origin": {
+    "year": 1835,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e29c5ae2defaea14",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-46a0696905e00e2b",
+    "src-e634badb87c9d87d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "599",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Carl Friedrich Gauss",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gauss%27s_law",
+    "legacyUrl": "lawtome/laws/gauss-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gauss-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

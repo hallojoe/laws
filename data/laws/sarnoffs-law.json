@@ -1,0 +1,55 @@
+{
+  "id": "law-116",
+  "slug": "sarnoffs-law",
+  "name": "Sarnoff's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "The value of a broadcast network is proportional to its number of viewers.",
+  "origin": {
+    "year": 1999,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0d958e9058e28d92",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-400ffa230477bead",
+    "src-96469703062ca5e9",
+    "src-72094d1e03ee2534"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/David_Sarnoff",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "116",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "David Sarnoff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/David_Sarnoff",
+    "legacyUrl": "lawtome/laws/sarnoffs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sarnoffs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

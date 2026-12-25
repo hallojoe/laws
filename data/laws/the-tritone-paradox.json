@@ -1,0 +1,57 @@
+{
+  "id": "law-743",
+  "slug": "the-tritone-paradox",
+  "name": "The Tritone Paradox",
+  "aliases": [
+    "Deutsch's tritone paradox",
+    "The half-octave illusion"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The same pair of ambiguous tones rises for some listeners and falls for others, depending on where they grew up.",
+  "origin": {
+    "year": 1986,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-56324fa8623f2fb2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b37210df2d15f3b9",
+    "src-ee4462641f25b5e2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tritone_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "743",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Diana Deutsch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tritone_paradox",
+    "legacyUrl": "lawtome/laws/the-tritone-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tritone-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

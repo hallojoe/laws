@@ -1,0 +1,57 @@
+{
+  "id": "law-098",
+  "slug": "millers-law",
+  "name": "Miller's Law",
+  "aliases": [
+    "The magical number seven, plus or minus two"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Working memory holds about seven items, plus or minus two.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b86ad4507b91b47e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f5947f592d2be8ab",
+    "src-b467003c1bdc97ae",
+    "src-4c26b9248ff5131e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "098",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George A. Miller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two",
+    "legacyUrl": "lawtome/laws/millers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/millers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

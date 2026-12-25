@@ -1,0 +1,57 @@
+{
+  "id": "law-594",
+  "slug": "lhopitals-rule",
+  "name": "L'Hopital's Rule",
+  "aliases": [
+    "L'Hospital's rule",
+    "The Bernoulli-l'Hopital rule"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "When a limit collapses to nothing over nothing, differentiate top and bottom and try again.",
+  "origin": {
+    "year": 1696,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d3e8e26fd859b7a1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ccdd928fea922059",
+    "src-f5a890a41cac8156"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "594",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Guillaume de l'Hopital",
+    "legacySameAs": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule",
+    "legacyUrl": "lawtome/laws/lhopitals-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lhopitals-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

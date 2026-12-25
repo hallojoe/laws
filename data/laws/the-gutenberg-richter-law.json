@@ -1,0 +1,54 @@
+{
+  "id": "law-1112",
+  "slug": "the-gutenberg-richter-law",
+  "name": "The Gutenberg–Richter Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Earthquake frequency and magnitude follow log₁₀N = a − bM, where N is the number of quakes of magnitude ≥ M in a region.",
+  "origin": {
+    "year": 1944,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a90da45e158e0938",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-13e3ce064511b078",
+    "src-57fba5d7d8a32b21"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gutenberg%E2%80%93Richter_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1112",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Beno Gutenberg and Charles Francis Richter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gutenberg%E2%80%93Richter_law",
+    "legacyUrl": "lawtome/laws/the-gutenberg-richter-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gutenberg-richter-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

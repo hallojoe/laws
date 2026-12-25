@@ -1,0 +1,54 @@
+{
+  "id": "law-1169",
+  "slug": "hofmanns-rule",
+  "name": "Hofmann's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "With a bulky base or bulky leaving group, elimination gives mainly the less substituted, least stable alkene, the Hofmann product.",
+  "origin": {
+    "year": 1851,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f14e60746b45765a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ddeb336fd5a31901",
+    "src-bb3c2ac7f12571b9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hofmann_elimination",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1169",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "August Wilhelm von Hofmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hofmann_elimination",
+    "legacyUrl": "lawtome/laws/hofmanns-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hofmanns-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

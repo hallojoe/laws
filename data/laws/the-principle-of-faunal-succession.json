@@ -1,0 +1,57 @@
+{
+  "id": "law-461",
+  "slug": "the-principle-of-faunal-succession",
+  "name": "The Principle of Faunal Succession",
+  "aliases": [
+    "The law of faunal succession",
+    "Fossil succession"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Fossils follow one another through the rock record in a fixed, recognizable order, so strata can be dated by what they contain.",
+  "origin": {
+    "year": 1799,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3f906c757662c407",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-adfc4f56732546c4",
+    "src-a624cc66c2123eb8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principle_of_faunal_succession",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "461",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "William Smith",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principle_of_faunal_succession",
+    "legacyUrl": "lawtome/laws/the-principle-of-faunal-succession/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-faunal-succession/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

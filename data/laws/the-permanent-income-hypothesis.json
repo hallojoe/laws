@@ -1,0 +1,54 @@
+{
+  "id": "law-1092",
+  "slug": "the-permanent-income-hypothesis",
+  "name": "The Permanent Income Hypothesis",
+  "aliases": [],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "People base consumption mainly on their expected long-run average income, not on temporary fluctuations in current income.",
+  "origin": {
+    "year": 1957,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a44f513446853b56",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4cbcc402a378ded0",
+    "src-edbb588f260f6159"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Permanent_income_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1092",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Milton Friedman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Permanent_income_hypothesis",
+    "legacyUrl": "lawtome/laws/the-permanent-income-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-permanent-income-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

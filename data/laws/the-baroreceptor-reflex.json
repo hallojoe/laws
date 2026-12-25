@@ -1,0 +1,57 @@
+{
+  "id": "law-481",
+  "slug": "the-baroreceptor-reflex",
+  "name": "The Baroreceptor Reflex",
+  "aliases": [
+    "The baroreflex",
+    "The carotid sinus reflex"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Stretch sensors in the arteries detect blood-pressure changes and trigger reflex corrections within seconds.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-98869624d996baf6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e28130fb848bd645",
+    "src-7adcf1ff207dac61"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Baroreflex",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "481",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Heinrich Ewald Hering and Corneille Heymans",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Baroreflex",
+    "legacyUrl": "lawtome/laws/the-baroreceptor-reflex/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-baroreceptor-reflex/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

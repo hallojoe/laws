@@ -1,0 +1,58 @@
+{
+  "id": "law-124",
+  "slug": "liebigs-law-of-the-minimum",
+  "name": "Liebig's Law of the Minimum",
+  "aliases": [
+    "The Sprengel–Liebig law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Growth is capped by the scarcest resource, not the total supply.",
+  "origin": {
+    "year": 1840,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a0b6a4cc9d4568ee",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b94222c34dab3379",
+    "src-1b9ecd04200990ce",
+    "src-4727d754782f421a",
+    "src-1bae09d8c9eeeec6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Liebig%27s_law_of_the_minimum",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "124",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Justus von Liebig",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Liebig%27s_law_of_the_minimum",
+    "legacyUrl": "lawtome/laws/liebigs-law-of-the-minimum/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/liebigs-law-of-the-minimum/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

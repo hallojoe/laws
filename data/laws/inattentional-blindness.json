@@ -1,0 +1,52 @@
+{
+  "id": "law-645",
+  "slug": "inattentional-blindness",
+  "name": "Inattentional Blindness",
+  "aliases": [
+    "Perceptual blindness",
+    "The invisible gorilla effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Absorbed in one task, people can miss something as obvious as a gorilla in plain sight.",
+  "origin": {
+    "year": 1998,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0ac773d8a41c385e",
+    "src-16259938009a48ba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Inattentional_blindness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "645",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Inattentional_blindness",
+    "legacyUrl": "lawtome/laws/inattentional-blindness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/inattentional-blindness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

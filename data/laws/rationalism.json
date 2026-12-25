@@ -1,0 +1,52 @@
+{
+  "id": "law-941",
+  "slug": "rationalism",
+  "name": "Rationalism",
+  "aliases": [
+    "Continental rationalism",
+    "Epistemological rationalism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Reason, not sense experience, is the chief source and test of knowledge.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-24fb40ef0c8dc481",
+    "src-1022743860755b46"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rationalism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "941",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rationalism",
+    "legacyUrl": "lawtome/laws/rationalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/rationalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

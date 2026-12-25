@@ -1,0 +1,65 @@
+{
+  "id": "law-105",
+  "slug": "ringelmann-effect",
+  "name": "The Ringelmann Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology",
+    "management"
+  ],
+  "themes": [
+    "group-performance",
+    "coordination",
+    "motivation"
+  ],
+  "statement": "As a group grows, each member pulls less of their own weight.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-372501770468d525",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0e4b380714689d35",
+    "src-84263a32f8ea2aac",
+    "src-40344a0b237ae561",
+    "src-6e13290c74c45fc6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ringelmann_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "105",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Maximilien Ringelmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ringelmann_effect",
+    "legacyUrl": "lawtome/laws/ringelmann-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ringelmann-effect/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "summary": "Average effort or output per person can decrease when individuals work in larger groups.",
+  "limitations": [
+    "Total group output can still grow; coordination and motivation may contribute differently by task."
+  ]
+}

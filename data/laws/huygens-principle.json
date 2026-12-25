@@ -1,0 +1,54 @@
+{
+  "id": "law-308",
+  "slug": "huygens-principle",
+  "name": "Huygens' Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Every point on a wavefront is itself the source of a new wavelet.",
+  "origin": {
+    "year": 1690,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-42c971e85abde466",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6cb57b9c6cea074e",
+    "src-343dffd37e537be9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Huygens%E2%80%93Fresnel_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "308",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Christiaan Huygens",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Huygens%E2%80%93Fresnel_principle",
+    "legacyUrl": "lawtome/laws/huygens-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/huygens-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

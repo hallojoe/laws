@@ -1,0 +1,55 @@
+{
+  "id": "law-058",
+  "slug": "amaras-law",
+  "name": "Amara's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "We overestimate the effect of a technology in the short run and underestimate it in the long run.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-bf7633e16ee3c463",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6989faf2d7c7f254",
+    "src-4ba5ca31216c1bb3",
+    "src-37d7aeaa42e07710"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Roy_Amara",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "058",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Roy Amara",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Roy_Amara",
+    "legacyUrl": "lawtome/laws/amaras-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/amaras-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-143",
+  "slug": "coulombs-law",
+  "name": "Coulomb's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The force between two charges grows with their product and falls with the square of their distance.",
+  "origin": {
+    "year": 1785,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-61f2d5fc07ecac2e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0d914278733737fa",
+    "src-23c0a34c9c9f835a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coulomb%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "143",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Charles-Augustin de Coulomb",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Coulomb%27s_law",
+    "legacyUrl": "lawtome/laws/coulombs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/coulombs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "law-ext-senge-law-7-distance-of-causes",
+  "slug": "senge-law-7-distance-of-causes",
+  "name": "Senge's Law 7: Distance of causes and effects",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "sociology"
+  ],
+  "themes": [
+    "systems-thinking",
+    "feedback"
+  ],
+  "statement": "A system's important causes can be far from their effects in time or location.",
+  "summary": "Look beyond immediate events when diagnosing failures.",
+  "limitations": [
+    "Systems-thinking heuristic; test proposed relationships in the actual context."
+  ],
+  "origin": {
+    "year": 1990,
+    "yearPrecision": "reported",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-2a73867e53ba5288",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-7e6cf2381eb60576",
+    "src-bc740ee3772e8ded"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

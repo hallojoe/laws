@@ -1,0 +1,52 @@
+{
+  "id": "law-688",
+  "slug": "pascals-mugging",
+  "name": "Pascal's Mugging",
+  "aliases": [
+    "The mugging problem",
+    "Fanaticism in expected utility"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A con artist promising an astronomically large reward can, on pure expected value, talk you out of your wallet however unlikely the promise.",
+  "origin": {
+    "year": 2009,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f3748c10cdffb636",
+    "src-2d263a13a649f73d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pascal%27s_mugging",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "688",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pascal%27s_mugging",
+    "legacyUrl": "lawtome/laws/pascals-mugging/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pascals-mugging/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

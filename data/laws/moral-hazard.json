@@ -1,0 +1,49 @@
+{
+  "id": "law-266",
+  "slug": "moral-hazard",
+  "name": "Moral Hazard",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Shielded from the consequences, people take more risks than they otherwise would.",
+  "origin": {
+    "year": 1963,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-24d89a34b23c467a",
+    "src-6405946c2e2049de"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moral_hazard",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "266",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moral_hazard",
+    "legacyUrl": "lawtome/laws/moral-hazard/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-hazard/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

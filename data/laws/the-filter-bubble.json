@@ -1,0 +1,52 @@
+{
+  "id": "law-741",
+  "slug": "the-filter-bubble",
+  "name": "The Filter Bubble",
+  "aliases": [
+    "Filter bubbles",
+    "Algorithmic isolation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Algorithms feed you what you already agree with, quietly walling you off from views you would dislike.",
+  "origin": {
+    "year": 2011,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f83c41e60f78f334",
+    "src-ce8eba1b121b6c11"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Filter_bubble",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "741",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Filter_bubble",
+    "legacyUrl": "lawtome/laws/the-filter-bubble/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-filter-bubble/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-796",
+  "slug": "tidal-locking",
+  "name": "Tidal Locking",
+  "aliases": [
+    "Synchronous rotation",
+    "Gravitational locking",
+    "Captured rotation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Over time an orbiting body's spin matches its orbit, so it forever shows one face to its partner.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0b6a3b8c52088c6a",
+    "src-54481f3f01aa30f1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tidal_locking",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "796",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tidal_locking",
+    "legacyUrl": "lawtome/laws/tidal-locking/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/tidal-locking/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

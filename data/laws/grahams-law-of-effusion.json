@@ -1,0 +1,57 @@
+{
+  "id": "law-532",
+  "slug": "grahams-law-of-effusion",
+  "name": "Graham's Law of Effusion",
+  "aliases": [
+    "Graham's law",
+    "The law of effusion"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Lighter gases escape through a tiny hole faster, at a rate set by one over the square root of their molar mass.",
+  "origin": {
+    "year": 1848,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7a5bb24d6ffe5757",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-78094f9f9cdfcddd",
+    "src-d62a74afe02b8dcd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Graham%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "532",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Thomas Graham",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Graham%27s_law",
+    "legacyUrl": "lawtome/laws/grahams-law-of-effusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/grahams-law-of-effusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

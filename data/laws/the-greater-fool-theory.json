@@ -1,0 +1,49 @@
+{
+  "id": "law-1045",
+  "slug": "the-greater-fool-theory",
+  "name": "The Greater Fool Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "An overpriced asset can still be profitably bought if a \"greater fool\" is later willing to pay an even higher price for it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7d40c9719087c2e3",
+    "src-5f810869b153c223"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Greater_fool_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1045",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Greater_fool_theory",
+    "legacyUrl": "lawtome/laws/the-greater-fool-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-greater-fool-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-962",
+  "slug": "the-theory-ladenness-of-observation",
+  "name": "The Theory-Ladenness of Observation",
+  "aliases": [
+    "Theory-ladenness",
+    "Theory-laden observation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "There is no pure seeing: what scientists observe is shaped by the theories they already hold.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-15b28c474d2cb725",
+    "src-9bd297221a538980"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Theory-ladenness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "962",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Theory-ladenness",
+    "legacyUrl": "lawtome/laws/the-theory-ladenness-of-observation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-theory-ladenness-of-observation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

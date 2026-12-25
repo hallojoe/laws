@@ -1,0 +1,58 @@
+{
+  "id": "law-311",
+  "slug": "the-law-of-definite-proportions",
+  "name": "The Law of Definite Proportions",
+  "aliases": [
+    "The law of constant composition",
+    "Proust's law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A pure compound always holds its elements in the same fixed proportion by mass.",
+  "origin": {
+    "year": 1799,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4bf0ac7fb46e08a5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-43c61602a6c68414",
+    "src-0f27733f6d6db725",
+    "src-20173f259525024b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_definite_proportions",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "311",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Joseph Louis Proust",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_definite_proportions",
+    "legacyUrl": "lawtome/laws/the-law-of-definite-proportions/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-definite-proportions/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-1191",
+  "slug": "ficks-laws-of-diffusion",
+  "name": "Fick's Laws of Diffusion",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Diffusive flux flows down the concentration gradient, with a magnitude proportional to that gradient's steepness: J = -D dφ/dx.",
+  "origin": {
+    "year": 1855,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e34180c645c1b230",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5de0207a155125c4",
+    "src-10e83044ae2b0f06",
+    "src-f6bdd73767d285d5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fick%27s_laws_of_diffusion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1191",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Adolf Fick",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fick%27s_laws_of_diffusion",
+    "legacyUrl": "lawtome/laws/ficks-laws-of-diffusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ficks-laws-of-diffusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

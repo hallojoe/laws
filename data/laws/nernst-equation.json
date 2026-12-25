@@ -1,0 +1,55 @@
+{
+  "id": "law-172",
+  "slug": "nernst-equation",
+  "name": "The Nernst Equation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A cell's voltage depends on the concentrations of its reactants, not just the standard value.",
+  "origin": {
+    "year": 1889,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-772d144abe8dad44",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5a8f26f1203d66df",
+    "src-ed342afad5f28064",
+    "src-a7f2a59448e4d29e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "172",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Walther Nernst",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nernst_equation",
+    "legacyUrl": "lawtome/laws/nernst-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/nernst-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

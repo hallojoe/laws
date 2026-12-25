@@ -1,0 +1,55 @@
+{
+  "id": "law-1190",
+  "slug": "fouriers-law-of-heat-conduction",
+  "name": "Fourier's Law of Heat Conduction",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Heat flux through a material is proportional to the negative of the local temperature gradient, with thermal conductivity as the constant: q = -k∇T.",
+  "origin": {
+    "year": 1822,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-eec5b12a08232b24",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-afa0fb07a070d181",
+    "src-94f9b70b60a91431",
+    "src-335d0b7a9805a1e4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thermal_conduction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1190",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Joseph Fourier",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Thermal_conduction",
+    "legacyUrl": "lawtome/laws/fouriers-law-of-heat-conduction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fouriers-law-of-heat-conduction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-755",
+  "slug": "ethos-pathos-logos",
+  "name": "Ethos, Pathos, Logos",
+  "aliases": [
+    "The three modes of persuasion",
+    "The rhetorical appeals",
+    "The three pisteis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Persuasion works through three appeals: the speaker's character, the audience's emotion, and the argument's logic.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-24c11634bef88686",
+    "src-0a681ee8d2db9896"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Modes_of_persuasion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "755",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Modes_of_persuasion",
+    "legacyUrl": "lawtome/laws/ethos-pathos-logos/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ethos-pathos-logos/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

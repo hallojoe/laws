@@ -1,0 +1,54 @@
+{
+  "id": "law-246",
+  "slug": "the-bystander-effect",
+  "name": "The Bystander Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The more people who witness an emergency, the less likely any one of them helps.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-81599b7c7c9d1936",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c2b89818c16fd22e",
+    "src-47952c1ecba52678"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bystander_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "246",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "John Darley and Bibb Latane",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bystander_effect",
+    "legacyUrl": "lawtome/laws/the-bystander-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bystander-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-712",
+  "slug": "diffusion-of-responsibility",
+  "name": "Diffusion of Responsibility",
+  "aliases": [
+    "Responsibility diffusion",
+    "The someone-else-will-do-it effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "The more people who are present, the less any single person feels responsible for acting.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4af2aade55916f84",
+    "src-81f82ee969eb76df"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_responsibility",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "712",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Diffusion_of_responsibility",
+    "legacyUrl": "lawtome/laws/diffusion-of-responsibility/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/diffusion-of-responsibility/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-398",
+  "slug": "the-peak-end-rule",
+  "name": "The Peak-End Rule",
+  "aliases": [
+    "Peak-end effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We judge an experience by its most intense moment and its ending, not its whole.",
+  "origin": {
+    "year": 1993,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e8260a67cb08d565",
+    "src-8d8334b8e235fc0e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "398",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule",
+    "legacyUrl": "lawtome/laws/the-peak-end-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-peak-end-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

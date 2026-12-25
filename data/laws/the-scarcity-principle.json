@@ -1,0 +1,52 @@
+{
+  "id": "law-704",
+  "slug": "the-scarcity-principle",
+  "name": "The Scarcity Principle",
+  "aliases": [
+    "Scarcity heuristic",
+    "The rule of scarcity"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People want a thing more when it is rare or slipping out of reach.",
+  "origin": {
+    "year": 1984,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-27bcd3d5e18e9c37",
+    "src-8e7d96eace22e404"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Scarcity_(social_psychology)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "704",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Scarcity_(social_psychology)",
+    "legacyUrl": "lawtome/laws/the-scarcity-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-scarcity-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

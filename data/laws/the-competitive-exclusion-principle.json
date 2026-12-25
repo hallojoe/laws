@@ -1,0 +1,61 @@
+{
+  "id": "law-327",
+  "slug": "the-competitive-exclusion-principle",
+  "name": "The Competitive Exclusion Principle",
+  "aliases": [
+    "Gause's law",
+    "One niche, one species",
+    "Gause's Law",
+    "The competitive exclusion principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Two species living the exact same way cannot coexist; one wins out.",
+  "origin": {
+    "year": 1960,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3d7b411357c5145d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-18baf25f5611d121",
+    "src-886e30b0c9da4a7a",
+    "src-b5f03bc1e5f72987",
+    "src-6a21d432d462877c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Competitive_exclusion_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "327",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Georgy Gause",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Competitive_exclusion_principle",
+    "legacyUrl": "lawtome/laws/the-competitive-exclusion-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-competitive-exclusion-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

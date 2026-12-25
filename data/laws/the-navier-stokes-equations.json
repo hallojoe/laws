@@ -1,0 +1,52 @@
+{
+  "id": "law-601",
+  "slug": "the-navier-stokes-equations",
+  "name": "The Navier-Stokes Equations",
+  "aliases": [
+    "Navier-Stokes",
+    "The equations of fluid motion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A set of equations describes how every viscous fluid flows, yet proving they always behave remains unsolved.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-92b7d95d945ea90f",
+    "src-467fea7862f921be"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "601",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations",
+    "legacyUrl": "lawtome/laws/the-navier-stokes-equations/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-navier-stokes-equations/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

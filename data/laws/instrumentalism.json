@@ -1,0 +1,51 @@
+{
+  "id": "law-959",
+  "slug": "instrumentalism",
+  "name": "Instrumentalism",
+  "aliases": [
+    "Scientific instrumentalism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Theories are tools for prediction, not portraits of a hidden reality: judge them useful, not true.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9b482b0e8f27dfa8",
+    "src-5d1622ffc7f0fb09"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Instrumentalism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "959",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Instrumentalism",
+    "legacyUrl": "lawtome/laws/instrumentalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/instrumentalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

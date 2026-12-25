@@ -1,0 +1,52 @@
+{
+  "id": "law-889",
+  "slug": "natural-rights",
+  "name": "Natural Rights",
+  "aliases": [
+    "Inalienable rights",
+    "Natural rights theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Some rights belong to people by their very nature, universal and inalienable, prior to any government.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f1022581409983d3",
+    "src-0f29d82ce0a42316"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Natural_rights_and_legal_rights",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "889",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Natural_rights_and_legal_rights",
+    "legacyUrl": "lawtome/laws/natural-rights/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/natural-rights/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

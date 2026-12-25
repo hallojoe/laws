@@ -1,0 +1,57 @@
+{
+  "id": "law-460",
+  "slug": "the-principle-of-superposition",
+  "name": "The Principle of Superposition",
+  "aliases": [
+    "The law of superposition",
+    "Steno's law of superposition"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "In undisturbed layered rock, each bed is younger than the one below and older than the one above.",
+  "origin": {
+    "year": 1669,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-47afc6b7507ceb4d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a17071297812b19f",
+    "src-0730689dd433a06f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_superposition",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "460",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Nicolas Steno",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_superposition",
+    "legacyUrl": "lawtome/laws/the-principle-of-superposition/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-superposition/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

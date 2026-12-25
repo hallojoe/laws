@@ -1,0 +1,57 @@
+{
+  "id": "law-867",
+  "slug": "wohlers-urea-synthesis",
+  "name": "Wöhler's Urea Synthesis",
+  "aliases": [
+    "Wöhler synthesis",
+    "The synthesis of urea"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Wöhler made urea, a compound of living things, from an inorganic salt, unsettling the idea of a vital force.",
+  "origin": {
+    "year": 1828,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0085565713911cf9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b51c2e2655315e24",
+    "src-e55115b91e6b0647"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/W%C3%B6hler_synthesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "867",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Friedrich Wöhler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/W%C3%B6hler_synthesis",
+    "legacyUrl": "lawtome/laws/wohlers-urea-synthesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wohlers-urea-synthesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

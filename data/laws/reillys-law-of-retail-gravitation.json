@@ -1,0 +1,54 @@
+{
+  "id": "law-1163",
+  "slug": "reillys-law-of-retail-gravitation",
+  "name": "Reilly's Law of Retail Gravitation",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A retail center attracts trade from a surrounding area in direct proportion to its size and in inverse proportion to the square of the distance to it.",
+  "origin": {
+    "year": 1931,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3ff2a12549aabc9f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b49e7eed3558ddff",
+    "src-9554775002633dc6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reilly%27s_law_of_retail_gravitation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1163",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "William J. Reilly",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reilly%27s_law_of_retail_gravitation",
+    "legacyUrl": "lawtome/laws/reillys-law-of-retail-gravitation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/reillys-law-of-retail-gravitation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

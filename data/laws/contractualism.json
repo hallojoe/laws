@@ -1,0 +1,57 @@
+{
+  "id": "law-935",
+  "slug": "contractualism",
+  "name": "Contractualism",
+  "aliases": [
+    "Scanlonian contractualism",
+    "What We Owe to Each Other"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "An act is wrong if it violates a principle no one could reasonably reject as a basis for shared agreement.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c10204d894c3a5aa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-7c865d1920305d23",
+    "src-b7de428c05891596"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Contractualism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "935",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "T. M. Scanlon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Contractualism",
+    "legacyUrl": "lawtome/laws/contractualism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/contractualism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

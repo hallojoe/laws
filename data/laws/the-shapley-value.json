@@ -1,0 +1,54 @@
+{
+  "id": "law-271",
+  "slug": "the-shapley-value",
+  "name": "The Shapley Value",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Give each member of a coalition their average contribution across every order of joining.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1f3eb2cbcbde3a71",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4b1884a0db57748e",
+    "src-2fc91a455f277d33"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shapley_value",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "271",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lloyd Shapley",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Shapley_value",
+    "legacyUrl": "lawtome/laws/the-shapley-value/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-shapley-value/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

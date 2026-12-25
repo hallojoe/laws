@@ -1,0 +1,54 @@
+{
+  "id": "law-139",
+  "slug": "avogadros-law",
+  "name": "Avogadro's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Equal volumes of gases at the same temperature and pressure hold equal numbers of molecules.",
+  "origin": {
+    "year": 1811,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a57f81b12571df9b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ca1a13702a86052a",
+    "src-b4dee0dd0b3f1607"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Avogadro%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "139",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Amedeo Avogadro",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Avogadro%27s_law",
+    "legacyUrl": "lawtome/laws/avogadros-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/avogadros-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

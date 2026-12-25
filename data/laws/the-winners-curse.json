@@ -1,0 +1,50 @@
+{
+  "id": "law-323",
+  "slug": "the-winners-curse",
+  "name": "The Winner's Curse",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The auction winner is the one who most overestimated the prize, and so overpaid.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fc25663266279898",
+    "src-0ff3a4010d8aa7c3",
+    "src-a911b458ae150cee"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Winner's_curse",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "323",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Winner's_curse",
+    "legacyUrl": "lawtome/laws/the-winners-curse/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-winners-curse/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

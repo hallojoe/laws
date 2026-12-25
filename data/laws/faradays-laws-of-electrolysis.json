@@ -1,0 +1,55 @@
+{
+  "id": "law-164",
+  "slug": "faradays-laws-of-electrolysis",
+  "name": "Faraday's Laws of Electrolysis",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "The amount of substance deposited in electrolysis is proportional to the charge passed.",
+  "origin": {
+    "year": 1834,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7ec2ce8499d7afbe",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0b275e22e7a3b528",
+    "src-931aab81af5847a3",
+    "src-23479facf22cd89a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_laws_of_electrolysis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "164",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Michael Faraday",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Faraday%27s_laws_of_electrolysis",
+    "legacyUrl": "lawtome/laws/faradays-laws-of-electrolysis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/faradays-laws-of-electrolysis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

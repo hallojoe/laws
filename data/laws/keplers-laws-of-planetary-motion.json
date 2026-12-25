@@ -1,0 +1,54 @@
+{
+  "id": "law-141",
+  "slug": "keplers-laws-of-planetary-motion",
+  "name": "Kepler's Laws of Planetary Motion",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Planets trace ellipses, sweep equal areas in equal times, and orbit slower the farther out they are.",
+  "origin": {
+    "year": 1609,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6c97f2ac4bad6ede",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-82c0a2b6df502a00",
+    "src-213b5c3bd368bfcd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "141",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Johannes Kepler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+    "legacyUrl": "lawtome/laws/keplers-laws-of-planetary-motion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/keplers-laws-of-planetary-motion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

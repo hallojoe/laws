@@ -1,0 +1,52 @@
+{
+  "id": "law-897",
+  "slug": "the-marketplace-of-ideas",
+  "name": "The Marketplace of Ideas",
+  "aliases": [
+    "Free trade in ideas",
+    "The market for ideas"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Let ideas compete freely, the thinking goes, and the true or best ones will win out.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-ea877a56f3e7bf2c",
+    "src-abfe3d592ae5453f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketplace_of_ideas",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "897",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Marketplace_of_ideas",
+    "legacyUrl": "lawtome/laws/the-marketplace-of-ideas/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-marketplace-of-ideas/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

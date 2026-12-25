@@ -1,0 +1,55 @@
+{
+  "id": "law-101",
+  "slug": "hawthorne-effect",
+  "name": "The Hawthorne Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People change their behaviour when they know they are being watched.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4092517ab48288d8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-198239c18201c31b",
+    "src-077e1b14a606af5e",
+    "src-57ac7ab37beb20c1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hawthorne_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "101",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "The Hawthorne Works",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hawthorne_effect",
+    "legacyUrl": "lawtome/laws/hawthorne-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hawthorne-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

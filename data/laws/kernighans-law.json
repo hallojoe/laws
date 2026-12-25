@@ -1,0 +1,56 @@
+{
+  "id": "law-375",
+  "slug": "kernighans-law",
+  "name": "Kernighan's Law",
+  "aliases": [
+    "Kernighan's lever (informal)"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Debugging is twice as hard as writing the code, so write it less cleverly than you can.",
+  "origin": {
+    "year": 1978,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6a496d4052f88692",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-e4ab4a29087f1307",
+    "src-4bfbb3bbe6a0c479"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikiquote.org/wiki/Brian_Kernighan",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "375",
+    "legacyCategory": "software",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Brian Kernighan",
+    "legacySameAs": "https://en.wikiquote.org/wiki/Brian_Kernighan",
+    "legacyUrl": "lawtome/laws/kernighans-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kernighans-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

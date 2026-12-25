@@ -1,0 +1,54 @@
+{
+  "id": "law-1080",
+  "slug": "the-poisson-distribution",
+  "name": "The Poisson Distribution",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "The Poisson distribution gives the probability of a number of independent events occurring in a fixed interval at a known constant average rate.",
+  "origin": {
+    "year": 1837,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9218a026a77e8338",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4eb8020b30d259fd",
+    "src-0db68a53219e70b9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1080",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Siméon Denis Poisson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Poisson_distribution",
+    "legacyUrl": "lawtome/laws/the-poisson-distribution/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-poisson-distribution/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

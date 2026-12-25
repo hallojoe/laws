@@ -1,0 +1,54 @@
+{
+  "id": "law-147",
+  "slug": "bernoullis-principle",
+  "name": "Bernoulli's Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "In a moving fluid, where the flow speeds up the pressure drops.",
+  "origin": {
+    "year": 1738,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e7f6b52a9cb192bc",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5c77027ce5f1b6ee",
+    "src-7fc5ed9c2b7fe706"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "147",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Daniel Bernoulli",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle",
+    "legacyUrl": "lawtome/laws/bernoullis-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bernoullis-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

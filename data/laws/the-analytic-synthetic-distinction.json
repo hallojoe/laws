@@ -1,0 +1,52 @@
+{
+  "id": "law-943",
+  "slug": "the-analytic-synthetic-distinction",
+  "name": "The Analytic-Synthetic Distinction",
+  "aliases": [
+    "Analytic versus synthetic",
+    "Analyticity"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Some truths hold by meaning alone; others depend on how the world is.",
+  "origin": {
+    "year": 1781,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-ef4922f5b02b372b",
+    "src-5c274c783cf30206"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Analytic%E2%80%93synthetic_distinction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "943",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Analytic%E2%80%93synthetic_distinction",
+    "legacyUrl": "lawtome/laws/the-analytic-synthetic-distinction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-analytic-synthetic-distinction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-719",
+  "slug": "the-principal-agent-problem",
+  "name": "The Principal-Agent Problem",
+  "aliases": [
+    "The agency problem",
+    "Agency dilemma"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "When one person acts for another whose interests differ and whose watching is imperfect, the agent may serve themselves.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a2ff8208967e2342",
+    "src-bd8a7d7e6ace4314"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "719",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem",
+    "legacyUrl": "lawtome/laws/the-principal-agent-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principal-agent-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

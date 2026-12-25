@@ -1,0 +1,57 @@
+{
+  "id": "law-473",
+  "slug": "the-frank-starling-law",
+  "name": "The Frank-Starling Law of the Heart",
+  "aliases": [
+    "Starling's law of the heart",
+    "The Frank-Starling mechanism"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "The more the heart fills, the harder it contracts, so it ejects what it receives.",
+  "origin": {
+    "year": 1918,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-799e5405b88e1e5b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2f97f863cb0692d9",
+    "src-28906463b5feade5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Frank%E2%80%93Starling_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "473",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Otto Frank and Ernest Starling",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Frank%E2%80%93Starling_law",
+    "legacyUrl": "lawtome/laws/the-frank-starling-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-frank-starling-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

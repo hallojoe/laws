@@ -1,0 +1,55 @@
+{
+  "id": "law-234",
+  "slug": "the-four-color-theorem",
+  "name": "The Four Color Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Any map can be coloured with just four colours so no two neighbours match.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-08823f73c3fc8d59",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9c5cc033b0dc42dd",
+    "src-503f4db50a469013",
+    "src-ca16b21e0f0c84f8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Four_color_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "234",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Francis Guthrie",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Four_color_theorem",
+    "legacyUrl": "lawtome/laws/the-four-color-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-four-color-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

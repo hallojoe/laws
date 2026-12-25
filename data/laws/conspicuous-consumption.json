@@ -1,0 +1,57 @@
+{
+  "id": "law-902",
+  "slug": "conspicuous-consumption",
+  "name": "Conspicuous Consumption",
+  "aliases": [
+    "Veblen's conspicuous consumption",
+    "Status consumption"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "People buy costly, visible luxuries less to use them than to display their wealth and status to others.",
+  "origin": {
+    "year": 1899,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-36ad8e9bd94623bd",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bb3faea11ec7a09b",
+    "src-2083f8faff3921d0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Conspicuous_consumption",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "902",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Thorstein Veblen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Conspicuous_consumption",
+    "legacyUrl": "lawtome/laws/conspicuous-consumption/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/conspicuous-consumption/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

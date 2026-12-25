@@ -1,0 +1,421 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hallojoe/laws/schemas/law.schema.json",
+  "title": "law record schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^law-(?:[0-9]+|ext-[a-z0-9-]+)$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "type": {
+      "enum": [
+        "law",
+        "principle",
+        "paradox",
+        "effect",
+        "heuristic",
+        "razor",
+        "theorem",
+        "hypothesis",
+        "fallacy",
+        "bias",
+        "mental-model",
+        "corollary",
+        "adage",
+        "framework",
+        "concept"
+      ]
+    },
+    "typeStatus": {
+      "enum": [
+        "inferred",
+        "editorial"
+      ]
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "minItems": 1
+    },
+    "themes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "minItems": 0
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanism": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "title",
+          "description"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "counterexamples": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "misconceptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "implications": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "formula": {
+      "type": "object",
+      "properties": {
+        "notation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "notation",
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "simulationId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "origin": {
+      "type": "object",
+      "properties": {
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "yearPrecision": {
+          "enum": [
+            "unknown",
+            "reported",
+            "exact",
+            "approximate"
+          ]
+        },
+        "attributionStatus": {
+          "enum": [
+            "unknown",
+            "reported",
+            "probable",
+            "verified",
+            "disputed"
+          ]
+        },
+        "contributors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "personId": {
+                "type": "string",
+                "pattern": "^person-[0-9a-f]{16}$"
+              },
+              "role": {
+                "enum": [
+                  "legacy-attribution",
+                  "formulated-by",
+                  "studied-by",
+                  "popularized-by",
+                  "coined-by",
+                  "named-after",
+                  "associated-with",
+                  "attributed-to"
+                ]
+              }
+            },
+            "required": [
+              "personId",
+              "role"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "year",
+        "yearPrecision",
+        "attributionStatus",
+        "contributors"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "unknown",
+            "mathematical-proof",
+            "empirical-research",
+            "professional-observation",
+            "philosophical-argument",
+            "folklore"
+          ]
+        },
+        "status": {
+          "enum": [
+            "unreviewed",
+            "established",
+            "supported",
+            "mixed",
+            "disputed",
+            "unverified"
+          ]
+        },
+        "legacyClassification": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "type",
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^src-[0-9a-f]{16}$"
+      },
+      "minItems": 1
+    },
+    "externalLinks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https?://"
+          },
+          "kind": {
+            "enum": [
+              "reference",
+              "same-as",
+              "official",
+              "source"
+            ]
+          }
+        },
+        "required": [
+          "url",
+          "kind"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "imported",
+            "original-expansion"
+          ]
+        },
+        "datasetId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyNumber": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyCategory": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "legacyReliability": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyNamedAfter": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "legacySameAs": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "legacyUrl": {
+          "type": "string",
+          "minLength": 1
+        },
+        "originalPermalink": {
+          "type": "string",
+          "pattern": "^https?://"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "imported",
+            "draft",
+            "reviewed",
+            "verified"
+          ]
+        },
+        "language": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedAt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "language"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "slug",
+    "name",
+    "aliases",
+    "type",
+    "typeStatus",
+    "domains",
+    "themes",
+    "statement",
+    "origin",
+    "evidence",
+    "sourceIds",
+    "externalLinks",
+    "provenance",
+    "editorial"
+  ],
+  "additionalProperties": false
+}

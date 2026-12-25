@@ -1,0 +1,55 @@
+{
+  "id": "law-029",
+  "slug": "streisand-effect",
+  "name": "The Streisand Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Trying to suppress information is often what makes it spread.",
+  "origin": {
+    "year": 2005,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b20366da9e367efc",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-c73b1964a7b6183a",
+    "src-4ced9a3aa1d34f10",
+    "src-40f416a5666deae7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Streisand_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "029",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Barbra Streisand",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Streisand_effect",
+    "legacyUrl": "lawtome/laws/streisand-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/streisand-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

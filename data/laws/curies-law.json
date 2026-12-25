@@ -1,0 +1,54 @@
+{
+  "id": "law-159",
+  "slug": "curies-law",
+  "name": "Curie's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A paramagnet's magnetisation grows with the field and weakens as it heats.",
+  "origin": {
+    "year": 1895,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a00878ec339ab17a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-332da0eac692d79c",
+    "src-b61bbc0622fbbb40"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Curie%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "159",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pierre Curie",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Curie%27s_law",
+    "legacyUrl": "lawtome/laws/curies-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/curies-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

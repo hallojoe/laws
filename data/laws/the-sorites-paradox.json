@@ -1,0 +1,56 @@
+{
+  "id": "law-354",
+  "slug": "the-sorites-paradox",
+  "name": "The Sorites Paradox",
+  "aliases": [
+    "The paradox of the heap"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "One grain isn't a heap, and adding one never makes a heap, yet heaps exist.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e7ada3f779e6b311",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e3bd0f053c5b405b",
+    "src-848de0352cd7592b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sorites_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "354",
+    "legacyCategory": "logic",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Eubulides of Miletus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sorites_paradox",
+    "legacyUrl": "lawtome/laws/the-sorites-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sorites-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

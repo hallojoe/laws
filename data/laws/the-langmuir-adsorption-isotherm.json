@@ -1,0 +1,54 @@
+{
+  "id": "law-1106",
+  "slug": "the-langmuir-adsorption-isotherm",
+  "name": "The Langmuir Adsorption Isotherm",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Fractional surface coverage equals K·p divided by (1 + K·p), describing monolayer gas adsorption on a uniform surface with equivalent, independent sites.",
+  "origin": {
+    "year": 1918,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d14b77c51a115367",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5bdecc3f9c533af9",
+    "src-e1caa136dbf9c9f4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Langmuir_adsorption_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1106",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Irving Langmuir",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Langmuir_adsorption_model",
+    "legacyUrl": "lawtome/laws/the-langmuir-adsorption-isotherm/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-langmuir-adsorption-isotherm/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-265",
+  "slug": "the-free-rider-problem",
+  "name": "The Free-Rider Problem",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "When you benefit whether or not you pay, you are tempted to let others foot the bill.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-26c55c16c5dc88c8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-409083eb19ca5109",
+    "src-01b2615fa8020461",
+    "src-0fc9aa29002139db"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Free-rider_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "265",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Mancur Olson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Free-rider_problem",
+    "legacyUrl": "lawtome/laws/the-free-rider-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-free-rider-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

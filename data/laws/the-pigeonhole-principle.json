@@ -1,0 +1,56 @@
+{
+  "id": "law-183",
+  "slug": "the-pigeonhole-principle",
+  "name": "The Pigeonhole Principle",
+  "aliases": [
+    "Dirichlet's box principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "More pigeons than holes means at least two must share a hole.",
+  "origin": {
+    "year": 1834,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b7657ae50503e153",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-087cd4aa68aaae74",
+    "src-471217099c2371a3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "183",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Peter Gustav Lejeune Dirichlet",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+    "legacyUrl": "lawtome/laws/the-pigeonhole-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pigeonhole-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

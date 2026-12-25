@@ -1,0 +1,53 @@
+{
+  "id": "law-689",
+  "slug": "the-last-man",
+  "name": "The Last Man",
+  "aliases": [
+    "The last man argument",
+    "Routley's last man"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If the last person alive destroyed every living thing before dying, harming no one, our sense that it is still wrong suggests nature has value in itself.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-77eda1552f2d5b63",
+    "src-bcf88fdf39e05bd1",
+    "src-d1348359749017df"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-environmental/",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "689",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://plato.stanford.edu/entries/ethics-environmental/",
+    "legacyUrl": "lawtome/laws/the-last-man/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-last-man/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-315",
+  "slug": "stevens-power-law",
+  "name": "Stevens' Power Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Perceived intensity rises as a power of the stimulus, the exponent set by the sense.",
+  "origin": {
+    "year": 1957,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-37fe8adeab7d4dec",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f635985b7b92f839",
+    "src-fe82e7c8a58fe85a",
+    "src-04cde1b8c234d67a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stevens's_power_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "315",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Stanley Smith Stevens",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stevens's_power_law",
+    "legacyUrl": "lawtome/laws/stevens-power-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/stevens-power-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

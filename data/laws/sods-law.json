@@ -1,0 +1,55 @@
+{
+  "id": "law-130",
+  "slug": "sods-law",
+  "name": "Sod's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "If something can go wrong, it will, and at the worst possible time.",
+  "origin": {
+    "year": 1995,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8fcaed115aa2205b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-61847f256c15c667",
+    "src-b5317efb809052e5",
+    "src-b26eb7f8d77ac036"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sod's_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "130",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "The 'unlucky sod'",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sod's_law",
+    "legacyUrl": "lawtome/laws/sods-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sods-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

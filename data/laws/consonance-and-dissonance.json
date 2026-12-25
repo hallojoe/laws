@@ -1,0 +1,53 @@
+{
+  "id": "law-771",
+  "slug": "consonance-and-dissonance",
+  "name": "Consonance and Dissonance",
+  "aliases": [
+    "Consonance",
+    "Dissonance",
+    "Sensory consonance"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Some tone combinations sound stable and at rest, others tense and demanding resolution.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-3eb9f5b17819178b",
+    "src-024275bd66be33e7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Consonance_and_dissonance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "771",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Consonance_and_dissonance",
+    "legacyUrl": "lawtome/laws/consonance-and-dissonance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/consonance-and-dissonance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

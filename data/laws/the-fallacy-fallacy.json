@@ -1,0 +1,52 @@
+{
+  "id": "law-663",
+  "slug": "the-fallacy-fallacy",
+  "name": "The Fallacy Fallacy",
+  "aliases": [
+    "Argument from fallacy",
+    "Argumentum ad logicam"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "A bad argument for a claim does not prove the claim false; the conclusion may still be true.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-981653264a7612f8",
+    "src-b958f636bc9eeb24"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Argument_from_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "663",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Argument_from_fallacy",
+    "legacyUrl": "lawtome/laws/the-fallacy-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fallacy-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

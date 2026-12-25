@@ -1,0 +1,54 @@
+{
+  "id": "law-1077",
+  "slug": "hawking-radiation",
+  "name": "Hawking Radiation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Quantum effects near a black hole's event horizon cause it to emit thermal radiation and slowly lose mass.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5e00b4a53166ae0f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-23b206c0e707b48a",
+    "src-3edc7bd7f3252e95"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hawking_radiation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1077",
+    "legacyCategory": "physics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Stephen Hawking",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hawking_radiation",
+    "legacyUrl": "lawtome/laws/hawking-radiation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hawking-radiation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

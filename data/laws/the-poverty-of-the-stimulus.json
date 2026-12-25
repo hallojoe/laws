@@ -1,0 +1,52 @@
+{
+  "id": "law-548",
+  "slug": "the-poverty-of-the-stimulus",
+  "name": "The Poverty of the Stimulus",
+  "aliases": [
+    "Plato's problem",
+    "The argument from underdetermination"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Children learn a grammar richer than anything their limited, uncorrected input could have taught them.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b7f6e2cef1de06c0",
+    "src-2e97a511c6554a2b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poverty_of_the_stimulus",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "548",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Poverty_of_the_stimulus",
+    "legacyUrl": "lawtome/laws/the-poverty-of-the-stimulus/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-poverty-of-the-stimulus/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

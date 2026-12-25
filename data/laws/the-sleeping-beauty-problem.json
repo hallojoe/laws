@@ -1,0 +1,52 @@
+{
+  "id": "law-692",
+  "slug": "the-sleeping-beauty-problem",
+  "name": "The Sleeping Beauty Problem",
+  "aliases": [
+    "The Sleeping Beauty paradox",
+    "Halfers versus thirders"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Woken with no way to know how many times, what should Beauty believe about a coin flip, one half or one third?",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-20b28c6de025d507",
+    "src-bbeecab90c484483"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sleeping_Beauty_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "692",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sleeping_Beauty_problem",
+    "legacyUrl": "lawtome/laws/the-sleeping-beauty-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sleeping-beauty-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

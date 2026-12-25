@@ -1,0 +1,56 @@
+{
+  "id": "law-112",
+  "slug": "zawinskis-law",
+  "name": "Zawinski's Law",
+  "aliases": [
+    "The law of software envelopment"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Every program expands until it can read mail, or is replaced by one that can.",
+  "origin": {
+    "year": 1995,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9040d1cd3cd9a093",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-59a36a89d8077c0f",
+    "src-02e5f04c3a4ee77a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jamie_Zawinski",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "112",
+    "legacyCategory": "software",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Jamie Zawinski",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Jamie_Zawinski",
+    "legacyUrl": "lawtome/laws/zawinskis-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/zawinskis-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

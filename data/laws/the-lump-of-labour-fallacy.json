@@ -1,0 +1,58 @@
+{
+  "id": "law-422",
+  "slug": "the-lump-of-labour-fallacy",
+  "name": "The Lump of Labour Fallacy",
+  "aliases": [
+    "The lump of labor fallacy",
+    "The fixed-pie fallacy",
+    "The lump of jobs fallacy"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "There is no fixed amount of work to share out, so one group working more need not leave less for others.",
+  "origin": {
+    "year": 1891,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-73d84e6be06438d1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a3cc4551916dd16f",
+    "src-2c0c127c623fb72e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lump_of_labour_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "422",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "David Frederick Schloss",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lump_of_labour_fallacy",
+    "legacyUrl": "lawtome/laws/the-lump-of-labour-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lump-of-labour-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

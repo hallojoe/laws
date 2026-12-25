@@ -1,0 +1,57 @@
+{
+  "id": "law-406",
+  "slug": "chargaffs-rules",
+  "name": "Chargaff's Rules",
+  "aliases": [
+    "Chargaff's parity rules"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "In DNA, adenine equals thymine and guanine equals cytosine.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2067b7dc7bd2db7a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-945564d7e90d5115",
+    "src-70daccb266a41918",
+    "src-57cb68f3a34f9db5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chargaff%27s_rules",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "406",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Erwin Chargaff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Chargaff%27s_rules",
+    "legacyUrl": "lawtome/laws/chargaffs-rules/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/chargaffs-rules/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

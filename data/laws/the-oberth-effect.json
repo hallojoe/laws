@@ -1,0 +1,57 @@
+{
+  "id": "law-797",
+  "slug": "the-oberth-effect",
+  "name": "The Oberth Effect",
+  "aliases": [
+    "Oberth maneuver",
+    "Powered flyby"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A rocket burn buys more energy when fired fast and deep in a gravity well than when slow.",
+  "origin": {
+    "year": 1927,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c6766a247071e71a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1dfcc2dd5f9f0f5b",
+    "src-35fe384ceb0730f6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Oberth_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "797",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hermann Oberth",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Oberth_effect",
+    "legacyUrl": "lawtome/laws/the-oberth-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-oberth-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

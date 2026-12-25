@@ -1,0 +1,58 @@
+{
+  "id": "law-537",
+  "slug": "sexual-selection",
+  "name": "Sexual Selection",
+  "aliases": [
+    "Darwinian sexual selection",
+    "Mate choice and competition"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Traits can evolve because they win mates rather than aid survival, which is why the peacock has its tail.",
+  "origin": {
+    "year": 1871,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-04e97cbe3f609a38",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c256ef9561acb493",
+    "src-a0f12cc5674eb3f3",
+    "src-a18b360360f66189"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sexual_selection",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "537",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Charles Darwin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sexual_selection",
+    "legacyUrl": "lawtome/laws/sexual-selection/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sexual-selection/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

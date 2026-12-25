@@ -1,0 +1,57 @@
+{
+  "id": "law-807",
+  "slug": "the-maillard-reaction",
+  "name": "The Maillard Reaction",
+  "aliases": [
+    "Maillard browning",
+    "Non-enzymatic browning"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Heat amino acids and sugars together and they brown into the flavors of searing and toasting.",
+  "origin": {
+    "year": 1912,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1b82ad5fc91f7c01",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2de17855f0053d67",
+    "src-4f270d4b3c8899e9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maillard_reaction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "807",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Louis-Camille Maillard",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Maillard_reaction",
+    "legacyUrl": "lawtome/laws/the-maillard-reaction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-maillard-reaction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

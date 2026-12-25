@@ -1,0 +1,57 @@
+{
+  "id": "law-667",
+  "slug": "the-experience-machine",
+  "name": "The Experience Machine",
+  "aliases": [
+    "The pleasure machine",
+    "Nozick's experience machine"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Offered a machine that could give you any blissful experience you wanted for life, most people would refuse to plug in.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-38d6848f2b7d84b5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f9fc265e409dc320",
+    "src-c0dbb2820c7f6748"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Experience_machine",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "667",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Robert Nozick",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Experience_machine",
+    "legacyUrl": "lawtome/laws/the-experience-machine/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-experience-machine/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

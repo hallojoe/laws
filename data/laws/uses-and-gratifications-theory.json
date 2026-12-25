@@ -1,0 +1,52 @@
+{
+  "id": "law-734",
+  "slug": "uses-and-gratifications-theory",
+  "name": "Uses and Gratifications Theory",
+  "aliases": [
+    "Uses and gratifications",
+    "The active-audience approach"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Ask not what media do to people, but what people actively do with media to meet their needs.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8f5b024a06046964",
+    "src-20b4a65124fa9efb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Uses_and_gratifications_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "734",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Uses_and_gratifications_theory",
+    "legacyUrl": "lawtome/laws/uses-and-gratifications-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/uses-and-gratifications-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

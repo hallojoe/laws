@@ -1,0 +1,52 @@
+{
+  "id": "law-637",
+  "slug": "force-majeure",
+  "name": "Force Majeure",
+  "aliases": [
+    "Superior force",
+    "Act of God clause"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "An extraordinary event beyond anyone's control can excuse a party from performing a contract.",
+  "origin": {
+    "year": 1804,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6d3f44f1fe775477",
+    "src-f15b3aabe7d8dde9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Force_majeure",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "637",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Force_majeure",
+    "legacyUrl": "lawtome/laws/force-majeure/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/force-majeure/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

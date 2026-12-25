@@ -1,0 +1,49 @@
+{
+  "id": "law-1069",
+  "slug": "moving-the-goalposts",
+  "name": "Moving the Goalposts",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Moving the goalposts means changing the criteria for success partway through, after the original criteria have already been met.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8a07a42603d3ca5c",
+    "src-24a3f3cd453dd217"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moving_the_goalposts",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1069",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moving_the_goalposts",
+    "legacyUrl": "lawtome/laws/moving-the-goalposts/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moving-the-goalposts/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

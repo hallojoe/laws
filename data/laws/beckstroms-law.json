@@ -1,0 +1,57 @@
+{
+  "id": "law-442",
+  "slug": "beckstroms-law",
+  "name": "Beckstrom's Law",
+  "aliases": [
+    "The economics of networks",
+    "The transaction theory of network value"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "A network is worth the net value it adds to all the transactions its users conduct through it.",
+  "origin": {
+    "year": 2009,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3d3c4d7026f45562",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-eb1e079d5961fa7f",
+    "src-a1531cc1ab652f57"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beckstrom%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "442",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Rod Beckstrom",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Beckstrom%27s_law",
+    "legacyUrl": "lawtome/laws/beckstroms-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/beckstroms-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

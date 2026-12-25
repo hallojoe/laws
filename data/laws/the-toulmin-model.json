@@ -1,0 +1,58 @@
+{
+  "id": "law-757",
+  "slug": "the-toulmin-model",
+  "name": "The Toulmin Model",
+  "aliases": [
+    "Toulmin method",
+    "The Toulmin model of argument",
+    "Toulmin's argument scheme"
+  ],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "A real argument breaks into a claim, the grounds for it, and the warrant that links them.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-80fe749ee4b50a84",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8908853e03f43798",
+    "src-925aa8724a4b8ffc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stephen_Toulmin",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "757",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Stephen Toulmin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stephen_Toulmin",
+    "legacyUrl": "lawtome/laws/the-toulmin-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-toulmin-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

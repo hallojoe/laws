@@ -1,0 +1,52 @@
+{
+  "id": "law-613",
+  "slug": "herd-immunity",
+  "name": "Herd Immunity",
+  "aliases": [
+    "Community immunity",
+    "The herd effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "When enough of a population is immune, a contagious disease cannot spread, sheltering even the non-immune.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-456fe97741b91271",
+    "src-06fed3d19a7ac01f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Herd_immunity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "613",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Herd_immunity",
+    "legacyUrl": "lawtome/laws/herd-immunity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/herd-immunity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "law-717",
+  "slug": "veblen-good",
+  "name": "The Veblen Good",
+  "aliases": [
+    "Veblen effect",
+    "The status good",
+    "The Veblen Effect",
+    "Veblen goods"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A luxury wanted more precisely because it costs more, since the high price is the point.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-36ad8e9bd94623bd",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-66b19ff38ad2f871",
+    "src-f5f96991e75bac67"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Veblen_good",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "717",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Thorstein Veblen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Veblen_good",
+    "legacyUrl": "lawtome/laws/veblen-good/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/veblen-good/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

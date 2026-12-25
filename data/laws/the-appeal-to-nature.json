@@ -1,0 +1,52 @@
+{
+  "id": "law-661",
+  "slug": "the-appeal-to-nature",
+  "name": "The Appeal to Nature",
+  "aliases": [
+    "The naturalness fallacy",
+    "Natural-is-better"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Assume something is good because it is natural, or bad because it is unnatural.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-70fb5af33d9b2615",
+    "src-cd316450c54c9aa6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Appeal_to_nature",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "661",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Appeal_to_nature",
+    "legacyUrl": "lawtome/laws/the-appeal-to-nature/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-appeal-to-nature/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

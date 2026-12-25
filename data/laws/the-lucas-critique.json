@@ -1,0 +1,54 @@
+{
+  "id": "law-202",
+  "slug": "the-lucas-critique",
+  "name": "The Lucas Critique",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "You cannot predict a policy's effects from past patterns, because people change their behaviour when policy changes.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b8e4e61dcf4c1a43",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-5ec807b96ecf5aef",
+    "src-1cfbe49074b26ec6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lucas_critique",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "202",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Robert Lucas",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lucas_critique",
+    "legacyUrl": "lawtome/laws/the-lucas-critique/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lucas-critique/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

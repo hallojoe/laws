@@ -1,0 +1,57 @@
+{
+  "id": "law-605",
+  "slug": "the-zeeman-effect",
+  "name": "The Zeeman Effect",
+  "aliases": [
+    "Zeeman splitting",
+    "The magnetic splitting of spectral lines"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Put an atom in a magnetic field and its single spectral line splits into several.",
+  "origin": {
+    "year": 1896,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-18c4e9e8d57ca9f2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-38eefca652faca54",
+    "src-56e1632211342400"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zeeman_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "605",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pieter Zeeman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zeeman_effect",
+    "legacyUrl": "lawtome/laws/the-zeeman-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-zeeman-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

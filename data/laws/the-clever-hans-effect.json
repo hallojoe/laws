@@ -1,0 +1,54 @@
+{
+  "id": "law-1062",
+  "slug": "the-clever-hans-effect",
+  "name": "The Clever Hans Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "An observer's own unconscious cues can lead a subject (human or animal) to produce responses the observer subtly expects.",
+  "origin": {
+    "year": 1907,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-26eae182c7887a88",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6407603c38fb4f66",
+    "src-0d7fc9147419756a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Clever_Hans",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1062",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Clever Hans",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Clever_Hans",
+    "legacyUrl": "lawtome/laws/the-clever-hans-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-clever-hans-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

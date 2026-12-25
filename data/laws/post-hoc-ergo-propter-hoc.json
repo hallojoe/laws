@@ -1,0 +1,49 @@
+{
+  "id": "law-1064",
+  "slug": "post-hoc-ergo-propter-hoc",
+  "name": "Post Hoc Ergo Propter Hoc",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Assuming that because event Y followed event X, X must have caused Y.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6c410ac957a5dcfb",
+    "src-d0ef0cde0fc6bfec"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Post_hoc_ergo_propter_hoc",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1064",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Post_hoc_ergo_propter_hoc",
+    "legacyUrl": "lawtome/laws/post-hoc-ergo-propter-hoc/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/post-hoc-ergo-propter-hoc/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

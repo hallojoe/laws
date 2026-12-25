@@ -1,0 +1,52 @@
+{
+  "id": "law-910",
+  "slug": "verstehen",
+  "name": "Verstehen",
+  "aliases": [
+    "Interpretive understanding",
+    "Weber's Verstehen"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "To explain social action, we must grasp the meaning it holds for the people who perform it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-3f994054bb617686",
+    "src-fe4e2833cff45cc5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Verstehen",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "910",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Verstehen",
+    "legacyUrl": "lawtome/laws/verstehen/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/verstehen/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

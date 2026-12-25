@@ -1,0 +1,49 @@
+{
+  "id": "law-1057",
+  "slug": "illusory-correlation",
+  "name": "Illusory Correlation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People perceive a relationship between two variables or events even when no real relationship exists in the data they observed.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0546c224f5f8e3f2",
+    "src-7fe0dee4ca31cfde"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Illusory_correlation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1057",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Illusory_correlation",
+    "legacyUrl": "lawtome/laws/illusory-correlation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/illusory-correlation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

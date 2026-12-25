@@ -1,0 +1,57 @@
+{
+  "id": "law-414",
+  "slug": "the-lyon-hypothesis",
+  "name": "The Lyon Hypothesis",
+  "aliases": [
+    "X-inactivation",
+    "Lyonization"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "In female mammals, one X chromosome in each cell is switched off, making females genetic mosaics.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1284a974be03c91e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7f3fc5795d8a6bdf",
+    "src-2806a10cc3233c56"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/X-inactivation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "414",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Mary Lyon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/X-inactivation",
+    "legacyUrl": "lawtome/laws/the-lyon-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lyon-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

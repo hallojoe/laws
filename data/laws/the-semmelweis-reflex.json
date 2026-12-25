@@ -1,0 +1,54 @@
+{
+  "id": "law-1202",
+  "slug": "the-semmelweis-reflex",
+  "name": "The Semmelweis Reflex",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "New evidence is reflexively rejected when it contradicts established beliefs, norms, or paradigms.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-eeea92f9c31e3f8f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-3e7dcc10411130de",
+    "src-e650e9356ad93e6f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Semmelweis_reflex",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1202",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Ignaz Semmelweis",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Semmelweis_reflex",
+    "legacyUrl": "lawtome/laws/the-semmelweis-reflex/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-semmelweis-reflex/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-721",
+  "slug": "dutch-disease",
+  "name": "Dutch Disease",
+  "aliases": [
+    "The resource-boom curse",
+    "Deindustrialization by boom"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A resource boom can hollow out a country's factories and farms by driving up its currency.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-174825925547c1c8",
+    "src-5a2c440cb34f5e96"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dutch_disease",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "721",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dutch_disease",
+    "legacyUrl": "lawtome/laws/dutch-disease/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dutch-disease/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-767",
+  "slug": "the-rule-of-three",
+  "name": "The Rule of Three",
+  "aliases": [
+    "Rule of three (writing)",
+    "The power of three",
+    "Omne trium perfectum"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Things grouped in threes are more satisfying, memorable, and persuasive than other numbers.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-5cb8f3d15fb6f1fb",
+    "src-8dce5563850f58a9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "767",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
+    "legacyUrl": "lawtome/laws/the-rule-of-three/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rule-of-three/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-772",
+  "slug": "just-intonation",
+  "name": "Just Intonation",
+  "aliases": [
+    "Pure intonation",
+    "Just tuning"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Tune every interval to a simple whole-number ratio and the chords ring pure, but only in one key.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-77a90869b9ea6113",
+    "src-ab3111db31c6d885"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Just_intonation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "772",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Just_intonation",
+    "legacyUrl": "lawtome/laws/just-intonation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/just-intonation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

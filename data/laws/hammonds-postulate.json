@@ -1,0 +1,54 @@
+{
+  "id": "law-1101",
+  "slug": "hammonds-postulate",
+  "name": "Hammond's Postulate",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "In a reaction step, the transition state structurally resembles whichever nearby species (reactant or product) is closer to it in energy.",
+  "origin": {
+    "year": 1955,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-65025bb5a0482567",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4b3e03ac98fca2ce",
+    "src-a95130e52ccc838b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hammond%27s_postulate",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1101",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George S. Hammond",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hammond%27s_postulate",
+    "legacyUrl": "lawtome/laws/hammonds-postulate/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hammonds-postulate/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

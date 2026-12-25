@@ -1,0 +1,52 @@
+{
+  "id": "law-912",
+  "slug": "dualism",
+  "name": "Dualism",
+  "aliases": [
+    "Mind-body dualism",
+    "Cartesian dualism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The mind and the physical are, in some fundamental way, two distinct and irreducible kinds of thing.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-41f1f5ca71f43b14",
+    "src-9a68c835aebc885f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "912",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism",
+    "legacyUrl": "lawtome/laws/dualism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dualism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

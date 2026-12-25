@@ -1,0 +1,57 @@
+{
+  "id": "law-595",
+  "slug": "taylors-theorem",
+  "name": "Taylor's Theorem",
+  "aliases": [
+    "Taylor series",
+    "Taylor expansion"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Near a point, a smooth function is closely mirrored by a polynomial built from its derivatives.",
+  "origin": {
+    "year": 1715,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f87759073bf2fed1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-13e99733d5dc8f8d",
+    "src-4779c29fbe876505"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Taylor%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "595",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Brook Taylor",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Taylor%27s_theorem",
+    "legacyUrl": "lawtome/laws/taylors-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/taylors-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1091",
+  "slug": "the-triffin-dilemma",
+  "name": "The Triffin Dilemma",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A country whose currency serves as the world's reserve currency faces a conflict between its short-term domestic goals and its long-term international responsibilities.",
+  "origin": {
+    "year": 1960,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-68a4bec3fd61a0a5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a6a67cee531f59c4",
+    "src-000a79f2e5341418"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Triffin_dilemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1091",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Robert Triffin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Triffin_dilemma",
+    "legacyUrl": "lawtome/laws/the-triffin-dilemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-triffin-dilemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

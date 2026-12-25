@@ -1,0 +1,57 @@
+{
+  "id": "law-903",
+  "slug": "cultural-hegemony",
+  "name": "Cultural Hegemony",
+  "aliases": [
+    "Gramsci's hegemony",
+    "Ideological hegemony"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "The ruling class stays on top not just by force but by making its worldview feel like plain common sense.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a4e4bb8f0f66f425",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-50c0f9e8796b74e2",
+    "src-91c2694e16b23f50"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cultural_hegemony",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "903",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Antonio Gramsci",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cultural_hegemony",
+    "legacyUrl": "lawtome/laws/cultural-hegemony/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cultural-hegemony/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

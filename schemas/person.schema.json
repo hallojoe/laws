@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hallojoe/laws/schemas/person.schema.json",
+  "title": "person record schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^person-[0-9a-f]{16}$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "kind": {
+        "enum": [
+          "attribution-label",
+          "person",
+          "group"
+        ]
+      },
+      "reviewStatus": {
+        "enum": [
+          "imported",
+          "draft",
+          "reviewed",
+          "verified"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "kind",
+      "reviewStatus"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 0
+}

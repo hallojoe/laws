@@ -1,0 +1,56 @@
+{
+  "id": "law-390",
+  "slug": "easterlin-paradox",
+  "name": "The Easterlin Paradox",
+  "aliases": [
+    "The happiness-income paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Within a country the rich are happier, yet growing richer over decades leaves a nation no happier.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-55accbdd9406b387",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9b8c850b2587fef1",
+    "src-c93c1507dfba82bd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Easterlin_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "390",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Richard Easterlin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Easterlin_paradox",
+    "legacyUrl": "lawtome/laws/easterlin-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/easterlin-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

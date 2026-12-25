@@ -1,0 +1,52 @@
+{
+  "id": "law-733",
+  "slug": "the-hypodermic-needle-model",
+  "name": "The Hypodermic Needle Model",
+  "aliases": [
+    "The magic bullet theory",
+    "The transmission-belt model"
+  ],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The old idea that media messages inject powerful, uniform effects straight into a passive audience.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a089f273cf08ea65",
+    "src-0f999548368195fe"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hypodermic_needle_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "733",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hypodermic_needle_model",
+    "legacyUrl": "lawtome/laws/the-hypodermic-needle-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hypodermic-needle-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

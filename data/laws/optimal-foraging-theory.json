@@ -1,0 +1,49 @@
+{
+  "id": "law-1158",
+  "slug": "optimal-foraging-theory",
+  "name": "Optimal Foraging Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Optimal foraging theory holds that natural selection favors foraging strategies that maximize net energy gain per unit time spent searching for and handling food.",
+  "origin": {
+    "year": 1966,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-cc7ca336da0cefb0",
+    "src-0d6b32db6c7f80e9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Optimal_foraging_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1158",
+    "legacyCategory": "biology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Optimal_foraging_theory",
+    "legacyUrl": "lawtome/laws/optimal-foraging-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/optimal-foraging-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-780",
+  "slug": "form-follows-function",
+  "name": "Form Follows Function",
+  "aliases": [
+    "Form ever follows function"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "The shape of a thing should grow from what it is meant to do.",
+  "origin": {
+    "year": 1896,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fd3b94b9f66c13c7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4b66479aa666bfb8",
+    "src-2032e4f702295195"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Form_follows_function",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "780",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Louis Sullivan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Form_follows_function",
+    "legacyUrl": "lawtome/laws/form-follows-function/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/form-follows-function/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

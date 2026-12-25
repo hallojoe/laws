@@ -1,0 +1,54 @@
+{
+  "id": "law-1047",
+  "slug": "the-black-scholes-model",
+  "name": "The Black–Scholes Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A European option’s price can be derived from the underlying asset’s price, strike, volatility, time to expiry, and the risk-free rate.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-266787ef2184160d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-347214d714c7533d",
+    "src-e551897ea9afbbf0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1047",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Fischer Black and Myron Scholes",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model",
+    "legacyUrl": "lawtome/laws/the-black-scholes-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-black-scholes-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

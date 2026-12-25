@@ -1,0 +1,57 @@
+{
+  "id": "law-561",
+  "slug": "the-lambda-calculus",
+  "name": "The Lambda Calculus",
+  "aliases": [
+    "λ-calculus",
+    "Church's calculus"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Build all of computation out of nothing but functions that take arguments and are applied to them.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fd4232f5bf1d8217",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f17457f6e7e9e270",
+    "src-6a57b3c5f8770273"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lambda_calculus",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "561",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alonzo Church",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lambda_calculus",
+    "legacyUrl": "lawtome/laws/the-lambda-calculus/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lambda-calculus/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

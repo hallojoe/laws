@@ -1,0 +1,59 @@
+{
+  "id": "law-1217",
+  "slug": "the-liskov-substitution-principle",
+  "name": "The Liskov Substitution Principle",
+  "aliases": [
+    "LSP",
+    "Behavioural subtyping",
+    "The substitution property"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "An object of a superclass must be replaceable by an object of any subclass without breaking the program.",
+  "origin": {
+    "year": 1987,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-58e4432ac0b41c54",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-03b1a68288d028e4",
+    "src-8494a05c08b73872",
+    "src-a12bed39a1fdc37b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Liskov_substitution_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1217",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Barbara Liskov",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Liskov_substitution_principle",
+    "legacyUrl": "lawtome/laws/the-liskov-substitution-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-liskov-substitution-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

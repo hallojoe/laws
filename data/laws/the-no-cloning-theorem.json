@@ -1,0 +1,49 @@
+{
+  "id": "law-1210",
+  "slug": "the-no-cloning-theorem",
+  "name": "The No-Cloning Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "An arbitrary unknown quantum state cannot be copied exactly, because the linearity of quantum mechanics forbids any universal cloning device.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-68cfc595fcdc500f",
+    "src-f4bc86bf47f76431"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/No-cloning_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1210",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/No-cloning_theorem",
+    "legacyUrl": "lawtome/laws/the-no-cloning-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-no-cloning-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-464",
+  "slug": "the-great-oxidation-event",
+  "name": "The Great Oxidation Event",
+  "aliases": [
+    "The Great Oxygenation Event",
+    "The oxygen catastrophe"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Around 2.4 billion years ago, oxygen from photosynthesis first built up in the air, transforming the planet.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-816a2c8592a8d48f",
+    "src-ac39cce57b1397e3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "464",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+    "legacyUrl": "lawtome/laws/the-great-oxidation-event/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-great-oxidation-event/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

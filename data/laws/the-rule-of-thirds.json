@@ -1,0 +1,52 @@
+{
+  "id": "law-779",
+  "slug": "the-rule-of-thirds",
+  "name": "The Rule of Thirds",
+  "aliases": [
+    "Rule of thirds composition",
+    "The thirds grid"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Divide the frame into thirds and place what matters on the lines, not dead center.",
+  "origin": {
+    "year": 1797,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e73aa518aa28d112",
+    "src-263eff2771ac99a9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "779",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+    "legacyUrl": "lawtome/laws/the-rule-of-thirds/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rule-of-thirds/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

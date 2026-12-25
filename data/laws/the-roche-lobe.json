@@ -1,0 +1,57 @@
+{
+  "id": "law-800",
+  "slug": "the-roche-lobe",
+  "name": "The Roche Lobe",
+  "aliases": [
+    "Roche lobe overflow",
+    "Critical equipotential lobe"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Around each star in a pair is a teardrop of space it can hold; overflow it and matter spills to the other.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f5b6a292db001bb8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c7233750f05183b6",
+    "src-baa7650979d7053b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Roche_lobe",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "800",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Édouard Roche",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Roche_lobe",
+    "legacyUrl": "lawtome/laws/the-roche-lobe/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-roche-lobe/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

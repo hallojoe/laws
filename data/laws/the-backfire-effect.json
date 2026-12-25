@@ -1,0 +1,50 @@
+{
+  "id": "law-400",
+  "slug": "the-backfire-effect",
+  "name": "The Backfire Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The claim that correcting a falsehood makes people believe it more, which mostly does not hold.",
+  "origin": {
+    "year": 2010,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-7ec2345b59152bf1",
+    "src-dce6c634088c6b7e",
+    "src-0b729a7bcb54d1ed"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Backfire_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "400",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Backfire_effect",
+    "legacyUrl": "lawtome/laws/the-backfire-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-backfire-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

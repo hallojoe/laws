@@ -1,0 +1,52 @@
+{
+  "id": "law-569",
+  "slug": "the-shannon-hartley-theorem",
+  "name": "The Shannon-Hartley Theorem",
+  "aliases": [
+    "The channel-capacity theorem",
+    "The Shannon limit"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "A noisy channel of a given bandwidth can carry error-free information only up to a hard limit set by its signal-to-noise ratio.",
+  "origin": {
+    "year": 1948,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-974137b6c850342c",
+    "src-3d9cf65810de64f2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "569",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem",
+    "legacyUrl": "lawtome/laws/the-shannon-hartley-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-shannon-hartley-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

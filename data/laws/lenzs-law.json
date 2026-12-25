@@ -1,0 +1,55 @@
+{
+  "id": "law-145",
+  "slug": "lenzs-law",
+  "name": "Lenz's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "An induced current flows so as to oppose the change that created it.",
+  "origin": {
+    "year": 1834,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3e880f968c86316c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-05375946e7a07a98",
+    "src-e42fc6307d534626",
+    "src-a360897feaf2d3f9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lenz%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "145",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Heinrich Lenz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lenz%27s_law",
+    "legacyUrl": "lawtome/laws/lenzs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lenzs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

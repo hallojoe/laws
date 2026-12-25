@@ -1,0 +1,52 @@
+{
+  "id": "law-642",
+  "slug": "the-paradox-of-choice",
+  "name": "The Paradox of Choice",
+  "aliases": [
+    "Choice overload",
+    "Overchoice"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Some choice is good, but too many options can paralyze and dissatisfy rather than liberate.",
+  "origin": {
+    "year": 2004,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9ce0ffb693a56260",
+    "src-3706ba80a45c90ba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Paradox_of_Choice",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "642",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Paradox_of_Choice",
+    "legacyUrl": "lawtome/laws/the-paradox-of-choice/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-choice/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-875",
+  "slug": "kohlbergs-stages-of-moral-development",
+  "name": "Kohlberg's Stages of Moral Development",
+  "aliases": [
+    "Kohlberg's moral stages",
+    "Kohlberg's theory of moral development"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Moral reasoning develops through six stages, from avoiding punishment to following universal principles.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1e9a8884753ebe6e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-eae49376b3a8a4c8",
+    "src-ea7896a4ca35f03e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "875",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Lawrence Kohlberg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development",
+    "legacyUrl": "lawtome/laws/kohlbergs-stages-of-moral-development/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kohlbergs-stages-of-moral-development/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

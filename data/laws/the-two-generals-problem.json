@@ -1,0 +1,48 @@
+{
+  "id": "law-230",
+  "slug": "the-two-generals-problem",
+  "name": "The Two Generals' Problem",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Over a channel that can lose messages, two honest parties can never be sure they agree.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3e410ec5803aff2b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Two_Generals%27_Problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "230",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Two_Generals%27_Problem",
+    "legacyUrl": "lawtome/laws/the-two-generals-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-two-generals-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-966",
+  "slug": "conversational-implicature",
+  "name": "Conversational Implicature",
+  "aliases": [
+    "Gricean implicature",
+    "Implicature"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "We mean more than we say: hearers infer the rest from the assumption that we are cooperating.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d71b2d632b0872d1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f3e12850186f83e2",
+    "src-831d5928b407c22a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Implicature",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "966",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "H. P. Grice",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Implicature",
+    "legacyUrl": "lawtome/laws/conversational-implicature/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/conversational-implicature/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

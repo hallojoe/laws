@@ -1,0 +1,57 @@
+{
+  "id": "law-610",
+  "slug": "the-ideal-rocket-equation",
+  "name": "The Ideal Rocket Equation",
+  "aliases": [
+    "Tsiolkovsky rocket equation",
+    "The rocket equation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "A rocket's change in speed equals its exhaust speed times the logarithm of its mass ratio.",
+  "origin": {
+    "year": 1903,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0fd646d8dad79466",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e62adc254c77fddb",
+    "src-632f91971d7c1f61"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "610",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Konstantin Tsiolkovsky",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation",
+    "legacyUrl": "lawtome/laws/the-ideal-rocket-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ideal-rocket-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

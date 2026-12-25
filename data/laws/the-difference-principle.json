@@ -1,0 +1,57 @@
+{
+  "id": "law-892",
+  "slug": "the-difference-principle",
+  "name": "The Difference Principle",
+  "aliases": [
+    "Rawls's difference principle",
+    "The maximin principle of justice"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Inequalities are just only if they work to the greatest benefit of the least advantaged members of society.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cb7100034e1bd1a5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-3a5a911a6d3e3a84",
+    "src-80cff0f80fd99842"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Difference_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "892",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "John Rawls",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Difference_principle",
+    "legacyUrl": "lawtome/laws/the-difference-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-difference-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

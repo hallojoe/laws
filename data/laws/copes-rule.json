@@ -1,0 +1,57 @@
+{
+  "id": "law-122",
+  "slug": "copes-rule",
+  "name": "Cope's Rule",
+  "aliases": [
+    "The Cope–Depéret rule"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Lineages tend to evolve toward larger body size over geological time.",
+  "origin": {
+    "year": 1948,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b2d7bd9c2608acee",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a50830a6183c61f0",
+    "src-3d520ca49ea01c0a",
+    "src-f38a331619c85738"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cope's_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "122",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Edward Drinker Cope",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cope's_rule",
+    "legacyUrl": "lawtome/laws/copes-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/copes-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

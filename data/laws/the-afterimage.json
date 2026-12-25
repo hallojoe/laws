@@ -1,0 +1,52 @@
+{
+  "id": "law-824",
+  "slug": "the-afterimage",
+  "name": "The Afterimage",
+  "aliases": [
+    "Visual afterimage",
+    "Negative afterimage"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Stare at a colour, look away, and a ghost of it lingers in the opposite hue.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c0b89e8029c55bde",
+    "src-698eacdae6e5591c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Afterimage",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "824",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Afterimage",
+    "legacyUrl": "lawtome/laws/the-afterimage/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-afterimage/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

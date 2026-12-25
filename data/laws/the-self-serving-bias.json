@@ -1,0 +1,51 @@
+{
+  "id": "law-396",
+  "slug": "the-self-serving-bias",
+  "name": "The Self-Serving Bias",
+  "aliases": [
+    "Self-serving attributional bias"
+  ],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We take credit for our successes and blame our failures on everything else.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c4738812e3bc7b8c",
+    "src-51126e9d2eed6e03"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Self-serving_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "396",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Self-serving_bias",
+    "legacyUrl": "lawtome/laws/the-self-serving-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-self-serving-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

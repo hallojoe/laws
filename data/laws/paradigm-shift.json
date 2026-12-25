@@ -1,0 +1,53 @@
+{
+  "id": "law-952",
+  "slug": "paradigm-shift",
+  "name": "Paradigm Shift",
+  "aliases": [
+    "Scientific revolution",
+    "Kuhnian revolution"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Science advances not by steady accumulation but by revolutions that overturn one worldview for another.",
+  "origin": {
+    "year": 1962,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-62c15539f339d247",
+    "src-6b8081e364bb1f2d",
+    "src-9ba83e4242f84820"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paradigm_shift",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "952",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Paradigm_shift",
+    "legacyUrl": "lawtome/laws/paradigm-shift/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/paradigm-shift/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

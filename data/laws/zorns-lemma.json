@@ -1,0 +1,54 @@
+{
+  "id": "law-1082",
+  "slug": "zorns-lemma",
+  "name": "Zorn's Lemma",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Zorn's lemma states that every nonempty partially ordered set in which every chain has an upper bound contains a maximal element.",
+  "origin": {
+    "year": 1935,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-860f07d462762e5a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b2ff18797b4f04fb",
+    "src-76577ffc073ac606"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zorn%27s_lemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1082",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Max Zorn",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zorn%27s_lemma",
+    "legacyUrl": "lawtome/laws/zorns-lemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/zorns-lemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

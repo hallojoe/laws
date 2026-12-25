@@ -1,0 +1,56 @@
+{
+  "id": "law-402",
+  "slug": "the-diderot-effect",
+  "name": "The Diderot Effect",
+  "aliases": [
+    "Diderot unity"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "One fine new thing can make everything you own look shabby, so you buy more.",
+  "origin": {
+    "year": 1988,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-934ea7e59031e717",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d2058c9bc48323d9",
+    "src-36f6eeca476d8f00"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Diderot_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "402",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Denis Diderot",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Diderot_effect",
+    "legacyUrl": "lawtome/laws/the-diderot-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-diderot-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

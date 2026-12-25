@@ -1,0 +1,54 @@
+{
+  "id": "law-349",
+  "slug": "the-fallacies-of-distributed-computing",
+  "name": "The Fallacies of Distributed Computing",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The network is reliable, instant, infinite, secure, and uniform: all false.",
+  "origin": {
+    "year": 1994,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1a5b0e352f3d7a83",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2e2f793d33e90b63",
+    "src-57cf374fa5ed00f1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "349",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "L. Peter Deutsch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing",
+    "legacyUrl": "lawtome/laws/the-fallacies-of-distributed-computing/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fallacies-of-distributed-computing/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-494",
+  "slug": "the-domino-theory",
+  "name": "The Domino Theory",
+  "aliases": [
+    "The falling domino principle",
+    "The domino effect in geopolitics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Let one country fall to an ideology and its neighbours topple in turn, like a row of dominoes.",
+  "origin": {
+    "year": 1954,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f988a52f304f8699",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-303de52ed003ace8",
+    "src-0bfb21c40f95569e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Domino_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "494",
+    "legacyCategory": "planning",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Dwight D. Eisenhower",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Domino_theory",
+    "legacyUrl": "lawtome/laws/the-domino-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-domino-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

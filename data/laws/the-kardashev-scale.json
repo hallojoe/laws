@@ -1,0 +1,57 @@
+{
+  "id": "law-444",
+  "slug": "the-kardashev-scale",
+  "name": "The Kardashev Scale",
+  "aliases": [
+    "Kardashev civilizations",
+    "The energy scale of civilizations"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A civilization's advancement can be ranked by how much energy it can harness: a planet, a star, or a galaxy.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-754e021d29beafbf",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7c32ea656f7fc8d7",
+    "src-6fda439c51b50a0e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kardashev_scale",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "444",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Nikolai Kardashev",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kardashev_scale",
+    "legacyUrl": "lawtome/laws/the-kardashev-scale/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kardashev-scale/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

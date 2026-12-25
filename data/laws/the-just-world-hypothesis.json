@@ -1,0 +1,58 @@
+{
+  "id": "law-326",
+  "slug": "the-just-world-hypothesis",
+  "name": "The Just-World Hypothesis",
+  "aliases": [
+    "The just-world fallacy",
+    "Belief in a just world"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People need to believe the world is fair, so they decide victims must deserve their fate.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d99a321a186a4a78",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3e0ec885e3c7ce37",
+    "src-39c89293ba8d533d",
+    "src-788a22e9c81bf753"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Just-world_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "326",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Melvin Lerner",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Just-world_hypothesis",
+    "legacyUrl": "lawtome/laws/the-just-world-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-just-world-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

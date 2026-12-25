@@ -1,0 +1,54 @@
+{
+  "id": "law-1038",
+  "slug": "the-gini-coefficient",
+  "name": "The Gini Coefficient",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The Gini coefficient measures income or wealth inequality within a population on a scale from 0 (perfect equality) to 1 (perfect inequality).",
+  "origin": {
+    "year": 1912,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3e70b730fdc27e7e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-901b9a9d766e0dd3",
+    "src-62a0c757f924bfc1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gini_coefficient",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1038",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Corrado Gini",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gini_coefficient",
+    "legacyUrl": "lawtome/laws/the-gini-coefficient/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gini-coefficient/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

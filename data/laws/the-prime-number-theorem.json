@@ -1,0 +1,49 @@
+{
+  "id": "law-237",
+  "slug": "the-prime-number-theorem",
+  "name": "The Prime Number Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Primes thin out predictably: near a number, about one in its natural-log-many is prime.",
+  "origin": {
+    "year": 1896,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f8321359259a79af",
+    "src-35ad1f97cc761269"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Prime_number_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "237",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Prime_number_theorem",
+    "legacyUrl": "lawtome/laws/the-prime-number-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-prime-number-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

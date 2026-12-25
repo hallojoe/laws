@@ -1,0 +1,55 @@
+{
+  "id": "law-071",
+  "slug": "stiglers-law",
+  "name": "Stigler's Law of Eponymy",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "No scientific discovery is named after its original discoverer.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7781f238c82894b2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-69b3d0e215da8a04",
+    "src-93b5c05d12d1683b",
+    "src-5cce314f582028c1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stigler%27s_law_of_eponymy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "071",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Stephen Stigler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stigler%27s_law_of_eponymy",
+    "legacyUrl": "lawtome/laws/stiglers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/stiglers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

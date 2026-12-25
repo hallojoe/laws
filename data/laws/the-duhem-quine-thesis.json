@@ -1,0 +1,52 @@
+{
+  "id": "law-953",
+  "slug": "the-duhem-quine-thesis",
+  "name": "The Duhem-Quine Thesis",
+  "aliases": [
+    "Confirmation holism",
+    "The Duhem-Quine problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "No hypothesis is tested alone: an experiment tries a whole web of assumptions at once.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5eed6f97ef4caf31",
+    "src-c64ba7239927dffd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Duhem%E2%80%93Quine_thesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "953",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Duhem%E2%80%93Quine_thesis",
+    "legacyUrl": "lawtome/laws/the-duhem-quine-thesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-duhem-quine-thesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

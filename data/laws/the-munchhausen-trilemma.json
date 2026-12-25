@@ -1,0 +1,57 @@
+{
+  "id": "law-357",
+  "slug": "the-munchhausen-trilemma",
+  "name": "The Münchhausen Trilemma",
+  "aliases": [
+    "Agrippa's trilemma",
+    "The regress problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Every attempt to justify a claim ends in infinite regress, circularity, or an unjustified stopping point.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4702e7297937ae63",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-09c51e9a60b9c728",
+    "src-8a67d29d65b4f353"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/M%C3%BCnchhausen_trilemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "357",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Hans Albert",
+    "legacySameAs": "https://en.wikipedia.org/wiki/M%C3%BCnchhausen_trilemma",
+    "legacyUrl": "lawtome/laws/the-munchhausen-trilemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-munchhausen-trilemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-958",
+  "slug": "scientific-realism",
+  "name": "Scientific Realism",
+  "aliases": [
+    "Realism about science"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Our best theories are approximately true, and the unobservable things they posit really exist.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b96d06c74bd7b125",
+    "src-9142cad61326e830"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_realism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "958",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Scientific_realism",
+    "legacyUrl": "lawtome/laws/scientific-realism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/scientific-realism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

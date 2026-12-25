@@ -1,0 +1,54 @@
+{
+  "id": "law-279",
+  "slug": "markovnikovs-rule",
+  "name": "Markovnikov's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "When acid adds to a lopsided double bond, the hydrogen goes to the carbon that already has more.",
+  "origin": {
+    "year": 1870,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d4609da8e275289e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9f0a557ef7fd2980",
+    "src-b8061d26abca5834"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Markovnikov's_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "279",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Vladimir Markovnikov",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Markovnikov's_rule",
+    "legacyUrl": "lawtome/laws/markovnikovs-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/markovnikovs-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

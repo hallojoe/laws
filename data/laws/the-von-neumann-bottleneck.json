@@ -1,0 +1,54 @@
+{
+  "id": "law-1132",
+  "slug": "the-von-neumann-bottleneck",
+  "name": "The von Neumann Bottleneck",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The von Neumann bottleneck is the limited throughput between CPU and memory that forces a processor to wait as data and instructions move through a single shared connection.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d3142f2907bbc1a7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-86f5ebc24c539398",
+    "src-4d18f61869405fa6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1132",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John von Neumann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Von_Neumann_architecture",
+    "legacyUrl": "lawtome/laws/the-von-neumann-bottleneck/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-von-neumann-bottleneck/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

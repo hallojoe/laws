@@ -1,0 +1,53 @@
+{
+  "id": "law-760",
+  "slug": "reductio-ad-absurdum",
+  "name": "Reductio ad Absurdum",
+  "aliases": [
+    "Reduction to absurdity",
+    "Proof by contradiction",
+    "Apagogical argument"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "To refute a claim, assume it true and show it leads to something absurd or contradictory.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-eeec8dce9d88a95c",
+    "src-486b19b87ef58b5e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reductio_ad_absurdum",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "760",
+    "legacyCategory": "logic",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reductio_ad_absurdum",
+    "legacyUrl": "lawtome/laws/reductio-ad-absurdum/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/reductio-ad-absurdum/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

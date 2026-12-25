@@ -1,0 +1,44 @@
+{
+  "id": "law-ext-wilsons-law-knowledge",
+  "slug": "wilsons-law-knowledge",
+  "name": "Wilson's Law (knowledge and opportunity)",
+  "aliases": [
+    "Wilson's Law"
+  ],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "economics",
+    "planning"
+  ],
+  "themes": [
+    "learning",
+    "personal-growth"
+  ],
+  "statement": "Building knowledge and judgment can increase opportunities to create value.",
+  "summary": "This is a motivational maxim, not a financial or scientific law.",
+  "limitations": [
+    "Knowledge does not guarantee income; circumstances, opportunity and execution matter."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "folklore",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-1f1e00536e7b8ff9"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

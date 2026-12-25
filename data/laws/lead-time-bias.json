@@ -1,0 +1,52 @@
+{
+  "id": "law-623",
+  "slug": "lead-time-bias",
+  "name": "Lead-Time Bias",
+  "aliases": [
+    "Lead time bias",
+    "The earlier-diagnosis illusion"
+  ],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Finding a disease earlier makes survival look longer even if the patient dies at the same time.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-404e34e1839c1af7",
+    "src-85a2bdd163d518cb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lead_time_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "623",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lead_time_bias",
+    "legacyUrl": "lawtome/laws/lead-time-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lead-time-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

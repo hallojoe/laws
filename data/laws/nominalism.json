@@ -1,0 +1,52 @@
+{
+  "id": "law-982",
+  "slug": "nominalism",
+  "name": "Nominalism",
+  "aliases": [
+    "Nominalism about universals",
+    "Nominalism about abstracta"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Only particular, concrete things exist; there are no universals or abstract objects.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-83dd8ad66e3baf94",
+    "src-07b1ba7d0b90acb3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nominalism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "982",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nominalism",
+    "legacyUrl": "lawtome/laws/nominalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/nominalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

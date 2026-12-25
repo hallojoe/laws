@@ -1,0 +1,57 @@
+{
+  "id": "law-798",
+  "slug": "the-hill-sphere",
+  "name": "The Hill Sphere",
+  "aliases": [
+    "Roche sphere",
+    "Sphere of gravitational influence"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Around every planet is a bubble within which its gravity, not the Sun's, rules any moon.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c2d7ec4c9d7442ee",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9143191af62d1444",
+    "src-79d2951a9bfb7ec8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hill_sphere",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "798",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George William Hill",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hill_sphere",
+    "legacyUrl": "lawtome/laws/the-hill-sphere/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hill-sphere/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

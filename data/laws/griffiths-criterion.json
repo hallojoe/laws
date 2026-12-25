@@ -1,0 +1,54 @@
+{
+  "id": "law-1188",
+  "slug": "griffiths-criterion",
+  "name": "Griffith's Criterion",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A crack in a brittle solid propagates catastrophically once its length exceeds a critical value set by the balance of released strain energy and new surface energy.",
+  "origin": {
+    "year": 1921,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9abb5274a2f76be2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c20a8dccd1b5724e",
+    "src-d494b47d5afdee93"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fracture_mechanics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1188",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alan Arnold Griffith",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fracture_mechanics",
+    "legacyUrl": "lawtome/laws/griffiths-criterion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/griffiths-criterion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

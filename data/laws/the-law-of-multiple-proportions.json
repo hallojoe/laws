@@ -1,0 +1,54 @@
+{
+  "id": "law-312",
+  "slug": "the-law-of-multiple-proportions",
+  "name": "The Law of Multiple Proportions",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "When two elements form several compounds, the mass ratios are small whole numbers.",
+  "origin": {
+    "year": 1803,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-145ba4c68d4f445c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8ca279040f1c7ed6",
+    "src-a772efb1453498a3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_multiple_proportions",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "312",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Dalton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_multiple_proportions",
+    "legacyUrl": "lawtome/laws/the-law-of-multiple-proportions/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-multiple-proportions/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

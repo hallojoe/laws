@@ -1,0 +1,57 @@
+{
+  "id": "law-615",
+  "slug": "the-hayflick-limit",
+  "name": "The Hayflick Limit",
+  "aliases": [
+    "Replicative senescence",
+    "The Hayflick phenomenon"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Normal human cells can divide only about fifty times before they stop for good.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fe4798bde3c0016b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fabc92be469817f8",
+    "src-b2862da9c0ec32ab"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hayflick_limit",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "615",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Leonard Hayflick",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hayflick_limit",
+    "legacyUrl": "lawtome/laws/the-hayflick-limit/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hayflick-limit/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

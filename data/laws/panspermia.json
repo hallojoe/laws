@@ -1,0 +1,56 @@
+{
+  "id": "law-454",
+  "slug": "panspermia",
+  "name": "Panspermia",
+  "aliases": [
+    "The cosmic seeding hypothesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Life may be spread between worlds, so life on Earth could have arrived from space rather than started here.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fad04ad97f39443f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-669aa26d7ffbadf3",
+    "src-e3b10a62f522cf24"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Panspermia",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "454",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Svante Arrhenius",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Panspermia",
+    "legacyUrl": "lawtome/laws/panspermia/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/panspermia/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

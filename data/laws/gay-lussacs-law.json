@@ -1,0 +1,57 @@
+{
+  "id": "law-138",
+  "slug": "gay-lussacs-law",
+  "name": "Gay-Lussac's Law",
+  "aliases": [
+    "Amontons's law",
+    "The pressure law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "At constant volume, a gas's pressure rises in proportion to its absolute temperature.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-628ed7b185a17103",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8539b3ce45aab2dc",
+    "src-e8a38637de40ca3d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gay-Lussac%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "138",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Joseph Louis Gay-Lussac",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gay-Lussac%27s_law",
+    "legacyUrl": "lawtome/laws/gay-lussacs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gay-lussacs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

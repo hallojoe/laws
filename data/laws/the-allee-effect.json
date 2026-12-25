@@ -1,0 +1,55 @@
+{
+  "id": "law-328",
+  "slug": "the-allee-effect",
+  "name": "The Allee Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Below a certain sparseness, individuals fare worse and the population can spiral to extinction.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-15e49208f38819d6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2900e82da8b645d3",
+    "src-f81d6ccbe31e7c8d",
+    "src-956362c4e5b7e41e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Allee_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "328",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Warder Clyde Allee",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Allee_effect",
+    "legacyUrl": "lawtome/laws/the-allee-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-allee-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

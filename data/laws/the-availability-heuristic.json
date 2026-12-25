@@ -1,0 +1,55 @@
+{
+  "id": "law-239",
+  "slug": "the-availability-heuristic",
+  "name": "The Availability Heuristic",
+  "aliases": [],
+  "type": "heuristic",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We judge how likely something is by how easily examples come to mind.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-19cecd50146bd9ae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-683e546a0bd41110",
+    "src-429ae9e991762d43",
+    "src-963301288f5bd7e2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Availability_heuristic",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "239",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Amos Tversky and Daniel Kahneman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Availability_heuristic",
+    "legacyUrl": "lawtome/laws/the-availability-heuristic/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-availability-heuristic/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

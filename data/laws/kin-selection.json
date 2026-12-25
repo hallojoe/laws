@@ -1,0 +1,51 @@
+{
+  "id": "law-534",
+  "slug": "kin-selection",
+  "name": "Kin Selection",
+  "aliases": [
+    "Inclusive fitness"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Helping a relative reproduce can spread your own genes, so evolution can favour altruism toward kin.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-85cda6e5b7154a5b",
+    "src-69fae6ab566b5941"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kin_selection",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "534",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kin_selection",
+    "legacyUrl": "lawtome/laws/kin-selection/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kin-selection/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

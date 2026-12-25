@@ -1,0 +1,49 @@
+{
+  "id": "law-1071",
+  "slug": "tu-quoque",
+  "name": "Tu Quoque",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Tu quoque dismisses a claim by accusing the claimant of hypocrisy, rather than addressing whether the claim is actually true.",
+  "origin": {
+    "year": 1614,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ed2dafa1c4d63f2b",
+    "src-b74d5f40e0ed6792"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tu_quoque",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1071",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tu_quoque",
+    "legacyUrl": "lawtome/laws/tu-quoque/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/tu-quoque/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

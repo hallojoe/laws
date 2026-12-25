@@ -1,0 +1,57 @@
+{
+  "id": "law-416",
+  "slug": "the-lock-and-key-model",
+  "name": "The Lock-and-Key Model",
+  "aliases": [
+    "Fischer's lock and key",
+    "The key-lock principle"
+  ],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "An enzyme fits its substrate like a lock fits one specific key.",
+  "origin": {
+    "year": 1894,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b2c11e98507415d6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8e922ae9f093266b",
+    "src-e0e9f997023c9d81"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Enzyme_catalysis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "416",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Emil Fischer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Enzyme_catalysis",
+    "legacyUrl": "lawtome/laws/the-lock-and-key-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lock-and-key-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

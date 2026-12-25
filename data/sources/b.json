@@ -1,0 +1,940 @@
+[
+  {
+    "id": "src-b0474088e50ff076",
+    "citation": "Gignac, G. E. & Zajenkowski, M. (2020) argue much of the effect is a statistical artefact (autocorrelation / regression to the mean).",
+    "url": "https://doi.org/10.1016/j.intell.2020.101449",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b05408fefdeab1cc",
+    "citation": "Cosmological principle, Wikipedia. — homogeneity and isotropy as the empirical cosmological form of the Copernican assumption.",
+    "url": "https://en.wikipedia.org/wiki/Cosmological_principle",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b059e77b9260c8d5",
+    "citation": "Trolley problem, Wikipedia. — the switch and footbridge cases and the Foot and Thomson attributions.",
+    "url": "https://en.wikipedia.org/wiki/Trolley_problem",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b093d3552dc23c83",
+    "citation": "The Presentation of Self in Everyday Life, Wikipedia. — Goffman's 1956 and 1959 book, the dramaturgical analysis of interaction as theatrical performance, front stage and back stage, impression management, and its influence on microsociology.",
+    "url": "https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b0ca0f6a938f1f50",
+    "citation": "Grassé, 'La reconstruction du nid et les coordinations interindividuelles... La théorie de la stigmergie,' Insectes Sociaux 6:41-80 (1959). — the original coining paper on termite nest-building.",
+    "url": "https://link.springer.com/article/10.1007/BF02223791",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b0d5552e8c92407c",
+    "citation": "Double jeopardy, Legal Information Institute, Cornell Law School. — the Double Jeopardy Clause and its three protections.",
+    "url": "https://www.law.cornell.edu/wex/double_jeopardy",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b0dc3daf88cb32fd",
+    "citation": "Liar paradox, Wikipedia. — the Eubulides and Epimenides attributions and the family of self-referential paradoxes.",
+    "url": "https://en.wikipedia.org/wiki/Liar_paradox",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b0e3b6362b1c9238",
+    "citation": "Long-term potentiation overview, ScienceDirect Topics. — the NMDA-receptor mechanism, the Hebbian properties, and long-term depression.",
+    "url": "https://www.sciencedirect.com/topics/neuroscience/long-term-potentiation",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b0e9b71981a2085f",
+    "citation": "Drake equation, Encyclopaedia Britannica. — the factor definitions and the compounding uncertainty down the chain.",
+    "url": "https://www.britannica.com/science/Drake-equation",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b0fd3ae277e9b424",
+    "citation": "W. Phillips Davison, The Third-Person Effect in Communication, Public Opinion Quarterly (1983). — the original statement of the effect.",
+    "url": "https://academic.oup.com/poq/article-abstract/47/1/1/1906961",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b10411f373dcd41d",
+    "citation": "Wikipedia's article on fatigue in materials, confirming the Paris-Erdogan equation is used to predict component life during the crack-growth phase and that growth stops below a threshold — supports the application and limits.",
+    "url": "https://en.wikipedia.org/wiki/Fatigue_(material)",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b105c3e7df65d099",
+    "citation": "Wikipedia's \"Freundlich equation\" article, giving the 1909 attribution, the power-law form, and its empirical heterogeneous-surface rationale and high-pressure failure — supports the statement and limits.",
+    "url": "https://en.wikipedia.org/wiki/Freundlich_equation",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b1e06bebdb94d9d9",
+    "citation": "Hilbert's paradox of the Grand Hotel, Wikipedia. — Hilbert's 1920s lecture and Gamow's 1947 popularisation, the shift n to n plus one for one guest and n to two n for infinitely many, the infinite-coaches extension, and the cardinality lesson about aleph-null.",
+    "url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b20c8eb89d3a332e",
+    "citation": "Hodge Conjecture, Clay Mathematics Institute. — the conjecture that on projective algebraic varieties the Hodge cycles are rational combinations of algebraic cycles, its status as an unsolved Millennium Prize Problem, and its place in algebraic geometry.",
+    "url": "https://www.claymath.org/millennium/hodge-conjecture/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b22d52e0c5f9ba3e",
+    "citation": "Levick and Michel, 'Microvascular fluid exchange and the revised Starling principle,' Cardiovascular Research 87 (2010): 198-210. — the four forces and the revised steady state.",
+    "url": "https://academic.oup.com/cardiovascres/article/87/2/198/442215",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b26eb7f8d77ac036",
+    "citation": "\"Sod's law,\" Collins English Dictionary. — the British usage and definition.",
+    "url": "https://www.collinsdictionary.com/dictionary/english/sods-law",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b279802b382c1459",
+    "citation": "Epistemic Paradoxes, Stanford Encyclopedia of Philosophy. — the surprise-examination paradox and its relation to the preface and knower paradoxes and to problems of foreknowledge.",
+    "url": "https://plato.stanford.edu/entries/epistemic-paradoxes/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b2862da9c0ec32ab",
+    "citation": "The 2009 Nobel Prize in Physiology or Medicine, press release, NobelPrize.org. — the discovery of telomeres and telomerase by Blackburn, Greider, and Szostak.",
+    "url": "https://www.nobelprize.org/prizes/medicine/2009/press-release/",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b28807732347e461",
+    "citation": "VOLTERRA, V. (1926). “Fluctuations in the Abundance of a Species considered Mathematically1.” Nature, vol. 118. — Volterra's note; Lotka reached the same equations independently.",
+    "url": "https://doi.org/10.1038/118558a0",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b29d48559fb462b3",
+    "citation": "Hayashi, 'Tobin's Marginal q and Average q: A Neoclassical Interpretation,' Econometrica 50(1):213-224 (1982). — the conditions under which average q equals marginal q.",
+    "url": "https://doi.org/10.2307/1912538",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b2b27a8e4dd4e058",
+    "citation": "Brooks's law, Wikipedia. — the two mechanisms, the n(n−1)/2 channel count, and the documented exceptions.",
+    "url": "https://en.wikipedia.org/wiki/Brooks%27s_law",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b2cab51e6a697dd0",
+    "citation": "Complex question, Wikipedia. — the Latin term plurium interrogationum and the legitimate/illegitimate presupposition distinction.",
+    "url": "https://en.wikipedia.org/wiki/Complex_question",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b2ff18797b4f04fb",
+    "citation": "Zorn's lemma, Wikipedia. — the precise statement, the Kuratowski/Zorn history, the equivalence to the axiom of choice, and the applications.",
+    "url": "https://en.wikipedia.org/wiki/Zorn%27s_lemma",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b303219e9f4dc734",
+    "citation": "\"The Limited Predictive Power of the Pauling Rules,\" PMC. — the quantitative rule-satisfaction statistics across thousands of oxide structures.",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7217010/",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b323c4c63427d550",
+    "citation": "Wikipedia's \"Naïve realism (psychology)\" article — supports the definition, the three tenets from Ross and Ward, the 1990s development, and links to the hostile media and bias blind spot findings.",
+    "url": "https://en.wikipedia.org/wiki/Na%C3%AFve_realism_(psychology)",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b3362be018808692",
+    "citation": "Kirchhoff, G. (1845). “Ueber den Durchgang eines elektrischen Stromes durch eine Ebene, insbesondere durch eine kreisförmige.” Annalen der Physik, vol. 140. — the paper stating the current and voltage rules, published over the byline “Studiosus Kirchhoff”: he was a 21-year-old student at Königsberg at the time.",
+    "url": "https://doi.org/10.1002/andp.18451400402",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b37210df2d15f3b9",
+    "citation": "Tritone paradox, Wikipedia. — the ambiguous tritone pair heard as ascending or descending by different listeners, the use of Shepard-type octave-ambiguous tones, Deutsch's 1986 discovery, and the correlation with linguistic and geographical background.",
+    "url": "https://en.wikipedia.org/wiki/Tritone_paradox",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b3cf8543df43a619",
+    "citation": "Langlands program, Wikipedia. — the Langlands program as a web of conjectures connecting number theory, algebraic geometry, and representation theory, the correspondence between Galois representations and automorphic forms, the generalization of reciprocity and class field theory, functoriality, and the modularity theorem, the fundamental lemma, and the Fields Medals and Abel Prize connected to it.",
+    "url": "https://en.wikipedia.org/wiki/Langlands_program",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b3edfc268463de10",
+    "citation": "Sweller, J. (1994). \"Cognitive load theory, learning difficulty, and instructional design.\" Learning and Instruction 4(4), 295-312.",
+    "url": "https://doi.org/10.1016/0959-4752(94)90003-5",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b40c557732b4bab9",
+    "citation": "Error threshold (evolution), Wikipedia. — the error threshold, the master sequence and quasispecies, Eigen's paradox, and the genome-length limit.",
+    "url": "https://en.wikipedia.org/wiki/Error_threshold_(evolution)",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b4130363e96c28a9",
+    "citation": "Gregor Mendel, Wikipedia. — Mendel's pea plant experiments from 1856 to 1863 at Brno, the seven contrasting traits, the dominant and recessive forms and the 3:1 F2 ratio, the laws of segregation and independent assortment, the presentation in 1865 and publication in 1866, the rediscovery around 1900, and Fisher's 1936 statistical critique.",
+    "url": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b467003c1bdc97ae",
+    "citation": "Cowan, N. (2001). \"The magical number 4 in short-term memory: A reconsideration of mental storage capacity.\" Behavioral and Brain Sciences, 24(1), 87–114.",
+    "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory-a-reconsideration-of-mental-storage-capacity/44023F1147D4A1D44BDC0AD226838496",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b49e7eed3558ddff",
+    "citation": "Wikipedia's entry noting Reilly's law of retail gravitation is a heuristic developed by William J. Reilly in 1931 — supports the origin, year, and heuristic status.",
+    "url": "https://en.wikipedia.org/wiki/Reilly%27s_law_of_retail_gravitation",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b4c5151a8931243c",
+    "citation": "PACELC design principle, Wikipedia. — the formal statement, the originator, and the dates.",
+    "url": "https://en.wikipedia.org/wiki/PACELC_design_principle",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b4d170596b28a1bb",
+    "citation": "Zajonc, R. (1968). “Attitudinal effects of mere exposure.” Journal of Personality and Social Psychology, vol. 9. — the monograph reporting the original experiments.",
+    "url": "https://doi.org/10.1037/h0025848",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b4dee0dd0b3f1607",
+    "citation": "Avogadro constant, Wikipedia. — the law-versus-constant distinction and Perrin's 1909 naming.",
+    "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b501f8bda2f3050f",
+    "citation": "Antoine Lavoisier, Wikipedia. — the quantitative combustion experiments, the mercury calx experiment, the overturning of phlogiston, conservation of mass, the independent isolation of oxygen by Scheele and Priestley, and Lavoisier's execution in 1794.",
+    "url": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b50f875bff892031",
+    "citation": "Kivetz, Urminsky & Zheng, The Goal-Gradient Hypothesis Resurrected, Journal of Marketing Research (2006). — the loyalty-card purchase acceleration and the endowed progress effect.",
+    "url": "https://journals.sagepub.com/doi/abs/10.1509/jmkr.43.1.39",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b51c2e2655315e24",
+    "citation": "Wöhler synthesis, Wikipedia. — Friedrich Wöhler's 1828 synthesis of urea from ammonium cyanate, the isomerism of the two compounds, the traditional link to the challenge of vitalism, the letter to Berzelius, and the modern view that the one-stroke death of vitalism is a mythologized oversimplification.",
+    "url": "https://en.wikipedia.org/wiki/W%C3%B6hler_synthesis",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5317efb809052e5",
+    "citation": "Buttered toast phenomenon, Wikipedia. — Matthews's 1995 European Journal of Physics paper and the 1996 Ig Nobel Prize.",
+    "url": "https://en.wikipedia.org/wiki/Buttered_toast_phenomenon",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b53675ad4e51971b",
+    "citation": "Shiller, \"From Efficient Markets Theory to Behavioral Finance,\" Journal of Economic Perspectives (2003). — the excess-volatility and behavioural critique.",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2F089533003321164967",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5419e03ec23bef1",
+    "citation": "Surface tension, Encyclopaedia Britannica. — surface tension as the property of a liquid surface acting like a stretched elastic membrane, its cohesive origin, the ~0.07275 joules per square metre value for water, and its decrease with temperature.",
+    "url": "https://www.britannica.com/science/surface-tension",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b54592f82b4bdbc6",
+    "citation": "Pauling, \"The Structure and Entropy of Ice and of Other Crystals with Some Randomness of Atomic Arrangement,\" J. Am. Chem. Soc. 57:2680-2684 (1935). — the residual entropy of ice.",
+    "url": "https://pubs.acs.org/doi/10.1021/ja01315a102",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b550b94edf097fac",
+    "citation": "Verghese A, Dison C, Berk SL, \"Courvoisier's 'law' — an eponym in evolution,\" American Journal of Gastroenterology, 1987 — supports that the eponym evolved over time and is frequently misquoted.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3548328/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b567639e98c0d0e4",
+    "citation": "Computing Machinery and Intelligence, Wikipedia. — Turing's 1950 paper, the imitation game, the ~30 percent by 2000 prediction, and the significance and objections to the test.",
+    "url": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b56b051aaaeaf974",
+    "citation": "Allen, J. A. (1877). “The Influence of Physical Conditions in the Genesis of Species.” Radical Review, vol. 1. — the paper stating the rule.",
+    "url": "https://archive.org/details/1877Allen",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5ad756c62fb98a2",
+    "citation": "Gabriel, \"The Rise of Worse Is Better,\" dreamsongs.com. — the exact wording of the four qualities for both approaches.",
+    "url": "https://dreamsongs.com/RiseOfWorseIsBetter.html",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5c5eb53b319a6fd",
+    "citation": "Culminating point, Wikipedia. — the concept, its two forms, and its place in doctrine.",
+    "url": "https://en.wikipedia.org/wiki/Culminating_point",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5cf4c960091f668",
+    "citation": "Hygiene hypothesis, Wikipedia. — the definition, Strachan's 1989 BMJ paper and older-siblings observation, the farm effect, the old friends and microbiome refinement, and the misconception that hygiene is bad.",
+    "url": "https://en.wikipedia.org/wiki/Hygiene_hypothesis",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5ed5a058cabe63f",
+    "citation": "Henry, W. (1803). “Experiments on the quantity of gases absorbed by water, at different temperatures, and under different pressures.” Philosophical Transactions of the Royal Society of London, vol. 93. — Henry's experiments on gas absorption at varying pressure.",
+    "url": "https://doi.org/10.1098/rstl.1803.0004",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5ee62bc48b0fff6",
+    "citation": "Fluctuation theorem, Wikipedia. — the statistical nature of the law and permitted entropy decreases in small systems.",
+    "url": "https://en.wikipedia.org/wiki/Fluctuation_theorem",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5f03bc1e5f72987",
+    "citation": "Hutchinson, \"The Paradox of the Plankton,\" The American Naturalist 95(882):137-145 (1961). — the apparent violation and its proposed resolutions.",
+    "url": "https://userpages.umbc.edu/~rostamia/math481/1961-diversity-hutchinson.pdf",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b60dadb6480b42f0",
+    "citation": "Gould, 'Is uniformitarianism necessary?,' American Journal of Science 263 (1965): 223-228. — the methodological versus substantive distinction.",
+    "url": "https://ajsonline.org/article/61297-is-uniformitarianism-necessary",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b61bbc0622fbbb40",
+    "citation": "Curie–Weiss law, Wikipedia. — the interacting-moment extension and its failure near the Curie point.",
+    "url": "https://en.wikipedia.org/wiki/Curie%E2%80%93Weiss_law",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b666d101a7f3f9d3",
+    "citation": "Hodge conjecture, Wikipedia. — the conjecture that on a non-singular complex projective variety every Hodge class, a rational class of type p, p, is a rational combination of classes of algebraic cycles, Hodge theory and the 1950 ICM address, and the Lefschetz theorem on 1, 1 classes as a proved case.",
+    "url": "https://en.wikipedia.org/wiki/Hodge_conjecture",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b6863af805fe4132",
+    "citation": "Virtue Ethics, Stanford Encyclopedia of Philosophy. — virtue ethics as one of three major approaches, its focus on character and the virtues, the Aristotelian concepts of aretē, eudaimonia, the mean, and phronesis, the twentieth-century revival with Anscombe, Foot, MacIntyre, and Hursthouse, and the objections of application, relativity, and situationism.",
+    "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b6bbeb41ef95e0e7",
+    "citation": "Magnus effect, Wikipedia. — the perpendicular force, the entrainment mechanism, and the reverse Magnus effect.",
+    "url": "https://en.wikipedia.org/wiki/Magnus_effect",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b71ec6bf20328aad",
+    "citation": "An historical analysis of the lexical emergence of the Big Five personality adjective descriptors, Personality and Individual Differences (ScienceDirect). — the lexical origins and factor-analytic development of the Big Five model.",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0191886906003734",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b7246ef10e1a863b",
+    "citation": "Mean-Value Theorem, Wolfram MathWorld. — the existence of an interior point where the slope equals the average rate of change.",
+    "url": "https://mathworld.wolfram.com/Mean-ValueTheorem.html",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b74d5f40e0ed6792",
+    "citation": "\"And you are lynching Negroes,\" Wikipedia. — the 1949 Simonov origin and its characterisation as a famous tu quoque example.",
+    "url": "https://en.wikipedia.org/wiki/And_you_are_lynching_Negroes",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b769aef617960694",
+    "citation": "Banach-Tarski Paradox, Wolfram MathWorld. — the five-piece minimum and the equidecomposability statement.",
+    "url": "https://mathworld.wolfram.com/Banach-TarskiParadox.html",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b79cd087a1876181",
+    "citation": "Noble lie, Wikipedia. — Plato's gennaion pseudos in Republic Book III, the myth of the metals with gold, silver, and bronze and iron and the autochthony myth, its purpose of unity and social order, the translation debate, and Popper's critique.",
+    "url": "https://en.wikipedia.org/wiki/Noble_lie",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b7bf58fdae7bc19f",
+    "citation": "Mendel, G. \"Experiments in Plant Hybridisation\" (1866; Bateson translation, 1925) — the pea-plant experiments, scanned by the Biodiversity Heritage Library.",
+    "url": "https://doi.org/10.5962/bhl.title.4532",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b7de428c05891596",
+    "citation": "What We Owe to Each Other, Harvard University Press. — T. M. Scanlon's 1998 statement of contractualism and the account of wrongness in terms of principles no one could reasonably reject.",
+    "url": "https://www.hup.harvard.edu/books/9780674004238",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b7f50abf08f85b55",
+    "citation": "Cramér–Rao bound, Wikipedia. — the reciprocal-Fisher-information statement and the independent derivations.",
+    "url": "https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Rao_bound",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b7f6e2cef1de06c0",
+    "citation": "Poverty of the stimulus, Wikipedia. — the underdetermination argument, structure-dependence, the no-negative-evidence point, and the criticisms.",
+    "url": "https://en.wikipedia.org/wiki/Poverty_of_the_stimulus",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b8034135a3729ed3",
+    "citation": "Color constancy, Wikipedia. — the relative constancy of perceived object colour under varying illumination, the reflectance-versus-illumination problem and discounting the illuminant, chromatic adaptation and context, Edwin Land's retinex theory, and the imperfection under monochromatic light.",
+    "url": "https://en.wikipedia.org/wiki/Color_constancy",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b8061d26abca5834",
+    "citation": "Kharasch & Mayo, \"The Peroxide Effect in the Addition of Reagents to Unsaturated Compounds. I,\" J. Am. Chem. Soc. 55(6):2468-2496 (1933). — the peroxide effect reversing hydrogen bromide addition.",
+    "url": "https://pubs.acs.org/doi/10.1021/ja01333a041",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b809b21e954bdfbc",
+    "citation": "Galton, F. (1886). \"Regression towards Mediocrity in Hereditary Stature.\" Journal of the Anthropological Institute, 15, 246–263.",
+    "url": "http://www.stat.ucla.edu/~nchristo/statistics100C/history_regression.pdf",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b82613928a352234",
+    "citation": "\"Law of Demeter.\" Wikipedia — Ian Holland's authorship at Northeastern in 1987, the Demeter Project naming, the formal statement of which methods may be called, and the documented criticisms.",
+    "url": "https://en.wikipedia.org/wiki/Law_of_Demeter",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b8519fee4e7d0740",
+    "citation": "Boy or girl paradox, Wikipedia. — Gardner's 1959 popularisation, the boy-boy/boy-girl/girl-boy/girl-girl sample space, the one-half and one-third answers, the procedure-dependence and Gardner's admission of ambiguity, and the boy-born-on-Tuesday variant.",
+    "url": "https://en.wikipedia.org/wiki/Boy_or_girl_paradox",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b8587602d62ca5a0",
+    "citation": "Descriptions, Stanford Encyclopedia of Philosophy. — Russell's theory of descriptions, the analysis of the F is G into existence, uniqueness, and predication with its formal logical form, definite descriptions as incomplete symbols, the King-of-France and excluded-middle puzzles, the avoidance of Meinong's objects, and Strawson's presupposition critique.",
+    "url": "https://plato.stanford.edu/entries/descriptions/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b891dba4ba347546",
+    "citation": "Brewster, D. (1815). “On the laws which regulate the polarisation of light by reflexion from transparent bodies. By David Brewster, LL. D. F. R. S. Edin. and F. S. A. Edin. In a letter addressed to Right Hon. Sir Joseph Banks, Bart. K. B. P. R. S.” Philosophical Transactions of the Royal Society of London. — the paper giving the polarising angle.",
+    "url": "https://doi.org/10.1098/rstl.1815.0010",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b8bda65ef04060a4",
+    "citation": "Jeans, J. H. (1902). \"The Stability of a Spherical Nebula.\" Philosophical Transactions of the Royal Society A 199, p. 1.",
+    "url": "https://doi.org/10.1098/rsta.1902.0012",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b8ef80f7edefbea1",
+    "citation": "Bliss and Lomo, 'Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path,' Journal of Physiology 232 (1973): 331-356. — the first demonstration.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4727084/",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b8ffce5d16bcdbdf",
+    "citation": "Universals, Internet Encyclopedia of Philosophy. — universals as mind-independent entities grounding qualitative identity, the one-over-many problem, Platonic and immanent realism, nominalism and conceptualism, and the Third Man regress.",
+    "url": "https://iep.utm.edu/universa/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b90f024e2831ab44",
+    "citation": "Hick, W.E. (1952). \"On the rate of gain of information.\" Quarterly Journal of Experimental Psychology, 4, 11–26.",
+    "url": "https://journals.sagepub.com/doi/10.1080/17470215208416600",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b91918c81d978a3e",
+    "citation": "Axelrod & Hamilton, \"The Evolution of Cooperation,\" Science 211:1390-1396 (1981), reference record.",
+    "url": "https://www.scirp.org/reference/referencespapers?referenceid=1737567",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b936e31853837dda",
+    "citation": "Groupthink, Wikipedia. — the consensus-seeking definition, Janis's development in Victims of Groupthink (1972), Whyte's 1952 coinage and the Orwell allusion, the eight symptoms and antecedent conditions, the Bay of Pigs and Challenger cases, the remedies, and the mixed empirical support.",
+    "url": "https://en.wikipedia.org/wiki/Groupthink",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b94222c34dab3379",
+    "citation": "Liebig, J. (1841). “Die organische Chemie in ihrer Anwendung auf Agricultur und Physiologie.” — the edition digitised by the Biodiversity Heritage Library; the first appeared in 1840.",
+    "url": "https://doi.org/10.5962/bhl.title.42117",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b958f636bc9eeb24",
+    "citation": "Logical Fallacy: Fallacy Fallacy, The Fallacy Files. — that a fallacious argument says nothing about the truth or falsity of its conclusion.",
+    "url": "https://www.fallacyfiles.org/fallfall.html",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b96d06c74bd7b125",
+    "citation": "Scientific Realism, Stanford Encyclopedia of Philosophy. — scientific realism analyzed along metaphysical, semantic, and epistemic dimensions, the no-miracles argument as an inference to the best explanation, the anti-realist rivals of instrumentalism and constructive empiricism, the underdetermination and pessimistic-induction objections, and entity and structural realism.",
+    "url": "https://plato.stanford.edu/entries/scientific-realism/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b9817a825b6ea0c0",
+    "citation": "Prevention paradox, Wikipedia. — the statement, the population-versus-high-risk-strategy distinction, the seatbelt and other examples, and Geoffrey Rose's 1981 and 1985 authorship.",
+    "url": "https://en.wikipedia.org/wiki/Prevention_paradox",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b98235c216ffdcf0",
+    "citation": "Principle of charity, Wikipedia. — the norm of interpreting a speaker's statements in the most rational, strongest form, Neil Wilson's 1959 coinage, its use by Quine and Davidson, and its contrast with the straw man.",
+    "url": "https://en.wikipedia.org/wiki/Principle_of_charity",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b982a8becbee1938",
+    "citation": "Ring of Gyges, Wikipedia. — the Republic Book II setting, Glaucon's challenge, the shepherd Gyges and the invisibility ring, the seizing of the throne, the just-and-unjust-alike claim, and Plato's defence of justice as intrinsically good.",
+    "url": "https://en.wikipedia.org/wiki/Ring_of_Gyges",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b9b7d9a3f0754c0d",
+    "citation": "Operant conditioning, Simply Psychology. — Skinner's reinforcement and punishment, the four contingencies, schedules of reinforcement, and the distinction from classical conditioning.",
+    "url": "https://www.simplypsychology.org/operant-conditioning.html",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b9be202c1b4404a2",
+    "citation": "Bak, Tang & Wiesenfeld, 'Self-organized criticality: An explanation of the 1/f noise,' Physical Review Letters 59, 381 (1987). — the founding paper and the sandpile.",
+    "url": "https://doi.org/10.1103/PhysRevLett.59.381",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-ba0f0c3a2d3e94b8",
+    "citation": "Marshmallow test, Encyclopaedia Britannica. — Mischel's delayed-gratification experiment, the procedure and the reported longitudinal associations, and the later reassessment.",
+    "url": "https://www.britannica.com/topic/marshmallow-test",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-baa7650979d7053b",
+    "citation": "Cataclysmic variable star, Wikipedia. — the accretion of matter from a Roche-lobe-filling companion onto a white dwarf, the accretion disk, and the resulting nova and related phenomena.",
+    "url": "https://en.wikipedia.org/wiki/Cataclysmic_variable_star",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-baca567190c0ed23",
+    "citation": "Michelson-Morley experiment, Encyclopaedia Britannica. — the aether-drift experiment, the interferometer method, the null result, and its significance for relativity.",
+    "url": "https://www.britannica.com/science/Michelson-Morley-experiment",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb0bf6d92786f2db",
+    "citation": "Levick, 'Revision of the Starling principle: new views of tissue fluid balance,' Journal of Physiology 557 (2004). — the glycocalyx model and the no-absorption rule.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1665155/",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb0f383ba848c591",
+    "citation": "Shackel, The Vacuity of Postmodernist Methodology, Metaphilosophy (2005). — the original motte-and-bailey doctrine and its analysis.",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9973.2005.00370.x",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb1d64e56a7610cb",
+    "citation": "A. Handique, \"Laws of Sound,\" JETIR 6(6), 2019, giving the Bantu voicing-dissimilation definition and the -datu/-tatu and mgate/mkate examples — supports the mechanism and the 1903 naming.",
+    "url": "https://www.jetir.org/papers/JETIR1907477.pdf",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb263a987b747bea",
+    "citation": "Hotelling, H. (1929). \"Stability in Competition.\" The Economic Journal, 39(153), 41–57.",
+    "url": "https://doi.org/10.2307/2224214",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb2d8b9ee0dbb320",
+    "citation": "Encyclopaedia Britannica's entry on the Chandrasekhar limit, attributing the 1.44 solar-mass limit to Chandrasekhar and noting remnants above it become neutron stars or black holes — supports the discoverer and outcome.",
+    "url": "https://www.britannica.com/science/Chandrasekhar-limit",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb2df946ccad9748",
+    "citation": "Greenspun's tenth rule, Wikipedia. — the canonical wording, the 'no rules 1–9' gag, and Morris's corollary.",
+    "url": "https://en.wikipedia.org/wiki/Greenspun%27s_tenth_rule",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb39d4695fdc918b",
+    "citation": "Personal Identity, Stanford Encyclopedia of Philosophy. — the psychological-continuity theory, duplication thought experiments, and Parfit's view that identity itself has no practical importance.",
+    "url": "https://plato.stanford.edu/entries/identity-personal/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb3c2ac7f12571b9",
+    "citation": "Wikipedia's biography of August Wilhelm von Hofmann, confirming his dates and that the Hofmann elimination is named after him — supports the attribution.",
+    "url": "https://en.wikipedia.org/wiki/August_Wilhelm_von_Hofmann",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb3faea11ec7a09b",
+    "citation": "Conspicuous consumption, Wikipedia. — Veblen's 1899 The Theory of the Leisure Class, the display of wealth and status through visible spending, conspicuous leisure and pecuniary emulation, and the connection to status signaling and inequality.",
+    "url": "https://en.wikipedia.org/wiki/Conspicuous_consumption",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bbeecab90c484483",
+    "citation": "Adam Elga, Self-locating Belief and the Sleeping Beauty Problem, Analysis 60(2), 2000. — the original argument for the thirder answer of one third.",
+    "url": "https://www.princeton.edu/~adame/papers/sleeping/sleeping.pdf",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc09b42a2a3d6878",
+    "citation": "Arrow–Debreu model, Wikipedia. — the 1954 proof of competitive-equilibrium existence under convexity and completeness, with McKenzie’s independent contribution.",
+    "url": "https://en.wikipedia.org/wiki/Arrow%E2%80%93Debreu_model",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc0c700f73e7ecc5",
+    "citation": "Gresham's law, Wikipedia. — the statement, Mundell's qualifier, the Macleod naming, and the earlier statements by Copernicus, Oresme, and Aristophanes.",
+    "url": "https://en.wikipedia.org/wiki/Gresham%27s_law",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc0ff7adab12d13b",
+    "citation": "Nocebo, Wikipedia. — the definition and Latin meaning, the negative-expectation mechanism, warned patients reporting more side effects, the informed-consent dilemma, and Kennedy's 1961 coinage.",
+    "url": "https://en.wikipedia.org/wiki/Nocebo",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc377489ac89fa93",
+    "citation": "The Problem of Social Cost, Wikipedia. — Coase's rancher/farmer and Sturges v Bridgman examples and his real argument about transaction costs.",
+    "url": "https://en.wikipedia.org/wiki/The_Problem_of_Social_Cost",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc39f61c788ca08e",
+    "citation": "Stanford marshmallow experiment, Wikipedia. — Mischel's delay-of-gratification study, the one-now-or-two-later procedure and wait times, the cognitive strategies for resisting temptation, the 1990 follow-up linking waiting to later achievement, and the 2018 replication finding the effect much weaker and largely explained by background.",
+    "url": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc3aabe854b791ea",
+    "citation": "Kruger, J. & Dunning, D. (1999). \"Unskilled and Unaware of It: How Difficulties in Recognizing One's Own Incompetence Lead to Inflated Self-Assessments.\" Journal of Personality and Social Psychology, 77(6), 1121–1134.",
+    "url": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc4931c88ff7c15a",
+    "citation": "All-or-none law, Wikipedia. — the full-or-nothing statement, the regenerative mechanism, and the Bowditch, Lucas, and Adrian history.",
+    "url": "https://en.wikipedia.org/wiki/All-or-none_law",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc54f339e013701f",
+    "citation": "Friedman, M. (13 September 1970). \"A Friedman Doctrine — The Social Responsibility of Business Is to Increase Its Profits.\" The New York Times Magazine. — the essay, with the 'rules of the game' qualification.",
+    "url": "https://www.nytimes.com/1970/09/13/archives/a-friedman-doctrine-the-social-responsibility-of-business-is-to.html",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc740ee3772e8ded",
+    "citation": "Reshef, Y. The Learning Organization: The Laws of the Fifth Discipline. University of Alberta teaching notes.",
+    "url": "https://sites.ualberta.ca/~yreshef/orga432/print/senge.htm",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-bc8371d72d940e01",
+    "citation": "Strategy (Liddell Hart book), Wikipedia. — the indirect approach, the title history, and the dislocation concept.",
+    "url": "https://en.wikipedia.org/wiki/Strategy_(Liddell_Hart_book)",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bc97d3c124c8100f",
+    "citation": "State of nature, Encyclopaedia Britannica. — the real or hypothetical condition before political association, its use in social contract theory, and the differing views of Hobbes, Locke, and Rousseau, with the state of nature as heuristic rather than historical.",
+    "url": "https://www.britannica.com/topic/state-of-nature-political-theory",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bca340e297e544d0",
+    "citation": "Siebert, H. (2001). Der Kobra-Effekt. Wie man Irrwege der Wirtschaftspolitik vermeidet. Munich: Deutsche Verlags-Anstalt. ISBN 3-421-05562-9.",
+    "url": "https://www.econbiz.de/Record/der-kobra-effekt-wie-man-irrwege-der-wirtschaftspolitik-vermeidet-siebert-horst/10001589897",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bcb5d816a4c5c2b0",
+    "citation": "Goodhart, C.A.E. (1975). \"Problems of Monetary Management: the U.K. Experience.\"",
+    "url": "https://doi.org/10.1007/978-1-349-17295-5_4",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bccad86fdba9b3c9",
+    "citation": "Social proof, Wikipedia. — the copying of others under the assumption they know better, Cialdini's coinage, informational social influence, the moderators of uncertainty, number, and similarity, and the classic conformity research.",
+    "url": "https://en.wikipedia.org/wiki/Social_proof",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bcf88fdf39e05bd1",
+    "citation": "Environmental Ethics, Stanford Encyclopedia of Philosophy. — Routley's 1973 last man argument, the destruction of nature harming no human interest, the challenge to anthropocentrism, and the intrinsic value of nature.",
+    "url": "https://plato.stanford.edu/entries/ethics-environmental/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bd0d8af6731d0bf4",
+    "citation": "Rousseau, Discourse on the Origin of Inequality (1755), Part 2, marxists.org translation. — the original stag-and-hare parable.",
+    "url": "https://www.marxists.org/reference/subject/economics/rousseau/inequality/ch02.htm",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bd11be90d3fb7c4a",
+    "citation": "Google effect, Wikipedia. — the definition, the Sparrow, Liu, and Wegner 2011 study, the remember-where-not-what finding, the transactive-memory framing, and the mixed replication record.",
+    "url": "https://en.wikipedia.org/wiki/Google_effect",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bd6be115a789b883",
+    "citation": "Raft (algorithm), Wikipedia. — the authorship, design goals, roles/terms/election mechanics, the non-Byzantine limitation, and production adopters.",
+    "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bd7654fe0e703224",
+    "citation": "Newcomb's paradox, Wikipedia. — the two-box setup, the Newcomb and Nozick attribution, and the one-boxer and two-boxer arguments.",
+    "url": "https://en.wikipedia.org/wiki/Newcomb%27s_paradox",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bd8a7d7e6ace4314",
+    "citation": "Jensen and Meckling, Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure, Journal of Financial Economics (1976). — the foundational analysis of agency costs and ownership structure.",
+    "url": "https://ideas.repec.org/a/eee/jfinec/v3y1976i4p305-360.html",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bd8aca4e3f113364",
+    "citation": "The French Paradox: Was it Really the Wine?, American Society for Nutrition. — the disputed status of the paradox and the weakness of the red-wine explanation.",
+    "url": "https://nutrition.org/french-paradox-really-wine/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bdda3638239ff3b6",
+    "citation": "Fischhoff & Beyth, \"I knew it would happen,\" Organizational Behavior and Human Performance 13 (1975): 1-16. — the remembered-probabilities demonstration.",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0030507375900021",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bddd97b239bddb60",
+    "citation": "Cognitive load, Wikipedia. — Sweller's cognitive load theory from the late 1980s, the limited working memory and unlimited long-term memory storing schemas, the intrinsic, extraneous, and germane load types, the link to Miller's limited memory, the instructional effects, and the debate over germane load and load measurement.",
+    "url": "https://en.wikipedia.org/wiki/Cognitive_load",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-be3a340b44f2e8a1",
+    "citation": "Rank-size distribution, Wikipedia. — the one-over-n statement, the NYC-LA and Kinshasa examples, the King effect, and the log-normal caveat.",
+    "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-be437239aee2b0fb",
+    "citation": "Proximate cause, Wikipedia. — the definition, the cause-in-fact versus proximate distinction, the foreseeability test, superseding causes, and Palsgraf as the landmark case.",
+    "url": "https://en.wikipedia.org/wiki/Proximate_cause",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-be681a288d69b8ca",
+    "citation": "Missing fundamental, Wikipedia. — the perception of the fundamental's pitch when only its higher harmonics are present, the greatest-common-divisor periodicity mechanism and temporal autocorrelation account, and the telephone and small-loudspeaker applications.",
+    "url": "https://en.wikipedia.org/wiki/Missing_fundamental",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-be8692870dc95d6d",
+    "citation": "Poincaré conjecture, Wikipedia. — the statement that every simply connected closed three-manifold is homeomorphic to the three-sphere, Poincaré's 1904 formulation, Smale's and Freedman's higher-dimensional proofs, Perelman's 2002-2003 proof via Hamilton's Ricci flow with surgery and geometrization, and his declining the Fields Medal and Clay prize.",
+    "url": "https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-be8febc92381e0bf",
+    "citation": "Millikan's Measurement of Planck's Constant, APS Physics. — Millikan's confirmation of the frequency relation and determination of Planck's constant despite his doubts.",
+    "url": "https://physics.aps.org/story/v3/st23",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bea650c5963f5b0b",
+    "citation": "No true Scotsman, Wikipedia. — the definition as ad hoc redefinition and appeal to purity, the porridge example, Antony Flew's origin, and the ad-hoc-rescue mechanism.",
+    "url": "https://en.wikipedia.org/wiki/No_true_Scotsman",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bed56fd75957c9dd",
+    "citation": "Wikipedia's \"Herbert Freundlich\" article, confirming his dates, nationality, and authorship of the adsorption work — supports the attribution.",
+    "url": "https://en.wikipedia.org/wiki/Herbert_Freundlich",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bf8dd7649d8dc562",
+    "citation": "\"Godwin of Godwin's Law: 'By All Means, Compare These Shitheads to the Nazis.'\" Gizmodo (2017). — the Charlottesville statement.",
+    "url": "https://gizmodo.com/godwin-of-godwins-law-by-all-means-compare-these-shi-1797807646",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bf8e3d38bfd112ea",
+    "citation": "MacDonald, \"Hearing Lips and Seeing Voices: the Origins and Development of the McGurk Effect,\" Multisensory Research (2018), PubMed. — the accidental discovery and the effect's history.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31264593/",
+    "type": "primary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bf92fa84086628f6",
+    "citation": "The Nobel Prize in Physics 1906, NobelPrize.org. — the award to J. J. Thomson for his investigations on the conduction of electricity by gases.",
+    "url": "https://www.nobelprize.org/prizes/physics/1906/summary/",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bf9f9a2289b3517c",
+    "citation": "Rubber hand illusion, Wikipedia. — the feeling that a fake hand is one's own, the hidden-hand and synchronous-stroking procedure, the synchronous-versus-asynchronous finding, proprioceptive drift, the threat response, the Botvinick and Cohen 1998 origin, and the multisensory-integration significance.",
+    "url": "https://en.wikipedia.org/wiki/Rubber_hand_illusion",
+    "type": "secondary",
+    "reviewStatus": "imported"
+  }
+]

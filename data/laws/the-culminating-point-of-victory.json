@@ -1,0 +1,57 @@
+{
+  "id": "law-485",
+  "slug": "the-culminating-point-of-victory",
+  "name": "The Culminating Point of Victory",
+  "aliases": [
+    "The culminating point",
+    "Culmination"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "An offensive can be pushed past the point where its strength is spent, turning victory into defeat.",
+  "origin": {
+    "year": 1832,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-af20240f1f055695",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-c4a1772574410063",
+    "src-b5c5eb53b319a6fd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Culminating_point",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "485",
+    "legacyCategory": "planning",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Carl von Clausewitz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Culminating_point",
+    "legacyUrl": "lawtome/laws/the-culminating-point-of-victory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-culminating-point-of-victory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

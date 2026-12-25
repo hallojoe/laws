@@ -1,0 +1,55 @@
+{
+  "id": "law-212",
+  "slug": "newtons-laws-of-motion",
+  "name": "Newton's Laws of Motion",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Bodies keep still or coasting unless pushed; a push changes motion in proportion to force; every push has an equal push back.",
+  "origin": {
+    "year": 1687,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-78d6bbfb5d8d76dd",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1f6e7fc4671b7b6a",
+    "src-2882c2639e32858d",
+    "src-a320c466ab451348"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "212",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Isaac Newton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+    "legacyUrl": "lawtome/laws/newtons-laws-of-motion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/newtons-laws-of-motion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

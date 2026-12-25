@@ -1,0 +1,57 @@
+{
+  "id": "law-452",
+  "slug": "the-gaia-hypothesis",
+  "name": "The Gaia Hypothesis",
+  "aliases": [
+    "Gaia theory",
+    "Geophysiology"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Life and its environment form one self-regulating system that keeps the Earth fit for life.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b16233ca489abc8c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-11f6f4470c6daa1d",
+    "src-f07ddf8d141a0cd7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "452",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "James Lovelock",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
+    "legacyUrl": "lawtome/laws/the-gaia-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gaia-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

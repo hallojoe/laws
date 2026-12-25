@@ -1,0 +1,52 @@
+{
+  "id": "law-ext-first-law-of-holes",
+  "slug": "first-law-of-holes",
+  "name": "First Law of Holes",
+  "aliases": [
+    "Law of Holes",
+    "Healey's First Law of Holes"
+  ],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "philosophy",
+    "management"
+  ],
+  "themes": [
+    "decision-making",
+    "risk",
+    "failure"
+  ],
+  "statement": "When an action worsens a difficult situation, stop repeating it.",
+  "summary": "Pause an escalating commitment and reconsider the mechanism creating the harm.",
+  "limitations": [
+    "Some short-term costs are necessary for long-term recovery; assess the actual mechanism."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-f0139a580a58b54e",
+        "role": "popularized-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "folklore",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-298f0852c320ffec",
+    "src-ac47040050030436"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

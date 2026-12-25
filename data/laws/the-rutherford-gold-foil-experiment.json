@@ -1,0 +1,57 @@
+{
+  "id": "law-849",
+  "slug": "the-rutherford-gold-foil-experiment",
+  "name": "The Rutherford Gold Foil Experiment",
+  "aliases": [
+    "Geiger-Marsden experiments",
+    "Rutherford scattering experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A few alpha particles fired at a thin gold foil bounced almost straight back, revealing the atom's tiny dense nucleus.",
+  "origin": {
+    "year": 1911,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-33c4225ba22a6901",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7a24c89a9e030e2c",
+    "src-8e377fb10624c8a7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rutherford_scattering_experiments",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "849",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ernest Rutherford",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rutherford_scattering_experiments",
+    "legacyUrl": "lawtome/laws/the-rutherford-gold-foil-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rutherford-gold-foil-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

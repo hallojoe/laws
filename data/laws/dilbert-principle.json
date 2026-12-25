@@ -1,0 +1,54 @@
+{
+  "id": "law-079",
+  "slug": "dilbert-principle",
+  "name": "The Dilbert Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [],
+  "statement": "Companies tend to promote their least-competent employees to management, to limit the damage they can do.",
+  "origin": {
+    "year": 1995,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-366e8efd4d8d030f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-046e645e6c31f790",
+    "src-f122abde15f93394"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dilbert_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "079",
+    "legacyCategory": "management",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Dilbert",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dilbert_principle",
+    "legacyUrl": "lawtome/laws/dilbert-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dilbert-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

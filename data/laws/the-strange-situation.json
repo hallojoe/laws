@@ -1,0 +1,58 @@
+{
+  "id": "law-880",
+  "slug": "the-strange-situation",
+  "name": "The Strange Situation",
+  "aliases": [
+    "Ainsworth's Strange Situation",
+    "Strange Situation procedure"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "By watching how an infant reacts to leaving and reunion, the procedure reveals the quality of its attachment.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-14869cdd0356044b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a6d0a9c8b0360cb6",
+    "src-0ede7df4fbef7736",
+    "src-7aec505107d677c7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Strange_situation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "880",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Mary Ainsworth",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Strange_situation",
+    "legacyUrl": "lawtome/laws/the-strange-situation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-strange-situation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

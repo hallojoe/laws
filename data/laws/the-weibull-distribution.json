@@ -1,0 +1,54 @@
+{
+  "id": "law-1209",
+  "slug": "the-weibull-distribution",
+  "name": "The Weibull Distribution",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "The Weibull distribution flexibly models time-to-failure, its shape parameter capturing decreasing, constant, or increasing failure rates over time.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c7a2ee39b9563c5b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ecb0cd65648a1c83",
+    "src-ed0a5708db24be6a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Weibull_distribution",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1209",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Waloddi Weibull",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Weibull_distribution",
+    "legacyUrl": "lawtome/laws/the-weibull-distribution/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-weibull-distribution/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-643",
+  "slug": "the-uncanny-valley",
+  "name": "The Uncanny Valley",
+  "aliases": [
+    "Bukimi no tani",
+    "The valley of eeriness"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A figure that looks almost but not quite human tips from endearing into deeply unsettling.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ff3a21f0368dc302",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a2a4411056f03bda",
+    "src-6045e69008eb3282"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Uncanny_valley",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "643",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Masahiro Mori",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Uncanny_valley",
+    "legacyUrl": "lawtome/laws/the-uncanny-valley/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-uncanny-valley/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

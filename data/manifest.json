@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "2.0.0",
+  "provenance": {
+    "datasetId": "law-tome-2026-08-06",
+    "name": "The Law Tome",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "The Law Tome — lawtome/",
+    "generated": "2026-08-06",
+    "upstream": "https://www.conyso.com/lawtome/",
+    "snapshot": "imports/law-tome-original.json",
+    "legacyCompatibilityPath": "data/laws.json",
+    "legacyCount": 1116
+  },
+  "paths": {
+    "laws": "data/laws/*.json",
+    "sources": "data/sources/*.json",
+    "relationships": "data/relationships/*.json",
+    "people": "data/people.json",
+    "domains": "data/domains.json",
+    "themes": "data/themes.json",
+    "collections": "data/collections.json"
+  }
+}

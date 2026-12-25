@@ -1,0 +1,56 @@
+{
+  "id": "law-895",
+  "slug": "the-invisible-hand",
+  "name": "The Invisible Hand",
+  "aliases": [
+    "Adam Smith's invisible hand"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "People pursuing their own gain are led, as if by an invisible hand, to promote the good of society.",
+  "origin": {
+    "year": 1776,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4d741539820cb087",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f4f430fe2f902f74",
+    "src-2f1f6d76469f1860"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Invisible_hand",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "895",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Adam Smith",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Invisible_hand",
+    "legacyUrl": "lawtome/laws/the-invisible-hand/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-invisible-hand/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

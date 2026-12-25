@@ -1,0 +1,52 @@
+{
+  "id": "law-786",
+  "slug": "cavitation",
+  "name": "Cavitation",
+  "aliases": [
+    "Hydrodynamic cavitation",
+    "Vapor cavitation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Drop a liquid's pressure enough and it boils cold into bubbles that implode with violent force.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3f723dbe1eb8f520",
+    "src-c03348bcd6f2508a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cavitation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "786",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cavitation",
+    "legacyUrl": "lawtome/laws/cavitation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cavitation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

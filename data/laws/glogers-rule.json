@@ -1,0 +1,55 @@
+{
+  "id": "law-128",
+  "slug": "glogers-rule",
+  "name": "Gloger's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Within a species, more heavily pigmented forms tend to live in more humid places.",
+  "origin": {
+    "year": 1833,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-897ff5dfa74638f5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4092e8709aef6b7e",
+    "src-5a2e58c7bbc338c5",
+    "src-ac93126e3d6796b0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gloger%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "128",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Constantin Wilhelm Lambert Gloger",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gloger%27s_rule",
+    "legacyUrl": "lawtome/laws/glogers-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/glogers-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

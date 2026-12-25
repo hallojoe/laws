@@ -1,0 +1,49 @@
+{
+  "id": "law-1055",
+  "slug": "status-quo-bias",
+  "name": "Status Quo Bias",
+  "aliases": [],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People disproportionately prefer keeping their current state of affairs over switching to an alternative, even a better one.",
+  "origin": {
+    "year": 1988,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-070dd24fff56223d",
+    "src-c79824b2ce08fcb4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Status_quo_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1055",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Status_quo_bias",
+    "legacyUrl": "lawtome/laws/status-quo-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/status-quo-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

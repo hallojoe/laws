@@ -1,0 +1,54 @@
+{
+  "id": "law-1121",
+  "slug": "the-koppen-climate-classification",
+  "name": "The Köppen Climate Classification",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "The Köppen system sorts the world's climates into five main letter-coded groups based on annual and seasonal patterns of temperature and precipitation.",
+  "origin": {
+    "year": 1884,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4a615d98c51dde2a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-387d89078bbd173d",
+    "src-00341c1550fb5183"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1121",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Wladimir Köppen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification",
+    "legacyUrl": "lawtome/laws/the-koppen-climate-classification/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-koppen-climate-classification/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

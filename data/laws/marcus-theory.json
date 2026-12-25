@@ -1,0 +1,54 @@
+{
+  "id": "law-1108",
+  "slug": "marcus-theory",
+  "name": "Marcus Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Marcus theory gives the rate of outer-sphere electron transfer from reorganization energy and free-energy change, predicting a rate-slowing \"inverted region\" at high driving force.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5966780bcb238ca1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8a3e76fc1e283bfa",
+    "src-8e5aec350751561f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marcus_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1108",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Rudolph A. Marcus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Marcus_theory",
+    "legacyUrl": "lawtome/laws/marcus-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/marcus-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

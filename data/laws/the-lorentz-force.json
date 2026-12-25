@@ -1,0 +1,54 @@
+{
+  "id": "law-1076",
+  "slug": "the-lorentz-force",
+  "name": "The Lorentz Force",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The force on a charged particle equals q(E + v × B), combining electric attraction or repulsion with a magnetic force perpendicular to its velocity.",
+  "origin": {
+    "year": 1895,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0fbac302bffc8ee8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2af2a14cd358d36a",
+    "src-898eb9516b4a6edf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lorentz_force",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1076",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hendrik Lorentz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lorentz_force",
+    "legacyUrl": "lawtome/laws/the-lorentz-force/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lorentz-force/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

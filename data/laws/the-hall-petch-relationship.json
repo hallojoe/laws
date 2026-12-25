@@ -1,0 +1,55 @@
+{
+  "id": "law-1186",
+  "slug": "the-hall-petch-relationship",
+  "name": "The Hall-Petch Relationship",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A polycrystalline metal's yield strength rises as its grain size shrinks, in proportion to the inverse square root of the average grain diameter.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-aed56d39f626c567",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-55134c4eeec1af1c",
+    "src-46b4b80c92099be6",
+    "src-5f5175c1f30615ff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Grain_boundary_strengthening",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1186",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "E. O. Hall and N. J. Petch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Grain_boundary_strengthening",
+    "legacyUrl": "lawtome/laws/the-hall-petch-relationship/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hall-petch-relationship/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-168",
+  "slug": "kirchhoffs-circuit-laws",
+  "name": "Kirchhoff's Circuit Laws",
+  "aliases": [
+    "Kirchhoff's current and voltage laws"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Currents balance at every junction and voltages sum to zero around every loop.",
+  "origin": {
+    "year": 1845,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f4f35455a00fa833",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b3362be018808692",
+    "src-1e86a9505746b4da",
+    "src-37956bdbb90e7605"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "168",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gustav Kirchhoff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws",
+    "legacyUrl": "lawtome/laws/kirchhoffs-circuit-laws/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kirchhoffs-circuit-laws/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

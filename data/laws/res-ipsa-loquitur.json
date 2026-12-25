@@ -1,0 +1,52 @@
+{
+  "id": "law-627",
+  "slug": "res-ipsa-loquitur",
+  "name": "Res Ipsa Loquitur",
+  "aliases": [
+    "The thing speaks for itself",
+    "Inferred negligence"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "Some accidents are so telling that negligence can be inferred from the mishap itself.",
+  "origin": {
+    "year": 1863,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-57684fc420c56eca",
+    "src-c4ac27c5d34ca3db"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Res_ipsa_loquitur",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "627",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Res_ipsa_loquitur",
+    "legacyUrl": "lawtome/laws/res-ipsa-loquitur/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/res-ipsa-loquitur/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

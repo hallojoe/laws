@@ -1,0 +1,54 @@
+{
+  "id": "law-1105",
+  "slug": "huckels-rule",
+  "name": "Hückel's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A planar, cyclic, fully conjugated molecule is aromatic if it has (4n + 2) pi electrons, where n is a non-negative integer.",
+  "origin": {
+    "year": 1931,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-756ef085713e9f0b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4f5be3d2976d165c",
+    "src-114e8d238df18d49"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/H%C3%BCckel%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1105",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Erich Hückel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/H%C3%BCckel%27s_rule",
+    "legacyUrl": "lawtome/laws/huckels-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/huckels-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-330",
+  "slug": "the-price-equation",
+  "name": "The Price Equation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Any change in a trait splits into a part from selection and a part from transmission.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b5aaf9752addeda7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e83153fafc91ca48",
+    "src-420a8201412896eb",
+    "src-aa5ec455dba3d907"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Price_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "330",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George R. Price",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Price_equation",
+    "legacyUrl": "lawtome/laws/the-price-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-price-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

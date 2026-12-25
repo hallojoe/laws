@@ -1,0 +1,42 @@
+{
+  "id": "law-ext-gilberts-law",
+  "slug": "gilberts-law",
+  "name": "Gilbert's Law",
+  "aliases": [],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "planning"
+  ],
+  "themes": [
+    "ownership",
+    "productivity"
+  ],
+  "statement": "Accepting a task entails taking responsibility for finding an effective way to accomplish it.",
+  "summary": "The emphasis is on initiative rather than waiting for exhaustive instructions.",
+  "limitations": [
+    "Responsibility must be paired with authority, resources and clear constraints."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "folklore",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-c50a3643d5dae165"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-753",
+  "slug": "the-stroop-effect",
+  "name": "The Stroop Effect",
+  "aliases": [
+    "Stroop interference",
+    "The colour-word interference effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Naming the ink colour of a word is slow and error-prone when the word spells a different colour.",
+  "origin": {
+    "year": 1935,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-828a4b822f81c014",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-eb48065cb7b8c51a",
+    "src-4e5b818cb186434e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stroop_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "753",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Ridley Stroop",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stroop_effect",
+    "legacyUrl": "lawtome/laws/the-stroop-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stroop-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "law-560",
+  "slug": "the-turing-machine",
+  "name": "The Turing Machine",
+  "aliases": [
+    "The a-machine",
+    "The universal computer"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "A head reading and writing symbols on an endless tape, following a finite table of rules, can compute anything computable.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5a31c59866e50c7a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9b2d5541bf27bfe7",
+    "src-5690e4d24481dc40",
+    "src-64dc586810a27e6e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Turing_machine",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "560",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alan Turing",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Turing_machine",
+    "legacyUrl": "lawtome/laws/the-turing-machine/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-turing-machine/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

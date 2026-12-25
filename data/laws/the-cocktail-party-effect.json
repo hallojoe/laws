@@ -1,0 +1,52 @@
+{
+  "id": "law-644",
+  "slug": "the-cocktail-party-effect",
+  "name": "The Cocktail Party Effect",
+  "aliases": [
+    "The cocktail party problem",
+    "Selective auditory attention"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "In a noisy room you can lock onto one conversation, yet your own name in another still snaps your attention.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0cd581fc7ae36642",
+    "src-ae98b0c5108bcdf7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cocktail_party_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "644",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cocktail_party_effect",
+    "legacyUrl": "lawtome/laws/the-cocktail-party-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cocktail-party-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

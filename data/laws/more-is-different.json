@@ -1,0 +1,57 @@
+{
+  "id": "law-500",
+  "slug": "more-is-different",
+  "name": "More Is Different",
+  "aliases": [
+    "Anderson's constructionist critique",
+    "The autonomy of the special sciences"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Assemble enough parts and entirely new laws emerge that knowing the pieces alone would never let you predict.",
+  "origin": {
+    "year": 1972,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b79bd20c66845a9a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d1e7bd442d8ca596",
+    "src-6b8779c7ee0c28f9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Philip_W._Anderson",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "500",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Philip W. Anderson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Philip_W._Anderson",
+    "legacyUrl": "lawtome/laws/more-is-different/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/more-is-different/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

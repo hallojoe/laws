@@ -1,0 +1,52 @@
+{
+  "id": "law-710",
+  "slug": "the-illusion-of-transparency",
+  "name": "The Illusion of Transparency",
+  "aliases": [
+    "Transparency illusion",
+    "The leakage illusion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People believe their inner nerves, feelings, and lies show on the outside far more than they really do.",
+  "origin": {
+    "year": 1998,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-44af4ca4c4c69896",
+    "src-7d1ee40e50852b20"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Illusion_of_transparency",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "710",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Illusion_of_transparency",
+    "legacyUrl": "lawtome/laws/the-illusion-of-transparency/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-illusion-of-transparency/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

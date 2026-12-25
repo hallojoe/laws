@@ -1,0 +1,54 @@
+{
+  "id": "law-228",
+  "slug": "the-no-free-lunch-theorem",
+  "name": "The No Free Lunch Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Averaged over all possible problems, no algorithm beats any other.",
+  "origin": {
+    "year": 1997,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9a626cc4c306267a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9b8823275a4e5579",
+    "src-27998d368053a18c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/No_free_lunch_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "228",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "David Wolpert and William Macready",
+    "legacySameAs": "https://en.wikipedia.org/wiki/No_free_lunch_theorem",
+    "legacyUrl": "lawtome/laws/the-no-free-lunch-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-no-free-lunch-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

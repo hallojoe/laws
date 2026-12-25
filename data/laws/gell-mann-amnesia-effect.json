@@ -1,0 +1,54 @@
+{
+  "id": "law-067",
+  "slug": "gell-mann-amnesia-effect",
+  "name": "The Gell-Mann Amnesia Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "You spot a newspaper's errors on subjects you know, then trust it on subjects you don't.",
+  "origin": {
+    "year": 2002,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f8d4c300166a505e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-2ef7259a2c907e0c",
+    "src-0d3af61897a64fe6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gell-Mann_amnesia_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "067",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Murray Gell-Mann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gell-Mann_amnesia_effect",
+    "legacyUrl": "lawtome/laws/gell-mann-amnesia-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gell-mann-amnesia-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-268",
+  "slug": "the-ultimatum-game",
+  "name": "The Ultimatum Game",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Offered an unfair split, people reject it and take nothing, punishing the offer out of spite.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-499ddcc95c2ee493",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-65d3e9e61f52a0b4",
+    "src-cf7ee81d8e8fda2b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ultimatum_game",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "268",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Werner Guth, Rolf Schmittberger, and Bernd Schwarze",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ultimatum_game",
+    "legacyUrl": "lawtome/laws/the-ultimatum-game/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ultimatum-game/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

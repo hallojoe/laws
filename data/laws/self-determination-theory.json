@@ -1,0 +1,57 @@
+{
+  "id": "law-884",
+  "slug": "self-determination-theory",
+  "name": "Self-Determination Theory",
+  "aliases": [
+    "SDT",
+    "Deci and Ryan's self-determination theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People thrive when their needs for autonomy, competence, and relatedness are met, and act best from genuine interest.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1997026b2eef2c05",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-45d3e786eb915a48",
+    "src-d37ad720d37a9bd2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Self-determination_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "884",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edward Deci and Richard Ryan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Self-determination_theory",
+    "legacyUrl": "lawtome/laws/self-determination-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/self-determination-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

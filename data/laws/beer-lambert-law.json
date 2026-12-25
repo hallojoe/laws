@@ -1,0 +1,58 @@
+{
+  "id": "law-165",
+  "slug": "beer-lambert-law",
+  "name": "The Beer–Lambert Law",
+  "aliases": [
+    "The Beer–Lambert–Bouguer law",
+    "Beer's law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A sample absorbs light in proportion to its concentration and thickness.",
+  "origin": {
+    "year": 1852,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-593de02c21209ece",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6b876eadfecb3e73",
+    "src-970a06058ecdf29b",
+    "src-49865d5f2f8353b1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "165",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "August Beer and Johann Heinrich Lambert",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law",
+    "legacyUrl": "lawtome/laws/beer-lambert-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/beer-lambert-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-1198",
+  "slug": "thorndikes-law-of-effect",
+  "name": "Thorndike's Law of Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Responses followed by a satisfying outcome grow more likely to recur, while those followed by discomfort grow less likely.",
+  "origin": {
+    "year": 1911,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d0cdae1c46ae0142",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c4ace6830e256fad",
+    "src-f19fc36691a58584",
+    "src-d76581abc46e37bd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1198",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edward Thorndike",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_effect",
+    "legacyUrl": "lawtome/laws/thorndikes-law-of-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/thorndikes-law-of-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

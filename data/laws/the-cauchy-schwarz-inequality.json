@@ -1,0 +1,52 @@
+{
+  "id": "law-589",
+  "slug": "the-cauchy-schwarz-inequality",
+  "name": "The Cauchy-Schwarz Inequality",
+  "aliases": [
+    "Cauchy-Bunyakovsky-Schwarz inequality",
+    "CBS inequality"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "The inner product of two vectors can never exceed the product of their lengths.",
+  "origin": {
+    "year": 1821,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2a352b302d649486",
+    "src-313dec4779e1f8b1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "589",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality",
+    "legacyUrl": "lawtome/laws/the-cauchy-schwarz-inequality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cauchy-schwarz-inequality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

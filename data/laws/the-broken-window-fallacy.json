@@ -1,0 +1,57 @@
+{
+  "id": "law-421",
+  "slug": "the-broken-window-fallacy",
+  "name": "The Broken Window Fallacy",
+  "aliases": [
+    "The parable of the broken window",
+    "That which is seen and that which is not seen"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Destruction is not wealth: the spending it forces only diverts what would have been spent elsewhere.",
+  "origin": {
+    "year": 1850,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1174e72f54b2c709",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a87417a7b977f8cd",
+    "src-4bcb862de5ca009b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Parable_of_the_broken_window",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "421",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Frederic Bastiat",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Parable_of_the_broken_window",
+    "legacyUrl": "lawtome/laws/the-broken-window-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-broken-window-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

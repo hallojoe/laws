@@ -1,0 +1,58 @@
+{
+  "id": "law-956",
+  "slug": "research-programmes",
+  "name": "Research Programmes",
+  "aliases": [
+    "Lakatos's research programmes",
+    "Methodology of scientific research programmes"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Judge science not by single theories but by whether a whole programme keeps predicting new facts.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c4248b79e8d1bdef",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4247cd2ef0965a30",
+    "src-9520654b365c2a6d",
+    "src-35c122a9da6dca2b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Research_program",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "956",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Imre Lakatos",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Research_program",
+    "legacyUrl": "lawtome/laws/research-programmes/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/research-programmes/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

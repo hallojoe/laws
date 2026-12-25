@@ -1,0 +1,57 @@
+{
+  "id": "law-750",
+  "slug": "the-ponzo-illusion",
+  "name": "The Ponzo Illusion",
+  "aliases": [
+    "Ponzo's illusion",
+    "The railway-lines illusion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Two identical bars laid across converging railway tracks look unequal, the upper one seeming larger.",
+  "origin": {
+    "year": 1911,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1a6dab29a41f6413",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-60bcfe440b46b94e",
+    "src-a01cbb4be1c2ebe1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ponzo_illusion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "750",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Mario Ponzo",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ponzo_illusion",
+    "legacyUrl": "lawtome/laws/the-ponzo-illusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ponzo-illusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hallojoe/laws/schemas/relationship.schema.json",
+  "title": "relationship record schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^rel-[0-9a-f]{16}$"
+      },
+      "from": {
+        "type": "string",
+        "pattern": "^law-(?:[0-9]+|ext-[a-z0-9-]+)$"
+      },
+      "to": {
+        "type": "string",
+        "pattern": "^law-(?:[0-9]+|ext-[a-z0-9-]+)$"
+      },
+      "type": {
+        "enum": [
+          "related_to",
+          "tension_with",
+          "near_equivalent_to",
+          "opposes",
+          "legacy_cause",
+          "legacy_consequence",
+          "explains",
+          "contradicts",
+          "complements",
+          "derived_from",
+          "generalizes",
+          "special_case_of",
+          "causes",
+          "mitigates",
+          "analogous_to",
+          "conditioned_by",
+          "historically_influenced_by"
+        ]
+      },
+      "reviewStatus": {
+        "enum": [
+          "imported",
+          "draft",
+          "reviewed",
+          "verified"
+        ]
+      },
+      "legacyEdges": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "fromSlug": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "toSlug": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "kind": {
+              "enum": [
+                "kindred",
+                "tension",
+                "near-twin",
+                "opposed",
+                "cause",
+                "consequence"
+              ]
+            }
+          },
+          "required": [
+            "fromSlug",
+            "toSlug",
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 0
+      },
+      "sourceIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^src-[0-9a-f]{16}$"
+        },
+        "minItems": 0
+      },
+      "rationale": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "id",
+      "from",
+      "to",
+      "type",
+      "reviewStatus",
+      "legacyEdges",
+      "sourceIds"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 0
+}

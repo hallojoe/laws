@@ -1,0 +1,52 @@
+{
+  "id": "law-447",
+  "slug": "the-fine-tuned-universe",
+  "name": "The Fine-Tuned Universe",
+  "aliases": [
+    "Fine-tuning of the universe",
+    "The fine-tuning problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The constants of nature seem to lie in a narrow range that permits complex structure and life.",
+  "origin": {
+    "year": 1999,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e8aab76ae37e20a0",
+    "src-487086f6c50f64f8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fine-tuned_universe",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "447",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fine-tuned_universe",
+    "legacyUrl": "lawtome/laws/the-fine-tuned-universe/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fine-tuned-universe/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

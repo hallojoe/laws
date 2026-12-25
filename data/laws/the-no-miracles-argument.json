@@ -1,0 +1,52 @@
+{
+  "id": "law-961",
+  "slug": "the-no-miracles-argument",
+  "name": "The No-Miracles Argument",
+  "aliases": [
+    "The miracle argument",
+    "The ultimate argument for realism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Science works so well it would be a miracle if its theories were not roughly true.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4ac590a06823fc2a",
+    "src-0592ab4e54df5b30"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/No_miracles_argument",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "961",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/No_miracles_argument",
+    "legacyUrl": "lawtome/laws/the-no-miracles-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-no-miracles-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

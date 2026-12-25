@@ -1,0 +1,60 @@
+{
+  "id": "law-017",
+  "slug": "hanlons-razor",
+  "name": "Hanlon's Razor",
+  "aliases": [],
+  "type": "razor",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [
+    "critical-thinking",
+    "conflict",
+    "decision-making"
+  ],
+  "statement": "Never attribute to malice that which is adequately explained by stupidity.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d55f6f353591a4c3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-6b313a0c3d97622a",
+    "src-d77303e1faace943",
+    "src-94d2167f466c7821",
+    "src-da5502dc1f9a7976"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hanlon%27s_razor",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "017",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Robert J. Hanlon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hanlon%27s_razor",
+    "legacyUrl": "lawtome/laws/hanlons-razor/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hanlons-razor/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

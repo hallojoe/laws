@@ -1,0 +1,53 @@
+{
+  "id": "law-774",
+  "slug": "the-missing-fundamental",
+  "name": "The Missing Fundamental",
+  "aliases": [
+    "Virtual pitch",
+    "Residue pitch",
+    "Periodicity pitch"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Remove the bass note itself and the ear still hears its pitch, inferred from the overtones.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-be681a288d69b8ca",
+    "src-93d95d569f47098c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Missing_fundamental",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "774",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Missing_fundamental",
+    "legacyUrl": "lawtome/laws/the-missing-fundamental/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-missing-fundamental/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-593",
+  "slug": "wilsons-theorem",
+  "name": "Wilson's Theorem",
+  "aliases": [
+    "Wilson's prime criterion",
+    "Al-Haytham's theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A number above one is prime exactly when one less than it, factorialised, is one short of a multiple of it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8160daf0bac1b2e2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6282c72bfa5a7045",
+    "src-157a76e428349d22"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wilson%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "593",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Wilson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wilson%27s_theorem",
+    "legacyUrl": "lawtome/laws/wilsons-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wilsons-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

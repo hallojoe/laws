@@ -1,0 +1,54 @@
+{
+  "id": "law-1149",
+  "slug": "the-mossbauer-effect",
+  "name": "The Mössbauer Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Atomic nuclei bound in a crystal lattice emit or absorb gamma rays without energy loss to nuclear recoil, enabling extremely sharp resonance.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f68c47b33b3d985d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-990d0fa000d5995e",
+    "src-5ce5d9a04ea57816"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/M%C3%B6ssbauer_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1149",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Rudolf Mössbauer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/M%C3%B6ssbauer_effect",
+    "legacyUrl": "lawtome/laws/the-mossbauer-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mossbauer-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

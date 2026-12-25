@@ -1,0 +1,54 @@
+{
+  "id": "law-1119",
+  "slug": "the-beaufort-scale",
+  "name": "The Beaufort Scale",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "The Beaufort scale ranks wind force from 0 (calm) to 12 (hurricane) by the observable effects of wind on sea and land conditions.",
+  "origin": {
+    "year": 1805,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-26f026e7b56818e9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8c99ce65d04bc30f",
+    "src-02585ca4b5db9ab6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beaufort_scale",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1119",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Francis Beaufort",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Beaufort_scale",
+    "legacyUrl": "lawtome/laws/the-beaufort-scale/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-beaufort-scale/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

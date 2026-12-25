@@ -1,0 +1,58 @@
+{
+  "id": "law-142",
+  "slug": "snells-law",
+  "name": "Snell's Law",
+  "aliases": [
+    "The law of refraction",
+    "Descartes' law",
+    "The Snell–Descartes law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Light bends when crossing between media by an amount set by their refractive indices.",
+  "origin": {
+    "year": 1621,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8f60ff061eb5e2e4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a5fcd1e2b6262cd4",
+    "src-388dbdadba0fae3b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Snell%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "142",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Willebrord Snellius",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Snell%27s_law",
+    "legacyUrl": "lawtome/laws/snells-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/snells-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

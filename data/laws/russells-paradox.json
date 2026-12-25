@@ -1,0 +1,57 @@
+{
+  "id": "law-356",
+  "slug": "russells-paradox",
+  "name": "Russell's Paradox",
+  "aliases": [
+    "The Russell paradox",
+    "The barber paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "The set of all sets that do not contain themselves both must and cannot contain itself.",
+  "origin": {
+    "year": 1901,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d2f23e3b34ce16ad",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6519ae754424ee8f",
+    "src-a82fdd658e2f27e7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russell%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "356",
+    "legacyCategory": "logic",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Bertrand Russell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Russell%27s_paradox",
+    "legacyUrl": "lawtome/laws/russells-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/russells-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

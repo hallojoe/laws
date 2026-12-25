@@ -1,0 +1,57 @@
+{
+  "id": "law-871",
+  "slug": "mendeleev-periodic-table",
+  "name": "Mendeleev's Periodic Table",
+  "aliases": [
+    "Mendeleev periodic table",
+    "The periodic law"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Mendeleev arranged the elements so their properties repeated, and left gaps that predicted undiscovered ones.",
+  "origin": {
+    "year": 1869,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f429d17564c4a703",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ab0f1f44a6df7276",
+    "src-f45f9ea95c461caf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Periodic_table",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "871",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Dmitri Mendeleev",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Periodic_table",
+    "legacyUrl": "lawtome/laws/mendeleev-periodic-table/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mendeleev-periodic-table/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-281",
+  "slug": "the-third-law-of-thermodynamics",
+  "name": "The Third Law of Thermodynamics",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "As temperature approaches absolute zero, a perfect crystal's entropy approaches zero.",
+  "origin": {
+    "year": 1906,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-772d144abe8dad44",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9ee514fb46c1d4d5",
+    "src-b54592f82b4bdbc6",
+    "src-523e444bf9148f75"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Third_law_of_thermodynamics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "281",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Walther Nernst",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Third_law_of_thermodynamics",
+    "legacyUrl": "lawtome/laws/the-third-law-of-thermodynamics/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-third-law-of-thermodynamics/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

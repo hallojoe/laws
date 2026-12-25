@@ -1,0 +1,61 @@
+{
+  "id": "law-096",
+  "slug": "hicks-law",
+  "name": "Hick's Law",
+  "aliases": [
+    "The Hick–Hyman law",
+    "The Hick-Hyman Law",
+    "Hick's law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The time to decide grows with the logarithm of the number of choices.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-acd93b681646f8d2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b90f024e2831ab44",
+    "src-7f2bac07e5b32f2d",
+    "src-0e9f2a36be161a7c",
+    "src-85c678341c89cf06",
+    "src-c9708060be12163a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hick%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "096",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "William Edmund Hick",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hick%27s_law",
+    "legacyUrl": "lawtome/laws/hicks-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hicks-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

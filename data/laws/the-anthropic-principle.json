@@ -1,0 +1,58 @@
+{
+  "id": "law-446",
+  "slug": "the-anthropic-principle",
+  "name": "The Anthropic Principle",
+  "aliases": [
+    "Observer selection",
+    "Carter's anthropic principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The universe we observe must be one that permits observers, so we should not be surprised it allows life.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-60efe2bc95a64192",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-8d74800a7cd9d3c8",
+    "src-e41eaa1138a2e88f",
+    "src-f47b56bc0af3fac6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Anthropic_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "446",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Brandon Carter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Anthropic_principle",
+    "legacyUrl": "lawtome/laws/the-anthropic-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-anthropic-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

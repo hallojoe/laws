@@ -1,0 +1,52 @@
+{
+  "id": "law-917",
+  "slug": "intentionality",
+  "name": "Intentionality",
+  "aliases": [
+    "Aboutness",
+    "The mark of the mental"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Mental states are about things: a belief is about the world, a fear is of something, a thought points beyond itself.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-050a789780a3a2e1",
+    "src-72417302ceaba1e8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Intentionality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "917",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Intentionality",
+    "legacyUrl": "lawtome/laws/intentionality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/intentionality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

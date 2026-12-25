@@ -1,0 +1,57 @@
+{
+  "id": "law-383",
+  "slug": "infinite-monkey-theorem",
+  "name": "The Infinite Monkey Theorem",
+  "aliases": [
+    "The monkeys and typewriters"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A monkey typing at random for infinite time will almost surely type all of Shakespeare.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7274fc8b42574dc1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8c66ecdf95d4a871",
+    "src-4b67771ff106a95d",
+    "src-198467980def429a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Infinite_monkey_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "383",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Émile Borel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Infinite_monkey_theorem",
+    "legacyUrl": "lawtome/laws/infinite-monkey-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/infinite-monkey-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

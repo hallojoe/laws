@@ -1,0 +1,57 @@
+{
+  "id": "law-486",
+  "slug": "the-strategy-of-the-indirect-approach",
+  "name": "The Strategy of the Indirect Approach",
+  "aliases": [
+    "The indirect approach",
+    "Liddell Hart's indirect approach"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Defeat the enemy not by attacking their strength head-on, but by dislocating their balance from an unexpected direction.",
+  "origin": {
+    "year": 1929,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-25e704f4bf4693ca",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-bc8371d72d940e01",
+    "src-e35fecad27941213"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategy_(Liddell_Hart_book)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "486",
+    "legacyCategory": "planning",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "B. H. Liddell Hart",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Strategy_(Liddell_Hart_book)",
+    "legacyUrl": "lawtome/laws/the-strategy-of-the-indirect-approach/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-strategy-of-the-indirect-approach/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

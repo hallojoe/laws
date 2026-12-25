@@ -1,0 +1,57 @@
+{
+  "id": "law-465",
+  "slug": "the-thermohaline-circulation",
+  "name": "The Thermohaline Circulation",
+  "aliases": [
+    "The global ocean conveyor belt",
+    "Meridional overturning circulation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Density differences from heat and salt drive a slow, globe-spanning overturning of the oceans.",
+  "origin": {
+    "year": 1991,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c2ce25456225672b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2e60543b4afc0ded",
+    "src-08fc123adc321798"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thermohaline_circulation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "465",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Wallace Broecker",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Thermohaline_circulation",
+    "legacyUrl": "lawtome/laws/the-thermohaline-circulation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-thermohaline-circulation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

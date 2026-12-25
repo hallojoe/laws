@@ -1,0 +1,54 @@
+{
+  "id": "law-1208",
+  "slug": "the-lorentz-transformation",
+  "name": "The Lorentz Transformation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Space and time coordinates transform between inertial frames by the Lorentz transformation, mixing them so light's speed stays constant for all observers.",
+  "origin": {
+    "year": 1905,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-33d8b19d44afebfb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3868a9114cba2f67",
+    "src-d95b9c6f131d7c79"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lorentz_transformation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1208",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hendrik Antoon Lorentz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lorentz_transformation",
+    "legacyUrl": "lawtome/laws/the-lorentz-transformation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lorentz-transformation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

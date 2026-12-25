@@ -1,0 +1,49 @@
+{
+  "id": "law-1056",
+  "slug": "the-illusion-of-control",
+  "name": "The Illusion of Control",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People systematically overestimate their ability to control events that are actually determined by chance.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f14bcc2eca4dd530",
+    "src-7f73aaf1259d7fff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Illusion_of_control",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1056",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Illusion_of_control",
+    "legacyUrl": "lawtome/laws/the-illusion-of-control/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-illusion-of-control/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

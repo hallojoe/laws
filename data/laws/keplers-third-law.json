@@ -1,0 +1,58 @@
+{
+  "id": "law-524",
+  "slug": "keplers-third-law",
+  "name": "Kepler's Third Law",
+  "aliases": [
+    "The harmonic law",
+    "The law of periods"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The square of a planet's orbital period is proportional to the cube of its distance from the Sun.",
+  "origin": {
+    "year": 1619,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6c97f2ac4bad6ede",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-23cbc66c935da6fa",
+    "src-4cfe222e4d2c5918",
+    "src-d8cc18fe1cdcbf84"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "524",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Johannes Kepler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+    "legacyUrl": "lawtome/laws/keplers-third-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/keplers-third-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

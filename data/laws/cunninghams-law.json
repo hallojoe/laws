@@ -1,0 +1,55 @@
+{
+  "id": "law-053",
+  "slug": "cunninghams-law",
+  "name": "Cunningham's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The best way to get the right answer on the internet is not to ask a question; it's to post the wrong answer.",
+  "origin": {
+    "year": 2010,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c6db345ba87bf421",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-3b226515c80ce123",
+    "src-7b57ccbf2bdf4001",
+    "src-148225b3910518c9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://meta.wikimedia.org/wiki/Cunningham%27s_Law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "053",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Ward Cunningham",
+    "legacySameAs": "https://meta.wikimedia.org/wiki/Cunningham%27s_Law",
+    "legacyUrl": "lawtome/laws/cunninghams-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cunninghams-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

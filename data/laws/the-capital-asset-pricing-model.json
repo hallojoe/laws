@@ -1,0 +1,49 @@
+{
+  "id": "law-1050",
+  "slug": "the-capital-asset-pricing-model",
+  "name": "The Capital Asset Pricing Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "An asset’s expected return equals the risk-free rate plus its beta multiplied by the market’s expected excess return over that risk-free rate.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-43eb1859c0b561d3",
+    "src-12b62100397dd8c2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_asset_pricing_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1050",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Capital_asset_pricing_model",
+    "legacyUrl": "lawtome/laws/the-capital-asset-pricing-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-capital-asset-pricing-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

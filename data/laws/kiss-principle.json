@@ -1,0 +1,58 @@
+{
+  "id": "law-1216",
+  "slug": "kiss-principle",
+  "name": "The KISS Principle",
+  "aliases": [
+    "Keep it simple stupid",
+    "Keep It Simple, Stupid",
+    "KISS",
+    "Keep it short and simple"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Most systems work best if they are kept simple rather than made complicated, so simplicity should be a design goal and needless complexity avoided.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2746d82fc329fb55",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-9f1dd5404bb9a432"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/KISS_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1216",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Kelly Johnson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/KISS_principle",
+    "legacyUrl": "lawtome/laws/kiss-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kiss-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

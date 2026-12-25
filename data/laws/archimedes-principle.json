@@ -1,0 +1,54 @@
+{
+  "id": "law-148",
+  "slug": "archimedes-principle",
+  "name": "Archimedes' Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A body in a fluid is buoyed up by the weight of the fluid it displaces.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-77e7ae04f15b8832",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6d3f4786e89739a8",
+    "src-abe19af8d55c167a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Archimedes'_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "148",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Archimedes of Syracuse",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Archimedes'_principle",
+    "legacyUrl": "lawtome/laws/archimedes-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/archimedes-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "law-ext-student-syndrome",
+  "slug": "student-syndrome",
+  "name": "Student Syndrome",
+  "aliases": [],
+  "type": "heuristic",
+  "typeStatus": "editorial",
+  "domains": [
+    "planning",
+    "management",
+    "psychology"
+  ],
+  "themes": [
+    "procrastination",
+    "time",
+    "risk"
+  ],
+  "statement": "People may defer starting work until its deadline is close, consuming schedule contingency.",
+  "summary": "A generous individual deadline does not guarantee the extra time will be used to protect against variation.",
+  "limitations": [
+    "Procrastination varies by person, incentives, uncertainty and task conditions."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-ae70972f48cd7cf5"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

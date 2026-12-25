@@ -1,0 +1,52 @@
+{
+  "id": "law-1004",
+  "slug": "the-twin-prime-conjecture",
+  "name": "The Twin Prime Conjecture",
+  "aliases": [
+    "Twin primes",
+    "Polignac's conjecture (k=2)"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "There are infinitely many pairs of primes that differ by 2.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f7e854d9a820971f",
+    "src-4270416884e4172a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Twin_prime",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1004",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Twin_prime",
+    "legacyUrl": "lawtome/laws/the-twin-prime-conjecture/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-twin-prime-conjecture/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

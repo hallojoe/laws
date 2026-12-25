@@ -1,0 +1,57 @@
+{
+  "id": "law-856",
+  "slug": "galileos-inclined-plane",
+  "name": "Galileo's Inclined Plane",
+  "aliases": [
+    "Galileo's inclined plane experiments",
+    "Galileo's law of falling bodies"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "By rolling balls down a ramp to slow their fall, Galileo found the distance grows as the square of the time.",
+  "origin": {
+    "year": 1638,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-34c1e8a1a85facdb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5eed8d5a245f5ffc",
+    "src-1da3ef90474e9b66"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Two_New_Sciences",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "856",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Galileo Galilei",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Two_New_Sciences",
+    "legacyUrl": "lawtome/laws/galileos-inclined-plane/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/galileos-inclined-plane/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

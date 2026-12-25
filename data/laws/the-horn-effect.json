@@ -1,0 +1,53 @@
+{
+  "id": "law-1225",
+  "slug": "the-horn-effect",
+  "name": "The Horn Effect",
+  "aliases": [
+    "The horns effect",
+    "The reverse halo effect",
+    "The devil effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "One bad trait colours the whole judgement: a person seen as failing in one respect is assumed to be failing in others.",
+  "origin": {
+    "year": 1920,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-81bdedd5fa2e722b",
+    "src-2f0d19fe1104ac00"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Horn_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1225",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Horn_effect",
+    "legacyUrl": "lawtome/laws/the-horn-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-horn-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

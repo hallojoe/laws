@@ -1,0 +1,54 @@
+{
+  "id": "law-235",
+  "slug": "cantors-theorem",
+  "name": "Cantor's Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Some infinities are bigger than others, and there is no biggest.",
+  "origin": {
+    "year": 1891,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4dabfa54fd49758a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6e5d073d23fbe42b",
+    "src-4df31fe908150f87"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cantor%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "235",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Georg Cantor",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cantor%27s_theorem",
+    "legacyUrl": "lawtome/laws/cantors-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cantors-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

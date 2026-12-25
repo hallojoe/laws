@@ -1,0 +1,55 @@
+{
+  "id": "law-222",
+  "slug": "the-halting-problem",
+  "name": "The Halting Problem",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "No program can decide, for every program and input, whether it will finish or loop forever.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5a31c59866e50c7a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-896022b10058010f",
+    "src-9717be529a8d869c",
+    "src-d6036a17422f1499"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Halting_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "222",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alan Turing",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Halting_problem",
+    "legacyUrl": "lawtome/laws/the-halting-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-halting-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

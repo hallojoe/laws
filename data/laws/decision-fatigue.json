@@ -1,0 +1,52 @@
+{
+  "id": "law-648",
+  "slug": "decision-fatigue",
+  "name": "Decision Fatigue",
+  "aliases": [
+    "Decision-making fatigue",
+    "Choice depletion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The more decisions you make, the worse your later decisions tend to get.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c1db2e28d227587a",
+    "src-cd9ab48885a61256"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Decision_fatigue",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "648",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Decision_fatigue",
+    "legacyUrl": "lawtome/laws/decision-fatigue/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/decision-fatigue/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

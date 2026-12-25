@@ -1,0 +1,53 @@
+{
+  "id": "law-765",
+  "slug": "the-principle-of-explosion",
+  "name": "The Principle of Explosion",
+  "aliases": [
+    "Ex falso quodlibet",
+    "Ex contradictione quodlibet",
+    "Ex contradictione sequitur quodlibet"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "From a single contradiction, absolutely anything can be proved: one falsehood makes everything derivable.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c791165199c2da03",
+    "src-7bdd366764dd2151"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principle_of_explosion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "765",
+    "legacyCategory": "logic",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principle_of_explosion",
+    "legacyUrl": "lawtome/laws/the-principle-of-explosion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-explosion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

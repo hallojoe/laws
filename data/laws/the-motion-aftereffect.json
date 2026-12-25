@@ -1,0 +1,52 @@
+{
+  "id": "law-752",
+  "slug": "the-motion-aftereffect",
+  "name": "The Motion Aftereffect",
+  "aliases": [
+    "The waterfall illusion",
+    "Motion adaptation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Stare at a waterfall, then at the rocks beside it, and the still rocks seem to drift upward.",
+  "origin": {
+    "year": 1834,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-356ad76828733cf6",
+    "src-f063606d6a40bacb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Motion_aftereffect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "752",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Motion_aftereffect",
+    "legacyUrl": "lawtome/laws/the-motion-aftereffect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-motion-aftereffect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

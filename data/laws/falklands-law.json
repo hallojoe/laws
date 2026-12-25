@@ -1,0 +1,42 @@
+{
+  "id": "law-ext-falklands-law",
+  "slug": "falklands-law",
+  "name": "Falkland's Law",
+  "aliases": [],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "planning",
+    "philosophy"
+  ],
+  "themes": [
+    "decision-making",
+    "uncertainty"
+  ],
+  "statement": "Avoid making a decision before it is necessary.",
+  "summary": "Deferring a reversible decision can preserve options while gathering relevant information.",
+  "limitations": [
+    "Waiting can create real costs or foreclose opportunities; some decisions are time-sensitive."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "folklore",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-c50a3643d5dae165"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

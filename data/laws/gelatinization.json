@@ -1,0 +1,52 @@
+{
+  "id": "law-809",
+  "slug": "gelatinization",
+  "name": "Gelatinization",
+  "aliases": [
+    "Starch gelatinization",
+    "Starch swelling"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Heat starch in water and its granules swell, burst, and thicken the mixture into a sauce.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1aee45d55d507b0b",
+    "src-596b5b16b2bca4ec"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Starch_gelatinization",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "809",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Starch_gelatinization",
+    "legacyUrl": "lawtome/laws/gelatinization/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gelatinization/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

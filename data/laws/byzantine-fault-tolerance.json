@@ -1,0 +1,51 @@
+{
+  "id": "law-1037",
+  "slug": "byzantine-fault-tolerance",
+  "name": "Byzantine Fault Tolerance",
+  "aliases": [
+    "BFT"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Reach agreement in a system even when some components lie and send conflicting information.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4a3010d026eede2a",
+    "src-4d91b977fb878f6d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1037",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Byzantine_fault",
+    "legacyUrl": "lawtome/laws/byzantine-fault-tolerance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/byzantine-fault-tolerance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

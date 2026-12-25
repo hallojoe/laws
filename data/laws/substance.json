@@ -1,0 +1,52 @@
+{
+  "id": "law-988",
+  "slug": "substance",
+  "name": "Substance",
+  "aliases": [
+    "Ousia",
+    "The bearer of properties"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The fundamental things that exist in their own right and bear properties, rather than being had by anything.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-58d5d5d989bd5cc3",
+    "src-1e37163ddf818267"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Substance_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "988",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Substance_theory",
+    "legacyUrl": "lawtome/laws/substance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/substance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

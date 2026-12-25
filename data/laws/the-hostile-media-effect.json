@@ -1,0 +1,52 @@
+{
+  "id": "law-737",
+  "slug": "the-hostile-media-effect",
+  "name": "The Hostile Media Effect",
+  "aliases": [
+    "Hostile media phenomenon",
+    "The biased-perception effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Opposing partisans watch the same neutral news report and each side is sure it is biased against them.",
+  "origin": {
+    "year": 1985,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5b879f160bda86f8",
+    "src-28f79955f1091a8b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hostile_media_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "737",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hostile_media_effect",
+    "legacyUrl": "lawtome/laws/the-hostile-media-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hostile-media-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

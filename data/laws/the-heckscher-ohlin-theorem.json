@@ -1,0 +1,54 @@
+{
+  "id": "law-1088",
+  "slug": "the-heckscher-ohlin-theorem",
+  "name": "The Heckscher–Ohlin Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A country exports the good that uses intensively the production factor with which it is relatively abundantly endowed.",
+  "origin": {
+    "year": 1933,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-70f838f8a4b28086",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-30eb152acebcfa70",
+    "src-77cf5865b0e9b60b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Heckscher%E2%80%93Ohlin_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1088",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Eli Heckscher and Bertil Ohlin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Heckscher%E2%80%93Ohlin_theorem",
+    "legacyUrl": "lawtome/laws/the-heckscher-ohlin-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-heckscher-ohlin-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

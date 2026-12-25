@@ -1,0 +1,49 @@
+{
+  "id": "law-1073",
+  "slug": "the-courtiers-reply",
+  "name": "The Courtier's Reply",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The courtier's reply dismisses a critic by claiming they lack the credentials or expertise to criticize, without addressing the substance.",
+  "origin": {
+    "year": 2006,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-18e888659bf47e5f",
+    "src-d12cae209d08cd4e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Courtier%27s_reply",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1073",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Courtier%27s_reply",
+    "legacyUrl": "lawtome/laws/the-courtiers-reply/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-courtiers-reply/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-955",
+  "slug": "incommensurability",
+  "name": "Incommensurability",
+  "aliases": [
+    "Incommensurability of scientific theories"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Rival paradigms may share no common measure, so no neutral standard can rank them.",
+  "origin": {
+    "year": 1962,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-7d81ce8e77e0b478",
+    "src-15b11068404d44f6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Incommensurability_(philosophy_of_science)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "955",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Incommensurability_(philosophy_of_science)",
+    "legacyUrl": "lawtome/laws/incommensurability/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/incommensurability/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-136",
+  "slug": "boyles-law",
+  "name": "Boyle's Law",
+  "aliases": [
+    "Mariotte's law",
+    "The Boyle–Mariotte law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "At constant temperature, a gas's pressure rises as its volume falls.",
+  "origin": {
+    "year": 1662,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6365f398c9ff1fc6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a680ea7a4f9a1ef4",
+    "src-297db6766b4efb50"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Boyle%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "136",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Boyle",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Boyle%27s_law",
+    "legacyUrl": "lawtome/laws/boyles-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/boyles-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

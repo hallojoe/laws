@@ -1,0 +1,57 @@
+{
+  "id": "law-781",
+  "slug": "the-coanda-effect",
+  "name": "The Coandă Effect",
+  "aliases": [
+    "Coanda effect",
+    "Jet attachment"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A jet of fluid tends to cling to a nearby surface and follow it instead of flying straight.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ab23b84b55b7b4b5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8109916685a05100",
+    "src-70e61f34c5f9371a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coand%C4%83_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "781",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henri Coandă",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Coand%C4%83_effect",
+    "legacyUrl": "lawtome/laws/the-coanda-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coanda-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

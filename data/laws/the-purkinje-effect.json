@@ -1,0 +1,57 @@
+{
+  "id": "law-826",
+  "slug": "the-purkinje-effect",
+  "name": "The Purkinje Effect",
+  "aliases": [
+    "Purkinje shift",
+    "The Purkinje phenomenon"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "As light fades to dusk, reds darken and blues brighten as the eye shifts to its rods.",
+  "origin": {
+    "year": 1819,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c7d7faf1aaec87f3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2b0342dc3bf55436",
+    "src-f8430a11e92edfcb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "826",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jan Evangelista Purkyně",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Purkinje_effect",
+    "legacyUrl": "lawtome/laws/the-purkinje-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-purkinje-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

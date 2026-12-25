@@ -1,0 +1,54 @@
+{
+  "id": "law-1136",
+  "slug": "the-cramer-rao-bound",
+  "name": "The Cramér–Rao Bound",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "The variance of any unbiased estimator of a parameter is bounded below by the reciprocal of the Fisher information.",
+  "origin": {
+    "year": 1945,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e4e66d132525bd71",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b7f50abf08f85b55",
+    "src-999f4d70cda76886"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Rao_bound",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1136",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Harald Cramér and Calyampudi Radhakrishna Rao",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Rao_bound",
+    "legacyUrl": "lawtome/laws/the-cramer-rao-bound/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cramer-rao-bound/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

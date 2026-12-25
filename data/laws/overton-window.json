@@ -1,0 +1,54 @@
+{
+  "id": "law-078",
+  "slug": "overton-window",
+  "name": "The Overton Window",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "At any moment, only a limited range of policies is politically acceptable to the mainstream.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ec5a6dabdcc979f1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-3dffbf07d3f6c8d9",
+    "src-e4a32afdfb891713"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Overton_window",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "078",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Joseph P. Overton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Overton_window",
+    "legacyUrl": "lawtome/laws/overton-window/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/overton-window/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

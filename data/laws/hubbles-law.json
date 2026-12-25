@@ -1,0 +1,56 @@
+{
+  "id": "law-158",
+  "slug": "hubbles-law",
+  "name": "Hubble's Law",
+  "aliases": [
+    "The Hubble–Lemaître law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The farther away a galaxy is, the faster it recedes from us.",
+  "origin": {
+    "year": 1929,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-796d50a2413d2e6c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f64b31cc92643a06",
+    "src-21ea270985e27a6f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hubble%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "158",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edwin Hubble",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hubble%27s_law",
+    "legacyUrl": "lawtome/laws/hubbles-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hubbles-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-224",
+  "slug": "eulers-identity",
+  "name": "Euler's Identity",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Raise e to the power of i times pi, add one, and you get exactly zero.",
+  "origin": {
+    "year": 1748,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b6d1edf399fa1c2d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-183fcced2c42119b",
+    "src-3ec8ac442ab35d0e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_identity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "224",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Leonhard Euler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Euler%27s_identity",
+    "legacyUrl": "lawtome/laws/eulers-identity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/eulers-identity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

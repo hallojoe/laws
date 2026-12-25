@@ -1,0 +1,55 @@
+{
+  "id": "law-291",
+  "slug": "the-framing-effect",
+  "name": "The Framing Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The same choice, described as a gain or a loss, draws opposite decisions.",
+  "origin": {
+    "year": 1981,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-19cecd50146bd9ae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-05b8b600c26a55aa",
+    "src-8844fa5e2573012c",
+    "src-8a823f5b8e4408f9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Framing_effect_(psychology)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "291",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Amos Tversky and Daniel Kahneman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Framing_effect_(psychology)",
+    "legacyUrl": "lawtome/laws/the-framing-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-framing-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

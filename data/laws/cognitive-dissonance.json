@@ -1,0 +1,54 @@
+{
+  "id": "law-245",
+  "slug": "cognitive-dissonance",
+  "name": "Cognitive Dissonance",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Holding clashing beliefs feels uncomfortable, so we change one to ease the tension.",
+  "origin": {
+    "year": 1957,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ffd94492859c0c74",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-511476070ddadbed",
+    "src-4550bcee3fad6918"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "245",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Leon Festinger",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+    "legacyUrl": "lawtome/laws/cognitive-dissonance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cognitive-dissonance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "law-215",
+  "slug": "the-second-law-of-thermodynamics",
+  "name": "The Second Law of Thermodynamics",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Left alone, things run down: disorder increases and heat flows only from hot to cold.",
+  "origin": {
+    "year": 1865,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-24fb248cfb8544d6",
+    "src-b5ee62bc48b0fff6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "215",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics",
+    "legacyUrl": "lawtome/laws/the-second-law-of-thermodynamics/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-second-law-of-thermodynamics/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

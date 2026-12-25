@@ -1,0 +1,54 @@
+{
+  "id": "law-194",
+  "slug": "the-handicap-principle",
+  "name": "The Handicap Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "A signal is believable only when it is costly enough that a cheat could not afford it.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a1e78501c3eeebf7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-2dfb12da3514c060",
+    "src-cfab6af4c767685e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Handicap_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "194",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Amotz Zahavi",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Handicap_principle",
+    "legacyUrl": "lawtome/laws/the-handicap-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-handicap-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

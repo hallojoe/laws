@@ -1,0 +1,52 @@
+{
+  "id": "law-813",
+  "slug": "the-gluten-network",
+  "name": "The Gluten Network",
+  "aliases": [
+    "Gluten",
+    "Gluten development"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Wet wheat flour and knead it, and its proteins link into an elastic web that traps gas.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-00ff7bdbc66d6dad",
+    "src-a11887118d1b09f3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gluten",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "813",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gluten",
+    "legacyUrl": "lawtome/laws/the-gluten-network/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gluten-network/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

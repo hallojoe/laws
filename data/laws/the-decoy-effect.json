@@ -1,0 +1,53 @@
+{
+  "id": "law-293",
+  "slug": "the-decoy-effect",
+  "name": "The Decoy Effect",
+  "aliases": [
+    "The asymmetric dominance effect",
+    "The attraction effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Add a third option no one picks, and it pushes the choice toward its neighbour.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-fab6287b7e3e6fed",
+    "src-671d531b9ad7c58d",
+    "src-e448d99a2e3d3800"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Decoy_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "293",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Decoy_effect",
+    "legacyUrl": "lawtome/laws/the-decoy-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-decoy-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

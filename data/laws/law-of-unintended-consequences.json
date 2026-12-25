@@ -1,0 +1,52 @@
+{
+  "id": "law-ext-law-of-unintended-consequences",
+  "slug": "law-of-unintended-consequences",
+  "name": "Law of Unintended Consequences",
+  "aliases": [
+    "Unanticipated consequences of purposive social action"
+  ],
+  "type": "principle",
+  "typeStatus": "editorial",
+  "domains": [
+    "sociology",
+    "economics",
+    "management"
+  ],
+  "themes": [
+    "feedback",
+    "systems-thinking",
+    "incentives"
+  ],
+  "statement": "Purposeful actions can have effects that were not anticipated by their designers.",
+  "summary": "Interactions, incomplete knowledge and changing incentives may produce indirect effects.",
+  "limitations": [
+    "Unanticipated consequences can be beneficial, harmful or neutral; not every consequence is unknowable."
+  ],
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "verified",
+    "contributors": [
+      {
+        "personId": "person-80849d67e36bacd9",
+        "role": "studied-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "philosophical-argument",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-262f92899dd293ef",
+    "src-abda2a00085d567e"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

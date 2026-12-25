@@ -1,0 +1,56 @@
+{
+  "id": "law-188",
+  "slug": "the-red-queen-hypothesis",
+  "name": "The Red Queen Hypothesis",
+  "aliases": [
+    "The Red Queen's race"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "You must keep evolving just to hold your ground against everything evolving back.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-66a572bd32e5661b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c33db771d37fc6c3",
+    "src-40d1b1427cdb5b20"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "188",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "The Red Queen in Lewis Carroll's Through the Looking-Glass",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis",
+    "legacyUrl": "lawtome/laws/the-red-queen-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-red-queen-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

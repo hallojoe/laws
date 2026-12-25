@@ -1,0 +1,50 @@
+{
+  "id": "law-292",
+  "slug": "hyperbolic-discounting",
+  "name": "Hyperbolic Discounting",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The future's pull weakens sharply up close and gently far off, so plans flip.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1ec76fea391a1250",
+    "src-a062a1f719f1e769",
+    "src-0ed3dfec5c6049e6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyperbolic_discounting",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "292",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hyperbolic_discounting",
+    "legacyUrl": "lawtome/laws/hyperbolic-discounting/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hyperbolic-discounting/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

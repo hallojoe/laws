@@ -1,0 +1,52 @@
+{
+  "id": "law-564",
+  "slug": "the-time-hierarchy-theorem",
+  "name": "The Time Hierarchy Theorem",
+  "aliases": [
+    "The deterministic time hierarchy",
+    "More time, more power"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Give a computer strictly more time and it can solve strictly more problems.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e87e410d1a600453",
+    "src-fb81f8ed59056423"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_hierarchy_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "564",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Time_hierarchy_theorem",
+    "legacyUrl": "lawtome/laws/the-time-hierarchy-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-time-hierarchy-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

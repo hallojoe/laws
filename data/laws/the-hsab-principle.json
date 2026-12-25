@@ -1,0 +1,49 @@
+{
+  "id": "law-1102",
+  "slug": "the-hsab-principle",
+  "name": "The HSAB Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Hard acids preferentially bind hard bases and soft acids preferentially bind soft bases, favoring the more stable acid–base combination.",
+  "origin": {
+    "year": 1963,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d1ec16268335f070",
+    "src-33d83de4a9c22422"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/HSAB_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1102",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/HSAB_theory",
+    "legacyUrl": "lawtome/laws/the-hsab-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hsab-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

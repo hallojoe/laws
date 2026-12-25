@@ -1,0 +1,54 @@
+{
+  "id": "law-1150",
+  "slug": "cherenkov-radiation",
+  "name": "Cherenkov Radiation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "When a charged particle moves through a transparent medium faster than light does there, it emits Cherenkov radiation as a cone of blue light.",
+  "origin": {
+    "year": 1934,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e71c51a822d788f2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7060a5de8941b9e4",
+    "src-9910d3f7c205ce11"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cherenkov_radiation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1150",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pavel Cherenkov",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cherenkov_radiation",
+    "legacyUrl": "lawtome/laws/cherenkov-radiation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cherenkov-radiation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

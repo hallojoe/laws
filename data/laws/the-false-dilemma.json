@@ -1,0 +1,52 @@
+{
+  "id": "law-653",
+  "slug": "the-false-dilemma",
+  "name": "The False Dilemma",
+  "aliases": [
+    "False dichotomy",
+    "The either/or fallacy"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Present only two options as if they were the only ones, when in fact more exist.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-394d665bb82e01c5",
+    "src-19d3fd6b352f54c1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/False_dilemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "653",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/False_dilemma",
+    "legacyUrl": "lawtome/laws/the-false-dilemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-false-dilemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

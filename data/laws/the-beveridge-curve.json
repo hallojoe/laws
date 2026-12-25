@@ -1,0 +1,54 @@
+{
+  "id": "law-1040",
+  "slug": "the-beveridge-curve",
+  "name": "The Beveridge Curve",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The Beveridge curve shows an inverse relationship between the unemployment rate and the job vacancy rate across the business cycle.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-59148c71e7f1e7a3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9fa28ac7d9fa4c51",
+    "src-f66a034c80aad93e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beveridge_curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1040",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "William Beveridge",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Beveridge_curve",
+    "legacyUrl": "lawtome/laws/the-beveridge-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-beveridge-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

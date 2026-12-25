@@ -1,0 +1,44 @@
+{
+  "id": "law-ext-danths-law",
+  "slug": "danths-law",
+  "name": "Danth's Law",
+  "aliases": [
+    "Parker's Law"
+  ],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "media",
+    "logic"
+  ],
+  "themes": [
+    "communication",
+    "conflict"
+  ],
+  "statement": "Insisting that one has won a discussion is not evidence that one has won it.",
+  "summary": "The adage warns against treating self-declared victory as proof of persuasive reasoning.",
+  "limitations": [
+    "An explicit summary of an argument's outcome is not always boastful."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "folklore",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-c592b4c0106387aa"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

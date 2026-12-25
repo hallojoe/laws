@@ -1,0 +1,57 @@
+{
+  "id": "law-496",
+  "slug": "self-organized-criticality",
+  "name": "Self-Organized Criticality",
+  "aliases": [
+    "SOC",
+    "The sandpile model"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Some systems tune themselves to the brink of a phase transition, where a single grain can trigger an avalanche of any size.",
+  "origin": {
+    "year": 1987,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f3c9134e85570c8c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b9be202c1b4404a2",
+    "src-93ccef67647ccf25"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Self-organized_criticality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "496",
+    "legacyCategory": "physics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Per Bak",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Self-organized_criticality",
+    "legacyUrl": "lawtome/laws/self-organized-criticality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/self-organized-criticality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

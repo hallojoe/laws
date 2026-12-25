@@ -1,0 +1,52 @@
+{
+  "id": "law-563",
+  "slug": "the-cook-levin-theorem",
+  "name": "The Cook-Levin Theorem",
+  "aliases": [
+    "Cook's theorem",
+    "SAT is NP-complete"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Boolean satisfiability is NP-complete, so every problem whose answer is easy to check reduces to it.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2a11d09712d2a6f9",
+    "src-957b2914a62f9d92"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "563",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem",
+    "legacyUrl": "lawtome/laws/the-cook-levin-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cook-levin-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-073",
+  "slug": "sagan-standard",
+  "name": "The Sagan Standard",
+  "aliases": [
+    "ECREE"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Extraordinary claims require extraordinary evidence.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cebfa08d67094ddb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d9d79d509ae44d6a",
+    "src-82e1fda5248eee1b",
+    "src-18ae885602c64ea0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Extraordinary_claims_require_extraordinary_evidence",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "073",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Carl Sagan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Extraordinary_claims_require_extraordinary_evidence",
+    "legacyUrl": "lawtome/laws/sagan-standard/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sagan-standard/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "law-1052",
+  "slug": "the-representativeness-heuristic",
+  "name": "The Representativeness Heuristic",
+  "aliases": [],
+  "type": "heuristic",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People judge the probability of something by how closely it resembles a typical example, ignoring actual base rates.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-55ce995b1d808285",
+    "src-78678eab9b7ff34d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Representativeness_heuristic",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1052",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Representativeness_heuristic",
+    "legacyUrl": "lawtome/laws/the-representativeness-heuristic/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-representativeness-heuristic/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

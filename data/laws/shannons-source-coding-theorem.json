@@ -1,0 +1,57 @@
+{
+  "id": "law-233",
+  "slug": "shannons-source-coding-theorem",
+  "name": "Shannon's Source Coding Theorem",
+  "aliases": [
+    "The noiseless coding theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "You cannot losslessly compress data below its entropy.",
+  "origin": {
+    "year": 1948,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fbaa2b508b470b06",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0d2a2bc1b6b6b6e3",
+    "src-aa85978f4a29897d",
+    "src-75dff8231b02a3d1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shannon%27s_source_coding_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "233",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Claude Shannon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Shannon%27s_source_coding_theorem",
+    "legacyUrl": "lawtome/laws/shannons-source-coding-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/shannons-source-coding-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

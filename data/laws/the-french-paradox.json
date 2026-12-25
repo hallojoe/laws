@@ -1,0 +1,52 @@
+{
+  "id": "law-624",
+  "slug": "the-french-paradox",
+  "name": "The French Paradox",
+  "aliases": [
+    "The wine paradox",
+    "The saturated-fat paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "The French ate rich, fatty food yet had low heart-disease rates, seeming to defy the fat-heart link.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-d5e9da58cf6062c6",
+    "src-bd8aca4e3f113364"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/French_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "624",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/French_paradox",
+    "legacyUrl": "lawtome/laws/the-french-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-french-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

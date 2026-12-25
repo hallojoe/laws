@@ -1,0 +1,53 @@
+{
+  "id": "law-686",
+  "slug": "the-repugnant-conclusion",
+  "name": "The Repugnant Conclusion",
+  "aliases": [
+    "Parfit's repugnant conclusion",
+    "The mere addition problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Adding up welfare implies that a vast crowd of barely-worth-living lives can be better than a smaller world of flourishing ones.",
+  "origin": {
+    "year": 1984,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-acae4f23ec9d7d61",
+    "src-e3690aee008ae45c",
+    "src-a874a9f61ae75c68"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mere_addition_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "686",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mere_addition_paradox",
+    "legacyUrl": "lawtome/laws/the-repugnant-conclusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-repugnant-conclusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

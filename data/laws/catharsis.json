@@ -1,0 +1,52 @@
+{
+  "id": "law-1001",
+  "slug": "catharsis",
+  "name": "Catharsis",
+  "aliases": [
+    "Katharsis",
+    "The catharsis of pity and fear"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Tragedy's cleansing of the emotions: the purgation, purification, or clarification of pity and fear.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-3f156e27b46b0249",
+    "src-507ebf25ba59c7bf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Catharsis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1001",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Catharsis",
+    "legacyUrl": "lawtome/laws/catharsis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/catharsis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

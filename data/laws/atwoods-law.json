@@ -1,0 +1,54 @@
+{
+  "id": "law-114",
+  "slug": "atwoods-law",
+  "name": "Atwood's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Any application that can be written in JavaScript will eventually be written in JavaScript.",
+  "origin": {
+    "year": 2007,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-35f5e09c55f68576",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-973618592b4d3453",
+    "src-c97011a6e2c225e8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wiktionary.org/wiki/Atwood's_Law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "114",
+    "legacyCategory": "software",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Jeff Atwood",
+    "legacySameAs": "https://en.wiktionary.org/wiki/Atwood's_Law",
+    "legacyUrl": "lawtome/laws/atwoods-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/atwoods-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

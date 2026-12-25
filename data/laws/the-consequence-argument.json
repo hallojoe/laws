@@ -1,0 +1,52 @@
+{
+  "id": "law-980",
+  "slug": "the-consequence-argument",
+  "name": "The Consequence Argument",
+  "aliases": [
+    "Van Inwagen's argument",
+    "The argument for incompatibilism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If our acts follow from the fixed past and laws, and those aren't up to us, neither are our acts.",
+  "origin": {
+    "year": 1983,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-d2e0eba3519b82fd",
+    "src-7fa7eaf9d43515a7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Incompatibilism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "980",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Incompatibilism",
+    "legacyUrl": "lawtome/laws/the-consequence-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-consequence-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

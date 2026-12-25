@@ -1,0 +1,56 @@
+{
+  "id": "law-236",
+  "slug": "the-fundamental-theorem-of-arithmetic",
+  "name": "The Fundamental Theorem of Arithmetic",
+  "aliases": [
+    "The unique factorization theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Every whole number above one factors into primes in exactly one way.",
+  "origin": {
+    "year": 1801,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e29c5ae2defaea14",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9c999de9379975e7",
+    "src-cb794fa9c6a7ca27"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "236",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Carl Friedrich Gauss",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic",
+    "legacyUrl": "lawtome/laws/the-fundamental-theorem-of-arithmetic/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-arithmetic/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

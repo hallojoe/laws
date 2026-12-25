@@ -1,0 +1,58 @@
+{
+  "id": "law-382",
+  "slug": "banach-tarski-paradox",
+  "name": "The Banach-Tarski Paradox",
+  "aliases": [
+    "The pea and the Sun",
+    "Doubling the ball"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A solid ball can be cut into a few pieces and rearranged into two balls of the same size.",
+  "origin": {
+    "year": 1924,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a3a66d8cd2c20cee",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4d891431cc83f3bf",
+    "src-ff2f442c8f7d860a",
+    "src-b769aef617960694"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "382",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Stefan Banach and Alfred Tarski",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox",
+    "legacyUrl": "lawtome/laws/banach-tarski-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/banach-tarski-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

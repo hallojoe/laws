@@ -1,0 +1,54 @@
+{
+  "id": "law-1146",
+  "slug": "the-kondo-effect",
+  "name": "The Kondo Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Dilute magnetic impurities in a metal cause conduction-electron scattering that makes electrical resistivity rise, not fall, as temperature drops toward absolute zero.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a81ca9f755117765",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1eb88bfda71851b7",
+    "src-e5e53c07b56cab5d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kondo_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1146",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jun Kondo",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kondo_effect",
+    "legacyUrl": "lawtome/laws/the-kondo-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kondo-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

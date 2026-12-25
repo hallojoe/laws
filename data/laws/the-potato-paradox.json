@@ -1,0 +1,52 @@
+{
+  "id": "law-701",
+  "slug": "the-potato-paradox",
+  "name": "The Potato Paradox",
+  "aliases": [
+    "The dehydrating potatoes",
+    "The 99 percent water puzzle"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Potatoes that are 99 percent water, dried to 98 percent water, lose half their weight, not one percent.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cc5319975a52a2c1",
+    "src-99f9ee4382727921"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Potato_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "701",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Potato_paradox",
+    "legacyUrl": "lawtome/laws/the-potato-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-potato-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

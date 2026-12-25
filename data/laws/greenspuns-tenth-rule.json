@@ -1,0 +1,54 @@
+{
+  "id": "law-113",
+  "slug": "greenspuns-tenth-rule",
+  "name": "Greenspun's Tenth Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Any big enough C or Fortran program contains a bad reimplementation of half of Lisp.",
+  "origin": {
+    "year": 1993,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6581c186d541c248",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-bb2df946ccad9748",
+    "src-1921a0110d093d6b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Greenspun%27s_tenth_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "113",
+    "legacyCategory": "software",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Philip Greenspun",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Greenspun%27s_tenth_rule",
+    "legacyUrl": "lawtome/laws/greenspuns-tenth-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/greenspuns-tenth-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

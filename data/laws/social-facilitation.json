@@ -1,0 +1,50 @@
+{
+  "id": "law-1061",
+  "slug": "social-facilitation",
+  "name": "Social Facilitation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People often perform simple or well-learned tasks better, but complex tasks worse, in the presence of others.",
+  "origin": {
+    "year": 1898,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-8ce702ae2d14829c",
+    "src-7f98654adaba97f0",
+    "src-f014d403bf0879b1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_facilitation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1061",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Social_facilitation",
+    "legacyUrl": "lawtome/laws/social-facilitation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/social-facilitation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-1199",
+  "slug": "the-premack-principle",
+  "name": "The Premack Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A more-probable, preferred behavior can reinforce a less-probable one, so access to the favored activity is made contingent on the lesser.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0bc277088c5a62aa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-82926da5f1b549d7",
+    "src-23df41882f2c6fd2",
+    "src-2a1787c9fa694d07"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Premack%27s_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1199",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "David Premack",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Premack%27s_principle",
+    "legacyUrl": "lawtome/laws/the-premack-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-premack-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

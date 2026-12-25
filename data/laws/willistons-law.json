@@ -1,0 +1,55 @@
+{
+  "id": "law-339",
+  "slug": "willistons-law",
+  "name": "Williston's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Repeated body parts tend, over evolution, to grow fewer and more specialized.",
+  "origin": {
+    "year": 1914,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-46cebc0edf9010a8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-cb7cf8a238e2b900",
+    "src-aa70bef164522437",
+    "src-287ec0437383f639"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Samuel_Wendell_Williston",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "339",
+    "legacyCategory": "biology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Samuel Wendell Williston",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Samuel_Wendell_Williston",
+    "legacyUrl": "lawtome/laws/willistons-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/willistons-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

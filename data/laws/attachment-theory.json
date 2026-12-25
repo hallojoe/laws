@@ -1,0 +1,57 @@
+{
+  "id": "law-877",
+  "slug": "attachment-theory",
+  "name": "Attachment Theory",
+  "aliases": [
+    "Bowlby's attachment theory",
+    "Theory of attachment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Infants are born to form a close bond with a caregiver, a secure base that shapes their development.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a35dacf14fd65783",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a211cd3b6e531a8d",
+    "src-8b8e37c9a770e647"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Attachment_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "877",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Bowlby",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Attachment_theory",
+    "legacyUrl": "lawtome/laws/attachment-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/attachment-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

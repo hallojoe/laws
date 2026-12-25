@@ -1,0 +1,49 @@
+{
+  "id": "law-ext-carlsons-law",
+  "slug": "carlsons-law",
+  "name": "Carlson's Law",
+  "aliases": [],
+  "type": "heuristic",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "planning",
+    "psychology"
+  ],
+  "themes": [
+    "attention",
+    "productivity",
+    "interruptions"
+  ],
+  "statement": "Fragmenting a concentration-intensive task can reduce efficiency.",
+  "summary": "Interruptions can create reorientation costs; Carlson's studies documented fragmented managerial work.",
+  "limitations": [
+    "The precise law's wording and attribution are uncertain; interruptions may also provide useful information."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-5388993e24d07b60",
+        "role": "associated-with"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-951c7ea316113ae9"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

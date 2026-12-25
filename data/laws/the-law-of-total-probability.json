@@ -1,0 +1,49 @@
+{
+  "id": "law-1140",
+  "slug": "the-law-of-total-probability",
+  "name": "The Law of Total Probability",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "If B1, B2, ... partition the sample space, then P(A) equals the sum over n of P(A given Bn) times P(Bn).",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-aa6a50c6bcb31528",
+    "src-47b7f18979bf5f83"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1140",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+    "legacyUrl": "lawtome/laws/the-law-of-total-probability/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-total-probability/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

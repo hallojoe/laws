@@ -1,0 +1,52 @@
+{
+  "id": "law-937",
+  "slug": "justified-true-belief",
+  "name": "Justified True Belief",
+  "aliases": [
+    "The JTB analysis of knowledge",
+    "The tripartite analysis of knowledge"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "To know something is to have a belief that is both true and justified: the classical analysis of knowledge.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-23530d3223e6fe04",
+    "src-cbb10878e0ccd362"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Definitions_of_knowledge",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "937",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Definitions_of_knowledge",
+    "legacyUrl": "lawtome/laws/justified-true-belief/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/justified-true-belief/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

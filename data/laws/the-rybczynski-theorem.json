@@ -1,0 +1,54 @@
+{
+  "id": "law-1090",
+  "slug": "the-rybczynski-theorem",
+  "name": "The Rybczynski Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "At constant goods prices, an increase in one factor's endowment expands the output of the sector using it intensively and absolutely shrinks the other sector's output.",
+  "origin": {
+    "year": 1955,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4fc0569ba96bd9a5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e398508f044a0dfd",
+    "src-00860736f66fc2bc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rybczynski_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1090",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Tadeusz Rybczynski",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rybczynski_theorem",
+    "legacyUrl": "lawtome/laws/the-rybczynski-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rybczynski-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-427",
+  "slug": "the-game-of-chicken",
+  "name": "The Game of Chicken",
+  "aliases": [
+    "Chicken",
+    "The hawk-dove game",
+    "Brinkmanship"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Two players race toward a collision; each wants the other to swerve, and mutual nerve is the worst outcome for both.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1b299c9abbabf1d8",
+    "src-15f52b1d82fd915b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chicken_(game)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "427",
+    "legacyCategory": "planning",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Chicken_(game)",
+    "legacyUrl": "lawtome/laws/the-game-of-chicken/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-game-of-chicken/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

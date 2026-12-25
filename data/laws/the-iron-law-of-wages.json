@@ -1,0 +1,57 @@
+{
+  "id": "law-520",
+  "slug": "the-iron-law-of-wages",
+  "name": "The Iron Law of Wages",
+  "aliases": [
+    "The brazen law of wages",
+    "The subsistence theory of wages"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Real wages are dragged back toward bare subsistence, because higher pay only breeds more workers to compete it away.",
+  "origin": {
+    "year": 1862,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a35a48a588585be3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-faf8ce21cd977beb",
+    "src-e3dd8aed98251f1f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Iron_law_of_wages",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "520",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Ferdinand Lassalle",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Iron_law_of_wages",
+    "legacyUrl": "lawtome/laws/the-iron-law-of-wages/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-iron-law-of-wages/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

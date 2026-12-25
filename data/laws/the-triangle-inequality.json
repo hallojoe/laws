@@ -1,0 +1,49 @@
+{
+  "id": "law-1184",
+  "slug": "the-triangle-inequality",
+  "name": "The Triangle Inequality",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "The length of any side of a triangle is at most the sum of the lengths of the other two sides.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fc15133011b5e8ae",
+    "src-0ee2b9f33dfc38e1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Triangle_inequality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1184",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Triangle_inequality",
+    "legacyUrl": "lawtome/laws/the-triangle-inequality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-triangle-inequality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

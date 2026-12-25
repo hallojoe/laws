@@ -1,0 +1,49 @@
+{
+  "id": "law-1065",
+  "slug": "circular-reasoning",
+  "name": "Circular Reasoning",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "An argument's conclusion is smuggled into its own premises, so it proves nothing beyond what it assumes.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-9c4a852ab473d3cc",
+    "src-552d39d98d56a167"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Circular_reasoning",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1065",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Circular_reasoning",
+    "legacyUrl": "lawtome/laws/circular-reasoning/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/circular-reasoning/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

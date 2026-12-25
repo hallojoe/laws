@@ -1,0 +1,57 @@
+{
+  "id": "law-841",
+  "slug": "the-harlow-experiments",
+  "name": "The Harlow Experiments",
+  "aliases": [
+    "Harlow's monkey experiments",
+    "Harlow's surrogate-mother studies"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Infant monkeys clung to a soft cloth mother that gave no food over a wire one that did, showing comfort matters more than feeding.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-46c0763898c89cee",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0c6735066d12aff0",
+    "src-c1a96ebfe5683919"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Harry_Harlow",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "841",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Harry Harlow",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Harry_Harlow",
+    "legacyUrl": "lawtome/laws/the-harlow-experiments/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harlow-experiments/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

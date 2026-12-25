@@ -1,0 +1,49 @@
+{
+  "id": "law-1130",
+  "slug": "the-ninety-ninety-rule",
+  "name": "The Ninety-Ninety Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The first 90 percent of the code accounts for the first 90 percent of the development time, and the remaining 10 percent accounts for the other 90 percent.",
+  "origin": {
+    "year": 1985,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-37f2ff53a5bffd95",
+    "src-e7d633d4278ba2fe"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1130",
+    "legacyCategory": "software",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule",
+    "legacyUrl": "lawtome/laws/the-ninety-ninety-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ninety-ninety-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

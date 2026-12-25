@@ -1,0 +1,57 @@
+{
+  "id": "law-483",
+  "slug": "lanchesters-laws",
+  "name": "Lanchester's Laws",
+  "aliases": [
+    "Lanchester's square law",
+    "The N-squared law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Under aimed fire, a force's combat power grows with the square of its numbers, rewarding concentration.",
+  "origin": {
+    "year": 1916,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-79c22120ef312ed6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ff4f81c65fdb27ac",
+    "src-142172562252846c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lanchester%27s_laws",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "483",
+    "legacyCategory": "planning",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Frederick William Lanchester",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lanchester%27s_laws",
+    "legacyUrl": "lawtome/laws/lanchesters-laws/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lanchesters-laws/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

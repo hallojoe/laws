@@ -1,0 +1,56 @@
+{
+  "id": "law-350",
+  "slug": "dennard-scaling",
+  "name": "Dennard Scaling",
+  "aliases": [
+    "MOSFET scaling"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "As transistors shrink, their power density holds constant, so smaller means faster for free.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-449dee3d9d428b4b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e4c4762421c99fd6",
+    "src-c3432b33ef0a7a7d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dennard_scaling",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "350",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Dennard",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dennard_scaling",
+    "legacyUrl": "lawtome/laws/dennard-scaling/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dennard-scaling/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

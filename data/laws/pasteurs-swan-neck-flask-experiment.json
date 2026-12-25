@@ -1,0 +1,57 @@
+{
+  "id": "law-866",
+  "slug": "pasteurs-swan-neck-flask-experiment",
+  "name": "Pasteur's Swan-Neck Flask Experiment",
+  "aliases": [
+    "Pasteur's swan-neck flask experiment",
+    "Pasteur's disproof of spontaneous generation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Broth in a curved-neck flask stayed sterile as long as dust could not reach it, disproving spontaneous generation.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4f39e3e758a8fc0d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-71d2aac4eaf92aa2",
+    "src-f09d5473a61f6ec9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "866",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Louis Pasteur",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+    "legacyUrl": "lawtome/laws/pasteurs-swan-neck-flask-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pasteurs-swan-neck-flask-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-775",
+  "slug": "helmholtz-resonance",
+  "name": "Helmholtz Resonance",
+  "aliases": [
+    "The Helmholtz resonator",
+    "Cavity resonance"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Blow across a bottle and the air in its neck bounces on the air within like a spring.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b0ac3e4452f1dbf6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-77974269cc85c34b",
+    "src-f4e8865f068a762d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Helmholtz_resonance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "775",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hermann von Helmholtz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Helmholtz_resonance",
+    "legacyUrl": "lawtome/laws/helmholtz-resonance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/helmholtz-resonance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

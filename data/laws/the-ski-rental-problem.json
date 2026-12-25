@@ -1,0 +1,52 @@
+{
+  "id": "law-572",
+  "slug": "the-ski-rental-problem",
+  "name": "The Ski Rental Problem",
+  "aliases": [
+    "The rent-or-buy problem",
+    "Break-even analysis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Not knowing how long you'll keep skiing, rent until the rentals equal the purchase price, then buy.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-89f6b59422e34c16",
+    "src-187b142fbbdb9a09"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ski_rental_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "572",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ski_rental_problem",
+    "legacyUrl": "lawtome/laws/the-ski-rental-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ski-rental-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

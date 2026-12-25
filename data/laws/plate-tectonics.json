@@ -1,0 +1,51 @@
+{
+  "id": "law-456",
+  "slug": "plate-tectonics",
+  "name": "Plate Tectonics",
+  "aliases": [
+    "The theory of plate tectonics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Earth's rigid outer shell is broken into moving plates, and the geology happens where they meet.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2122168e9a493a58",
+    "src-3005b9d441eba196"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Plate_tectonics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "456",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Plate_tectonics",
+    "legacyUrl": "lawtome/laws/plate-tectonics/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/plate-tectonics/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

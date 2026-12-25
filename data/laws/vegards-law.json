@@ -1,0 +1,55 @@
+{
+  "id": "law-1180",
+  "slug": "vegards-law",
+  "name": "Vegard's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "The lattice parameter of a solid solution varies approximately linearly with the composition of its two constituents at constant temperature.",
+  "origin": {
+    "year": 1921,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1695748c6bc1a5de",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-92cef6a7ad087bd1",
+    "src-68ab1f31210fea23",
+    "src-da912da105618bc7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vegard%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1180",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lars Vegard",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Vegard%27s_law",
+    "legacyUrl": "lawtome/laws/vegards-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/vegards-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

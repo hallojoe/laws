@@ -1,0 +1,58 @@
+{
+  "id": "law-088",
+  "slug": "berksons-paradox",
+  "name": "Berkson's Paradox",
+  "aliases": [
+    "Collider bias",
+    "Berkson's fallacy"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Two unrelated traits can look negatively correlated within a group selected on having at least one of them.",
+  "origin": {
+    "year": 1946,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f15d0810872c444e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-16b124af8f3016ed",
+    "src-3b94929e55495ba8",
+    "src-1b676d88910d5c8a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkson%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "088",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Joseph Berkson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Berkson%27s_paradox",
+    "legacyUrl": "lawtome/laws/berksons-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/berksons-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

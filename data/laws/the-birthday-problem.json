@@ -1,0 +1,55 @@
+{
+  "id": "law-177",
+  "slug": "the-birthday-problem",
+  "name": "The Birthday Problem",
+  "aliases": [
+    "The birthday paradox",
+    "The Birthday Paradox",
+    "The birthday problem",
+    "The birthday coincidence"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "In a group of just 23 people, two probably share a birthday.",
+  "origin": {
+    "year": 1939,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a9514ca25572607c",
+    "src-7c158adf9e74421d",
+    "src-32244c2f44dc5f8d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Birthday_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "177",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Birthday_problem",
+    "legacyUrl": "lawtome/laws/the-birthday-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-birthday-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

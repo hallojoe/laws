@@ -1,0 +1,52 @@
+{
+  "id": "law-936",
+  "slug": "ethical-egoism",
+  "name": "Ethical Egoism",
+  "aliases": [
+    "The ethics of self-interest",
+    "Rational self-interest ethics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "One morally ought always to act in one's own self-interest; the right act maximizes one's own good.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-863f3fde46cc2680",
+    "src-40aca63ebb0b972c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ethical_egoism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "936",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ethical_egoism",
+    "legacyUrl": "lawtome/laws/ethical-egoism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ethical-egoism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

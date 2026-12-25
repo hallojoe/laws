@@ -1,0 +1,52 @@
+{
+  "id": "law-487",
+  "slug": "mutual-assured-destruction",
+  "name": "Mutual Assured Destruction",
+  "aliases": [
+    "MAD",
+    "The balance of terror"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "If both sides can annihilate each other even after being struck first, neither dares strike at all.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7e2d9641b806fb57",
+    "src-db99dd848f0e020e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mutual_assured_destruction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "487",
+    "legacyCategory": "planning",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mutual_assured_destruction",
+    "legacyUrl": "lawtome/laws/mutual-assured-destruction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mutual-assured-destruction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

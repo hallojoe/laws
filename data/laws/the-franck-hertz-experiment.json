@@ -1,0 +1,56 @@
+{
+  "id": "law-854",
+  "slug": "the-franck-hertz-experiment",
+  "name": "The Franck-Hertz Experiment",
+  "aliases": [
+    "Franck-Hertz experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Electrons driven through mercury vapour lost energy only in fixed jumps, proving atoms absorb energy in discrete quanta.",
+  "origin": {
+    "year": 1914,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d22770f64a54aaac",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-09db58f2816c2338",
+    "src-8f2f75f9687fcf83"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Franck%E2%80%93Hertz_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "854",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "James Franck and Gustav Hertz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Franck%E2%80%93Hertz_experiment",
+    "legacyUrl": "lawtome/laws/the-franck-hertz-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-franck-hertz-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

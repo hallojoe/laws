@@ -1,0 +1,53 @@
+{
+  "id": "law-819",
+  "slug": "curing",
+  "name": "Curing",
+  "aliases": [
+    "Salt curing",
+    "Meat curing",
+    "Food curing"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Salt and nitrites draw the water from meat and starve its microbes, preserving it for months.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6752ac1c5d1aae8e",
+    "src-e2c389ecd4f4d06e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Curing_(food_preservation)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "819",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Curing_(food_preservation)",
+    "legacyUrl": "lawtome/laws/curing/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/curing/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

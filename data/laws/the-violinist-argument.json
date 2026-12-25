@@ -1,0 +1,52 @@
+{
+  "id": "law-675",
+  "slug": "the-violinist-argument",
+  "name": "The Violinist Argument",
+  "aliases": [
+    "Thomson's violinist",
+    "The unconscious violinist"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Even if you woke up plugged into a stranger whose life depended on your body, you would not be obligated to stay attached.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-dc591d63a89334f9",
+    "src-3f1b45d00383583e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/A_Defense_of_Abortion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "675",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/A_Defense_of_Abortion",
+    "legacyUrl": "lawtome/laws/the-violinist-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-violinist-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

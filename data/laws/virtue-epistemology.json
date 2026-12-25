@@ -1,0 +1,51 @@
+{
+  "id": "law-948",
+  "slug": "virtue-epistemology",
+  "name": "Virtue Epistemology",
+  "aliases": [
+    "Virtue-theoretic epistemology"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Knowledge is true belief that manifests intellectual virtue, so evaluate the knower, not just the belief.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f7170e3cae64dcee",
+    "src-cacca241973f6bcb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Virtue_epistemology",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "948",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Virtue_epistemology",
+    "legacyUrl": "lawtome/laws/virtue-epistemology/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/virtue-epistemology/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

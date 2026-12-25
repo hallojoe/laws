@@ -1,0 +1,56 @@
+{
+  "id": "law-011",
+  "slug": "dunning-kruger-effect",
+  "name": "The Dunning–Kruger Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The skills you need to do a task well are the same skills you need to know you are doing it badly.",
+  "origin": {
+    "year": 1999,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ae29648cc368397e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-bc3aabe854b791ea",
+    "src-b0474088e50ff076",
+    "src-e17cc553c389c331",
+    "src-0db54dc1b48873ab"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "011",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "David Dunning and Justin Kruger",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect",
+    "legacyUrl": "lawtome/laws/dunning-kruger-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dunning-kruger-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

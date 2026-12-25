@@ -1,0 +1,47 @@
+{
+  "id": "law-ext-knolls-law-of-media-accuracy",
+  "slug": "knolls-law-of-media-accuracy",
+  "name": "Knoll's Law of Media Accuracy",
+  "aliases": [],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "media",
+    "psychology"
+  ],
+  "themes": [
+    "media-literacy",
+    "critical-thinking"
+  ],
+  "statement": "Reporting may seem reliable until it concerns something the reader knows firsthand.",
+  "summary": "The saying encourages applying consistent scrutiny across familiar and unfamiliar subjects.",
+  "limitations": [
+    "It is not a claim that all journalism is inaccurate."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-3f4c29d60d8f275c",
+        "role": "attributed-to"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "folklore",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-4606393fe46ce1d5"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

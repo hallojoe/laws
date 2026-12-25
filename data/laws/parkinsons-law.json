@@ -1,0 +1,63 @@
+{
+  "id": "law-026",
+  "slug": "parkinsons-law",
+  "name": "Parkinson's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "management",
+    "planning"
+  ],
+  "themes": [
+    "productivity",
+    "time",
+    "planning"
+  ],
+  "statement": "Work expands so as to fill the time available for its completion.",
+  "origin": {
+    "year": 1955,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-88718743c2c8d99d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-62422fd725801605",
+    "src-8be09078556cd48a",
+    "src-58ca8c35da007baf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Parkinson%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "026",
+    "legacyCategory": "management",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "C. Northcote Parkinson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Parkinson%27s_law",
+    "legacyUrl": "lawtome/laws/parkinsons-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/parkinsons-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "limitations": [
+    "Some tasks require irreducible effort; shorter deadlines do not guarantee equivalent quality."
+  ]
+}

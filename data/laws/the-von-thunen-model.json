@@ -1,0 +1,54 @@
+{
+  "id": "law-1161",
+  "slug": "the-von-thunen-model",
+  "name": "The Von Thünen Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Around an isolated market, farmers grow whichever crop yields the highest land rent after subtracting transport cost, forming concentric rings.",
+  "origin": {
+    "year": 1826,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ab0ecd7b3c3d03d5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7a7376ca0bd06838",
+    "src-9cf6782ae6196e4c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Von_Th%C3%BCnen_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1161",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Johann Heinrich von Thünen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Von_Th%C3%BCnen_model",
+    "legacyUrl": "lawtome/laws/the-von-thunen-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-von-thunen-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

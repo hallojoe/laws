@@ -1,0 +1,54 @@
+{
+  "id": "law-1135",
+  "slug": "chebyshevs-inequality",
+  "name": "Chebyshev's Inequality",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "For any random variable with finite variance, the probability it deviates from its mean by k standard deviations or more is at most 1/k².",
+  "origin": {
+    "year": 1867,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-211ba56d6259f18f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0cb33a537f8c0755",
+    "src-0e66fb0211b1ea34"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1135",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pafnuty Chebyshev",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality",
+    "legacyUrl": "lawtome/laws/chebyshevs-inequality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/chebyshevs-inequality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

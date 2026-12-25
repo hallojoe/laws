@@ -1,0 +1,52 @@
+{
+  "id": "law-432",
+  "slug": "the-network-effect",
+  "name": "The Network Effect",
+  "aliases": [
+    "Network externality",
+    "Demand-side economies of scale"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A network grows more valuable to each user as more people join it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9878e0dabfb0e728",
+    "src-205f079b1bdd9939"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Network_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "432",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Network_effect",
+    "legacyUrl": "lawtome/laws/the-network-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-network-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

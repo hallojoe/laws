@@ -1,0 +1,55 @@
+{
+  "id": "law-221",
+  "slug": "godels-incompleteness-theorems",
+  "name": "Gödel's Incompleteness Theorems",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Any consistent system rich enough for arithmetic holds truths it cannot prove, and cannot prove its own consistency.",
+  "origin": {
+    "year": 1931,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b1a372d108de0ec7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e5010175732909df",
+    "src-445efb3a0c4a89b0",
+    "src-c7c4bb1a0db03ec8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "221",
+    "legacyCategory": "logic",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Kurt Gödel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+    "legacyUrl": "lawtome/laws/godels-incompleteness-theorems/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/godels-incompleteness-theorems/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

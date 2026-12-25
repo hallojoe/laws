@@ -1,0 +1,54 @@
+{
+  "id": "law-1195",
+  "slug": "the-tully-fisher-relation",
+  "name": "The Tully-Fisher Relation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A spiral galaxy's luminosity scales with roughly the fourth power of its rotation velocity.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fa3a0ddb00b0306d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a849a55fd9489b39",
+    "src-f836fa88f6668472"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tully%E2%80%93Fisher_relation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1195",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "R. Brent Tully and J. Richard Fisher",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tully%E2%80%93Fisher_relation",
+    "legacyUrl": "lawtome/laws/the-tully-fisher-relation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tully-fisher-relation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

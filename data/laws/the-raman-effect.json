@@ -1,0 +1,54 @@
+{
+  "id": "law-1151",
+  "slug": "the-raman-effect",
+  "name": "The Raman Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "In the Raman effect, a small fraction of scattered light shifts in wavelength because photons exchange energy with molecular vibrations.",
+  "origin": {
+    "year": 1928,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-09e494ec176c1022",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4ed9c22885a0c63e",
+    "src-2dd0e0a505967a43"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raman_scattering",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1151",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Chandrasekhara Venkata Raman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Raman_scattering",
+    "legacyUrl": "lawtome/laws/the-raman-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-raman-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-1171",
+  "slug": "baldwins-rules",
+  "name": "Baldwin's Rules",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Ring-closure reactions are favored or disfavored depending on ring size, the exo/endo mode, and the geometry (tet, trig, dig) of the attacked carbon.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1eec6d94ee763336",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-612cf5e150dca323",
+    "src-d91df2779ec9ff31",
+    "src-873fc9933b748021"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Baldwin%27s_rules",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1171",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Jack Edward Baldwin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Baldwin%27s_rules",
+    "legacyUrl": "lawtome/laws/baldwins-rules/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/baldwins-rules/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

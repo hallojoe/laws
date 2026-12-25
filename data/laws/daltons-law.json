@@ -1,0 +1,54 @@
+{
+  "id": "law-157",
+  "slug": "daltons-law",
+  "name": "Dalton's Law of Partial Pressures",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "The pressure of a gas mixture is the sum of the pressures each gas would exert alone.",
+  "origin": {
+    "year": 1801,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-145ba4c68d4f445c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8081d07afa047780",
+    "src-0ade93e82ecd8ace"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dalton%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "157",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Dalton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dalton%27s_law",
+    "legacyUrl": "lawtome/laws/daltons-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/daltons-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

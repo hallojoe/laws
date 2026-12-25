@@ -1,0 +1,49 @@
+{
+  "id": "law-391",
+  "slug": "the-spotlight-effect",
+  "name": "The Spotlight Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We think everyone noticed our stumble or stain, but far fewer did than we imagine.",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-50a114cca2ee198e",
+    "src-361fab504c961cf2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spotlight_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "391",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Spotlight_effect",
+    "legacyUrl": "lawtome/laws/the-spotlight-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-spotlight-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

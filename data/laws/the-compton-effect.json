@@ -1,0 +1,57 @@
+{
+  "id": "law-529",
+  "slug": "the-compton-effect",
+  "name": "The Compton Effect",
+  "aliases": [
+    "Compton scattering",
+    "The Compton shift"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "An X-ray bouncing off an electron comes away with a longer wavelength, as if two particles had collided.",
+  "origin": {
+    "year": 1923,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0919dab5bbeb7a63",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2c0da36962e8d703",
+    "src-ca891d4e9e768060"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Compton_scattering",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "529",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Arthur Compton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Compton_scattering",
+    "legacyUrl": "lawtome/laws/the-compton-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-compton-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

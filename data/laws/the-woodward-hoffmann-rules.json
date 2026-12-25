@@ -1,0 +1,54 @@
+{
+  "id": "law-1103",
+  "slug": "the-woodward-hoffmann-rules",
+  "name": "The Woodward–Hoffmann Rules",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A pericyclic reaction is thermally symmetry-allowed only if the total number of electron pairs plus antarafacial components is odd.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6931d18851e1df66",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-185dad118743eb87",
+    "src-4e90c528ff6ecfde"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Woodward%E2%80%93Hoffmann_rules",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1103",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Burns Woodward and Roald Hoffmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Woodward%E2%80%93Hoffmann_rules",
+    "legacyUrl": "lawtome/laws/the-woodward-hoffmann-rules/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-woodward-hoffmann-rules/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "law-069",
+  "slug": "parkinsons-law-of-triviality",
+  "name": "Parkinson's Law of Triviality",
+  "aliases": [
+    "Bikeshedding",
+    "The bike-shed effect",
+    "The Law of Triviality",
+    "Parkinson's law of triviality"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [],
+  "statement": "The time a committee spends on an item is inversely proportional to the money involved.",
+  "origin": {
+    "year": 1957,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-88718743c2c8d99d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-abd83054e666b2ae",
+    "src-9875c4713c024173",
+    "src-5a16ee78d6bef086"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_triviality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "069",
+    "legacyCategory": "management",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "C. Northcote Parkinson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_triviality",
+    "legacyUrl": "lawtome/laws/parkinsons-law-of-triviality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/parkinsons-law-of-triviality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

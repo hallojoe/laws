@@ -1,0 +1,58 @@
+{
+  "id": "law-415",
+  "slug": "the-weismann-barrier",
+  "name": "The Weismann Barrier",
+  "aliases": [
+    "Germ plasm theory",
+    "The continuity of the germ line"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Heredity flows from germ cells to the body, never from the body back to the germ cells.",
+  "origin": {
+    "year": 1892,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-501db362433de390",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e94203e23779a1c0",
+    "src-70f6f68a4a4764b0",
+    "src-cf15f690c2cca7a2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Weismann_barrier",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "415",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "August Weismann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Weismann_barrier",
+    "legacyUrl": "lawtome/laws/the-weismann-barrier/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-weismann-barrier/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

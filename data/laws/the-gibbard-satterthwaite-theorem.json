@@ -1,0 +1,54 @@
+{
+  "id": "law-1099",
+  "slug": "the-gibbard-satterthwaite-theorem",
+  "name": "The Gibbard–Satterthwaite Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Every non-dictatorial voting rule with three or more possible outcomes and a full range of outcomes is manipulable by some voter's strategic misreporting.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1adc4b899be37527",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ca2467c38459b6d5",
+    "src-0480044ac524cea8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gibbard%E2%80%93Satterthwaite_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1099",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Allan Gibbard and Mark Satterthwaite",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gibbard%E2%80%93Satterthwaite_theorem",
+    "legacyUrl": "lawtome/laws/the-gibbard-satterthwaite-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gibbard-satterthwaite-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

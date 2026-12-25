@@ -1,0 +1,57 @@
+{
+  "id": "law-674",
+  "slug": "laplaces-demon",
+  "name": "Laplace's Demon",
+  "aliases": [
+    "Laplace's superman",
+    "The demon of determinism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "An intellect knowing the position and motion of every particle could calculate the entire future and past of the universe.",
+  "origin": {
+    "year": 1814,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4d35fdb947fdd92f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-34ec3c53d56fa44d",
+    "src-79a4c495f1530823"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Laplace%27s_demon",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "674",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Pierre-Simon Laplace",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Laplace%27s_demon",
+    "legacyUrl": "lawtome/laws/laplaces-demon/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/laplaces-demon/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

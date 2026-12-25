@@ -1,0 +1,52 @@
+{
+  "id": "law-923",
+  "slug": "emergence",
+  "name": "Emergence",
+  "aliases": [
+    "Emergent properties",
+    "The whole is more than the sum of its parts"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A whole can have properties its parts lack, arising from how they interact: the whole exceeds the sum of its parts.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e07bd7f320a28a75",
+    "src-a43fc38620430558"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Emergence",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "923",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Emergence",
+    "legacyUrl": "lawtome/laws/emergence/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/emergence/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

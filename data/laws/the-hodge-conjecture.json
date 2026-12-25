@@ -1,0 +1,57 @@
+{
+  "id": "law-1009",
+  "slug": "the-hodge-conjecture",
+  "name": "The Hodge Conjecture",
+  "aliases": [
+    "Hodge conjecture",
+    "Hodge classes are algebraic"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "On nice complex geometric spaces, certain topological classes all come from algebraic subvarieties.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4c9cfad1b416c6cb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b20c8eb89d3a332e",
+    "src-b666d101a7f3f9d3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hodge_conjecture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1009",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "William Hodge",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hodge_conjecture",
+    "legacyUrl": "lawtome/laws/the-hodge-conjecture/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hodge-conjecture/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

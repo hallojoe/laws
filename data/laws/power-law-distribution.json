@@ -1,0 +1,52 @@
+{
+  "id": "law-499",
+  "slug": "power-law-distribution",
+  "name": "The Power-Law Distribution",
+  "aliases": [
+    "Scale-free distribution",
+    "Heavy-tailed distribution"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A few events are enormous and almost all are tiny, and the frequency of an event falls as a power of its size.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-88101cd5713f0493",
+    "src-1d066334d2ba4a0a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Power_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "499",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Power_law",
+    "legacyUrl": "lawtome/laws/power-law-distribution/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/power-law-distribution/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

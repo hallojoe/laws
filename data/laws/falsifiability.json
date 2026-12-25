@@ -1,0 +1,61 @@
+{
+  "id": "law-950",
+  "slug": "falsifiability",
+  "name": "Falsifiability",
+  "aliases": [
+    "Falsificationism",
+    "Refutability",
+    "Popper's criterion",
+    "Popper's Falsifiability",
+    "The criterion of demarcation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A theory is scientific only if it forbids something: if some possible observation could prove it wrong.",
+  "origin": {
+    "year": 1934,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b92bc91fe46ae49d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6687d3ef49f5d005",
+    "src-de2865e5ba55e15f",
+    "src-e3081d432241778d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Falsifiability",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "950",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Karl Popper",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Falsifiability",
+    "legacyUrl": "lawtome/laws/falsifiability/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/falsifiability/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "law-ext-senge-law-6-speed-and-delay",
+  "slug": "senge-law-6-speed-and-delay",
+  "name": "Senge's Law 6: Speed and delay",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "sociology"
+  ],
+  "themes": [
+    "systems-thinking",
+    "feedback"
+  ],
+  "statement": "Trying to accelerate beyond a system's sustainable pace can lead to slower overall progress.",
+  "summary": "Account for congestion, rework and capacity constraints.",
+  "limitations": [
+    "Systems-thinking heuristic; test proposed relationships in the actual context."
+  ],
+  "origin": {
+    "year": 1990,
+    "yearPrecision": "reported",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-2a73867e53ba5288",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-7e6cf2381eb60576",
+    "src-bc740ee3772e8ded"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

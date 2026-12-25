@@ -1,0 +1,58 @@
+{
+  "id": "law-794",
+  "slug": "lagrange-points",
+  "name": "Lagrange Points",
+  "aliases": [
+    "Lagrangian points",
+    "Libration points",
+    "L-points"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Five points hang in a two-body system where a small craft can ride along, holding its place.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e5b06814dd7ce316",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0dc894da2c694908",
+    "src-1e7fc979a9ca2243"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lagrange_point",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "794",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Joseph-Louis Lagrange",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lagrange_point",
+    "legacyUrl": "lawtome/laws/lagrange-points/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lagrange-points/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

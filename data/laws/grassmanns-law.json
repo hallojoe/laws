@@ -1,0 +1,57 @@
+{
+  "id": "law-554",
+  "slug": "grassmanns-law",
+  "name": "Grassmann's Law",
+  "aliases": [
+    "The law of aspirate dissimilation",
+    "Grassmann's aspirate law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "linguistics"
+  ],
+  "themes": [],
+  "statement": "When two aspirated consonants fall in successive syllables, the first one loses its aspiration.",
+  "origin": {
+    "year": 1863,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a9ad67ea395cffa8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ff0f89d931954dff",
+    "src-a5d43cfa2cbfdfd8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Grassmann%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "554",
+    "legacyCategory": "linguistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hermann Grassmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Grassmann%27s_law",
+    "legacyUrl": "lawtome/laws/grassmanns-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/grassmanns-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

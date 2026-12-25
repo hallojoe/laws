@@ -1,0 +1,58 @@
+{
+  "id": "law-297",
+  "slug": "the-testing-effect",
+  "name": "The Testing Effect",
+  "aliases": [
+    "Retrieval practice",
+    "Test-enhanced learning"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Retrieving a fact from memory fixes it better than reading it again.",
+  "origin": {
+    "year": 2006,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3c5603667c8efdcc",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7ca198ff497b2cb9",
+    "src-78d813d8148e6166",
+    "src-d74fc5727faae0c4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Testing_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "297",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Roediger and Jeffrey Karpicke",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Testing_effect",
+    "legacyUrl": "lawtome/laws/the-testing-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-testing-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

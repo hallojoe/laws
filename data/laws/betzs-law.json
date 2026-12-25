@@ -1,0 +1,57 @@
+{
+  "id": "law-609",
+  "slug": "betzs-law",
+  "name": "Betz's Law",
+  "aliases": [
+    "Betz limit",
+    "The Betz coefficient"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "No wind turbine can extract more than about three-fifths of the energy in the wind passing through it.",
+  "origin": {
+    "year": 1919,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8753ca2ab53e7500",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f12399a5305691b7",
+    "src-92a9daf9b9f72dfb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Betz%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "609",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Albert Betz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Betz%27s_law",
+    "legacyUrl": "lawtome/laws/betzs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/betzs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

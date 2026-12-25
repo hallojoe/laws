@@ -1,0 +1,56 @@
+{
+  "id": "law-219",
+  "slug": "the-doppler-effect",
+  "name": "The Doppler Effect",
+  "aliases": [
+    "The Doppler-Fizeau effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A wave's pitch or colour shifts up as its source approaches and down as it recedes.",
+  "origin": {
+    "year": 1842,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-90b690847c363896",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3fd3753a633c9978",
+    "src-5dea1cfa93a7c524"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "219",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Christian Doppler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Doppler_effect",
+    "legacyUrl": "lawtome/laws/the-doppler-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doppler-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

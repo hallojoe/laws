@@ -1,0 +1,57 @@
+{
+  "id": "law-587",
+  "slug": "fermats-last-theorem",
+  "name": "Fermat's Last Theorem",
+  "aliases": [
+    "Fermat's conjecture",
+    "FLT"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "No three positive whole numbers can satisfy a to the n plus b to the n equals c to the n for any power above two.",
+  "origin": {
+    "year": 1637,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-43fd78fc52638f8a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e7468283fa44c055",
+    "src-76ccb92787c16e01"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "587",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pierre de Fermat",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem",
+    "legacyUrl": "lawtome/laws/fermats-last-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fermats-last-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

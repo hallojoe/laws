@@ -1,0 +1,52 @@
+{
+  "id": "law-990",
+  "slug": "the-institutional-theory-of-art",
+  "name": "The Institutional Theory of Art",
+  "aliases": [
+    "The artworld theory",
+    "Dickie's institutional theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Something is art not because of how it looks but because the artworld confers that status on it.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-06f55d2ab1b47aec",
+    "src-ec56c1c84987b41e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Institutional_theory_of_art",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "990",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Institutional_theory_of_art",
+    "legacyUrl": "lawtome/laws/the-institutional-theory-of-art/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-institutional-theory-of-art/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

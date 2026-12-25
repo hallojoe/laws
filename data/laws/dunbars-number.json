@@ -1,0 +1,57 @@
+{
+  "id": "law-051",
+  "slug": "dunbars-number",
+  "name": "Dunbar's Number",
+  "aliases": [
+    "The rule of 150"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "There is a cognitive limit, about 150, on the number of stable relationships one person can maintain.",
+  "origin": {
+    "year": 1992,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e2576b652b27c97b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-42e8194025ded0ba",
+    "src-8a1d7382e1f13b64",
+    "src-d76d771a66e579ac"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dunbar%27s_number",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "051",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Robin Dunbar",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dunbar%27s_number",
+    "legacyUrl": "lawtome/laws/dunbars-number/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dunbars-number/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

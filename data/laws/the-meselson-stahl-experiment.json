@@ -1,0 +1,57 @@
+{
+  "id": "law-862",
+  "slug": "the-meselson-stahl-experiment",
+  "name": "The Meselson-Stahl Experiment",
+  "aliases": [
+    "Meselson-Stahl experiment",
+    "The most beautiful experiment in biology"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "By weighing DNA made with heavy then light nitrogen, the experiment showed each new helix keeps one old strand.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3e92934987d1e5db",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-99a837a5cd04fc6b",
+    "src-1268fa632df6c5b1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Meselson%E2%80%93Stahl_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "862",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Matthew Meselson and Franklin Stahl",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Meselson%E2%80%93Stahl_experiment",
+    "legacyUrl": "lawtome/laws/the-meselson-stahl-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-meselson-stahl-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "law-1067",
+  "slug": "the-loaded-question",
+  "name": "The Loaded Question",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "A question is phrased so that any direct answer concedes a controversial, unproven assumption.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-0e18c993115bb339",
+    "src-b2cab51e6a697dd0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Loaded_question",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1067",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Loaded_question",
+    "legacyUrl": "lawtome/laws/the-loaded-question/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-loaded-question/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

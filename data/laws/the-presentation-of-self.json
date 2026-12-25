@@ -1,0 +1,57 @@
+{
+  "id": "law-907",
+  "slug": "the-presentation-of-self",
+  "name": "The Presentation of Self",
+  "aliases": [
+    "Dramaturgy",
+    "Goffman's dramaturgical analysis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "In everyday life we are like actors on a stage, managing the impressions we give to our audience.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2795cb3eb90f6cb8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b093d3552dc23c83",
+    "src-89c7df4dcb9fa7ff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "907",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Erving Goffman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life",
+    "legacyUrl": "lawtome/laws/the-presentation-of-self/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-presentation-of-self/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

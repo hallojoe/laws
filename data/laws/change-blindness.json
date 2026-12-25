@@ -1,0 +1,52 @@
+{
+  "id": "law-646",
+  "slug": "change-blindness",
+  "name": "Change Blindness",
+  "aliases": [
+    "The change-detection failure",
+    "Change detection blindness"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A large change to a scene can go unnoticed if it happens during a blink, cut, or flicker.",
+  "origin": {
+    "year": 1997,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e0742d337b0c2a7d",
+    "src-07b77f001bbd54ea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Change_blindness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "646",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Change_blindness",
+    "legacyUrl": "lawtome/laws/change-blindness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/change-blindness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

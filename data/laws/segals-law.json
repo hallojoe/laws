@@ -1,0 +1,49 @@
+{
+  "id": "law-070",
+  "slug": "segals-law",
+  "name": "Segal's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A man with a watch knows what time it is. A man with two watches is never sure.",
+  "origin": {
+    "year": 1930,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-91ed75c543550eb3",
+    "src-3657b8b8a7ab04ee"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Segal%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "070",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Segal%27s_law",
+    "legacyUrl": "lawtome/laws/segals-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/segals-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

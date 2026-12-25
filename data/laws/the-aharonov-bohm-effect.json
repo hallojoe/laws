@@ -1,0 +1,54 @@
+{
+  "id": "law-1148",
+  "slug": "the-aharonov-bohm-effect",
+  "name": "The Aharonov–Bohm Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A charged particle's quantum phase is altered by an electromagnetic potential even in a region where both the magnetic and electric fields are exactly zero.",
+  "origin": {
+    "year": 1959,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9575189835eb3d6a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f435cf8feb8f9249",
+    "src-752fae30d2077ca6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Aharonov%E2%80%93Bohm_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1148",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Yakir Aharonov and David Bohm",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Aharonov%E2%80%93Bohm_effect",
+    "legacyUrl": "lawtome/laws/the-aharonov-bohm-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aharonov-bohm-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-622",
+  "slug": "farrs-law",
+  "name": "Farr's Law",
+  "aliases": [
+    "Farr's law of epidemics",
+    "The law of epidemic rise and fall"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Epidemics tend to rise and fall in a roughly symmetric bell-shaped curve over time.",
+  "origin": {
+    "year": 1840,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1003929f4d3a6f09",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e247ad9650885970",
+    "src-43b17f806ca4e802"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Farr%27s_laws",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "622",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "William Farr",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Farr%27s_laws",
+    "legacyUrl": "lawtome/laws/farrs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/farrs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

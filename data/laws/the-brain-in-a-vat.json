@@ -1,0 +1,52 @@
+{
+  "id": "law-665",
+  "slug": "the-brain-in-a-vat",
+  "name": "The Brain in a Vat",
+  "aliases": [
+    "Brain in a jar",
+    "The BIV scenario"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If a disembodied brain in a vat were fed the same signals as yours, it could not tell that its whole world was a fake.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a748f13e5b700b9c",
+    "src-7ec57530b5e0ec6a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brain_in_a_vat",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "665",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Brain_in_a_vat",
+    "legacyUrl": "lawtome/laws/the-brain-in-a-vat/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-brain-in-a-vat/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

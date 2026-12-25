@@ -1,0 +1,57 @@
+{
+  "id": "law-783",
+  "slug": "the-karman-vortex-street",
+  "name": "The Kármán Vortex Street",
+  "aliases": [
+    "Von Kármán vortex street",
+    "Vortex street"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Flow past a blunt body sheds spinning eddies from alternating sides in a staggered trailing wake.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5c678b9cf3ba4a06",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3feb8754d4d9acde",
+    "src-75345928975e152a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_vortex_street",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "783",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Theodore von Kármán",
+    "legacySameAs": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_vortex_street",
+    "legacyUrl": "lawtome/laws/the-karman-vortex-street/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-karman-vortex-street/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

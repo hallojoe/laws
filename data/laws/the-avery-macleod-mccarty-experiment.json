@@ -1,0 +1,58 @@
+{
+  "id": "law-864",
+  "slug": "the-avery-macleod-mccarty-experiment",
+  "name": "The Avery-MacLeod-McCarty Experiment",
+  "aliases": [
+    "Avery-MacLeod-McCarty experiment",
+    "Identification of the transforming principle"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "By destroying each candidate molecule in turn, they showed the substance that carries heredity is DNA.",
+  "origin": {
+    "year": 1944,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1efd2206ff63a394",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8de120181ea415de",
+    "src-f37d4baec70b2ed0",
+    "src-5e1d8ea2bc4963ac"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Avery%E2%80%93MacLeod%E2%80%93McCarty_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "864",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Oswald Avery, Colin MacLeod, and Maclyn McCarty",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Avery%E2%80%93MacLeod%E2%80%93McCarty_experiment",
+    "legacyUrl": "lawtome/laws/the-avery-macleod-mccarty-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-avery-macleod-mccarty-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

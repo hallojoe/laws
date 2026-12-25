@@ -1,0 +1,52 @@
+{
+  "id": "law-625",
+  "slug": "stare-decisis",
+  "name": "Stare Decisis",
+  "aliases": [
+    "The doctrine of precedent",
+    "Binding precedent"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "Courts should decide today's case the way they decided yesterday's like case, standing by what was settled.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-c215c3a2222396e8",
+    "src-401a2defb12ae755"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Precedent",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "625",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Precedent",
+    "legacyUrl": "lawtome/laws/stare-decisis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/stare-decisis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

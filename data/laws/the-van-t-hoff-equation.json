@@ -1,0 +1,54 @@
+{
+  "id": "law-1109",
+  "slug": "the-van-t-hoff-equation",
+  "name": "The van 't Hoff Equation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "The van 't Hoff equation states that d(ln K)/dT equals the standard reaction enthalpy divided by RT², linking equilibrium-constant shifts to temperature.",
+  "origin": {
+    "year": 1884,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c2f9db0ad86184cc",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5dabefbed74bc168",
+    "src-7b2b83a327c7ede5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Van_%27t_Hoff_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1109",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jacobus Henricus van 't Hoff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Van_%27t_Hoff_equation",
+    "legacyUrl": "lawtome/laws/the-van-t-hoff-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-van-t-hoff-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

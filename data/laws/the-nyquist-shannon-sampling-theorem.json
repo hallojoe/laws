@@ -1,0 +1,57 @@
+{
+  "id": "law-220",
+  "slug": "the-nyquist-shannon-sampling-theorem",
+  "name": "The Nyquist-Shannon Sampling Theorem",
+  "aliases": [
+    "The sampling theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "To capture a signal perfectly, sample it more than twice as fast as its highest frequency.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ddfcec923685ee14",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-52e8229ef2a004e8",
+    "src-e3a9c457e0f23e31",
+    "src-37a03e8b8bf1f70d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "220",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Harry Nyquist and Claude Shannon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem",
+    "legacyUrl": "lawtome/laws/the-nyquist-shannon-sampling-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nyquist-shannon-sampling-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

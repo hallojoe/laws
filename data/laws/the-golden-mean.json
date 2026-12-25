@@ -1,0 +1,53 @@
+{
+  "id": "law-762",
+  "slug": "the-golden-mean",
+  "name": "The Golden Mean",
+  "aliases": [
+    "The doctrine of the mean",
+    "Aristotle's golden mean",
+    "The golden mean (philosophy)"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Virtue lies in the middle: each is a mean between too much and too little of a thing.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-dff1e90ca09529ba",
+    "src-85cdaa6f02801115"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Golden_mean_(philosophy)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "762",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Golden_mean_(philosophy)",
+    "legacyUrl": "lawtome/laws/the-golden-mean/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-golden-mean/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

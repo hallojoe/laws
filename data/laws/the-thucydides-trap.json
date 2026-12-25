@@ -1,0 +1,57 @@
+{
+  "id": "law-489",
+  "slug": "the-thucydides-trap",
+  "name": "The Thucydides Trap",
+  "aliases": [
+    "Allison's Thucydides Trap",
+    "The power-transition trap"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "When a rising power threatens to displace a ruling one, the resulting fear makes war dangerously likely.",
+  "origin": {
+    "year": 2012,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f74e76c92a05b587",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c0b6de2e9b8e0ef8",
+    "src-a8f67dc527b1b85b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thucydides_Trap",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "489",
+    "legacyCategory": "planning",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Thucydides",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Thucydides_Trap",
+    "legacyUrl": "lawtome/laws/the-thucydides-trap/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-thucydides-trap/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

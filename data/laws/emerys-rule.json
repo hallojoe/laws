@@ -1,0 +1,54 @@
+{
+  "id": "law-198",
+  "slug": "emerys-rule",
+  "name": "Emery's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Social parasites tend to prey on their own close relatives.",
+  "origin": {
+    "year": 1909,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3d0e21d04055a752",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7e9e8eaa5317526c",
+    "src-c621096d575c05f7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Emery%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "198",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Carlo Emery",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Emery%27s_rule",
+    "legacyUrl": "lawtome/laws/emerys-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/emerys-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

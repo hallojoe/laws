@@ -1,0 +1,52 @@
+{
+  "id": "law-685",
+  "slug": "the-lottery-paradox",
+  "name": "The Lottery Paradox",
+  "aliases": [
+    "Kyburg's lottery paradox",
+    "The lottery problem"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "It seems rational to believe each ticket will lose, yet believing that of every ticket means believing no ticket wins.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7a89e8200452af4e",
+    "src-47e52e48ff0365ee"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lottery_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "685",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lottery_paradox",
+    "legacyUrl": "lawtome/laws/the-lottery-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lottery-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

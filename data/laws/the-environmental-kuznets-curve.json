@@ -1,0 +1,54 @@
+{
+  "id": "law-1206",
+  "slug": "the-environmental-kuznets-curve",
+  "name": "The Environmental Kuznets Curve",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "As a nation's income grows, pollution first rises then falls, tracing an inverted-U curve, but the pattern is contested and fails for greenhouse gases.",
+  "origin": {
+    "year": 1991,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-491d1837a473bf0d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a0bed1cccc4d4602",
+    "src-ee7716127934f8ec"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kuznets_curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1206",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Simon Kuznets",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kuznets_curve",
+    "legacyUrl": "lawtome/laws/the-environmental-kuznets-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-environmental-kuznets-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

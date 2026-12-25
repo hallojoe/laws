@@ -1,0 +1,57 @@
+{
+  "id": "law-754",
+  "slug": "the-mueller-lyer-illusion",
+  "name": "The Müller-Lyer Illusion",
+  "aliases": [
+    "Muller-Lyer illusion",
+    "The arrow illusion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Two equal lines look unequal when tipped with arrow fins: the one with outward fins seems longer.",
+  "origin": {
+    "year": 1889,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-417e969f06f7d261",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-89f68f0816dbcd1a",
+    "src-1eb8eceea208b8c0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/M%C3%BCller-Lyer_illusion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "754",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Franz Carl Müller-Lyer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/M%C3%BCller-Lyer_illusion",
+    "legacyUrl": "lawtome/laws/the-mueller-lyer-illusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mueller-lyer-illusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

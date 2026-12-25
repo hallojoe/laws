@@ -1,0 +1,57 @@
+{
+  "id": "law-874",
+  "slug": "eriksons-stages-of-psychosocial-development",
+  "name": "Erikson's Stages of Psychosocial Development",
+  "aliases": [
+    "Erikson's psychosocial stages",
+    "The eight stages of man"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Life unfolds through eight stages, each posing a crisis whose resolution shapes a person's strengths.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cd4d2b672fe6ae79",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e08cab6893c99392",
+    "src-e3d42074230c52e2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "874",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Erik Erikson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development",
+    "legacyUrl": "lawtome/laws/eriksons-stages-of-psychosocial-development/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/eriksons-stages-of-psychosocial-development/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

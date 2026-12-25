@@ -1,0 +1,55 @@
+{
+  "id": "law-084",
+  "slug": "zipfs-law",
+  "name": "Zipf's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A word's frequency is inversely proportional to its rank: the second-commonest word appears about half as often as the first.",
+  "origin": {
+    "year": 1935,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d79fcd11241e1217",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e09eb15ddb6abc9f",
+    "src-ec68f49b8ad4c4fd",
+    "src-966b009b53256241"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zipf%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "084",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George Kingsley Zipf",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zipf%27s_law",
+    "legacyUrl": "lawtome/laws/zipfs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/zipfs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-882",
+  "slug": "the-big-five-personality-traits",
+  "name": "The Big Five Personality Traits",
+  "aliases": [
+    "Five-Factor Model",
+    "OCEAN model"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Personality can be described along five broad dimensions, from openness to conscientiousness to neuroticism.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-42c0c9f625d546b8",
+    "src-b71ec6bf20328aad"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "882",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Big_Five_personality_traits",
+    "legacyUrl": "lawtome/laws/the-big-five-personality-traits/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-big-five-personality-traits/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

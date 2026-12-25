@@ -1,0 +1,52 @@
+{
+  "id": "law-739",
+  "slug": "the-sleeper-effect",
+  "name": "The Sleeper Effect",
+  "aliases": [
+    "Delayed persuasion effect",
+    "The discounting-cue effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A message from a doubtful source can grow more persuasive over time, once you forget who said it.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-5c440459115bb59f",
+    "src-7fc4a9916474570b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sleeper_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "739",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sleeper_effect",
+    "legacyUrl": "lawtome/laws/the-sleeper-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sleeper-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

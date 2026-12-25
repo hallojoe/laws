@@ -1,0 +1,53 @@
+{
+  "id": "law-761",
+  "slug": "the-burden-of-proof",
+  "name": "The Burden of Proof",
+  "aliases": [
+    "Onus probandi",
+    "Onus of proof",
+    "Burden of proof (philosophy)"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Whoever makes a claim bears the duty to prove it; disbelief needs no proof of its own.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-987e8b67b376035d",
+    "src-c702c2fa2e8b8e70"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Burden_of_proof_(philosophy)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "761",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Burden_of_proof_(philosophy)",
+    "legacyUrl": "lawtome/laws/the-burden-of-proof/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-burden-of-proof/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-276",
+  "slug": "hunds-rule",
+  "name": "Hund's Rule",
+  "aliases": [
+    "Hund's rule of maximum multiplicity"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Fill each empty orbital of a shell singly, with parallel spins, before pairing any up.",
+  "origin": {
+    "year": 1925,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4e2013984b31141e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7381ba983257f522",
+    "src-29ee57901883f10a",
+    "src-85a5f5ef99d49e7d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hund's_rules",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "276",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Friedrich Hund",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hund's_rules",
+    "legacyUrl": "lawtome/laws/hunds-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hunds-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

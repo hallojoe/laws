@@ -1,0 +1,57 @@
+{
+  "id": "law-638",
+  "slug": "jakobs-law",
+  "name": "Jakob's Law",
+  "aliases": [
+    "Jakob's law of the internet user experience",
+    "The law of familiarity"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Users spend most of their time on other sites, so they expect yours to work like the ones they know.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1f95b38a411fdef8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-26dd85b43934b666",
+    "src-8445597e4dfd9110"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://lawsofux.com/jakobs-law/",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "638",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Jakob Nielsen",
+    "legacySameAs": "https://lawsofux.com/jakobs-law/",
+    "legacyUrl": "lawtome/laws/jakobs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/jakobs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

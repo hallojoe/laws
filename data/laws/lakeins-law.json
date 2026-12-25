@@ -1,0 +1,48 @@
+{
+  "id": "law-ext-lakeins-law",
+  "slug": "lakeins-law",
+  "name": "Lakein's Law",
+  "aliases": [],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "planning",
+    "management"
+  ],
+  "themes": [
+    "planning",
+    "productivity",
+    "risk"
+  ],
+  "statement": "Foregoing planning can make successful execution less likely.",
+  "summary": "Planning exposes dependencies, risks, responsibilities and resource constraints.",
+  "limitations": [
+    "Overplanning can delay feedback; the appropriate amount depends on uncertainty and reversibility."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-5c7415c11931554b",
+        "role": "attributed-to"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-ea428d2dd1b59297"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

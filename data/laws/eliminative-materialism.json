@@ -1,0 +1,52 @@
+{
+  "id": "law-920",
+  "slug": "eliminative-materialism",
+  "name": "Eliminative Materialism",
+  "aliases": [
+    "Eliminativism",
+    "The disappearance theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Our everyday talk of beliefs and desires may be a false theory that neuroscience will discard, not confirm.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-3904a146739b1d88",
+    "src-ad7f1d53c3ffb849"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eliminative_materialism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "920",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eliminative_materialism",
+    "legacyUrl": "lawtome/laws/eliminative-materialism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/eliminative-materialism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

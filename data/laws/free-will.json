@@ -1,0 +1,52 @@
+{
+  "id": "law-977",
+  "slug": "free-will",
+  "name": "Free Will",
+  "aliases": [
+    "Freedom of the will",
+    "The free will problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The control over our actions that makes us morally responsible, and whether we really have it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-14a0e5a9fd4321a7",
+    "src-f7445e118ab08c23"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Free_will",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "977",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Free_will",
+    "legacyUrl": "lawtome/laws/free-will/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/free-will/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-940",
+  "slug": "philosophical-skepticism",
+  "name": "Philosophical Skepticism",
+  "aliases": [
+    "Epistemological skepticism",
+    "Scepticism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "We cannot know what we ordinarily claim to know: doubt raised to a philosophical principle.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1051e058fc1eb082",
+    "src-5f4942fe16cc79dc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Philosophical_skepticism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "940",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Philosophical_skepticism",
+    "legacyUrl": "lawtome/laws/philosophical-skepticism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/philosophical-skepticism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-699",
+  "slug": "the-allais-paradox",
+  "name": "The Allais Paradox",
+  "aliases": [
+    "Allais's paradox",
+    "The certainty effect"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "People who take a sure million over a gamble will still gamble when both options become uncertain, defying expected utility.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d3b4f7cbedaa4a65",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7757f16422c2a136",
+    "src-0e8e56ce1ae69020"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Allais_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "699",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Maurice Allais",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Allais_paradox",
+    "legacyUrl": "lawtome/laws/the-allais-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-allais-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

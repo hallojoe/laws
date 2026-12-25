@@ -1,0 +1,52 @@
+{
+  "id": "law-515",
+  "slug": "the-marginal-value-theorem",
+  "name": "The Marginal Value Theorem",
+  "aliases": [
+    "Charnov's theorem",
+    "The patch-leaving rule"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "A forager should quit a depleting patch the moment its return rate falls to the average for the whole habitat.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-db3207834e785419",
+    "src-d622a854d98246b6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marginal_value_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "515",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Marginal_value_theorem",
+    "legacyUrl": "lawtome/laws/the-marginal-value-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-marginal-value-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

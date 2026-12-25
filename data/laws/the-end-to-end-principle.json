@@ -1,0 +1,55 @@
+{
+  "id": "law-347",
+  "slug": "the-end-to-end-principle",
+  "name": "The End-to-End Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Put the smarts at the edges of a network, and keep the core simple.",
+  "origin": {
+    "year": 1981,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-468acdaeb4fbe4c0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-196a60ec84a7a90a",
+    "src-0fb635f70b539e35",
+    "src-20a17cb4ee2f1e42"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/End-to-end_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "347",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Saltzer, Reed, and Clark",
+    "legacySameAs": "https://en.wikipedia.org/wiki/End-to-end_principle",
+    "legacyUrl": "lawtome/laws/the-end-to-end-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-end-to-end-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

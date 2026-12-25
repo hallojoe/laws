@@ -1,0 +1,57 @@
+{
+  "id": "law-868",
+  "slug": "lavoisier-and-combustion",
+  "name": "Lavoisier and Combustion",
+  "aliases": [
+    "Lavoisier's combustion experiments",
+    "Lavoisier's oxygen theory of combustion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "By weighing what he burned, Lavoisier showed burning is combining with oxygen and that mass is conserved.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c64c0323c6e270d1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-37b40a386d27b9ce",
+    "src-b501f8bda2f3050f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "868",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Antoine Lavoisier",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+    "legacyUrl": "lawtome/laws/lavoisier-and-combustion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lavoisier-and-combustion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

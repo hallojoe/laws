@@ -1,0 +1,54 @@
+{
+  "id": "law-1042",
+  "slug": "the-solow-swan-model",
+  "name": "The Solow–Swan Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Long-run growth in output per worker comes only from technological progress, since capital accumulation alone runs into diminishing returns.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-415cd645b75cd883",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0c0b5bea6e099bd4",
+    "src-e3e5884d45340e37"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Solow%E2%80%93Swan_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1042",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Solow and Trevor Swan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Solow%E2%80%93Swan_model",
+    "legacyUrl": "lawtome/laws/the-solow-swan-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-solow-swan-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

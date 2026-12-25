@@ -1,0 +1,49 @@
+{
+  "id": "law-1060",
+  "slug": "the-einstellung-effect",
+  "name": "The Einstellung Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Prior problem-solving experience can blind people to simpler solutions, locking them into a familiar but suboptimal method.",
+  "origin": {
+    "year": 1942,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-33281497d1aa06a9",
+    "src-98b01ab00d83a066"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Einstellung_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1060",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Einstellung_effect",
+    "legacyUrl": "lawtome/laws/the-einstellung-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-einstellung-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1113",
+  "slug": "omoris-law",
+  "name": "Omori's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "After a mainshock, aftershock frequency decays hyperbolically with time following n(t) = k/(c + t).",
+  "origin": {
+    "year": 1894,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e94913fa713bb468",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a1dfed42b2923310",
+    "src-7cf655cbaa4e01cd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Aftershock",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1113",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Fusakichi Omori",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Aftershock",
+    "legacyUrl": "lawtome/laws/omoris-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/omoris-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

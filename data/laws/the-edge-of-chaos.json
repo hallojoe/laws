@@ -1,0 +1,52 @@
+{
+  "id": "law-501",
+  "slug": "the-edge-of-chaos",
+  "name": "The Edge of Chaos",
+  "aliases": [
+    "The order-chaos boundary",
+    "Life at the edge of chaos"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Poised between rigid order and pure randomness, a system finds the narrow band where rich, adaptive behaviour is possible.",
+  "origin": {
+    "year": 1988,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9b038640c70dd8d2",
+    "src-62c914b0e901dd26"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Edge_of_chaos",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "501",
+    "legacyCategory": "physics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Edge_of_chaos",
+    "legacyUrl": "lawtome/laws/the-edge-of-chaos/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-edge-of-chaos/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-296",
+  "slug": "the-spacing-effect",
+  "name": "The Spacing Effect",
+  "aliases": [
+    "Distributed practice"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Study spread over time sticks; study crammed into one session fades.",
+  "origin": {
+    "year": 1885,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-297b52b0ca7969f6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-339226f5cb1b2277",
+    "src-1027fe1073a9582a",
+    "src-862ced29ac19a983"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spacing_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "296",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hermann Ebbinghaus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Spacing_effect",
+    "legacyUrl": "lawtome/laws/the-spacing-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-spacing-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

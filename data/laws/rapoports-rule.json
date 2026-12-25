@@ -1,0 +1,55 @@
+{
+  "id": "law-336",
+  "slug": "rapoports-rule",
+  "name": "Rapoport's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Species near the poles tend to have wider ranges than those near the equator.",
+  "origin": {
+    "year": 1989,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-efc94e88c177f59a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-446d8fc1ed5fb4a7",
+    "src-4e9c9d4850fd4a0a",
+    "src-680d952f09cdad29"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rapoport%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "336",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Eduardo H. Rapoport",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rapoport%27s_rule",
+    "legacyUrl": "lawtome/laws/rapoports-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/rapoports-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

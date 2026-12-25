@@ -1,0 +1,50 @@
+{
+  "id": "law-307",
+  "slug": "the-law-of-reflection",
+  "name": "The Law of Reflection",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The angle a ray strikes a surface equals the angle it leaves.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-84a2eb9b737e7f89",
+    "src-a2365f06900abcf0",
+    "src-a817aa5635d75a5c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reflection_(physics)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "307",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reflection_(physics)",
+    "legacyUrl": "lawtome/laws/the-law-of-reflection/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-reflection/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

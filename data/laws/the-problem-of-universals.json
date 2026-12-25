@@ -1,0 +1,52 @@
+{
+  "id": "law-981",
+  "slug": "the-problem-of-universals",
+  "name": "The Problem of Universals",
+  "aliases": [
+    "The one over many",
+    "Universals versus particulars"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "When many things share a feature, is there one repeatable entity they share, or only the particulars?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-ed52c03297cccc94",
+    "src-b8ffce5d16bcdbdf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Problem_of_universals",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "981",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Problem_of_universals",
+    "legacyUrl": "lawtome/laws/the-problem-of-universals/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-universals/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

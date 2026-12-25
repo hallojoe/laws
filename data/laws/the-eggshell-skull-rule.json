@@ -1,0 +1,52 @@
+{
+  "id": "law-632",
+  "slug": "the-eggshell-skull-rule",
+  "name": "The Eggshell Skull Rule",
+  "aliases": [
+    "The thin skull rule",
+    "Take your victim as you find them"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "You take your victim as you find them, liable for the full harm even if they were unusually fragile.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a9734338c6ec07e6",
+    "src-14d6b121b2e256cb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eggshell_skull",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "632",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eggshell_skull",
+    "legacyUrl": "lawtome/laws/the-eggshell-skull-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eggshell-skull-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

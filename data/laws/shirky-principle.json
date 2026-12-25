@@ -1,0 +1,58 @@
+{
+  "id": "law-374",
+  "slug": "shirky-principle",
+  "name": "The Shirky Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [
+    "incentives",
+    "power",
+    "organizational-change"
+  ],
+  "statement": "Institutions will try to preserve the problem to which they are the solution.",
+  "origin": {
+    "year": 2010,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-106a477406c89d36",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ecad16a0e8820822",
+    "src-874dbeb7472b39c5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://kk.org/thetechnium/the-shirky-prin/",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "374",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Clay Shirky",
+    "legacySameAs": "https://kk.org/thetechnium/the-shirky-prin/",
+    "legacyUrl": "lawtome/laws/shirky-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/shirky-principle/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-815",
+  "slug": "umami",
+  "name": "Umami",
+  "aliases": [
+    "The fifth taste",
+    "Savoriness",
+    "Savory taste"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Beyond sweet, sour, salty, and bitter lies a fifth taste: the savoury depth of broth and cheese.",
+  "origin": {
+    "year": 1908,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fe15d16e7c4f45e8",
+    "src-c31ef70dbf3d7523"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Umami",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "815",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Umami",
+    "legacyUrl": "lawtome/laws/umami/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/umami/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

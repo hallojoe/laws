@@ -1,0 +1,52 @@
+{
+  "id": "law-633",
+  "slug": "double-jeopardy",
+  "name": "Double Jeopardy",
+  "aliases": [
+    "Non bis in idem",
+    "The rule against being tried twice"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "Once acquitted or convicted of an offense, you cannot be tried again for the same one.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-3abc274cf6e71312",
+    "src-b0d5552e8c92407c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Double_jeopardy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "633",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Double_jeopardy",
+    "legacyUrl": "lawtome/laws/double-jeopardy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/double-jeopardy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

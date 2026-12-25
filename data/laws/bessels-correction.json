@@ -1,0 +1,54 @@
+{
+  "id": "law-1143",
+  "slug": "bessels-correction",
+  "name": "Bessel's Correction",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Bessel’s correction uses n-1 rather than n as the divisor in sample variance, removing the bias from estimating the mean from the same sample.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7e88a6d32d2c45a5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5de6cc9267691e18",
+    "src-2fd94b9125480a57"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bessel%27s_correction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1143",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Friedrich Wilhelm Bessel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bessel%27s_correction",
+    "legacyUrl": "lawtome/laws/bessels-correction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bessels-correction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

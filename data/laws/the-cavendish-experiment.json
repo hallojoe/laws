@@ -1,0 +1,57 @@
+{
+  "id": "law-850",
+  "slug": "the-cavendish-experiment",
+  "name": "The Cavendish Experiment",
+  "aliases": [
+    "Cavendish torsion balance experiment",
+    "Weighing the Earth"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Using a delicate torsion balance, Cavendish measured the faint gravitational pull between lead spheres and so weighed the Earth.",
+  "origin": {
+    "year": 1798,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d25c5ba803414392",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6b196d912addc64f",
+    "src-a39bfe641d0413a2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cavendish_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "850",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Cavendish",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cavendish_experiment",
+    "legacyUrl": "lawtome/laws/the-cavendish-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cavendish-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

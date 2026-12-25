@@ -1,0 +1,57 @@
+{
+  "id": "law-795",
+  "slug": "the-hohmann-transfer-orbit",
+  "name": "The Hohmann Transfer Orbit",
+  "aliases": [
+    "Hohmann transfer",
+    "Two-burn transfer"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The cheapest way between two circular orbits is a single ellipse kissing them both, with two burns.",
+  "origin": {
+    "year": 1925,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2c26769f73ffac79",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-429e69fb6cc2d991",
+    "src-feb20ef56c26864b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "795",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Walter Hohmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit",
+    "legacyUrl": "lawtome/laws/the-hohmann-transfer-orbit/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hohmann-transfer-orbit/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

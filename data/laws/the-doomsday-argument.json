@@ -1,0 +1,57 @@
+{
+  "id": "law-448",
+  "slug": "the-doomsday-argument",
+  "name": "The Doomsday Argument",
+  "aliases": [
+    "The Carter catastrophe",
+    "The Doomsday inference"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If you are a random human in the sequence of all who will ever live, humanity is unlikely to last vastly longer.",
+  "origin": {
+    "year": 1983,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-60efe2bc95a64192",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-469847dd7cc0eacf",
+    "src-7b72038d1f61c697"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Doomsday_argument",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "448",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Brandon Carter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Doomsday_argument",
+    "legacyUrl": "lawtome/laws/the-doomsday-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doomsday-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

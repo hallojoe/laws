@@ -1,0 +1,52 @@
+{
+  "id": "law-635",
+  "slug": "the-fruit-of-the-poisonous-tree",
+  "name": "The Fruit of the Poisonous Tree",
+  "aliases": [
+    "Tainted derivative evidence",
+    "The poisonous tree doctrine"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "Evidence discovered because of an illegal act is itself tainted and inadmissible.",
+  "origin": {
+    "year": 1939,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2291b5f201d4cf38",
+    "src-781383e17daa3e33"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fruit_of_the_poisonous_tree",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "635",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fruit_of_the_poisonous_tree",
+    "legacyUrl": "lawtome/laws/the-fruit-of-the-poisonous-tree/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fruit-of-the-poisonous-tree/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

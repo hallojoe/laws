@@ -1,0 +1,64 @@
+{
+  "id": "law-020",
+  "slug": "hofstadters-law",
+  "name": "Hofstadter's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning",
+    "software",
+    "management"
+  ],
+  "themes": [
+    "planning",
+    "time",
+    "uncertainty"
+  ],
+  "statement": "It always takes longer than you expect, even when you take into account Hofstadter's Law.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9deb5b3efce12558",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-fae9310b80ccdd9d",
+    "src-956c6dc4f1252576",
+    "src-fc428f4fdc2af6bd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hofstadter%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "020",
+    "legacyCategory": "planning",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Douglas Hofstadter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hofstadter%27s_law",
+    "legacyUrl": "lawtome/laws/hofstadters-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hofstadters-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "limitations": [
+    "A humorous observation about estimation, not a mathematical guarantee of delay."
+  ]
+}

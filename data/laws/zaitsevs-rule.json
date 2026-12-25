@@ -1,0 +1,54 @@
+{
+  "id": "law-1104",
+  "slug": "zaitsevs-rule",
+  "name": "Zaitsev's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "In elimination reactions, the major alkene product is usually the more substituted, more stable alkene.",
+  "origin": {
+    "year": 1875,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c9ea1a2b79ef03e9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-14abe1c915f92847",
+    "src-6e3a64127f1d0fe8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zaitsev%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1104",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Alexander Zaytsev",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zaitsev%27s_rule",
+    "legacyUrl": "lawtome/laws/zaitsevs-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/zaitsevs-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

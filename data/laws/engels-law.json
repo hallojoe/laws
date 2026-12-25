@@ -1,0 +1,54 @@
+{
+  "id": "law-199",
+  "slug": "engels-law",
+  "name": "Engel's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The richer a household, the smaller the share of its budget spent on food.",
+  "origin": {
+    "year": 1857,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b6dca6f68a77583c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8b5e7f0d1283166b",
+    "src-ebc8fd838e657ae5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Engel%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "199",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ernst Engel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Engel%27s_law",
+    "legacyUrl": "lawtome/laws/engels-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/engels-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

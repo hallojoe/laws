@@ -1,0 +1,46 @@
+{
+  "id": "law-ext-kidlins-law",
+  "slug": "kidlins-law",
+  "name": "Kidlin's Law",
+  "aliases": [
+    "Kidlin's problem-statement rule"
+  ],
+  "type": "adage",
+  "typeStatus": "editorial",
+  "domains": [
+    "planning",
+    "management"
+  ],
+  "themes": [
+    "problem-solving",
+    "clarity",
+    "decision-making"
+  ],
+  "statement": "A precisely stated problem is easier to solve.",
+  "summary": "Putting a vague concern into specific words makes assumptions and desired outcomes easier to examine.",
+  "limitations": [
+    "A clear description may still be wrong or incomplete; writing it down does not guarantee a solution."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "folklore",
+    "status": "unverified"
+  },
+  "sourceIds": [
+    "src-c50a3643d5dae165",
+    "src-3879773faa7e29a5"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

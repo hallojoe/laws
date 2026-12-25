@@ -1,0 +1,49 @@
+{
+  "id": "law-1125",
+  "slug": "base",
+  "name": "BASE",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "BASE trades ACID's strict consistency for a basically-available, soft-state system that becomes consistent only eventually.",
+  "origin": {
+    "year": 2008,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4303f6a4410694ae",
+    "src-7bd884d8f7d6a872"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eventual_consistency",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1125",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eventual_consistency",
+    "legacyUrl": "lawtome/laws/base/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/base/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

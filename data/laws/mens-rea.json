@@ -1,0 +1,52 @@
+{
+  "id": "law-626",
+  "slug": "mens-rea",
+  "name": "Mens Rea",
+  "aliases": [
+    "The guilty mind",
+    "Criminal intent"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "A crime usually requires not just a guilty act but a guilty mind behind it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8085e956573726a4",
+    "src-d22e64c14fa186d7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mens_rea",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "626",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mens_rea",
+    "legacyUrl": "lawtome/laws/mens-rea/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mens-rea/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

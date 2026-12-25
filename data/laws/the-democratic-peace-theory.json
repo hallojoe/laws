@@ -1,0 +1,57 @@
+{
+  "id": "law-491",
+  "slug": "the-democratic-peace-theory",
+  "name": "The Democratic Peace Theory",
+  "aliases": [
+    "The democratic peace",
+    "The liberal peace"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Democracies almost never go to war with one another, one of the strongest regularities in international relations.",
+  "origin": {
+    "year": 1983,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b011251963ec1c9b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a125cdce83af9ff4",
+    "src-688b55ad44f2f6af"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Democratic_peace_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "491",
+    "legacyCategory": "planning",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Immanuel Kant",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Democratic_peace_theory",
+    "legacyUrl": "lawtome/laws/the-democratic-peace-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-democratic-peace-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

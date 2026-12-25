@@ -1,0 +1,56 @@
+{
+  "id": "law-149",
+  "slug": "pascals-law",
+  "name": "Pascal's Law",
+  "aliases": [
+    "Pascal's principle"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Pressure applied to a confined fluid is transmitted undiminished throughout it.",
+  "origin": {
+    "year": 1653,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2702cc0f2db2ce45",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e27f05883affbfa2",
+    "src-73f2af147b6940de"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pascal%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "149",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Blaise Pascal",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pascal%27s_law",
+    "legacyUrl": "lawtome/laws/pascals-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pascals-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

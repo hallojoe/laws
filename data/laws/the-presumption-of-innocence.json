@@ -1,0 +1,52 @@
+{
+  "id": "law-628",
+  "slug": "the-presumption-of-innocence",
+  "name": "The Presumption of Innocence",
+  "aliases": [
+    "Innocent until proven guilty",
+    "The presumption of innocence"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "The accused is treated as innocent until the state proves guilt, not the other way around.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2ecffb11ba2771a3",
+    "src-ca821efc56a24df6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Presumption_of_innocence",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "628",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Presumption_of_innocence",
+    "legacyUrl": "lawtome/laws/the-presumption-of-innocence/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-presumption-of-innocence/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

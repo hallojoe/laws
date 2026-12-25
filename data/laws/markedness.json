@@ -1,0 +1,52 @@
+{
+  "id": "law-557",
+  "slug": "markedness",
+  "name": "Markedness",
+  "aliases": [
+    "Marked and unmarked",
+    "The markedness relation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "In a pair of forms, one is the plain default and the other is the special, more complex, rarer case.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-cf3660f95220048b",
+    "src-eaa498cf7901ca85"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Markedness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "557",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Markedness",
+    "legacyUrl": "lawtome/laws/markedness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/markedness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

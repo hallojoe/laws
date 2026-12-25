@@ -1,0 +1,57 @@
+{
+  "id": "law-853",
+  "slug": "eratosthenes-measurement-of-the-earth",
+  "name": "Eratosthenes' Measurement of the Earth",
+  "aliases": [
+    "Eratosthenes' measurement of the Earth's circumference",
+    "Eratosthenes and the size of the Earth"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "From the different noon shadows in two cities, Eratosthenes estimated the circumference of the whole Earth with geometry.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e44e852e984c0f98",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-61339df5553345a3",
+    "src-031ad3e33c190175"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eratosthenes",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "853",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Eratosthenes",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eratosthenes",
+    "legacyUrl": "lawtome/laws/eratosthenes-measurement-of-the-earth/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/eratosthenes-measurement-of-the-earth/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

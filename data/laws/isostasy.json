@@ -1,0 +1,57 @@
+{
+  "id": "law-458",
+  "slug": "isostasy",
+  "name": "Isostasy",
+  "aliases": [
+    "Isostatic equilibrium",
+    "Crustal buoyancy"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Earth's crust floats in balance on the denser mantle, riding higher where it is thicker or lighter.",
+  "origin": {
+    "year": 1882,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d90844b0a9c3d00a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ad593e6b8fa78b45",
+    "src-df47b8f9271aaa2b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Isostasy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "458",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Clarence Dutton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Isostasy",
+    "legacyUrl": "lawtome/laws/isostasy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/isostasy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

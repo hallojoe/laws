@@ -1,0 +1,53 @@
+{
+  "id": "law-900",
+  "slug": "social-capital",
+  "name": "Social Capital",
+  "aliases": [
+    "Social networks and trust",
+    "Civic capital"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "The networks, norms, and trust that connect people are a resource, letting groups get things done together.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-04479a4e0afb81d4",
+    "src-0e477a838efdf591",
+    "src-f7f407c12796ebdb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_capital",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "900",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Social_capital",
+    "legacyUrl": "lawtome/laws/social-capital/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/social-capital/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

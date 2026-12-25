@@ -1,0 +1,57 @@
+{
+  "id": "law-417",
+  "slug": "comparative-advantage",
+  "name": "The Law of Comparative Advantage",
+  "aliases": [
+    "Comparative advantage",
+    "Ricardian trade theory"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Trade benefits both sides when each specializes in what it gives up the least to produce.",
+  "origin": {
+    "year": 1817,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-dfaf4985369b2367",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a2dd8a387fd9a682",
+    "src-109a0bbefc45ca94"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Comparative_advantage",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "417",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "David Ricardo",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Comparative_advantage",
+    "legacyUrl": "lawtome/laws/comparative-advantage/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/comparative-advantage/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

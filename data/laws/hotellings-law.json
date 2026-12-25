@@ -1,0 +1,57 @@
+{
+  "id": "law-093",
+  "slug": "hotellings-law",
+  "name": "Hotelling's Law",
+  "aliases": [
+    "The principle of minimum differentiation"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Competitors tend to make their products as similar as possible, clustering in the middle of the market.",
+  "origin": {
+    "year": 1929,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a5ebc7df9d34e8c1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-bb263a987b747bea",
+    "src-59d98df6b3b37218",
+    "src-9ac9eb0163f44a4b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hotelling%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "093",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Harold Hotelling",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hotelling%27s_law",
+    "legacyUrl": "lawtome/laws/hotellings-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hotellings-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

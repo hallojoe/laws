@@ -1,0 +1,56 @@
+{
+  "id": "law-412",
+  "slug": "the-hill-equation",
+  "name": "The Hill Equation",
+  "aliases": [
+    "Hill-Langmuir equation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Cooperative binding gives an S-shaped curve of how saturated a molecule is with its ligand.",
+  "origin": {
+    "year": 1910,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-46b2a96b38fc15c9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d87597de21321c38",
+    "src-f7a3fc2c0bf5307a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hill_equation_(biochemistry)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "412",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Archibald Vivian Hill",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hill_equation_(biochemistry)",
+    "legacyUrl": "lawtome/laws/the-hill-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hill-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

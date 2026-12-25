@@ -1,0 +1,49 @@
+{
+  "id": "law-201",
+  "slug": "the-law-of-one-price",
+  "name": "The Law of One Price",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "In a frictionless market, the same good can have only one price.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2fdf661704099fa1",
+    "src-2939670c2726b12e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_one_price",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "201",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_one_price",
+    "legacyUrl": "lawtome/laws/the-law-of-one-price/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-one-price/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

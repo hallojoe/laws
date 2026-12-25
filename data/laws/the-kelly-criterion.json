@@ -1,0 +1,54 @@
+{
+  "id": "law-1048",
+  "slug": "the-kelly-criterion",
+  "name": "The Kelly Criterion",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The optimal fraction of capital to bet on a favorable wager is the edge divided by the odds, maximizing long-run geometric growth of wealth.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-41bb5023e6ef34d9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7b4d1335282364ab",
+    "src-6af535e1e2c4e2af"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kelly_criterion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1048",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John L. Kelly Jr.",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kelly_criterion",
+    "legacyUrl": "lawtome/laws/the-kelly-criterion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kelly-criterion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

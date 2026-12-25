@@ -1,0 +1,57 @@
+{
+  "id": "law-493",
+  "slug": "the-madman-theory",
+  "name": "The Madman Theory",
+  "aliases": [
+    "The rationality of irrationality",
+    "Cultivated unpredictability"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Seem unhinged enough to do the unthinkable, and adversaries may back down from threats a rational leader could never make credible.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7269d092311b4260",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c677f996c4eb4e10",
+    "src-e5685a32f0028c50"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Madman_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "493",
+    "legacyCategory": "planning",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Richard Nixon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Madman_theory",
+    "legacyUrl": "lawtome/laws/the-madman-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-madman-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

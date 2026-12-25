@@ -1,0 +1,55 @@
+{
+  "id": "law-319",
+  "slug": "the-phillips-curve",
+  "name": "The Phillips Curve",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "When unemployment is low, inflation tends to run high, and the reverse.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0ee458fe5cac33b0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4d7ae95f61a40f65",
+    "src-c88e3f91bf51e7df",
+    "src-893c721d58c29adf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Phillips_curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "319",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "A. W. Phillips",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Phillips_curve",
+    "legacyUrl": "lawtome/laws/the-phillips-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-phillips-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

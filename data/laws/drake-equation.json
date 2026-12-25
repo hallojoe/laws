@@ -1,0 +1,57 @@
+{
+  "id": "law-380",
+  "slug": "drake-equation",
+  "name": "The Drake Equation",
+  "aliases": [
+    "Drake's equation",
+    "The Green Bank equation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Multiply seven uncertain factors to estimate how many civilizations we might hear from.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-79c343a2b5693110",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d33668d0444980f6",
+    "src-b0e9b71981a2085f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Drake_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "380",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Frank Drake",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Drake_equation",
+    "legacyUrl": "lawtome/laws/drake-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/drake-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

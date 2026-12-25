@@ -1,0 +1,54 @@
+{
+  "id": "law-065",
+  "slug": "kranzbergs-first-law",
+  "name": "Kranzberg's First Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "Technology is neither good nor bad; nor is it neutral.",
+  "origin": {
+    "year": 1986,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-05c50eb479bb04aa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-62dd3ada0150c9e4",
+    "src-69d8323a28ce9e00"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Melvin_Kranzberg",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "065",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Melvin Kranzberg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Melvin_Kranzberg",
+    "legacyUrl": "lawtome/laws/kranzbergs-first-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kranzbergs-first-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

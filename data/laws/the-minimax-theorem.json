@@ -1,0 +1,55 @@
+{
+  "id": "law-274",
+  "slug": "the-minimax-theorem",
+  "name": "The Minimax Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Every strictly competitive game has a value both players can guarantee.",
+  "origin": {
+    "year": 1928,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d3142f2907bbc1a7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-de48a14d8870f2a7",
+    "src-71752e7e141d67c0",
+    "src-f26c171d2fdf0f43"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Minimax_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "274",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John von Neumann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Minimax_theorem",
+    "legacyUrl": "lawtome/laws/the-minimax-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-minimax-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

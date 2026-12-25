@@ -1,0 +1,57 @@
+{
+  "id": "law-641",
+  "slug": "the-goal-gradient-effect",
+  "name": "The Goal-Gradient Effect",
+  "aliases": [
+    "The goal-gradient hypothesis",
+    "The nearer-the-goal effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The closer you get to a goal, the harder you push to reach it.",
+  "origin": {
+    "year": 1932,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9a4924a17eaf3ca7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b50f875bff892031",
+    "src-6fd7a612d75d6108"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://lawsofux.com/goal-gradient-effect/",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "641",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Clark Hull",
+    "legacySameAs": "https://lawsofux.com/goal-gradient-effect/",
+    "legacyUrl": "lawtome/laws/the-goal-gradient-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-goal-gradient-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

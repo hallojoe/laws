@@ -1,0 +1,57 @@
+{
+  "id": "law-471",
+  "slug": "long-term-potentiation",
+  "name": "Long-Term Potentiation",
+  "aliases": [
+    "LTP",
+    "Synaptic potentiation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Brief intense activity can lastingly strengthen a synapse, the leading cellular model of memory.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e898c7c6395f31d8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b8ef80f7edefbea1",
+    "src-b0e3b6362b1c9238"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Long-term_potentiation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "471",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Timothy Bliss and Terje Lomo",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Long-term_potentiation",
+    "legacyUrl": "lawtome/laws/long-term-potentiation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/long-term-potentiation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

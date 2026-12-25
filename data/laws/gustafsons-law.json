@@ -1,0 +1,56 @@
+{
+  "id": "law-109",
+  "slug": "gustafsons-law",
+  "name": "Gustafson's Law",
+  "aliases": [
+    "Gustafson–Barsis's law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Give a bigger machine a bigger problem and speedup grows with the processors.",
+  "origin": {
+    "year": 1988,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5bc7b85412d8f392",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-068c34e9d2ac6de7",
+    "src-ab7bcf880dad3696"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gustafson%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "109",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Gustafson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gustafson%27s_law",
+    "legacyUrl": "lawtome/laws/gustafsons-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gustafsons-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

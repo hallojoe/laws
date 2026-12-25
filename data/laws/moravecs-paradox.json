@@ -1,0 +1,56 @@
+{
+  "id": "law-363",
+  "slug": "moravecs-paradox",
+  "name": "Moravec's Paradox",
+  "aliases": [
+    "Moravec's paradox in AI and robotics"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "For machines, high-level reasoning is easy and a toddler's perception and movement are hard.",
+  "origin": {
+    "year": 1988,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ac635d3cbfbdfb32",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-678c731455bfd842",
+    "src-c7690ab836df9f12"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moravec%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "363",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Hans Moravec",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moravec%27s_paradox",
+    "legacyUrl": "lawtome/laws/moravecs-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moravecs-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-125",
+  "slug": "kleibers-law",
+  "name": "Kleiber's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "An animal's metabolic rate scales as the three-quarter power of its body mass.",
+  "origin": {
+    "year": 1932,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f14b9f4310d66091",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5358daebe25d486d",
+    "src-8a04188263113124",
+    "src-69c90fb3f2ae2105"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kleiber's_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "125",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Max Kleiber",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kleiber's_law",
+    "legacyUrl": "lawtome/laws/kleibers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kleibers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

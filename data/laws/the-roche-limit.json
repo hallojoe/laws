@@ -1,0 +1,54 @@
+{
+  "id": "law-1193",
+  "slug": "the-roche-limit",
+  "name": "The Roche Limit",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A moon held together only by its own gravity disintegrates if it orbits inside its planet's Roche limit.",
+  "origin": {
+    "year": 1848,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f5b6a292db001bb8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-07d34d63e7350e99",
+    "src-14a8846cea9a8eea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Roche_limit",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1193",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Édouard Roche",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Roche_limit",
+    "legacyUrl": "lawtome/laws/the-roche-limit/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-roche-limit/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

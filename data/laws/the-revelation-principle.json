@@ -1,0 +1,52 @@
+{
+  "id": "law-512",
+  "slug": "the-revelation-principle",
+  "name": "The Revelation Principle",
+  "aliases": [
+    "The revelation theorem",
+    "Direct-mechanism equivalence"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Anything a clever mechanism can achieve, a simple honest one can achieve too, where telling the truth is the best strategy.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5a92a1c1e0b7d7f3",
+    "src-64d51650faf76b6a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Revelation_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "512",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Revelation_principle",
+    "legacyUrl": "lawtome/laws/the-revelation-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-revelation-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

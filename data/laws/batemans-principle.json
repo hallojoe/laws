@@ -1,0 +1,54 @@
+{
+  "id": "law-193",
+  "slug": "batemans-principle",
+  "name": "Bateman's Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Males vary more in reproductive success than females, so males compete and females choose.",
+  "origin": {
+    "year": 1948,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2274984e3ea31278",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-990e61bfbf717d91",
+    "src-a4e924e5260bf8a3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bateman's_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "193",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Angus John Bateman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bateman's_principle",
+    "legacyUrl": "lawtome/laws/batemans-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/batemans-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

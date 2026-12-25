@@ -1,0 +1,57 @@
+{
+  "id": "law-526",
+  "slug": "the-carnot-theorem",
+  "name": "Carnot's Theorem",
+  "aliases": [
+    "The Carnot limit",
+    "Carnot's principle"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "No heat engine between two temperatures can beat the efficiency of a reversible one, set only by those two temperatures.",
+  "origin": {
+    "year": 1824,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c118c3b105c601ab",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f8e87dd24acb4c10",
+    "src-62aa7d337b9c8df9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "526",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Sadi Carnot",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)",
+    "legacyUrl": "lawtome/laws/the-carnot-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-carnot-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

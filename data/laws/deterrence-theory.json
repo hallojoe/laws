@@ -1,0 +1,57 @@
+{
+  "id": "law-492",
+  "slug": "deterrence-theory",
+  "name": "Deterrence Theory",
+  "aliases": [
+    "Nuclear deterrence",
+    "Deterrence by punishment and denial"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "You prevent an attack by making its expected cost outweigh any gain, so the adversary chooses restraint.",
+  "origin": {
+    "year": 1946,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-60cf4e2655d508f8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-00b43f363be86e60",
+    "src-ef4c8e6320a26f29"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deterrence_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "492",
+    "legacyCategory": "planning",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Bernard Brodie",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Deterrence_theory",
+    "legacyUrl": "lawtome/laws/deterrence-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/deterrence-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

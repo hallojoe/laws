@@ -1,0 +1,57 @@
+{
+  "id": "law-439",
+  "slug": "swansons-law",
+  "name": "Swanson's Law",
+  "aliases": [
+    "The solar learning curve",
+    "The Swanson effect"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "Solar module prices fall about 20% for every doubling of cumulative shipped volume.",
+  "origin": {
+    "year": 2012,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-dda2f91f845ef8fd",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a485564c908aa13e",
+    "src-14e9e5439bb6b8d9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Swanson%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "439",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Richard Swanson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Swanson%27s_law",
+    "legacyUrl": "lawtome/laws/swansons-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/swansons-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

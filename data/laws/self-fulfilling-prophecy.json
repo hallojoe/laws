@@ -1,0 +1,50 @@
+{
+  "id": "law-ext-self-fulfilling-prophecy",
+  "slug": "self-fulfilling-prophecy",
+  "name": "Self-Fulfilling Prophecy",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "editorial",
+  "domains": [
+    "sociology",
+    "psychology",
+    "economics"
+  ],
+  "themes": [
+    "expectations",
+    "feedback",
+    "human-behavior"
+  ],
+  "statement": "A belief can prompt actions that make the initially expected outcome more likely.",
+  "summary": "Expectations alter behavior and thereby influence the social conditions they predict.",
+  "limitations": [
+    "Expectations cannot override all external facts; self-defeating predictions are also possible."
+  ],
+  "origin": {
+    "year": 1948,
+    "yearPrecision": "reported",
+    "attributionStatus": "verified",
+    "contributors": [
+      {
+        "personId": "person-80849d67e36bacd9",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "empirical-research",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-a902e0d38c9dd699",
+    "src-abda2a00085d567e"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

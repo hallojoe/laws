@@ -1,0 +1,52 @@
+{
+  "id": "law-804",
+  "slug": "escape-velocity",
+  "name": "Escape Velocity",
+  "aliases": [
+    "Escape speed",
+    "Second cosmic velocity"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Fling something upward fast enough and gravity never wins it back; for Earth that is 11 km/s.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3d932a5e98746938",
+    "src-02d3ebb8258c5a82"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Escape_velocity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "804",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Escape_velocity",
+    "legacyUrl": "lawtome/laws/escape-velocity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/escape-velocity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-575",
+  "slug": "the-chinese-remainder-theorem",
+  "name": "The Chinese Remainder Theorem",
+  "aliases": [
+    "CRT",
+    "Sunzi's theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "If you know a number's remainders on division by several coprime moduli, those remainders pin it down uniquely.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0f6defe7b3d883d1",
+    "src-e6fb7147b1d833d5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chinese_remainder_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "575",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Chinese_remainder_theorem",
+    "legacyUrl": "lawtome/laws/the-chinese-remainder-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-chinese-remainder-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

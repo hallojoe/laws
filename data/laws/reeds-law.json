@@ -1,0 +1,54 @@
+{
+  "id": "law-115",
+  "slug": "reeds-law",
+  "name": "Reed's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "The value of a group-forming network can grow exponentially with its members.",
+  "origin": {
+    "year": 2001,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-72500e133c5a5f51",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-5661371fb8305369",
+    "src-9673c2616ed94a4f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reed's_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "115",
+    "legacyCategory": "technology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "David P. Reed",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reed's_law",
+    "legacyUrl": "lawtome/laws/reeds-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/reeds-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

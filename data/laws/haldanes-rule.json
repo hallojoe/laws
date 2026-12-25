@@ -1,0 +1,54 @@
+{
+  "id": "law-191",
+  "slug": "haldanes-rule",
+  "name": "Haldane's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "When one sex of a hybrid fails, it is the one with mismatched sex chromosomes.",
+  "origin": {
+    "year": 1922,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8f4bfa43d74d353d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-084f001950cfc3cf",
+    "src-16a6ac6269fc1a78"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Haldane%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "191",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "J. B. S. Haldane",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Haldane%27s_rule",
+    "legacyUrl": "lawtome/laws/haldanes-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/haldanes-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

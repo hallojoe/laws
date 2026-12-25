@@ -1,0 +1,57 @@
+{
+  "id": "law-963",
+  "slug": "sense-and-reference",
+  "name": "Sense and Reference",
+  "aliases": [
+    "Sinn und Bedeutung",
+    "Frege's distinction"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A term has both a referent it stands for and a sense, the way that referent is presented.",
+  "origin": {
+    "year": 1892,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ad2f947b294fb581",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ad50c328e452804a",
+    "src-10165cd918fc7c4f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sense_and_reference",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "963",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Gottlob Frege",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sense_and_reference",
+    "legacyUrl": "lawtome/laws/sense-and-reference/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sense-and-reference/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

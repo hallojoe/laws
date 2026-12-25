@@ -1,0 +1,52 @@
+{
+  "id": "law-951",
+  "slug": "the-demarcation-problem",
+  "name": "The Demarcation Problem",
+  "aliases": [
+    "Science versus pseudoscience",
+    "The problem of demarcation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Where is the line between genuine science and pseudoscience, and what criterion marks it?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9abd4ef5eaf7278f",
+    "src-85a2e132931fd3d0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Demarcation_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "951",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Demarcation_problem",
+    "legacyUrl": "lawtome/laws/the-demarcation-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-demarcation-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

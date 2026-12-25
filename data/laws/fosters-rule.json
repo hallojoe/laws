@@ -1,0 +1,56 @@
+{
+  "id": "law-192",
+  "slug": "fosters-rule",
+  "name": "Foster's Rule",
+  "aliases": [
+    "The island rule"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "On islands, big animals tend to shrink and small animals tend to grow.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7a04f46d1b1f557f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-cfaf1be18db1b2d3",
+    "src-a561df3249957a28"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Foster's_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "192",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "J. Bristol Foster",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Foster's_rule",
+    "legacyUrl": "lawtome/laws/fosters-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fosters-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

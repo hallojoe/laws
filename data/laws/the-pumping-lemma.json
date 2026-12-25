@@ -1,0 +1,52 @@
+{
+  "id": "law-565",
+  "slug": "the-pumping-lemma",
+  "name": "The Pumping Lemma",
+  "aliases": [
+    "The pumping lemma for regular languages",
+    "The Bar-Hillel lemma"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Every long enough string in a regular language has a middle part you can repeat and still stay in the language.",
+  "origin": {
+    "year": 1959,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c1b6ba9e41749428",
+    "src-fdfd8a174ce42779"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "565",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages",
+    "legacyUrl": "lawtome/laws/the-pumping-lemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pumping-lemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

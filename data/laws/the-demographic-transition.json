@@ -1,0 +1,49 @@
+{
+  "id": "law-1165",
+  "slug": "the-demographic-transition",
+  "name": "The Demographic Transition",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "As societies industrialize, they shift from high birth and death rates to low birth and death rates, passing through a stage of rapid population growth in between.",
+  "origin": {
+    "year": 1929,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cb9a3abc0be02a7e",
+    "src-c2dbba54b9f2b716"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Demographic_transition",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1165",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Demographic_transition",
+    "legacyUrl": "lawtome/laws/the-demographic-transition/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-demographic-transition/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

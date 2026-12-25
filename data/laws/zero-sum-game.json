@@ -1,0 +1,55 @@
+{
+  "id": "law-273",
+  "slug": "zero-sum-game",
+  "name": "The Zero-Sum Game",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "One player's gain is exactly the other's loss, so the pie is fixed.",
+  "origin": {
+    "year": 1928,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d3142f2907bbc1a7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-db05b4bedc1ccc58",
+    "src-04daf02a4f421974",
+    "src-4fb38dd2040d918c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zero-sum_game",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "273",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John von Neumann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zero-sum_game",
+    "legacyUrl": "lawtome/laws/zero-sum-game/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/zero-sum-game/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

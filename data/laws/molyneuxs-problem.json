@@ -1,0 +1,57 @@
+{
+  "id": "law-683",
+  "slug": "molyneuxs-problem",
+  "name": "Molyneux's Problem",
+  "aliases": [
+    "Molyneux's question",
+    "The blind geometer problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A person born blind who knows a cube and a sphere by touch, if suddenly given sight, could not at first tell which is which by looking.",
+  "origin": {
+    "year": 1688,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fe8b3d2166112b07",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-0c85f3a96d6eb073",
+    "src-abb03815a50ad8df"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Molyneux%27s_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "683",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "William Molyneux",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Molyneux%27s_problem",
+    "legacyUrl": "lawtome/laws/molyneuxs-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/molyneuxs-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

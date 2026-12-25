@@ -1,0 +1,52 @@
+{
+  "id": "law-947",
+  "slug": "the-problem-of-the-criterion",
+  "name": "The Problem of the Criterion",
+  "aliases": [
+    "The diallelus",
+    "The wheel argument"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "To know what we know we need a method, but to trust the method we must already know things.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-58f5a29c3ec8edf2",
+    "src-7acccf5354d98085"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Problem_of_the_criterion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "947",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Problem_of_the_criterion",
+    "legacyUrl": "lawtome/laws/the-problem-of-the-criterion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-the-criterion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

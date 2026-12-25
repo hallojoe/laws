@@ -1,0 +1,53 @@
+{
+  "id": "law-517",
+  "slug": "the-rule-of-72",
+  "name": "The Rule of 72",
+  "aliases": [
+    "The doubling-time rule",
+    "Rule of seventy-two"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "To find how many years money takes to double, divide 72 by the annual percentage rate.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a3d5d0d1e081d12f",
+    "src-067ae1f915154123",
+    "src-63811f965787b110"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rule_of_72",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "517",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rule_of_72",
+    "legacyUrl": "lawtome/laws/the-rule-of-72/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rule-of-72/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

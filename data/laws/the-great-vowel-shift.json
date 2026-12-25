@@ -1,0 +1,52 @@
+{
+  "id": "law-551",
+  "slug": "the-great-vowel-shift",
+  "name": "The Great Vowel Shift",
+  "aliases": [
+    "The GVS",
+    "The English long-vowel shift"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Between about 1400 and 1700 English long vowels all rose, which is why the spelling no longer matches the sound.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9cf2051403484612",
+    "src-a7f5079e4b8b4ae0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Vowel_Shift",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "551",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Great_Vowel_Shift",
+    "legacyUrl": "lawtome/laws/the-great-vowel-shift/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-great-vowel-shift/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

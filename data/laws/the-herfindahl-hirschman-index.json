@@ -1,0 +1,54 @@
+{
+  "id": "law-1041",
+  "slug": "the-herfindahl-hirschman-index",
+  "name": "The Herfindahl–Hirschman Index",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The Herfindahl-Hirschman Index measures market concentration as the sum of the squared market shares of all firms in an industry.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-475bc7312ea489cb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-32a25235c7e566ef",
+    "src-e25d7ce64e435b24"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Herfindahl%E2%80%93Hirschman_index",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1041",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Orris C. Herfindahl and Albert O. Hirschman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Herfindahl%E2%80%93Hirschman_index",
+    "legacyUrl": "lawtome/laws/the-herfindahl-hirschman-index/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-herfindahl-hirschman-index/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

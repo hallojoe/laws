@@ -1,0 +1,52 @@
+{
+  "id": "law-831",
+  "slug": "color-blindness",
+  "name": "Color Blindness",
+  "aliases": [
+    "Colour blindness",
+    "Color vision deficiency"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "When a cone type is missing or altered, some colours become hard to tell apart, most often red and green.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e117a383e5a181c1",
+    "src-63bc49c375243ca5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Color_blindness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "831",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Color_blindness",
+    "legacyUrl": "lawtome/laws/color-blindness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/color-blindness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

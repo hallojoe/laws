@@ -1,0 +1,57 @@
+{
+  "id": "law-426",
+  "slug": "the-median-voter-theorem",
+  "name": "The Median Voter Theorem",
+  "aliases": [
+    "Black's median voter theorem",
+    "The Hotelling-Downs model"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Under majority rule on a single issue, the median voter's preferred option beats every other.",
+  "origin": {
+    "year": 1948,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-57f505ed0dc2da1b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-682926b231562f14",
+    "src-0d2de82bc5f3dbad"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Median_voter_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "426",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Duncan Black",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Median_voter_theorem",
+    "legacyUrl": "lawtome/laws/the-median-voter-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-median-voter-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

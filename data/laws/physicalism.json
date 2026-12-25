@@ -1,0 +1,52 @@
+{
+  "id": "law-915",
+  "slug": "physicalism",
+  "name": "Physicalism",
+  "aliases": [
+    "Materialism",
+    "The physicalist thesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Everything that exists is physical, including the mind, which is grounded wholly in the brain.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1d8580a3a4a75249",
+    "src-6b44d8738997c881"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Physicalism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "915",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Physicalism",
+    "legacyUrl": "lawtome/laws/physicalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/physicalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

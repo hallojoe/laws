@@ -1,0 +1,58 @@
+{
+  "id": "law-881",
+  "slug": "maslows-hierarchy-of-needs",
+  "name": "Maslow's Hierarchy of Needs",
+  "aliases": [
+    "Maslow's pyramid",
+    "Hierarchy of needs"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Human needs rise in levels, from food and safety at the base to self-fulfillment at the summit.",
+  "origin": {
+    "year": 1943,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-be66b1d2b2989594",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-03355574cf98e3f6",
+    "src-1f971ab7460f31fd",
+    "src-1352d3aa1b8ffbb4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "881",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Abraham Maslow",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs",
+    "legacyUrl": "lawtome/laws/maslows-hierarchy-of-needs/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/maslows-hierarchy-of-needs/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

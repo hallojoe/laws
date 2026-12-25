@@ -1,0 +1,57 @@
+{
+  "id": "law-063",
+  "slug": "postels-law",
+  "name": "Postel's Law",
+  "aliases": [
+    "The robustness principle"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Be conservative in what you do; be liberal in what you accept from others.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-14b81e1b39d7dcf5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-985ed29e956eca6c",
+    "src-8afadb9d8f424937",
+    "src-e7013685573b09eb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Robustness_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "063",
+    "legacyCategory": "software",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Jon Postel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Robustness_principle",
+    "legacyUrl": "lawtome/laws/postels-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/postels-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

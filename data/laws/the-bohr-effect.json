@@ -1,0 +1,56 @@
+{
+  "id": "law-477",
+  "slug": "the-bohr-effect",
+  "name": "The Bohr Effect",
+  "aliases": [
+    "The Bohr shift"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Acid and carbon dioxide make hemoglobin release oxygen, unloading it where tissues need it most.",
+  "origin": {
+    "year": 1904,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3eb63439d427dc2f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-96c2ccc86d4cd5ce",
+    "src-57b567912547b63b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bohr_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "477",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Christian Bohr",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bohr_effect",
+    "legacyUrl": "lawtome/laws/the-bohr-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bohr-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

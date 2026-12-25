@@ -1,0 +1,58 @@
+{
+  "id": "law-275",
+  "slug": "the-ideal-gas-law",
+  "name": "The Ideal Gas Law",
+  "aliases": [
+    "The general gas equation",
+    "The Clapeyron equation"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Pressure times volume equals amount times temperature, tied by one constant.",
+  "origin": {
+    "year": 1834,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7c9744e99ab08fdb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-025da6e167311c37",
+    "src-4d37e83c2973a63e",
+    "src-46bb195090776aae"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ideal_gas_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "275",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Benoit Paul Emile Clapeyron",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ideal_gas_law",
+    "legacyUrl": "lawtome/laws/the-ideal-gas-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ideal-gas-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

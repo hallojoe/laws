@@ -1,0 +1,83 @@
+{
+  "id": "law-035",
+  "slug": "brooks-law",
+  "name": "Brooks's Law",
+  "aliases": [
+    "The mythical man-month",
+    "Brooks' Law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software",
+    "management",
+    "engineering"
+  ],
+  "themes": [
+    "coordination",
+    "complexity",
+    "scalability",
+    "project-management"
+  ],
+  "statement": "Adding manpower to a late software project makes it later.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5003a70031f0bb1a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6563efda99a85bf4",
+    "src-b2b27a8e4dd4e058",
+    "src-4f1fa5468313fe18",
+    "src-cd482bf5ce29718b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brooks%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "035",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Fred Brooks",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Brooks%27s_law",
+    "legacyUrl": "lawtome/laws/brooks-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/brooks-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "summary": "Adding people late in a tightly coupled project can temporarily lower productive capacity as experienced people train newcomers and dependencies multiply.",
+  "mechanism": [
+    "Onboarding consumes time from experienced contributors.",
+    "As teams grow, potential pairwise communication channels grow as n(n−1)/2.",
+    "Sequential work cannot be divided arbitrarily."
+  ],
+  "limitations": [
+    "Independently partitionable work and targeted specialists may accelerate delivery.",
+    "The potential communication channel count is not actual communication traffic."
+  ],
+  "examples": [
+    {
+      "title": "Independent workstream",
+      "description": "A delayed team can benefit from a specialist who resolves a separable bottleneck without requiring substantial onboarding."
+    }
+  ],
+  "simulationId": "team-communication"
+}

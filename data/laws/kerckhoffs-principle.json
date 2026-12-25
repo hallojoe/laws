@@ -1,0 +1,57 @@
+{
+  "id": "law-348",
+  "slug": "kerckhoffs-principle",
+  "name": "Kerckhoffs's Principle",
+  "aliases": [
+    "Shannon's maxim"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "A cipher should stay secure even if everything but the key is public.",
+  "origin": {
+    "year": 1883,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c85ac77ba1078675",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7b9af2001e2c4722",
+    "src-d8c5910f3e4a3089",
+    "src-d8381f7f501ebc29"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "348",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Auguste Kerckhoffs",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle",
+    "legacyUrl": "lawtome/laws/kerckhoffs-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kerckhoffs-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

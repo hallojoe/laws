@@ -1,0 +1,57 @@
+{
+  "id": "law-614",
+  "slug": "the-bradford-hill-criteria",
+  "name": "The Bradford Hill Criteria",
+  "aliases": [
+    "Hill's criteria",
+    "Hill's viewpoints on causation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Nine viewpoints help judge whether an observed association is truly a cause, not just a correlation.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d905c41c05b694b2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2623bd6323a2ad11",
+    "src-7126c14aa3d32600"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bradford_Hill_criteria",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "614",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Austin Bradford Hill",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bradford_Hill_criteria",
+    "legacyUrl": "lawtome/laws/the-bradford-hill-criteria/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bradford-hill-criteria/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

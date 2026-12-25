@@ -1,0 +1,52 @@
+{
+  "id": "law-549",
+  "slug": "the-critical-period-hypothesis",
+  "name": "The Critical Period Hypothesis",
+  "aliases": [
+    "The critical period for language",
+    "The sensitive period"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "There is a window in early life when language is learned effortlessly, and it narrows with age.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-5705ec394f617e83",
+    "src-edf510488ce154e2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_period_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "549",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Critical_period_hypothesis",
+    "legacyUrl": "lawtome/laws/the-critical-period-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-critical-period-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

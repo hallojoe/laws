@@ -1,0 +1,58 @@
+{
+  "id": "law-1219",
+  "slug": "knuths-optimization-principle",
+  "name": "Knuth's Optimization Principle",
+  "aliases": [
+    "Premature optimization is the root of all evil",
+    "The root of all evil",
+    "Hoare's Dictum"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil, yet we should not pass up our opportunities in that critical 3%.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8e73224d431b83fb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8751f6fddaf6fffb",
+    "src-f32979b40fa7771a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Program_optimization",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1219",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Donald Knuth",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Program_optimization",
+    "legacyUrl": "lawtome/laws/knuths-optimization-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/knuths-optimization-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-127",
+  "slug": "allens-rule",
+  "name": "Allen's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Animals in colder climates tend to have shorter limbs and appendages.",
+  "origin": {
+    "year": 1877,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-92df32e8a38336ee",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b56b051aaaeaf974",
+    "src-5046d7b46669e8c2",
+    "src-338debbf94d2f9a5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Allen%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "127",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Joel Asaph Allen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Allen%27s_rule",
+    "legacyUrl": "lawtome/laws/allens-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/allens-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

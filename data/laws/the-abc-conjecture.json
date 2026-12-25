@@ -1,0 +1,52 @@
+{
+  "id": "law-1010",
+  "slug": "the-abc-conjecture",
+  "name": "The abc Conjecture",
+  "aliases": [
+    "Oesterlé-Masser conjecture",
+    "The abc conjecture"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "If a + b = c with a, b, c coprime, then c is rarely much bigger than the primes dividing abc.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-03b864ef10f64e45",
+    "src-a06958ef6fbf76f5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1010",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Abc_conjecture",
+    "legacyUrl": "lawtome/laws/the-abc-conjecture/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-abc-conjecture/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

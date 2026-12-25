@@ -1,0 +1,55 @@
+{
+  "id": "law-334",
+  "slug": "the-neutral-theory-of-molecular-evolution",
+  "name": "The Neutral Theory of Molecular Evolution",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Most molecular evolution is the random drift of changes that neither help nor harm.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ddc58cd45a457f02",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d8b52485547c5a23",
+    "src-635ca95f8e563985",
+    "src-c2dd6942787edb8c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Neutral_theory_of_molecular_evolution",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "334",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Motoo Kimura",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Neutral_theory_of_molecular_evolution",
+    "legacyUrl": "lawtome/laws/the-neutral-theory-of-molecular-evolution/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-neutral-theory-of-molecular-evolution/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

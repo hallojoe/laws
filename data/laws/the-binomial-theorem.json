@@ -1,0 +1,52 @@
+{
+  "id": "law-585",
+  "slug": "the-binomial-theorem",
+  "name": "The Binomial Theorem",
+  "aliases": [
+    "Binomial expansion",
+    "Newton's binomial theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A power of a sum expands into a tidy series whose coefficients are the rows of Pascal's triangle.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-50013df955bbda07",
+    "src-9e03f5ba41569b70"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "585",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Binomial_theorem",
+    "legacyUrl": "lawtome/laws/the-binomial-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-binomial-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

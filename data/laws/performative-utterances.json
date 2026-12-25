@@ -1,0 +1,57 @@
+{
+  "id": "law-974",
+  "slug": "performative-utterances",
+  "name": "Performative Utterances",
+  "aliases": [
+    "Performatives",
+    "Constatives versus performatives"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Some sentences don't describe an act; uttering them is the act, like I promise or I do.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-bf2ee2b16890314f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d6432b3e7ee69188",
+    "src-a70300cecf3d33f0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Performative_utterance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "974",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "J. L. Austin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Performative_utterance",
+    "legacyUrl": "lawtome/laws/performative-utterances/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/performative-utterances/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

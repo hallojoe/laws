@@ -1,0 +1,52 @@
+{
+  "id": "law-647",
+  "slug": "the-picture-superiority-effect",
+  "name": "The Picture Superiority Effect",
+  "aliases": [
+    "Pictures beat words",
+    "The image-memory advantage"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We remember pictures far better than the same ideas presented as words.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-77881013386efe29",
+    "src-9e6ab07a4681db5c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Picture_superiority_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "647",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Picture_superiority_effect",
+    "legacyUrl": "lawtome/laws/the-picture-superiority-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-picture-superiority-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

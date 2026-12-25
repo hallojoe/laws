@@ -1,0 +1,51 @@
+{
+  "id": "law-407",
+  "slug": "cell-theory",
+  "name": "Cell Theory",
+  "aliases": [
+    "The cell doctrine"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "All living things are made of cells, the basic unit of life, and every cell comes from a cell.",
+  "origin": {
+    "year": 1839,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-81732949b8f5e393",
+    "src-e67678ada2c8e683"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cell_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "407",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cell_theory",
+    "legacyUrl": "lawtome/laws/cell-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cell-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

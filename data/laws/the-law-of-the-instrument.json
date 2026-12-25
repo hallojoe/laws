@@ -1,0 +1,58 @@
+{
+  "id": "law-430",
+  "slug": "the-law-of-the-instrument",
+  "name": "The Law of the Instrument",
+  "aliases": [
+    "Maslow's hammer",
+    "The golden hammer",
+    "The law of the hammer"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "If the only tool you have is a hammer, everything starts to look like a nail.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-37942fae5c1f54ac",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-499352f06aa1de3e",
+    "src-acda917a9e6d4e88"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_the_instrument",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "430",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Abraham Kaplan and Abraham Maslow",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_the_instrument",
+    "legacyUrl": "lawtome/laws/the-law-of-the-instrument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-the-instrument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

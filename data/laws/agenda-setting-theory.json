@@ -1,0 +1,52 @@
+{
+  "id": "law-729",
+  "slug": "agenda-setting-theory",
+  "name": "Agenda-Setting Theory",
+  "aliases": [
+    "Agenda setting",
+    "The agenda-setting function"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The news may not tell you what to think, but it is stunningly good at telling you what to think about.",
+  "origin": {
+    "year": 1972,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8ee049e604f7b8dc",
+    "src-fbbe895ceeaa8176"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Agenda-setting_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "729",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Agenda-setting_theory",
+    "legacyUrl": "lawtome/laws/agenda-setting-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/agenda-setting-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

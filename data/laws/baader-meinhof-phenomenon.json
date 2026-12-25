@@ -1,0 +1,57 @@
+{
+  "id": "law-104",
+  "slug": "baader-meinhof-phenomenon",
+  "name": "The Baader–Meinhof Phenomenon",
+  "aliases": [
+    "The frequency illusion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Once you notice something, you start seeing it everywhere.",
+  "origin": {
+    "year": 2005,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8bef6d658d117143",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ffe08c14dc64438a",
+    "src-c9c8792bae17a591",
+    "src-57a4c78097f2d602"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Frequency_illusion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "104",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "The Baader–Meinhof group",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Frequency_illusion",
+    "legacyUrl": "lawtome/laws/baader-meinhof-phenomenon/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/baader-meinhof-phenomenon/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

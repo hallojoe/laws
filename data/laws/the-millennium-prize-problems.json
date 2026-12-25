@@ -1,0 +1,52 @@
+{
+  "id": "law-1012",
+  "slug": "the-millennium-prize-problems",
+  "name": "The Millennium Prize Problems",
+  "aliases": [
+    "The Clay Millennium Problems",
+    "The seven million-dollar problems"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Seven great open problems, each worth a million dollars, chosen for the year 2000.",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-dfc21f4681be8734",
+    "src-545e0743ab8c2615"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1012",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems",
+    "legacyUrl": "lawtome/laws/the-millennium-prize-problems/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-millennium-prize-problems/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

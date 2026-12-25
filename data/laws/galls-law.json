@@ -1,0 +1,59 @@
+{
+  "id": "law-038",
+  "slug": "galls-law",
+  "name": "Gall's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [
+    "complexity",
+    "systems-thinking",
+    "maintainability"
+  ],
+  "statement": "A complex system that works is invariably found to have evolved from a simple system that worked.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-67d564909a7295e2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-143a0f00094af532",
+    "src-60f70d269f252294",
+    "src-56bcf0ac72eca0e6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Gall_(author)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "038",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "John Gall",
+    "legacySameAs": "https://en.wikipedia.org/wiki/John_Gall_(author)",
+    "legacyUrl": "lawtome/laws/galls-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/galls-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

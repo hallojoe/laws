@@ -1,0 +1,52 @@
+{
+  "id": "law-541",
+  "slug": "the-latitudinal-diversity-gradient",
+  "name": "The Latitudinal Diversity Gradient",
+  "aliases": [
+    "The LDG",
+    "Ecology's oldest pattern"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Life is richest near the equator and thins toward the poles, but no one is sure exactly why.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-acdb4d8fee1700e5",
+    "src-eef6d3878462b7a1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Latitudinal_gradients_in_species_diversity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "541",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Latitudinal_gradients_in_species_diversity",
+    "legacyUrl": "lawtome/laws/the-latitudinal-diversity-gradient/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-latitudinal-diversity-gradient/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

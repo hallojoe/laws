@@ -1,0 +1,55 @@
+{
+  "id": "law-155",
+  "slug": "henrys-law",
+  "name": "Henry's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "The amount of a gas that dissolves in a liquid is proportional to its pressure.",
+  "origin": {
+    "year": 1803,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6beccb549275b95e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b5ed5a058cabe63f",
+    "src-9f57781c4329ec9a",
+    "src-4d9090355450249f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Henry%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "155",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "William Henry",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Henry%27s_law",
+    "legacyUrl": "lawtome/laws/henrys-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/henrys-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

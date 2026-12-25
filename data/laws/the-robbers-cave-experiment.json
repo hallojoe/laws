@@ -1,0 +1,52 @@
+{
+  "id": "law-842",
+  "slug": "the-robbers-cave-experiment",
+  "name": "The Robbers Cave Experiment",
+  "aliases": [
+    "Robbers Cave study",
+    "Sherif's summer-camp experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Two groups of boys at a summer camp turned hostile when made to compete, then reconciled only when forced to cooperate on shared goals.",
+  "origin": {
+    "year": 1954,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-072242b3ab059899",
+    "src-734646a212a5ba40"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Realistic_conflict_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "842",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Realistic_conflict_theory",
+    "legacyUrl": "lawtome/laws/the-robbers-cave-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-robbers-cave-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

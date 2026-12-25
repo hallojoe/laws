@@ -1,0 +1,59 @@
+{
+  "id": "law-716",
+  "slug": "giffen-good",
+  "name": "The Giffen Good",
+  "aliases": [
+    "Giffen paradox",
+    "The upward-sloping demand good",
+    "The Giffen Paradox",
+    "Giffen good"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A staple so central to the poor that they buy more of it as its price rises.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9e74d9ec61adc5a6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-660633c89df43202",
+    "src-eb2ad213ad9393b9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Giffen_good",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "716",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Giffen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Giffen_good",
+    "legacyUrl": "lawtome/laws/giffen-good/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/giffen-good/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

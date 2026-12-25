@@ -1,0 +1,52 @@
+{
+  "id": "law-672",
+  "slug": "the-philosophical-zombie",
+  "name": "The Philosophical Zombie",
+  "aliases": [
+    "The p-zombie",
+    "The zombie argument"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A being physically identical to you but with no inner experience at all seems at least conceivable, and that alone threatens the view that mind is nothing but matter.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1a3a2b83232f1915",
+    "src-30d6f9fd306280db"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Philosophical_zombie",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "672",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Philosophical_zombie",
+    "legacyUrl": "lawtome/laws/the-philosophical-zombie/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-philosophical-zombie/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

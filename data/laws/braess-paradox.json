@@ -1,0 +1,63 @@
+{
+  "id": "law-370",
+  "slug": "braess-paradox",
+  "name": "Braess's Paradox",
+  "aliases": [
+    "The Braess paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning",
+    "engineering",
+    "mathematics"
+  ],
+  "themes": [
+    "systems-thinking",
+    "complexity",
+    "bottlenecks"
+  ],
+  "statement": "Adding a road to a congested network can make everyone's journey slower.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-177ba32f008a1b8d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5ee4c6bded041f3b",
+    "src-456913916da5d62f",
+    "src-4b0ec81dc8000e43"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "370",
+    "legacyCategory": "planning",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Dietrich Braess",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+    "legacyUrl": "lawtome/laws/braess-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/braess-paradox/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

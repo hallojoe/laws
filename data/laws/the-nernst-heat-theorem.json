@@ -1,0 +1,54 @@
+{
+  "id": "law-1213",
+  "slug": "the-nernst-heat-theorem",
+  "name": "The Nernst Heat Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "For reactions among condensed phases, the entropy change approaches zero as the temperature approaches absolute zero.",
+  "origin": {
+    "year": 1906,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-772d144abe8dad44",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2e01bf1cf0a4e40e",
+    "src-0683eeca1df43ae0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nernst_heat_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1213",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Walther Nernst",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nernst_heat_theorem",
+    "legacyUrl": "lawtome/laws/the-nernst-heat-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nernst-heat-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

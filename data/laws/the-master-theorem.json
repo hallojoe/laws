@@ -1,0 +1,52 @@
+{
+  "id": "law-566",
+  "slug": "the-master-theorem",
+  "name": "The Master Theorem",
+  "aliases": [
+    "The master method",
+    "The divide-and-conquer recurrence theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "For a divide-and-conquer algorithm, compare the work of splitting to the work of recursing to read off its running time.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1787a4643b4cc842",
+    "src-aa4610b95a3ee0b3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "566",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)",
+    "legacyUrl": "lawtome/laws/the-master-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-master-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

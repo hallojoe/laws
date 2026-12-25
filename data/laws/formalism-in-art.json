@@ -1,0 +1,52 @@
+{
+  "id": "law-995",
+  "slug": "formalism-in-art",
+  "name": "Formalism in Art",
+  "aliases": [
+    "Aesthetic formalism",
+    "Significant form"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "What makes something art and gives it value is its form, not its subject matter or context.",
+  "origin": {
+    "year": 1914,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-5025896070f923f6",
+    "src-30026b3b3a89d3c5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Formalism_(art)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "995",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Formalism_(art)",
+    "legacyUrl": "lawtome/laws/formalism-in-art/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/formalism-in-art/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

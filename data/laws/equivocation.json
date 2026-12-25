@@ -1,0 +1,49 @@
+{
+  "id": "law-1066",
+  "slug": "equivocation",
+  "name": "Equivocation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "An argument secretly shifts the meaning of an ambiguous word between its premises and conclusion.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-41eeadc93e75a7d7",
+    "src-5c6496bb99080309"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Equivocation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1066",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Equivocation",
+    "legacyUrl": "lawtome/laws/equivocation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/equivocation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

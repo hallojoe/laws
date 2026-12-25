@@ -1,0 +1,54 @@
+{
+  "id": "law-1039",
+  "slug": "the-kuznets-curve",
+  "name": "The Kuznets Curve",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The Kuznets curve hypothesises that income inequality first rises then falls as a country’s economy develops, tracing an inverted U-shape.",
+  "origin": {
+    "year": 1955,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-491d1837a473bf0d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f7a72826c7b76b30",
+    "src-fc5aab4766a69d1d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kuznets_curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1039",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Simon Kuznets",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kuznets_curve",
+    "legacyUrl": "lawtome/laws/the-kuznets-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kuznets-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-938",
+  "slug": "foundationalism",
+  "name": "Foundationalism",
+  "aliases": [
+    "Foundationalist theory of justification"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Beliefs rest on a bedrock of basic beliefs that need no support from other beliefs.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-71f0a995108ee6d7",
+    "src-c3c9bf13b9b6b0f9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Foundationalism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "938",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Foundationalism",
+    "legacyUrl": "lawtome/laws/foundationalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/foundationalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

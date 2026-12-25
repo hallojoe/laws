@@ -1,0 +1,52 @@
+{
+  "id": "law-059",
+  "slug": "lindy-effect",
+  "name": "The Lindy Effect",
+  "aliases": [
+    "Lindy's Law"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "For non-perishable things, the longer something has already lasted, the longer it is likely to last.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ab54dc886c14e0f2",
+    "src-f495f2537ed8331d",
+    "src-af2366851a71c64b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lindy_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "059",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lindy_effect",
+    "legacyUrl": "lawtome/laws/lindy-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lindy-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

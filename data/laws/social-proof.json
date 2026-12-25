@@ -1,0 +1,52 @@
+{
+  "id": "law-705",
+  "slug": "social-proof",
+  "name": "Social Proof",
+  "aliases": [
+    "Informational social influence",
+    "The herd instinct"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Unsure what to do, people copy the crowd, trusting that others must know better.",
+  "origin": {
+    "year": 1984,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bccad86fdba9b3c9",
+    "src-47ae073982d96c4b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_proof",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "705",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Social_proof",
+    "legacyUrl": "lawtome/laws/social-proof/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/social-proof/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

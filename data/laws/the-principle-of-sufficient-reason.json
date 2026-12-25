@@ -1,0 +1,52 @@
+{
+  "id": "law-763",
+  "slug": "the-principle-of-sufficient-reason",
+  "name": "The Principle of Sufficient Reason",
+  "aliases": [
+    "PSR",
+    "Leibniz's principle of sufficient reason"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Nothing is so without a reason: everything that is has a sufficient reason why it is so.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-7caca5bb0a1af459",
+    "src-8c60287378be4719"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principle_of_sufficient_reason",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "763",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principle_of_sufficient_reason",
+    "legacyUrl": "lawtome/laws/the-principle-of-sufficient-reason/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-sufficient-reason/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-567",
+  "slug": "the-flp-impossibility",
+  "name": "The FLP Impossibility",
+  "aliases": [
+    "Fischer-Lynch-Paterson",
+    "The consensus impossibility result"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "In a fully asynchronous system, no deterministic protocol can guarantee agreement if even one process might crash.",
+  "origin": {
+    "year": 1985,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0be5866c4190e0fe",
+    "src-ffa3138c5705c262"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "567",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "legacyUrl": "lawtome/laws/the-flp-impossibility/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-flp-impossibility/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

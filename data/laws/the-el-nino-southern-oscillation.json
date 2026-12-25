@@ -1,0 +1,58 @@
+{
+  "id": "law-467",
+  "slug": "the-el-nino-southern-oscillation",
+  "name": "The El Nino-Southern Oscillation",
+  "aliases": [
+    "ENSO",
+    "El Nino and La Nina"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "The tropical Pacific swings every few years between a warm El Nino and a cool La Nina, reshaping weather worldwide.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e112dd1a9f57b5a8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-606f973b07eaaacd",
+    "src-d534b72248c5196c",
+    "src-562f075211167f6c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "467",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gilbert Walker and Jacob Bjerknes",
+    "legacySameAs": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation",
+    "legacyUrl": "lawtome/laws/the-el-nino-southern-oscillation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-el-nino-southern-oscillation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

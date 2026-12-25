@@ -1,0 +1,59 @@
+{
+  "id": "law-264",
+  "slug": "the-tragedy-of-the-commons",
+  "name": "The Tragedy of the Commons",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [
+    "incentives",
+    "systems-thinking",
+    "group-decisions"
+  ],
+  "statement": "Each user, gaining fully but sharing the cost, overuses a shared resource until it is ruined.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b2dbbfeefa0681b8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-133f7d61dbf6e9bf",
+    "src-8ce7a6842f4d2d9a",
+    "src-908ff057211afc65"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "264",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Garrett Hardin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+    "legacyUrl": "lawtome/laws/the-tragedy-of-the-commons/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tragedy-of-the-commons/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

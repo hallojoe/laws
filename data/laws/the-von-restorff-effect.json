@@ -1,0 +1,57 @@
+{
+  "id": "law-295",
+  "slug": "the-von-restorff-effect",
+  "name": "The Von Restorff Effect",
+  "aliases": [
+    "The isolation effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The one thing that stands out from the rest is the one you remember.",
+  "origin": {
+    "year": 1933,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4fa0e27b78cb1d51",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6fbbfa3fa5091a59",
+    "src-fef834c6cc0260ac",
+    "src-8351993df38d3feb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Von_Restorff_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "295",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hedwig von Restorff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Von_Restorff_effect",
+    "legacyUrl": "lawtome/laws/the-von-restorff-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-von-restorff-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

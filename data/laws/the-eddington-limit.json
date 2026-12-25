@@ -1,0 +1,59 @@
+{
+  "id": "law-528",
+  "slug": "the-eddington-limit",
+  "name": "The Eddington Limit",
+  "aliases": [
+    "The Eddington luminosity",
+    "The radiation-pressure limit",
+    "The Eddington Luminosity"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A star or accreting object can shine only so brightly before its own light blows its outer layers away.",
+  "origin": {
+    "year": 1926,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1b496377db771589",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f19e3a92b7f88984",
+    "src-07f0b6cc4e0afae6",
+    "src-0abe7a9fe65a48d1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eddington_luminosity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "528",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Arthur Eddington",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eddington_luminosity",
+    "legacyUrl": "lawtome/laws/the-eddington-limit/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eddington-limit/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

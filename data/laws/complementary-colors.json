@@ -1,0 +1,52 @@
+{
+  "id": "law-822",
+  "slug": "complementary-colors",
+  "name": "Complementary Colors",
+  "aliases": [
+    "Complementary colours",
+    "Opposite colors"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Opposite each other on the colour wheel, complements cancel to grey and, side by side, intensify.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-69c6e07c4483707a",
+    "src-3351d47cae9feb6a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Complementary_colors",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "822",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Complementary_colors",
+    "legacyUrl": "lawtome/laws/complementary-colors/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/complementary-colors/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

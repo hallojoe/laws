@@ -1,0 +1,54 @@
+{
+  "id": "law-132",
+  "slug": "hutbers-law",
+  "name": "Hutber's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Improvement means deterioration.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e6d16d2930e0af0f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-7a85804da19c2693",
+    "src-40966aa8bc934f2e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hutber%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "132",
+    "legacyCategory": "economics",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Patrick Hutber",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hutber%27s_law",
+    "legacyUrl": "lawtome/laws/hutbers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hutbers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

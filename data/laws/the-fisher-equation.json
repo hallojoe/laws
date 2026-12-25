@@ -1,0 +1,56 @@
+{
+  "id": "law-419",
+  "slug": "the-fisher-equation",
+  "name": "The Fisher Equation",
+  "aliases": [
+    "The Fisher relation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The nominal interest rate is roughly the real interest rate plus expected inflation.",
+  "origin": {
+    "year": 1896,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cbd5766173cefdab",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6750a98b9032d1f9",
+    "src-43c65da1aaed70ab"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fisher_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "419",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Irving Fisher",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fisher_equation",
+    "legacyUrl": "lawtome/laws/the-fisher-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fisher-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

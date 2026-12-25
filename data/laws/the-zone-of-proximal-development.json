@@ -1,0 +1,57 @@
+{
+  "id": "law-873",
+  "slug": "the-zone-of-proximal-development",
+  "name": "The Zone of Proximal Development",
+  "aliases": [
+    "ZPD",
+    "Vygotsky's zone of proximal development"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "There is a range of tasks a learner cannot yet do alone but can do with guidance, where learning best happens.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-98f68c6e30236140",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8c816c35868ae677",
+    "src-747f2addbaaa9a9f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zone_of_proximal_development",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "873",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Lev Vygotsky",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zone_of_proximal_development",
+    "legacyUrl": "lawtome/laws/the-zone-of-proximal-development/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-zone-of-proximal-development/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "law-343",
+  "slug": "survivorship-bias",
+  "name": "Survivorship Bias",
+  "aliases": [],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Studying only the winners misleads you, because the losers vanished from view.",
+  "origin": {
+    "year": 1943,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-78380e698835a88f",
+    "src-ad9b82673e219729",
+    "src-60b59e807721f7f2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "343",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Survivorship_bias",
+    "legacyUrl": "lawtome/laws/survivorship-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/survivorship-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

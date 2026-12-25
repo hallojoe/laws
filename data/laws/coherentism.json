@@ -1,0 +1,51 @@
+{
+  "id": "law-939",
+  "slug": "coherentism",
+  "name": "Coherentism",
+  "aliases": [
+    "Coherence theory of justification"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A belief is justified by cohering with a web of other beliefs, not by resting on foundations.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e2374f490f01595f",
+    "src-6c0eb5ac6420ab6a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coherentism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "939",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Coherentism",
+    "legacyUrl": "lawtome/laws/coherentism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/coherentism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

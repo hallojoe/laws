@@ -1,0 +1,56 @@
+{
+  "id": "law-887",
+  "slug": "the-harm-principle",
+  "name": "The Harm Principle",
+  "aliases": [
+    "Mill's harm principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The only justification for using power over someone against their will is to prevent harm to others.",
+  "origin": {
+    "year": 1859,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-287248ebff119d5d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8b162ad9631e291b",
+    "src-613926ac17b04aba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Harm_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "887",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "John Stuart Mill",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Harm_principle",
+    "legacyUrl": "lawtome/laws/the-harm-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harm-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

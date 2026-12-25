@@ -1,0 +1,54 @@
+{
+  "id": "law-208",
+  "slug": "the-laffer-curve",
+  "name": "The Laffer Curve",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Beyond some tax rate, raising it further brings in less revenue, not more.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c66175f76973b21d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-eee070a706f32d51",
+    "src-06f85c75ddf130a7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Laffer_curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "208",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Arthur Laffer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Laffer_curve",
+    "legacyUrl": "lawtome/laws/the-laffer-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-laffer-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

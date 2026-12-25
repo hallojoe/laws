@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hallojoe/laws/schemas/manifest.schema.json",
+  "title": "manifest record schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0.0"
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "datasetId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licenseUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generated": {
+          "type": "string",
+          "minLength": 1
+        },
+        "upstream": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "snapshot": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyCompatibilityPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyCount": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "datasetId",
+        "name",
+        "license",
+        "licenseUrl",
+        "attribution",
+        "generated",
+        "upstream",
+        "snapshot",
+        "legacyCompatibilityPath",
+        "legacyCount"
+      ],
+      "additionalProperties": false
+    },
+    "paths": {
+      "type": "object",
+      "properties": {
+        "laws": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationships": {
+          "type": "string",
+          "minLength": 1
+        },
+        "people": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domains": {
+          "type": "string",
+          "minLength": 1
+        },
+        "themes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "collections": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "laws",
+        "sources",
+        "relationships",
+        "people",
+        "domains",
+        "themes",
+        "collections"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "provenance",
+    "paths"
+  ],
+  "additionalProperties": false
+}

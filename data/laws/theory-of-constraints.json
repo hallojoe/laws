@@ -1,0 +1,54 @@
+{
+  "id": "law-ext-theory-of-constraints",
+  "slug": "theory-of-constraints",
+  "name": "Theory of Constraints",
+  "aliases": [
+    "TOC",
+    "Goldratt's Theory of Constraints"
+  ],
+  "type": "framework",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "engineering",
+    "economics"
+  ],
+  "themes": [
+    "bottlenecks",
+    "systems-thinking",
+    "productivity",
+    "throughput"
+  ],
+  "statement": "Improve overall performance by identifying and addressing the constraints on the system's goal.",
+  "summary": "Local improvements are not equivalent to improving system-wide throughput.",
+  "limitations": [
+    "A constraint can move over time and may be market demand or policy rather than physical capacity."
+  ],
+  "origin": {
+    "year": 1984,
+    "yearPrecision": "reported",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-c967f45c0c4ec006",
+        "role": "popularized-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-d3b7ef6823132a06",
+    "src-447109e5657804af"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

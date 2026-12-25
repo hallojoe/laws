@@ -1,0 +1,58 @@
+{
+  "id": "law-787",
+  "slug": "the-marangoni-effect",
+  "name": "The Marangoni Effect",
+  "aliases": [
+    "Gibbs-Marangoni effect",
+    "Marangoni convection",
+    "Tears of wine"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A difference in surface tension drives liquid to flow from the slack surface toward the taut one.",
+  "origin": {
+    "year": 1865,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-605dde6815ad10c2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-dcb0aa9eb7e932b8",
+    "src-7a9dd4460055b69c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marangoni_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "787",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Carlo Marangoni",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Marangoni_effect",
+    "legacyUrl": "lawtome/laws/the-marangoni-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-marangoni-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

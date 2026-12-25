@@ -1,0 +1,49 @@
+{
+  "id": "law-1070",
+  "slug": "poisoning-the-well",
+  "name": "Poisoning the Well",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Poisoning the well discredits a speaker in advance by presenting negative information about them before they can speak.",
+  "origin": {
+    "year": 1864,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e228fc2017154656",
+    "src-db27d003fdacd56d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisoning_the_well",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1070",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Poisoning_the_well",
+    "legacyUrl": "lawtome/laws/poisoning-the-well/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/poisoning-the-well/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

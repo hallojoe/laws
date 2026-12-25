@@ -1,0 +1,57 @@
+{
+  "id": "law-659",
+  "slug": "the-no-true-scotsman",
+  "name": "The No True Scotsman",
+  "aliases": [
+    "Appeal to purity",
+    "The no-true-Scotsman move"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "When a counterexample refutes your generalization, redefine the category so it no longer counts.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6eafc3ac1eba1aae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-bea650c5963f5b0b",
+    "src-f19a186c01fd8daa"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/No_true_Scotsman",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "659",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Antony Flew",
+    "legacySameAs": "https://en.wikipedia.org/wiki/No_true_Scotsman",
+    "legacyUrl": "lawtome/laws/the-no-true-scotsman/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-no-true-scotsman/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

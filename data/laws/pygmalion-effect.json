@@ -1,0 +1,57 @@
+{
+  "id": "law-107",
+  "slug": "pygmalion-effect",
+  "name": "The Pygmalion Effect",
+  "aliases": [
+    "The Rosenthal effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Higher expectations of a person tend to raise their performance.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-04931b3a49eee598",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c26d7e632a7df6d9",
+    "src-ad9bc07eb5b08288",
+    "src-18cab77856d8d55e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pygmalion_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "107",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Pygmalion of Greek myth",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pygmalion_effect",
+    "legacyUrl": "lawtome/laws/pygmalion-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pygmalion-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

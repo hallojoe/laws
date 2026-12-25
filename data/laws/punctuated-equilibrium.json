@@ -1,0 +1,53 @@
+{
+  "id": "law-536",
+  "slug": "punctuated-equilibrium",
+  "name": "Punctuated Equilibrium",
+  "aliases": [
+    "Punctuated equilibria",
+    "The stasis-and-jump model"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "In the fossil record, species mostly stay unchanged for ages, then shift rapidly during brief bursts of speciation.",
+  "origin": {
+    "year": 1972,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c22a04b1482c53c7",
+    "src-cf3500f9da8d56b7",
+    "src-3796f792032d0cb0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "536",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Punctuated_equilibrium",
+    "legacyUrl": "lawtome/laws/punctuated-equilibrium/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/punctuated-equilibrium/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

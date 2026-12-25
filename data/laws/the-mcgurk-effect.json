@@ -1,0 +1,54 @@
+{
+  "id": "law-261",
+  "slug": "the-mcgurk-effect",
+  "name": "The McGurk Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "What you see a mouth doing changes what you hear it say.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b63eb829bedce0ab",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7ac10aedc905b78b",
+    "src-bf8e3d38bfd112ea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McGurk_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "261",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Harry McGurk and John MacDonald",
+    "legacySameAs": "https://en.wikipedia.org/wiki/McGurk_effect",
+    "legacyUrl": "lawtome/laws/the-mcgurk-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mcgurk-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

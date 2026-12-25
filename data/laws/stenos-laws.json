@@ -1,0 +1,54 @@
+{
+  "id": "law-1122",
+  "slug": "stenos-laws",
+  "name": "Steno's Laws of Stratigraphy",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Steno held that sedimentary layers form horizontally, extend continuously outward, and stack with the oldest at the bottom and youngest on top.",
+  "origin": {
+    "year": 1669,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-47afc6b7507ceb4d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6f9cc3afb70758d1",
+    "src-9a4635eca0f58b4a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Steno",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1122",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Nicolas Steno",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nicolas_Steno",
+    "legacyUrl": "lawtome/laws/stenos-laws/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/stenos-laws/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

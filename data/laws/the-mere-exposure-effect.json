@@ -1,0 +1,57 @@
+{
+  "id": "law-244",
+  "slug": "the-mere-exposure-effect",
+  "name": "The Mere-Exposure Effect",
+  "aliases": [
+    "The familiarity principle"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The more often we encounter something, the more we tend to like it.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0dede58e583cbd7c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b4d170596b28a1bb",
+    "src-d057b6b3be498e51",
+    "src-fce5b0e1a2beeb4f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mere-exposure_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "244",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Zajonc",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mere-exposure_effect",
+    "legacyUrl": "lawtome/laws/the-mere-exposure-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mere-exposure-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

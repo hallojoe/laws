@@ -1,0 +1,52 @@
+{
+  "id": "law-885",
+  "slug": "the-social-contract",
+  "name": "The Social Contract",
+  "aliases": [
+    "Social contract theory",
+    "Contractarianism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Governments are legitimate only by the consent of the governed, as if founded on an agreement among them.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-0c4f0e616e6892a3",
+    "src-fd981f80a12a0186"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_contract",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "885",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Social_contract",
+    "legacyUrl": "lawtome/laws/the-social-contract/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-social-contract/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

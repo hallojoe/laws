@@ -1,0 +1,52 @@
+{
+  "id": "law-708",
+  "slug": "the-door-in-the-face-technique",
+  "name": "The Door-in-the-Face Technique",
+  "aliases": [
+    "Door in the face",
+    "The DITF technique"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Ask for far too much first, get refused, then the real, smaller request suddenly seems reasonable.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d461df0221fdf698",
+    "src-650c6e9c5e8fd042"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Door-in-the-face_technique",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "708",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Door-in-the-face_technique",
+    "legacyUrl": "lawtome/laws/the-door-in-the-face-technique/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-door-in-the-face-technique/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

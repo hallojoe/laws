@@ -1,0 +1,54 @@
+{
+  "id": "law-1127",
+  "slug": "codds-twelve-rules",
+  "name": "Codd's Twelve Rules",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Codd's twelve rules define thirteen requirements, numbered 0 through 12, that a database system must satisfy to be considered truly relational.",
+  "origin": {
+    "year": 1985,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-51c4077c93743176",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2102c5e4bbc891a2",
+    "src-533b4962a0125fd4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Codd%27s_12_rules",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1127",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Edgar F. Codd",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Codd%27s_12_rules",
+    "legacyUrl": "lawtome/laws/codds-twelve-rules/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/codds-twelve-rules/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

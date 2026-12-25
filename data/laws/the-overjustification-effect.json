@@ -1,0 +1,52 @@
+{
+  "id": "law-715",
+  "slug": "the-overjustification-effect",
+  "name": "The Overjustification Effect",
+  "aliases": [
+    "Overjustification",
+    "The undermining effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Pay people for something they already loved doing, and their inner motivation for it can wither.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a24cdc79572a1dff",
+    "src-2a29ec08883dd6ba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Overjustification_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "715",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Overjustification_effect",
+    "legacyUrl": "lawtome/laws/the-overjustification-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-overjustification-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

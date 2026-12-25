@@ -1,0 +1,57 @@
+{
+  "id": "law-607",
+  "slug": "the-de-broglie-wavelength",
+  "name": "The de Broglie Wavelength",
+  "aliases": [
+    "Matter waves",
+    "The wave nature of matter"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Every particle has a wavelength, equal to Planck's constant divided by its momentum.",
+  "origin": {
+    "year": 1924,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9935baf605200258",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-74133046b5129348",
+    "src-57541696d8499498"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Matter_wave",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "607",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Louis de Broglie",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Matter_wave",
+    "legacyUrl": "lawtome/laws/the-de-broglie-wavelength/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-de-broglie-wavelength/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

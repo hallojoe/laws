@@ -1,0 +1,53 @@
+{
+  "id": "law-766",
+  "slug": "the-steel-man",
+  "name": "The Steel Man",
+  "aliases": [
+    "Steelmanning",
+    "Steelman argument",
+    "The steelman"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Before you refute an argument, rebuild it into the strongest version its holder could give.",
+  "origin": {
+    "year": 2011,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e38093dfce098381",
+    "src-92cdb9bab4dabe2c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Straw_man",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "766",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Straw_man",
+    "legacyUrl": "lawtome/laws/the-steel-man/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-steel-man/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

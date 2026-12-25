@@ -1,0 +1,52 @@
+{
+  "id": "law-759",
+  "slug": "the-principle-of-charity",
+  "name": "The Principle of Charity",
+  "aliases": [
+    "Charitable interpretation",
+    "Principle of rational accommodation"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Interpret others by assuming their statements are rational and true, taking the strongest reading available.",
+  "origin": {
+    "year": 1959,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b98235c216ffdcf0",
+    "src-7a659a0f4fa33f65"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principle_of_charity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "759",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principle_of_charity",
+    "legacyUrl": "lawtome/laws/the-principle-of-charity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-charity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

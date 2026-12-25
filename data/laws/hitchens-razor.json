@@ -1,0 +1,54 @@
+{
+  "id": "law-352",
+  "slug": "hitchens-razor",
+  "name": "Hitchens's Razor",
+  "aliases": [],
+  "type": "razor",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "What can be asserted without evidence can be dismissed without evidence.",
+  "origin": {
+    "year": 2007,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a48af1c8973a82de",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-3a0a9b628646b7c8",
+    "src-965a85c91c69d807"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hitchens%27s_razor",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "352",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Christopher Hitchens",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hitchens%27s_razor",
+    "legacyUrl": "lawtome/laws/hitchens-razor/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hitchens-razor/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

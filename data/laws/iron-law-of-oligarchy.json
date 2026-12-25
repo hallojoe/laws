@@ -1,0 +1,55 @@
+{
+  "id": "law-081",
+  "slug": "iron-law-of-oligarchy",
+  "name": "The Iron Law of Oligarchy",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Who says organization, says oligarchy.",
+  "origin": {
+    "year": 1911,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c9aa73b430d3bc52",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-3e82ec060e6243e8",
+    "src-e042b500475c3386",
+    "src-c7aef577544cca91"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Iron_law_of_oligarchy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "081",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Robert Michels",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Iron_law_of_oligarchy",
+    "legacyUrl": "lawtome/laws/iron-law-of-oligarchy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/iron-law-of-oligarchy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

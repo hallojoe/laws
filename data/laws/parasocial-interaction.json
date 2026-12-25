@@ -1,0 +1,52 @@
+{
+  "id": "law-740",
+  "slug": "parasocial-interaction",
+  "name": "Parasocial Interaction",
+  "aliases": [
+    "Parasocial relationship",
+    "Intimacy at a distance"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The one-sided sense of friendship a viewer feels toward a media figure who does not know they exist.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6782c3b9356e471f",
+    "src-df869de0d1d95396"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Parasocial_interaction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "740",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Parasocial_interaction",
+    "legacyUrl": "lawtome/laws/parasocial-interaction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/parasocial-interaction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

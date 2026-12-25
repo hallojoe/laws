@@ -1,0 +1,56 @@
+{
+  "id": "law-899",
+  "slug": "the-looking-glass-self",
+  "name": "The Looking-Glass Self",
+  "aliases": [
+    "Cooley's looking-glass self"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "We come to see ourselves as we imagine others see us, forming our self-image in their reflected gaze.",
+  "origin": {
+    "year": 1902,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f704ce628ead6860",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e021b27a5597fdf8",
+    "src-fc2118f57c3aa2f7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Looking-glass_self",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "899",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Charles Horton Cooley",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Looking-glass_self",
+    "legacyUrl": "lawtome/laws/the-looking-glass-self/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-looking-glass-self/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1089",
+  "slug": "the-stolper-samuelson-theorem",
+  "name": "The Stolper–Samuelson Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A rise in the relative price of a good raises the real return to the factor used intensively in producing it, and lowers the real return to the other factor.",
+  "origin": {
+    "year": 1941,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ca92c84f634cff85",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6f741414cec6bf16",
+    "src-34178acd9785c333"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stolper%E2%80%93Samuelson_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1089",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Wolfgang Stolper and Paul Samuelson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stolper%E2%80%93Samuelson_theorem",
+    "legacyUrl": "lawtome/laws/the-stolper-samuelson-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stolper-samuelson-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

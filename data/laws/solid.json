@@ -1,0 +1,52 @@
+{
+  "id": "law-1220",
+  "slug": "solid",
+  "name": "SOLID",
+  "aliases": [
+    "The SOLID principles",
+    "The first five principles of object-oriented design"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Five design principles (single responsibility, open–closed, Liskov substitution, interface segregation and dependency inversion) meant together to keep object-oriented code understandable and changeable.",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-19d503440ad369aa",
+    "src-696102ad2d3f5737"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SOLID",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1220",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/SOLID",
+    "legacyUrl": "lawtome/laws/solid/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/solid/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

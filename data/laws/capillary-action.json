@@ -1,0 +1,53 @@
+{
+  "id": "law-792",
+  "slug": "capillary-action",
+  "name": "Capillary Action",
+  "aliases": [
+    "Capillarity",
+    "Capillary rise",
+    "Wicking"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Liquid climbs a narrow tube on its own, drawn up by its attraction to the walls.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0c683b2a0e3d3294",
+    "src-e39bfda6027c22a0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capillary_action",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "792",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Capillary_action",
+    "legacyUrl": "lawtome/laws/capillary-action/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/capillary-action/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

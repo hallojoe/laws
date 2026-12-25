@@ -1,0 +1,57 @@
+{
+  "id": "law-893",
+  "slug": "negative-and-positive-liberty",
+  "name": "Negative and Positive Liberty",
+  "aliases": [
+    "Two concepts of liberty",
+    "Berlin's two liberties"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Freedom can mean being left alone by others, or being master of oneself, and the two can pull apart.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cbf0e5320bd56ba8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-9612b3fc4c7f3772",
+    "src-f03db55c5f8d1532"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Negative_liberty",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "893",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Isaiah Berlin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Negative_liberty",
+    "legacyUrl": "lawtome/laws/negative-and-positive-liberty/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/negative-and-positive-liberty/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

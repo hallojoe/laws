@@ -1,0 +1,57 @@
+{
+  "id": "law-802",
+  "slug": "the-oort-cloud",
+  "name": "The Oort Cloud",
+  "aliases": [
+    "Öpik-Oort cloud",
+    "The cometary cloud"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Far beyond the planets, a vast shell of icy bodies wraps the Sun and feeds long comets.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ed9ea6f638133250",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-76c1fb48f7d2c796",
+    "src-5f6e97419a4e99db"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Oort_cloud",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "802",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Jan Oort",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Oort_cloud",
+    "legacyUrl": "lawtome/laws/the-oort-cloud/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-oort-cloud/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

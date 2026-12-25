@@ -1,0 +1,52 @@
+{
+  "id": "law-954",
+  "slug": "underdetermination",
+  "name": "Underdetermination",
+  "aliases": [
+    "Underdetermination of theory by evidence",
+    "The underdetermination thesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The evidence never quite forces one theory on us: rival theories can fit the same facts.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-054f2bd50b9cf3df",
+    "src-afa7135500845a2f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Underdetermination",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "954",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Underdetermination",
+    "legacyUrl": "lawtome/laws/underdetermination/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/underdetermination/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

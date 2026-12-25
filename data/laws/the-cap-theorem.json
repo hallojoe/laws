@@ -1,0 +1,56 @@
+{
+  "id": "law-229",
+  "slug": "the-cap-theorem",
+  "name": "The CAP Theorem",
+  "aliases": [
+    "Brewer's theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "When the network splits, a distributed store must choose between staying consistent and staying available.",
+  "origin": {
+    "year": 2002,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-60a288117f6b4c2b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-dd640c0492839e56",
+    "src-8fd1fbc6a44e1b2c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "229",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Eric Brewer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/CAP_theorem",
+    "legacyUrl": "lawtome/laws/the-cap-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cap-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

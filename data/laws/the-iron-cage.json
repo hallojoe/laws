@@ -1,0 +1,57 @@
+{
+  "id": "law-904",
+  "slug": "the-iron-cage",
+  "name": "The Iron Cage",
+  "aliases": [
+    "Stahlhartes Gehäuse",
+    "Weber's iron cage"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Modern life traps us in a rationalized order of rules and efficiency that is hard to escape.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-32c520006fb66daa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6e5e41c94978477b",
+    "src-d80d3e6fc90f415d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Iron_cage",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "904",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Max Weber",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Iron_cage",
+    "legacyUrl": "lawtome/laws/the-iron-cage/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-iron-cage/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-511",
+  "slug": "mays-theorem",
+  "name": "May's Theorem",
+  "aliases": [
+    "May's characterization of majority rule",
+    "The majority-rule theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "For a choice between just two options, simple majority rule is the only method that treats voters and options fairly and responds the right way to a switched vote.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0d474e7ce5d793f2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-08e8a276a43da1b0",
+    "src-6e1c45c163f586ff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/May%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "511",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Kenneth O. May",
+    "legacySameAs": "https://en.wikipedia.org/wiki/May%27s_theorem",
+    "legacyUrl": "lawtome/laws/mays-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mays-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

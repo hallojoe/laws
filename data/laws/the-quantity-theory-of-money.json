@@ -1,0 +1,55 @@
+{
+  "id": "law-322",
+  "slug": "the-quantity-theory-of-money",
+  "name": "The Quantity Theory of Money",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Print more money and, other things equal, prices rise in proportion.",
+  "origin": {
+    "year": 1911,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cbd5766173cefdab",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-858fc7f2042a1904",
+    "src-38f5cfdc9a6496a6",
+    "src-62adf30cac301dca"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantity_theory_of_money",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "322",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Irving Fisher",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Quantity_theory_of_money",
+    "legacyUrl": "lawtome/laws/the-quantity-theory-of-money/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-quantity-theory-of-money/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

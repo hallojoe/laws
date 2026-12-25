@@ -1,0 +1,57 @@
+{
+  "id": "law-588",
+  "slug": "cantors-diagonal-argument",
+  "name": "Cantor's Diagonal Argument",
+  "aliases": [
+    "The diagonal method",
+    "Cantor's diagonalization"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "List all the real numbers you like; a new one built from the diagonal is always missing.",
+  "origin": {
+    "year": 1891,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4dabfa54fd49758a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ad89dc52603cc528",
+    "src-a8fa3bdcb4fd5de2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "588",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Georg Cantor",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument",
+    "legacyUrl": "lawtome/laws/cantors-diagonal-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cantors-diagonal-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

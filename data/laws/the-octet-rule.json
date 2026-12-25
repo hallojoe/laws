@@ -1,0 +1,57 @@
+{
+  "id": "law-278",
+  "slug": "the-octet-rule",
+  "name": "The Octet Rule",
+  "aliases": [
+    "The rule of eight"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Atoms bond so as to surround themselves with eight valence electrons.",
+  "origin": {
+    "year": 1919,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d14b77c51a115367",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-11c8523171ef8d63",
+    "src-ee25852061ae92b2",
+    "src-efe7a30506ea22af"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Octet_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "278",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Irving Langmuir",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Octet_rule",
+    "legacyUrl": "lawtome/laws/the-octet-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-octet-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

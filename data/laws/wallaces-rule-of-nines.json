@@ -1,0 +1,54 @@
+{
+  "id": "law-1177",
+  "slug": "wallaces-rule-of-nines",
+  "name": "Wallace's Rule of Nines",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "In adults each arm is 9%, each leg 18%, the front and back torso 18% each, and the head 9% of total body surface area.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-49f5381ca2e9c2e6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d73eb505faabaf0b",
+    "src-a53603dcd6acc84e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wallace_rule_of_nines",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1177",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Alexander Burns Wallace",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wallace_rule_of_nines",
+    "legacyUrl": "lawtome/laws/wallaces-rule-of-nines/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wallaces-rule-of-nines/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-121",
+  "slug": "dollos-law",
+  "name": "Dollo's Law of Irreversibility",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Evolution does not retrace its steps: a lost complex structure is essentially never regained exactly.",
+  "origin": {
+    "year": 1893,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ead45b9157ae2023",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-948d7b78df4bc432",
+    "src-f949029d859cea2f",
+    "src-548f24461efe99d8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dollo%27s_law_of_irreversibility",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "121",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Louis Dollo",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dollo%27s_law_of_irreversibility",
+    "legacyUrl": "lawtome/laws/dollos-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dollos-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

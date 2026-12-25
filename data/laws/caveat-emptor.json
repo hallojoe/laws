@@ -1,0 +1,52 @@
+{
+  "id": "law-636",
+  "slug": "caveat-emptor",
+  "name": "Caveat Emptor",
+  "aliases": [
+    "Let the buyer beware",
+    "The buyer-beware principle"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Let the buyer beware: inspect before you buy, for the risk of hidden defects is yours.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-5f83ac918ca3e5eb",
+    "src-a1bbc9ac9746eb36"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Caveat_emptor",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "636",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Caveat_emptor",
+    "legacyUrl": "lawtome/laws/caveat-emptor/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/caveat-emptor/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

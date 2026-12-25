@@ -1,0 +1,49 @@
+{
+  "id": "law-1126",
+  "slug": "paxos",
+  "name": "Paxos",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Paxos is a family of protocols that let a network of unreliable processors reach consensus on a single value.",
+  "origin": {
+    "year": 1998,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3051ebe73e46a48d",
+    "src-a4de345c4c80947e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1126",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "legacyUrl": "lawtome/laws/paxos/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/paxos/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

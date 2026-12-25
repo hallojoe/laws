@@ -1,0 +1,57 @@
+{
+  "id": "law-544",
+  "slug": "taylors-law",
+  "name": "Taylor's Law",
+  "aliases": [
+    "Taylor's power law",
+    "The law of the mean"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Across sampled populations, the variance in a species' abundance grows as a power of its mean abundance.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-bef0c83ba7e4d029",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-09144c51e0119423",
+    "src-1407097d60b3015b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Taylor%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "544",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lionel Roy Taylor",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Taylor%27s_law",
+    "legacyUrl": "lawtome/laws/taylors-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/taylors-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

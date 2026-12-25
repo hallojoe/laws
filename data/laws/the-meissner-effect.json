@@ -1,0 +1,57 @@
+{
+  "id": "law-606",
+  "slug": "the-meissner-effect",
+  "name": "The Meissner Effect",
+  "aliases": [
+    "Meissner-Ochsenfeld effect",
+    "Superconducting flux expulsion"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "When a material turns superconducting, it actively pushes the magnetic field out of its interior.",
+  "origin": {
+    "year": 1933,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d3e79770148f3b7e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0244804759f97c2d",
+    "src-4e0059a9ed6624f3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Meissner_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "606",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Walther Meissner",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Meissner_effect",
+    "legacyUrl": "lawtome/laws/the-meissner-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-meissner-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

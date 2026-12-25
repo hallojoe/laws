@@ -1,0 +1,55 @@
+{
+  "id": "law-166",
+  "slug": "braggs-law",
+  "name": "Bragg's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "X-rays reflect strongly off crystal planes only at angles set by their spacing.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5761fbc1ddfbc417",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-279fdd503a13840e",
+    "src-113019c095f2e51e",
+    "src-fd8d9e29a88b59f3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bragg%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "166",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "William Lawrence Bragg and William Henry Bragg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bragg%27s_law",
+    "legacyUrl": "lawtome/laws/braggs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/braggs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

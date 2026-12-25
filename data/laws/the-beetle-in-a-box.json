@@ -1,0 +1,52 @@
+{
+  "id": "law-668",
+  "slug": "the-beetle-in-a-box",
+  "name": "The Beetle in a Box",
+  "aliases": [
+    "Wittgenstein's beetle",
+    "The beetle-in-a-box argument"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If everyone had a box no one else could look into, the word for what is inside could not get its meaning from the thing itself.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-752f588d741d5513",
+    "src-1f593188d8525e82"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Private_language_argument",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "668",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Private_language_argument",
+    "legacyUrl": "lawtome/laws/the-beetle-in-a-box/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-beetle-in-a-box/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

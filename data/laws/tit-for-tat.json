@@ -1,0 +1,54 @@
+{
+  "id": "law-269",
+  "slug": "tit-for-tat",
+  "name": "Tit for Tat",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Start by cooperating, then do whatever the other did last.",
+  "origin": {
+    "year": 1981,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-04b5dd53fe8713f1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-842e626fbe75df19",
+    "src-b91918c81d978a3e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tit_for_tat",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "269",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Anatol Rapoport",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tit_for_tat",
+    "legacyUrl": "lawtome/laws/tit-for-tat/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/tit-for-tat/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-681",
+  "slug": "buridans-ass",
+  "name": "Buridan's Ass",
+  "aliases": [
+    "Buridan's donkey",
+    "The ass between two haystacks"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A donkey placed exactly between two identical piles of hay, with no reason to prefer either, would starve unable to choose.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5d941898f0e1bb3e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-5472944b869d4469",
+    "src-613cc0fefb6f7ccc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Buridan%27s_ass",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "681",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Jean Buridan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Buridan%27s_ass",
+    "legacyUrl": "lawtome/laws/buridans-ass/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/buridans-ass/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

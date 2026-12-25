@@ -1,0 +1,53 @@
+{
+  "id": "law-799",
+  "slug": "gravity-assist",
+  "name": "Gravity Assist",
+  "aliases": [
+    "Gravitational slingshot",
+    "Swing-by",
+    "Planetary flyby"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A spacecraft steals a sliver of a moving planet's motion to change its own speed for free.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-58e2290a9cf0bfd8",
+    "src-72c1ee165ed255e0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gravity_assist",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "799",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gravity_assist",
+    "legacyUrl": "lawtome/laws/gravity-assist/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gravity-assist/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

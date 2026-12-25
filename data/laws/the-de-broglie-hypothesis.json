@@ -1,0 +1,55 @@
+{
+  "id": "law-285",
+  "slug": "the-de-broglie-hypothesis",
+  "name": "The de Broglie Hypothesis",
+  "aliases": [],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "All matter has a wavelength, inversely proportional to its momentum.",
+  "origin": {
+    "year": 1924,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9935baf605200258",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4808319a7a45d0c8",
+    "src-7188c5c5be7fde83",
+    "src-51cb400a1ecbe640"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Matter_wave",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "285",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Louis de Broglie",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Matter_wave",
+    "legacyUrl": "lawtome/laws/the-de-broglie-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-de-broglie-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-403",
+  "slug": "the-bandwagon-effect",
+  "name": "The Bandwagon Effect",
+  "aliases": [
+    "Jumping on the bandwagon"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The more people adopt something, the more others adopt it, just because others have.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4667d1d394b3c439",
+    "src-e3015e8503237c03"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bandwagon_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "403",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bandwagon_effect",
+    "legacyUrl": "lawtome/laws/the-bandwagon-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bandwagon-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

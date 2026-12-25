@@ -1,0 +1,51 @@
+{
+  "id": "law-985",
+  "slug": "presentism",
+  "name": "Presentism",
+  "aliases": [
+    "Presentism about time"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Only the present exists; the past is gone and the future not yet real.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1d728c95dca42f47",
+    "src-d0f97d22a83f7468"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Presentism_(philosophy_of_time)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "985",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Presentism_(philosophy_of_time)",
+    "legacyUrl": "lawtome/laws/presentism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/presentism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

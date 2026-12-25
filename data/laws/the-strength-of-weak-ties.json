@@ -1,0 +1,57 @@
+{
+  "id": "law-503",
+  "slug": "the-strength-of-weak-ties",
+  "name": "The Strength of Weak Ties",
+  "aliases": [
+    "Granovetter's weak ties",
+    "Weak-tie theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Acquaintances, not close friends, are often the ones who bring you genuinely new information.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7a20cfc1db11b1ff",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-40766a1d4d396f17",
+    "src-54d2ada165b2d39f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Interpersonal_ties",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "503",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Mark Granovetter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Interpersonal_ties",
+    "legacyUrl": "lawtome/laws/the-strength-of-weak-ties/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-strength-of-weak-ties/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

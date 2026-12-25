@@ -1,0 +1,54 @@
+{
+  "id": "law-262",
+  "slug": "the-prisoners-dilemma",
+  "name": "The Prisoner's Dilemma",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Two rational players, each better off betraying, both betray and end up worse than if they had cooperated.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-16752cb756af854d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8962ed6092050a02",
+    "src-9de721d7e598bbe1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "262",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Albert Tucker",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma",
+    "legacyUrl": "lawtome/laws/the-prisoners-dilemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-prisoners-dilemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

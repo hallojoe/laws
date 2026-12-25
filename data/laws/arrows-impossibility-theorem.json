@@ -1,0 +1,55 @@
+{
+  "id": "law-184",
+  "slug": "arrows-impossibility-theorem",
+  "name": "Arrow's Impossibility Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "No ranked voting system can be fair on every reasonable count at once.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f7db93558cb4771f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6cbbf0e11f622d8f",
+    "src-432d2a3d6564a8c7",
+    "src-ae327fe4e69dfc3e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "184",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Kenneth Arrow",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem",
+    "legacyUrl": "lawtome/laws/arrows-impossibility-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/arrows-impossibility-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

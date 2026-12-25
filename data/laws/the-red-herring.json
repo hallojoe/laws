@@ -1,0 +1,52 @@
+{
+  "id": "law-660",
+  "slug": "the-red-herring",
+  "name": "The Red Herring",
+  "aliases": [
+    "Ignoratio elenchi",
+    "The diversion fallacy"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Throw in something irrelevant to distract from the real question rather than answer it.",
+  "origin": {
+    "year": 1807,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d501f65b2172eae5",
+    "src-7758dd084152f50e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Red_herring",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "660",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Red_herring",
+    "legacyUrl": "lawtome/laws/the-red-herring/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-red-herring/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

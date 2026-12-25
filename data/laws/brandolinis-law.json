@@ -1,0 +1,57 @@
+{
+  "id": "law-062",
+  "slug": "brandolinis-law",
+  "name": "Brandolini's Law",
+  "aliases": [
+    "The bullshit asymmetry principle"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The amount of energy needed to refute bullshit is an order of magnitude bigger than that needed to produce it.",
+  "origin": {
+    "year": 2013,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d64a6c58e1843316",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7dc77c723ded7e70",
+    "src-df75875b52d61705",
+    "src-8a54e80bede52681"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brandolini%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "062",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Alberto Brandolini",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Brandolini%27s_law",
+    "legacyUrl": "lawtome/laws/brandolinis-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/brandolinis-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

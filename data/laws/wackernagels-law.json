@@ -1,0 +1,57 @@
+{
+  "id": "law-558",
+  "slug": "wackernagels-law",
+  "name": "Wackernagel's Law",
+  "aliases": [
+    "The second-position rule",
+    "Wackernagel clitics"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Unstressed little words lean on the first word of a clause and settle into second position.",
+  "origin": {
+    "year": 1892,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4cfc44184fc79f7a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6804734ab356a344",
+    "src-fd9bcfcbfedd10ad"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wackernagel%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "558",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Jacob Wackernagel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wackernagel%27s_law",
+    "legacyUrl": "lawtome/laws/wackernagels-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wackernagels-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}
