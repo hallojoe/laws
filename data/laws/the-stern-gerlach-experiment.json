@@ -1,0 +1,56 @@
+{
+  "id": "law-852",
+  "slug": "the-stern-gerlach-experiment",
+  "name": "The Stern-Gerlach Experiment",
+  "aliases": [
+    "Stern-Gerlach experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A beam of atoms passing through an uneven magnetic field split into two discrete spots, revealing quantized angular momentum.",
+  "origin": {
+    "year": 1922,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-93e44da58f00fbab",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a0d3f13e90cf18e4",
+    "src-1acedf0d9310529b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stern%E2%80%93Gerlach_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "852",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Otto Stern and Walther Gerlach",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stern%E2%80%93Gerlach_experiment",
+    "legacyUrl": "lawtome/laws/the-stern-gerlach-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stern-gerlach-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

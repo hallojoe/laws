@@ -1,0 +1,55 @@
+{
+  "id": "law-1164",
+  "slug": "the-tiebout-model",
+  "name": "The Tiebout Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Residents sort themselves among competing local governments by moving to the community whose bundle of public goods and taxes best matches their preferences.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cf562adeb80ffce0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-2fe596b858adf646",
+    "src-656232b0d4c3b01e",
+    "src-434bde26aa8f3f6c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tiebout_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1164",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Charles M. Tiebout",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tiebout_model",
+    "legacyUrl": "lawtome/laws/the-tiebout-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tiebout-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

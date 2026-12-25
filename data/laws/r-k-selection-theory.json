@@ -1,0 +1,52 @@
+{
+  "id": "law-542",
+  "slug": "r-k-selection-theory",
+  "name": "r/K Selection Theory",
+  "aliases": [
+    "r and K selection",
+    "The quantity-quality life-history spectrum"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Some species bet on many cheap offspring in a boom-and-bust world; others on a few well-tended ones near the limit.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-2398668ce3d05c0a",
+    "src-389449d884be8cba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/R/K_selection_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "542",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/R/K_selection_theory",
+    "legacyUrl": "lawtome/laws/r-k-selection-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/r-k-selection-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

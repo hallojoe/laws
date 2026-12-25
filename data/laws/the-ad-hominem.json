@@ -1,0 +1,52 @@
+{
+  "id": "law-652",
+  "slug": "the-ad-hominem",
+  "name": "The Ad Hominem",
+  "aliases": [
+    "Argument against the person",
+    "Attacking the arguer"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Attack the person making an argument instead of answering the argument itself.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-92e18d696b3cc66f",
+    "src-27c0b48128cb023f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ad_hominem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "652",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ad_hominem",
+    "legacyUrl": "lawtome/laws/the-ad-hominem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ad-hominem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

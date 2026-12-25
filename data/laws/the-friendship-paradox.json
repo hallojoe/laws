@@ -1,0 +1,54 @@
+{
+  "id": "law-180",
+  "slug": "the-friendship-paradox",
+  "name": "The Friendship Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "On average, your friends have more friends than you do.",
+  "origin": {
+    "year": 1991,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d3823f8790631c0d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fdfcd3ccfa2575e6",
+    "src-51dbd7ddc06b63f7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Friendship_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "180",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Scott L. Feld",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Friendship_paradox",
+    "legacyUrl": "lawtome/laws/the-friendship-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-friendship-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

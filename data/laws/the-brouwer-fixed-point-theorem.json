@@ -1,0 +1,57 @@
+{
+  "id": "law-579",
+  "slug": "the-brouwer-fixed-point-theorem",
+  "name": "The Brouwer Fixed-Point Theorem",
+  "aliases": [
+    "Brouwer's theorem",
+    "The fixed-point theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Any continuous way of stirring a disc back into itself must leave at least one point exactly where it started.",
+  "origin": {
+    "year": 1911,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b8de3a422110df64",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-803e84228f9df234",
+    "src-9c1a8255591eccc7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brouwer_fixed-point_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "579",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "L.E.J. Brouwer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Brouwer_fixed-point_theorem",
+    "legacyUrl": "lawtome/laws/the-brouwer-fixed-point-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-brouwer-fixed-point-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

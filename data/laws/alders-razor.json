@@ -1,0 +1,56 @@
+{
+  "id": "law-076",
+  "slug": "alders-razor",
+  "name": "Newton's Flaming Laser Sword",
+  "aliases": [
+    "Alder's razor"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "What cannot be settled by experiment is not worth debating.",
+  "origin": {
+    "year": 2004,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-56b7389bf1ad7da5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4e0ad2fafa1f6a9c",
+    "src-300980e05c580736"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_flaming_laser_sword",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "076",
+    "legacyCategory": "logic",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Mike Alder",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Newton%27s_flaming_laser_sword",
+    "legacyUrl": "lawtome/laws/alders-razor/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/alders-razor/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

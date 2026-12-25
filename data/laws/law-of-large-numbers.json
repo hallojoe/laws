@@ -1,0 +1,49 @@
+{
+  "id": "law-174",
+  "slug": "law-of-large-numbers",
+  "name": "The Law of Large Numbers",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "The more trials you run, the closer the average gets to the true value.",
+  "origin": {
+    "year": 1713,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a3c297cf981801f1",
+    "src-75e0817ab06a4654"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_large_numbers",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "174",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_large_numbers",
+    "legacyUrl": "lawtome/laws/law-of-large-numbers/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/law-of-large-numbers/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

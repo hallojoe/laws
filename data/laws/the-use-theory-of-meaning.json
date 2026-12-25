@@ -1,0 +1,52 @@
+{
+  "id": "law-970",
+  "slug": "the-use-theory-of-meaning",
+  "name": "The Use Theory of Meaning",
+  "aliases": [
+    "Meaning is use",
+    "Wittgenstein's later philosophy of language"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Don't ask what a word stands for; ask how it is used in the life of the language.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e9c044536296e4c9",
+    "src-f0d7462237e39b20"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Meaning_(philosophy_of_language)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "970",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Meaning_(philosophy_of_language)",
+    "legacyUrl": "lawtome/laws/the-use-theory-of-meaning/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-use-theory-of-meaning/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

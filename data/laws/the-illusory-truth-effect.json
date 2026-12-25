@@ -1,0 +1,53 @@
+{
+  "id": "law-393",
+  "slug": "the-illusory-truth-effect",
+  "name": "The Illusory Truth Effect",
+  "aliases": [
+    "The illusion of truth",
+    "The reiteration effect",
+    "The validity effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Repeat a claim often enough and it starts to feel true, whether or not it is.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ed6caa12d725a498",
+    "src-dd22a638c0f4700a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Illusory_truth_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "393",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Illusory_truth_effect",
+    "legacyUrl": "lawtome/laws/the-illusory-truth-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-illusory-truth-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

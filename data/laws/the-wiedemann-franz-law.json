@@ -1,0 +1,54 @@
+{
+  "id": "law-1182",
+  "slug": "the-wiedemann-franz-law",
+  "name": "The Wiedemann-Franz Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The ratio of a metal's electronic thermal conductivity to its electrical conductivity is proportional to temperature, κ/σ = LT.",
+  "origin": {
+    "year": 1853,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9e6e9a1947e14aaf",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8c593194842f5d7e",
+    "src-2406c194b9e1b962"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wiedemann%E2%80%93Franz_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1182",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gustav Wiedemann and Rudolph Franz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wiedemann%E2%80%93Franz_law",
+    "legacyUrl": "lawtome/laws/the-wiedemann-franz-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-wiedemann-franz-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

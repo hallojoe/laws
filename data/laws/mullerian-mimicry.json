@@ -1,0 +1,57 @@
+{
+  "id": "law-539",
+  "slug": "mullerian-mimicry",
+  "name": "Müllerian Mimicry",
+  "aliases": [
+    "Mutual mimicry",
+    "Shared warning signals"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Two genuinely dangerous species come to look alike, sharing the cost of teaching predators to stay away.",
+  "origin": {
+    "year": 1878,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f9473e44777f87ea",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-63c378cc25d487b2",
+    "src-4dc714608e66dd32"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/M%C3%BCllerian_mimicry",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "539",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Fritz Müller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/M%C3%BCllerian_mimicry",
+    "legacyUrl": "lawtome/laws/mullerian-mimicry/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mullerian-mimicry/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

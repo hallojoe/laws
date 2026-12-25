@@ -1,0 +1,54 @@
+{
+  "id": "law-213",
+  "slug": "newtons-law-of-universal-gravitation",
+  "name": "Newton's Law of Universal Gravitation",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Every mass pulls every other, harder for bigger masses and much weaker with distance.",
+  "origin": {
+    "year": 1687,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-78d6bbfb5d8d76dd",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-69d6607409598afa",
+    "src-20b9d4178e03c0ed"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "213",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Isaac Newton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation",
+    "legacyUrl": "lawtome/laws/newtons-law-of-universal-gravitation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/newtons-law-of-universal-gravitation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

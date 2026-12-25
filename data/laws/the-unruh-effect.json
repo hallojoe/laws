@@ -1,0 +1,54 @@
+{
+  "id": "law-1153",
+  "slug": "the-unruh-effect",
+  "name": "The Unruh Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The Unruh effect predicts that a uniformly accelerating observer in vacuum perceives a thermal bath of particles at a temperature set by their acceleration.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-66c2ad09808ebf67",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-af221037282c8161",
+    "src-f4455b8faf7d8b81"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Unruh_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1153",
+    "legacyCategory": "physics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "William G. Unruh",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Unruh_effect",
+    "legacyUrl": "lawtome/laws/the-unruh-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-unruh-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

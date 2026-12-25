@@ -1,0 +1,52 @@
+{
+  "id": "law-919",
+  "slug": "panpsychism",
+  "name": "Panpsychism",
+  "aliases": [
+    "Panexperientialism",
+    "The ubiquity of mind"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Consciousness, in some basic form, may be a fundamental and pervasive feature of all matter.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9353739eef57443c",
+    "src-9d83665d81dd2adb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Panpsychism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "919",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Panpsychism",
+    "legacyUrl": "lawtome/laws/panpsychism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/panpsychism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

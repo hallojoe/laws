@@ -1,0 +1,52 @@
+{
+  "id": "law-498",
+  "slug": "preferential-attachment",
+  "name": "Preferential Attachment",
+  "aliases": [
+    "The rich get richer",
+    "The Barabási-Albert model"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "New links in a growing network attach preferentially to nodes that already have many, so the well-connected grow fastest.",
+  "origin": {
+    "year": 1999,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3cd3624a4107c550",
+    "src-f225795711fb3351"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Preferential_attachment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "498",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Preferential_attachment",
+    "legacyUrl": "lawtome/laws/preferential-attachment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/preferential-attachment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

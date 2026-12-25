@@ -1,0 +1,59 @@
+{
+  "id": "law-227",
+  "slug": "the-p-versus-np-problem",
+  "name": "The P versus NP Problem",
+  "aliases": [
+    "P versus NP",
+    "P vs NP",
+    "The P versus NP problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "If a solution can be checked quickly, can it also be found quickly? Nobody knows.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c1e78eea354b3210",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-81978ac2581f78b8",
+    "src-28a1dad04d281fee",
+    "src-c61b36502c262c3a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "227",
+    "legacyCategory": "software",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Stephen Cook and Leonid Levin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+    "legacyUrl": "lawtome/laws/the-p-versus-np-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-p-versus-np-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

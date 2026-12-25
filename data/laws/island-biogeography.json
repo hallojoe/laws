@@ -1,0 +1,52 @@
+{
+  "id": "law-540",
+  "slug": "island-biogeography",
+  "name": "The Theory of Island Biogeography",
+  "aliases": [
+    "Island biogeography",
+    "The equilibrium theory of insular zoogeography"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "The number of species on an island settles where the rate of new arrivals balances the rate of extinctions.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cd9e85d535fc5bd3",
+    "src-9efe26d803cb9222"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Theory_of_Island_Biogeography",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "540",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Theory_of_Island_Biogeography",
+    "legacyUrl": "lawtome/laws/island-biogeography/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/island-biogeography/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

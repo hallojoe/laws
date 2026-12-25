@@ -1,0 +1,57 @@
+{
+  "id": "law-1008",
+  "slug": "the-birch-and-swinnerton-dyer-conjecture",
+  "name": "The Birch and Swinnerton-Dyer Conjecture",
+  "aliases": [
+    "BSD conjecture",
+    "The BSD conjecture"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "The number of rational points on an elliptic curve is encoded in its L-function at s = 1.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cd3816ec9de93526",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f05f4f942d4509d2",
+    "src-77a43fc2a505fb38"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1008",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Bryan Birch and Peter Swinnerton-Dyer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture",
+    "legacyUrl": "lawtome/laws/the-birch-and-swinnerton-dyer-conjecture/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-birch-and-swinnerton-dyer-conjecture/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

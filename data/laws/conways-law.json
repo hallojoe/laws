@@ -1,0 +1,64 @@
+{
+  "id": "law-008",
+  "slug": "conways-law",
+  "name": "Conway's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software",
+    "management",
+    "engineering"
+  ],
+  "themes": [
+    "organizational-change",
+    "communication",
+    "complexity"
+  ],
+  "statement": "Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ec33469dba8a5a9f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7385d1d656ccc53c",
+    "src-7769ed978b6f4fa5",
+    "src-f587e22e58bd9670",
+    "src-d68c9896a377d16c",
+    "src-d2286bcb054cd089"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Conway%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "008",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Melvin Conway",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Conway%27s_law",
+    "legacyUrl": "lawtome/laws/conways-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/conways-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "summary": "Designs often mirror the communication boundaries of the teams that create them."
+}

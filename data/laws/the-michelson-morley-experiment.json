@@ -1,0 +1,51 @@
+{
+  "id": "law-847",
+  "slug": "the-michelson-morley-experiment",
+  "name": "The Michelson-Morley Experiment",
+  "aliases": [
+    "Michelson-Morley aether experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The famous failed search for the aether found no change in the speed of light whichever way the Earth moved.",
+  "origin": {
+    "year": 1887,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4dc584c5f5cebae3",
+    "src-baca567190c0ed23"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "847",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment",
+    "legacyUrl": "lawtome/laws/the-michelson-morley-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-michelson-morley-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

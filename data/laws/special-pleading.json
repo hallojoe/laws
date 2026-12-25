@@ -1,0 +1,49 @@
+{
+  "id": "law-1068",
+  "slug": "special-pleading",
+  "name": "Special Pleading",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Special pleading is applying a rule to everyone except oneself or one's group, without a logically relevant reason for the exemption.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-5fdb29d7e365db29",
+    "src-a214fb91b9d0263f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Special_pleading",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1068",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Special_pleading",
+    "legacyUrl": "lawtome/laws/special-pleading/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/special-pleading/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

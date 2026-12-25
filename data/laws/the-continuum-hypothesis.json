@@ -1,0 +1,52 @@
+{
+  "id": "law-582",
+  "slug": "the-continuum-hypothesis",
+  "name": "The Continuum Hypothesis",
+  "aliases": [
+    "CH",
+    "Cantor's continuum problem"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "There is no size of infinity strictly between the counting numbers and the real number line.",
+  "origin": {
+    "year": 1878,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-94aac85cf01657ce",
+    "src-d7ab7bb04c0524a6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Continuum_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "582",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Continuum_hypothesis",
+    "legacyUrl": "lawtome/laws/the-continuum-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-continuum-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

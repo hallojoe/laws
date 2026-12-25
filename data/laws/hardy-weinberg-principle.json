@@ -1,0 +1,57 @@
+{
+  "id": "law-186",
+  "slug": "hardy-weinberg-principle",
+  "name": "The Hardy-Weinberg Principle",
+  "aliases": [
+    "Hardy-Weinberg equilibrium",
+    "Hardy-Weinberg law"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Without disturbing forces, gene frequencies stay put from one generation to the next.",
+  "origin": {
+    "year": 1908,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fd7d73f0152f43d6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-34d8de07f4b0e855",
+    "src-d7d19d182ef884da"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hardy%E2%80%93Weinberg_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "186",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "G. H. Hardy and Wilhelm Weinberg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hardy%E2%80%93Weinberg_principle",
+    "legacyUrl": "lawtome/laws/hardy-weinberg-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hardy-weinberg-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

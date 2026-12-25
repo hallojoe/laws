@@ -1,0 +1,52 @@
+{
+  "id": "law-687",
+  "slug": "the-china-brain",
+  "name": "The China Brain",
+  "aliases": [
+    "The Chinese Nation",
+    "Block's Chinese gym"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If a billion people each played the part of one neuron, the whole nation would replicate a brain, yet surely feel nothing.",
+  "origin": {
+    "year": 1978,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c7702e6b9caf8a11",
+    "src-f74868791471d10b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/China_brain",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "687",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/China_brain",
+    "legacyUrl": "lawtome/laws/the-china-brain/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-china-brain/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

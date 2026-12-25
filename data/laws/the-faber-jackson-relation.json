@@ -1,0 +1,55 @@
+{
+  "id": "law-1196",
+  "slug": "the-faber-jackson-relation",
+  "name": "The Faber-Jackson Relation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "An elliptical galaxy's luminosity scales with roughly the fourth power of its central stellar velocity dispersion.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1184d5de9678533c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-007b4c9282b24fe4",
+    "src-1953cc7a4e95d890",
+    "src-168bf1f139970d37"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Faber%E2%80%93Jackson_relation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1196",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Sandra Faber and Robert Jackson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Faber%E2%80%93Jackson_relation",
+    "legacyUrl": "lawtome/laws/the-faber-jackson-relation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-faber-jackson-relation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

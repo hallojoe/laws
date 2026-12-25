@@ -1,0 +1,54 @@
+{
+  "id": "law-1192",
+  "slug": "the-chandrasekhar-limit",
+  "name": "The Chandrasekhar Limit",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A white dwarf supported by electron degeneracy pressure cannot exceed about 1.44 solar masses before it collapses.",
+  "origin": {
+    "year": 1931,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-801d907906fb958f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-652650a272281c88",
+    "src-bb2d8b9ee0dbb320"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1192",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Subrahmanyan Chandrasekhar",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+    "legacyUrl": "lawtome/laws/the-chandrasekhar-limit/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-chandrasekhar-limit/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

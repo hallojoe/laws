@@ -1,0 +1,55 @@
+{
+  "id": "law-144",
+  "slug": "faradays-law-of-induction",
+  "name": "Faraday's Law of Induction",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A changing magnetic field through a loop induces a voltage in it.",
+  "origin": {
+    "year": 1831,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7ec2ce8499d7afbe",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c65219f6610ea7b0",
+    "src-f235fe5b16ca34b5",
+    "src-618c567f317b824d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "144",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Michael Faraday",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction",
+    "legacyUrl": "lawtome/laws/faradays-law-of-induction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/faradays-law-of-induction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

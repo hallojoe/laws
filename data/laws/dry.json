@@ -1,0 +1,54 @@
+{
+  "id": "law-1215",
+  "slug": "dry",
+  "name": "The DRY Principle",
+  "aliases": [
+    "Don't Repeat Yourself",
+    "DRY",
+    "Single Source of Truth",
+    "Duplication is evil"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.",
+  "origin": {
+    "year": 1999,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-1a296d4c750d7536",
+    "src-8792b60ef3e439c0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1215",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself",
+    "legacyUrl": "lawtome/laws/dry/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dry/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

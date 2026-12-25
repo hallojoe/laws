@@ -1,0 +1,50 @@
+{
+  "id": "law-338",
+  "slug": "the-species-area-relationship",
+  "name": "The Species-Area Relationship",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "The larger the area you look at, the more species you find.",
+  "origin": {
+    "year": 1921,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-16ecc399be00134b",
+    "src-9100616bf5b91de9",
+    "src-6f82965fff64e1d5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Species%E2%80%93area_relationship",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "338",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Species%E2%80%93area_relationship",
+    "legacyUrl": "lawtome/laws/the-species-area-relationship/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-species-area-relationship/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

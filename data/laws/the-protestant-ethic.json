@@ -1,0 +1,58 @@
+{
+  "id": "law-901",
+  "slug": "the-protestant-ethic",
+  "name": "The Protestant Ethic",
+  "aliases": [
+    "The Protestant Ethic and the Spirit of Capitalism",
+    "Weber's Protestant ethic thesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Weber argued that a religious ethic of disciplined work and thrift helped give rise to modern capitalism.",
+  "origin": {
+    "year": 1905,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-32c520006fb66daa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-d5433636e7fc434c",
+    "src-eaaa6007971c3201",
+    "src-90485a053b3f77e3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Protestant_Ethic_and_the_Spirit_of_Capitalism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "901",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Max Weber",
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Protestant_Ethic_and_the_Spirit_of_Capitalism",
+    "legacyUrl": "lawtome/laws/the-protestant-ethic/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-protestant-ethic/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

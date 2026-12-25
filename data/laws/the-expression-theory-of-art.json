@@ -1,0 +1,47 @@
+{
+  "id": "law-996",
+  "slug": "the-expression-theory-of-art",
+  "name": "The Expression Theory of Art",
+  "aliases": [
+    "Expression theory",
+    "Art as expression of emotion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Art is the expression of emotion: the artist's feeling made manifest and communicated.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1c4655ff3b1b9b69",
+    "src-18c5919c032c966a"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "996",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": null,
+    "legacyUrl": "lawtome/laws/the-expression-theory-of-art/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-expression-theory-of-art/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

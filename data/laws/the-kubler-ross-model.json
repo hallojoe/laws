@@ -1,0 +1,54 @@
+{
+  "id": "law-1051",
+  "slug": "the-kubler-ross-model",
+  "name": "The Kübler-Ross Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The Kübler-Ross model proposes that grieving or dying people move through denial, anger, bargaining, depression, and acceptance.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-14639c1a74da01c0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f345510cc01abc72",
+    "src-e78f2dc81f6e0b4a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Five_stages_of_grief",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1051",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Elisabeth Kübler-Ross",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Five_stages_of_grief",
+    "legacyUrl": "lawtome/laws/the-kubler-ross-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kubler-ross-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-639",
+  "slug": "the-aesthetic-usability-effect",
+  "name": "The Aesthetic-Usability Effect",
+  "aliases": [
+    "Attractive things work better",
+    "The beauty-usability bias"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People perceive more beautiful designs as easier to use, and forgive their flaws.",
+  "origin": {
+    "year": 1995,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6bb5e50096b4c3f2",
+    "src-09311a18fdc04f06"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://lawsofux.com/aesthetic-usability-effect/",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "639",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://lawsofux.com/aesthetic-usability-effect/",
+    "legacyUrl": "lawtome/laws/the-aesthetic-usability-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aesthetic-usability-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

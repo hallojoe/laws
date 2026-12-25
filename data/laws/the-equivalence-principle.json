@@ -1,0 +1,55 @@
+{
+  "id": "law-286",
+  "slug": "the-equivalence-principle",
+  "name": "The Equivalence Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Gravity and acceleration are locally indistinguishable; all bodies fall alike.",
+  "origin": {
+    "year": 1907,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4d2749fc79098d46",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-40712d5266d05c40",
+    "src-1d8f47f96ded85bf",
+    "src-a21cf8a098553082"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Equivalence_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "286",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Albert Einstein",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Equivalence_principle",
+    "legacyUrl": "lawtome/laws/the-equivalence-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-equivalence-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

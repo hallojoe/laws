@@ -1,0 +1,56 @@
+{
+  "id": "law-190",
+  "slug": "lotka-volterra-equations",
+  "name": "The Lotka-Volterra Equations",
+  "aliases": [
+    "The predator-prey equations"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Predator and prey numbers chase each other in endless linked cycles.",
+  "origin": {
+    "year": 1926,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8508465cded138c6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b28807732347e461",
+    "src-586ad63dae497f63"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "190",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alfred J. Lotka and Vito Volterra",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations",
+    "legacyUrl": "lawtome/laws/lotka-volterra-equations/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lotka-volterra-equations/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-247",
+  "slug": "the-flynn-effect",
+  "name": "The Flynn Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Measured IQ scores rose steadily across the twentieth century, about three points a decade.",
+  "origin": {
+    "year": 1994,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f601b442ad661e98",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f0009aaf4ddb7f91",
+    "src-cac8b38be5d79985"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Flynn_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "247",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "James Flynn",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Flynn_effect",
+    "legacyUrl": "lawtome/laws/the-flynn-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-flynn-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

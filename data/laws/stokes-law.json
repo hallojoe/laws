@@ -1,0 +1,58 @@
+{
+  "id": "law-366",
+  "slug": "stokes-law",
+  "name": "Stokes' Law",
+  "aliases": [
+    "Stokes drag",
+    "Stokes's law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Drag on a tiny sphere creeping through a viscous fluid grows in proportion to its speed.",
+  "origin": {
+    "year": 1851,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-19a8580b16efd6d9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3185a1c7dc3bbf11",
+    "src-aa2453d8db3a5766",
+    "src-66efee948a1b646e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "366",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George Gabriel Stokes",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stokes%27_law",
+    "legacyUrl": "lawtome/laws/stokes-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/stokes-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

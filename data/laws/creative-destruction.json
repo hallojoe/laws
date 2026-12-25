@@ -1,0 +1,58 @@
+{
+  "id": "law-418",
+  "slug": "creative-destruction",
+  "name": "Creative Destruction",
+  "aliases": [
+    "The perennial gale of creative destruction",
+    "Schöpferische Zerstörung"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Innovation renews an economy by continually destroying the old to make room for the new.",
+  "origin": {
+    "year": 1942,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1578b75813101112",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-19c99f557ab166d7",
+    "src-db40f874b37994ea",
+    "src-e7f5ca6ad867f070"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Creative_destruction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "418",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Joseph Schumpeter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Creative_destruction",
+    "legacyUrl": "lawtome/laws/creative-destruction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/creative-destruction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-851",
+  "slug": "the-foucault-pendulum",
+  "name": "The Foucault Pendulum",
+  "aliases": [
+    "Foucault's pendulum"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A freely swinging pendulum slowly turns its plane of swing, visibly proving the Earth rotates beneath it.",
+  "origin": {
+    "year": 1851,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c4d846ccf1080db6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fc283b68d033a302",
+    "src-9ee7481b3747ca89"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Foucault_pendulum",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "851",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Léon Foucault",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Foucault_pendulum",
+    "legacyUrl": "lawtome/laws/the-foucault-pendulum/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-foucault-pendulum/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

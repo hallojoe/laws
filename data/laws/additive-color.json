@@ -1,0 +1,52 @@
+{
+  "id": "law-820",
+  "slug": "additive-color",
+  "name": "Additive Color",
+  "aliases": [
+    "Additive color mixing",
+    "RGB color"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Mix red, green, and blue light and you build up every colour, ending in white.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d063a58c6e9a0a4a",
+    "src-56c1a3aedae5c95c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Additive_color",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "820",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Additive_color",
+    "legacyUrl": "lawtome/laws/additive-color/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/additive-color/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

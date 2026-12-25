@@ -1,0 +1,52 @@
+{
+  "id": "law-808",
+  "slug": "caramelization",
+  "name": "Caramelization",
+  "aliases": [
+    "Sugar browning",
+    "Pyrolysis of sugar"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Heat sugar alone and it breaks apart, browning into caramel's colour and buttery flavour.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-98ff6bd280d31810",
+    "src-96c7425df0690bdb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Caramelization",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "808",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Caramelization",
+    "legacyUrl": "lawtome/laws/caramelization/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/caramelization/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

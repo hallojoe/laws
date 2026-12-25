@@ -1,0 +1,52 @@
+{
+  "id": "law-773",
+  "slug": "the-pythagorean-comma",
+  "name": "The Pythagorean Comma",
+  "aliases": [
+    "Ditonic comma",
+    "The comma of Pythagoras"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Twelve pure fifths overshoot seven octaves by a tiny gap that no keyboard can hide.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0b206f66611e98b0",
+    "src-f375f83d96c8b067"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_comma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "773",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pythagorean_comma",
+    "legacyUrl": "lawtome/laws/the-pythagorean-comma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pythagorean-comma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

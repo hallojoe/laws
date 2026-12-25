@@ -1,0 +1,52 @@
+{
+  "id": "law-735",
+  "slug": "the-knowledge-gap-hypothesis",
+  "name": "The Knowledge Gap Hypothesis",
+  "aliases": [
+    "Knowledge gap theory",
+    "The information-gap hypothesis"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "As more information floods a society, the educated absorb it faster, so the knowledge gap widens rather than closes.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9523c09bb56e6229",
+    "src-13f6ff21caa870d3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_gap_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "735",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Knowledge_gap_hypothesis",
+    "legacyUrl": "lawtome/laws/the-knowledge-gap-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-knowledge-gap-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

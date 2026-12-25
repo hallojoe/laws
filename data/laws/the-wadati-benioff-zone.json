@@ -1,0 +1,54 @@
+{
+  "id": "law-1116",
+  "slug": "the-wadati-benioff-zone",
+  "name": "The Wadati–Benioff Zone",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Subduction earthquakes align along a planar, dipping zone marking the downgoing slab, from the surface to about 670 km depth.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a8c4f99d7c3e5d4f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-31b1777b8edb9edd",
+    "src-7d74e4f8767a60a6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wadati%E2%80%93Benioff_zone",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1116",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Kiyoo Wadati and Hugo Benioff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wadati%E2%80%93Benioff_zone",
+    "legacyUrl": "lawtome/laws/the-wadati-benioff-zone/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-wadati-benioff-zone/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

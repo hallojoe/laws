@@ -1,0 +1,55 @@
+{
+  "id": "law-1181",
+  "slug": "matthiessens-rule",
+  "name": "Matthiessen's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The total electrical resistivity of a metal is the sum of contributions from independent, additive scattering mechanisms.",
+  "origin": {
+    "year": 1864,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-49c3f3252b2beacb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8c10a7dcec8cfb4a",
+    "src-6051bfdf1b93e9e1",
+    "src-2256218b40eb41a9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Matthiessen%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1181",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Augustus Matthiessen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Matthiessen%27s_rule",
+    "legacyUrl": "lawtome/laws/matthiessens-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/matthiessens-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-793",
+  "slug": "the-brazil-nut-effect",
+  "name": "The Brazil Nut Effect",
+  "aliases": [
+    "Granular convection",
+    "Granular size segregation",
+    "The muesli effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Shake a mix of grains and the biggest pieces climb to the top, like Brazil nuts in the tin.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-91336ee78b57d031",
+    "src-9093cfe65ee43ca4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Granular_convection",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "793",
+    "legacyCategory": "physics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Granular_convection",
+    "legacyUrl": "lawtome/laws/the-brazil-nut-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-brazil-nut-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

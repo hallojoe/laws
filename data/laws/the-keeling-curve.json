@@ -1,0 +1,57 @@
+{
+  "id": "law-468",
+  "slug": "the-keeling-curve",
+  "name": "The Keeling Curve",
+  "aliases": [
+    "The Mauna Loa CO2 record",
+    "The breathing of the biosphere"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "A rising, saw-toothed record of atmospheric carbon dioxide, measured continuously since 1958.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3765f652e2117138",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ca3265c984718663",
+    "src-a13d350033e72bb6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Keeling_Curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "468",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Charles David Keeling",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Keeling_Curve",
+    "legacyUrl": "lawtome/laws/the-keeling-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-keeling-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

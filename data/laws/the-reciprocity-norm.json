@@ -1,0 +1,52 @@
+{
+  "id": "law-703",
+  "slug": "the-reciprocity-norm",
+  "name": "The Reciprocity Norm",
+  "aliases": [
+    "The norm of reciprocity",
+    "The rule of reciprocation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Give someone a favour, even an unasked one, and they feel an obligation to give one back.",
+  "origin": {
+    "year": 1960,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c45d6699fd39c2d3",
+    "src-1c7dd1085779267e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reciprocity_(social_psychology)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "703",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reciprocity_(social_psychology)",
+    "legacyUrl": "lawtome/laws/the-reciprocity-norm/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-reciprocity-norm/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-064",
+  "slug": "sayres-law",
+  "name": "Sayre's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "In any dispute, the intensity of feeling is inversely proportional to the value of the issues at stake.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-74e5b96a6bb4b778",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-31d51d751ba1a693",
+    "src-ab08d5e6d923dbbc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sayre%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "064",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Wallace Sayre",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sayre%27s_law",
+    "legacyUrl": "lawtome/laws/sayres-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sayres-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

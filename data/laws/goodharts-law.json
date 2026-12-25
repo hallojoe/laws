@@ -1,0 +1,67 @@
+{
+  "id": "law-014",
+  "slug": "goodharts-law",
+  "name": "Goodhart's Law",
+  "aliases": [
+    "Goodhart–Strathern"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics",
+    "management"
+  ],
+  "themes": [
+    "measurement",
+    "incentives",
+    "systems-thinking"
+  ],
+  "statement": "When a measure becomes a target, it ceases to be a good measure.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-77c048018cc28b87",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-bcb5d816a4c5c2b0",
+    "src-c4224d64f1ec43ea",
+    "src-efb1f973c1c1ec89",
+    "src-72f3e03560cf04ff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "014",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Charles Goodhart",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+    "legacyUrl": "lawtome/laws/goodharts-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/goodharts-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "summary": "Performance metrics can lose their informative value if agents optimize the metric rather than the underlying objective.",
+  "limitations": [
+    "A well-designed measure can remain useful when combined with other evidence and reviewed regularly."
+  ]
+}

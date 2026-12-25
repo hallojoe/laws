@@ -1,0 +1,57 @@
+{
+  "id": "law-466",
+  "slug": "the-hadley-cell",
+  "name": "The Hadley Cell",
+  "aliases": [
+    "The Hadley circulation",
+    "The tropical overturning cell"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Warm air rises at the equator, sinks in the subtropics, and returns as the trade winds.",
+  "origin": {
+    "year": 1735,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5b7f265155697ebb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-18b35116139eca08",
+    "src-e773f3ba3dfbc9ac"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hadley_cell",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "466",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George Hadley",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hadley_cell",
+    "legacyUrl": "lawtome/laws/the-hadley-cell/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hadley-cell/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

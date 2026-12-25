@@ -1,0 +1,52 @@
+{
+  "id": "law-497",
+  "slug": "the-small-world-phenomenon",
+  "name": "The Small-World Phenomenon",
+  "aliases": [
+    "Six degrees of separation",
+    "The small-world problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "In a vast, mostly clustered social network, any two people are linked by a surprisingly short chain of acquaintances.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7d9c2258e83c0622",
+    "src-3438030842f5b5fe"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Small-world_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "497",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Small-world_experiment",
+    "legacyUrl": "lawtome/laws/the-small-world-phenomenon/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-small-world-phenomenon/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

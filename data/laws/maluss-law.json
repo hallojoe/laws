@@ -1,0 +1,54 @@
+{
+  "id": "law-167",
+  "slug": "maluss-law",
+  "name": "Malus's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Light through a polariser dims with the square of the angle's cosine.",
+  "origin": {
+    "year": 1809,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9bf66f8a79cc3f18",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1d37b3edbcf0699b",
+    "src-c58d3fc4b99b0ade"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Malus's_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "167",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Étienne-Louis Malus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Malus's_law",
+    "legacyUrl": "lawtome/laws/maluss-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/maluss-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

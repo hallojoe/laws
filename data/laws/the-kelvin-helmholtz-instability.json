@@ -1,0 +1,57 @@
+{
+  "id": "law-785",
+  "slug": "the-kelvin-helmholtz-instability",
+  "name": "The Kelvin-Helmholtz Instability",
+  "aliases": [
+    "KH instability",
+    "Kelvin-Helmholtz instability"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Where two fluids slide past each other at different speeds, the boundary curls into breaking waves.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d543eb4d35fef71f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a002a698db9696ea",
+    "src-e82a11221345f224"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kelvin%E2%80%93Helmholtz_instability",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "785",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lord Kelvin and Hermann von Helmholtz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kelvin%E2%80%93Helmholtz_instability",
+    "legacyUrl": "lawtome/laws/the-kelvin-helmholtz-instability/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kelvin-helmholtz-instability/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

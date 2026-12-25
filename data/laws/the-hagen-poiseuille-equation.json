@@ -1,0 +1,60 @@
+{
+  "id": "law-257",
+  "slug": "the-hagen-poiseuille-equation",
+  "name": "The Hagen-Poiseuille Equation",
+  "aliases": [
+    "Poiseuille's law",
+    "Poiseuille's Law",
+    "The Hagen-Poiseuille equation",
+    "The law of laminar pipe flow"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Flow through a tube depends on the fourth power of its radius.",
+  "origin": {
+    "year": 1840,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b6f40c069a540b18",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9155bddb14cdb175",
+    "src-75073b8ab646f554",
+    "src-d4abf233d0968031"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "257",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jean Leonard Marie Poiseuille and Gotthilf Hagen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation",
+    "legacyUrl": "lawtome/laws/the-hagen-poiseuille-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hagen-poiseuille-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-906",
+  "slug": "moral-panic",
+  "name": "Moral Panic",
+  "aliases": [
+    "Folk devils and moral panics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Society sometimes erupts in fear of a scapegoat far out of proportion to the actual threat it poses.",
+  "origin": {
+    "year": 1972,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-110f32ce605f1d8c",
+    "src-d298e0ba49868a60",
+    "src-78524e9373571a25"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moral_panic",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "906",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moral_panic",
+    "legacyUrl": "lawtome/laws/moral-panic/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-panic/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

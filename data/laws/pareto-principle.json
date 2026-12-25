@@ -1,0 +1,66 @@
+{
+  "id": "law-041",
+  "slug": "pareto-principle",
+  "name": "The Pareto Principle",
+  "aliases": [
+    "The 80/20 rule",
+    "The law of the vital few"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [
+    "productivity",
+    "bottlenecks",
+    "measurement"
+  ],
+  "statement": "Roughly 80% of effects come from 20% of causes.",
+  "origin": {
+    "year": 1941,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e906b5b970f70093",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2169da643ec04c7a",
+    "src-39030d54ffd50282",
+    "src-6a7a16a422a4f6a2",
+    "src-e1546f0f267d22ad"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pareto_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "041",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Vilfredo Pareto",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pareto_principle",
+    "legacyUrl": "lawtome/laws/pareto-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pareto-principle/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "limitations": [
+    "The 80/20 ratio is illustrative, not a fixed mathematical proportion for every dataset."
+  ]
+}

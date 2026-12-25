@@ -1,0 +1,52 @@
+{
+  "id": "law-817",
+  "slug": "enzymatic-browning",
+  "name": "Enzymatic Browning",
+  "aliases": [
+    "Enzymic browning",
+    "Polyphenol oxidase browning"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A cut apple browns not from heat but from an enzyme reacting with air on the exposed flesh.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2a12efd52da2cfdb",
+    "src-abd3605b64f75285"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Enzymatic_browning",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "817",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Enzymatic_browning",
+    "legacyUrl": "lawtome/laws/enzymatic-browning/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/enzymatic-browning/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

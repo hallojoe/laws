@@ -1,0 +1,58 @@
+{
+  "id": "law-602",
+  "slug": "the-hall-effect",
+  "name": "The Hall Effect",
+  "aliases": [
+    "Hall effect",
+    "The Hall voltage"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Push current through a conductor in a magnetic field and a sideways voltage appears across it.",
+  "origin": {
+    "year": 1879,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2e58c7711b86a6af",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a13a49db5b59d2f1",
+    "src-0862286811f6b98a",
+    "src-f37d8038f454e7c2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hall_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "602",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edwin Hall",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hall_effect",
+    "legacyUrl": "lawtome/laws/the-hall-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hall-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-372",
+  "slug": "will-rogers-phenomenon",
+  "name": "The Will Rogers Phenomenon",
+  "aliases": [
+    "Stage migration"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Move one item between two groups and the average of both groups can rise, though nothing changed.",
+  "origin": {
+    "year": 1985,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f87e9c4f0389acb5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e5e5dea3293513ed",
+    "src-a8f862a9a5a580b3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Will_Rogers_phenomenon",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "372",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Will Rogers",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Will_Rogers_phenomenon",
+    "legacyUrl": "lawtome/laws/will-rogers-phenomenon/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/will-rogers-phenomenon/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

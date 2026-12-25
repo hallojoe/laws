@@ -1,0 +1,52 @@
+{
+  "id": "law-790",
+  "slug": "surface-tension",
+  "name": "Surface Tension",
+  "aliases": [
+    "Surface energy",
+    "The skin of a liquid"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A liquid's surface behaves like a stretched elastic skin, pulling itself to the smallest possible area.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-50e2a960eb0041e2",
+    "src-b5419e03ec23bef1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Surface_tension",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "790",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Surface_tension",
+    "legacyUrl": "lawtome/laws/surface-tension/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/surface-tension/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

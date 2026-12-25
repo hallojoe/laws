@@ -1,0 +1,53 @@
+{
+  "id": "law-960",
+  "slug": "inference-to-the-best-explanation",
+  "name": "Inference to the Best Explanation",
+  "aliases": [
+    "IBE",
+    "Abduction (in the modern sense)"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Accept the hypothesis that, if true, would best explain the evidence before you.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d22b4fd55115f837",
+    "src-8ff89dad3ef8f2bb",
+    "src-8533dbf31aa69555"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Abductive_reasoning",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "960",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Abductive_reasoning",
+    "legacyUrl": "lawtome/laws/inference-to-the-best-explanation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/inference-to-the-best-explanation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-584",
+  "slug": "the-fundamental-theorem-of-galois-theory",
+  "name": "The Fundamental Theorem of Galois Theory",
+  "aliases": [
+    "The Galois correspondence",
+    "The main theorem of Galois theory"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "The symmetries of a field's roots mirror its subfields exactly, larger symmetry groups matching smaller fields.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d01e05b37557cdd1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c39ada20347ab046",
+    "src-2725945467a478b6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_Galois_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "584",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Evariste Galois",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_Galois_theory",
+    "legacyUrl": "lawtome/laws/the-fundamental-theorem-of-galois-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-galois-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

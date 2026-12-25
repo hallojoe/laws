@@ -1,0 +1,52 @@
+{
+  "id": "law-911",
+  "slug": "the-mind-body-problem",
+  "name": "The Mind-Body Problem",
+  "aliases": [
+    "Mind-body problem",
+    "The problem of mind and body"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "How does the mind, with its thoughts and feelings, relate to the physical brain and body?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9969f014b9fcc992",
+    "src-20c14d4bdbabda3d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "911",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem",
+    "legacyUrl": "lawtome/laws/the-mind-body-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mind-body-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

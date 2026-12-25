@@ -1,0 +1,55 @@
+{
+  "id": "law-1079",
+  "slug": "bells-theorem",
+  "name": "Bell's Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "No physical theory based on local hidden variables can reproduce all the statistical predictions of quantum mechanics.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ed6b777d69cf3dbf",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c80d97cacce24be8",
+    "src-4b8a3634372af58e",
+    "src-7fdff876fb8c0eec"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bell%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1079",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Stewart Bell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bell%27s_theorem",
+    "legacyUrl": "lawtome/laws/bells-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bells-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

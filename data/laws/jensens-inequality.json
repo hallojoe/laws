@@ -1,0 +1,57 @@
+{
+  "id": "law-590",
+  "slug": "jensens-inequality",
+  "name": "Jensen's Inequality",
+  "aliases": [
+    "Jensen inequality",
+    "The convexity inequality"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "For a convex function, the function of the average is at most the average of the function.",
+  "origin": {
+    "year": 1906,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a9c2a7c639cb2ba0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a3620f266aae8d78",
+    "src-522b1e49b0c0874f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jensen%27s_inequality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "590",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Johan Jensen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Jensen%27s_inequality",
+    "legacyUrl": "lawtome/laws/jensens-inequality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/jensens-inequality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

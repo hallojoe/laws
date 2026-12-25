@@ -1,0 +1,57 @@
+{
+  "id": "law-969",
+  "slug": "rigid-designation",
+  "name": "Rigid Designation",
+  "aliases": [
+    "Rigid designators",
+    "Kripke on rigidity"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A name picks out the same thing in every possible world; a description need not.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d83d8a540fddefae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-dbefd81104bb70c7",
+    "src-42bc6f4ae084d384"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rigid_designator",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "969",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Saul Kripke",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rigid_designator",
+    "legacyUrl": "lawtome/laws/rigid-designation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/rigid-designation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

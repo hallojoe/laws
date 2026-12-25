@@ -1,0 +1,58 @@
+{
+  "id": "law-387",
+  "slug": "brownian-motion",
+  "name": "Brownian Motion",
+  "aliases": [
+    "Brownian movement",
+    "Pedesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Tiny suspended particles jiggle at random, kicked about by the unseen molecules of the fluid.",
+  "origin": {
+    "year": 1827,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-59f67a613734c157",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f1a2a3a93f8de4b3",
+    "src-a78eefc4a617b5e6",
+    "src-1ce019a44a2406d6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brownian_motion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "387",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Brown",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Brownian_motion",
+    "legacyUrl": "lawtome/laws/brownian-motion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/brownian-motion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1118",
+  "slug": "darcys-law",
+  "name": "Darcy's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The flow rate of a fluid through a porous medium is directly proportional to the pressure (hydraulic head) gradient driving it.",
+  "origin": {
+    "year": 1856,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-99ac2bb2eeaf04d0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cb1fca31e435c02b",
+    "src-aec7216b81a9153d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1118",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Darcy",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Darcy%27s_law",
+    "legacyUrl": "lawtome/laws/darcys-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/darcys-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

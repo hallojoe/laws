@@ -1,0 +1,54 @@
+{
+  "id": "law-133",
+  "slug": "cheops-law",
+  "name": "Cheops' Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Nothing ever gets built on schedule or within budget.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-937a15bd8cacfebb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-e77954386e560552",
+    "src-190dca11b7d055c7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cheops_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "133",
+    "legacyCategory": "planning",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "The pharaoh Cheops",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cheops_law",
+    "legacyUrl": "lawtome/laws/cheops-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cheops-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

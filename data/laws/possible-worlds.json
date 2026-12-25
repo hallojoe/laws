@@ -1,0 +1,52 @@
+{
+  "id": "law-983",
+  "slug": "possible-worlds",
+  "name": "Possible Worlds",
+  "aliases": [
+    "The plurality of worlds",
+    "Modal realism and ersatzism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A complete way things could have been; necessity is truth in all of them, possibility in some.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-194168b7c5596f45",
+    "src-799097c8a3007742"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Possible_world",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "983",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Possible_world",
+    "legacyUrl": "lawtome/laws/possible-worlds/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/possible-worlds/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

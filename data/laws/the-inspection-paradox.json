@@ -1,0 +1,52 @@
+{
+  "id": "law-253",
+  "slug": "the-inspection-paradox",
+  "name": "The Inspection Paradox",
+  "aliases": [
+    "Length-biased sampling",
+    "The waiting-time paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "When you sample by encounter, big things show up more than their share.",
+  "origin": {
+    "year": 1991,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6601a305e2a48137",
+    "src-6f950b5c446ff9ea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Friendship_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "253",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Friendship_paradox",
+    "legacyUrl": "lawtome/laws/the-inspection-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-inspection-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

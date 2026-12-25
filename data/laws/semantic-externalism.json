@@ -1,0 +1,53 @@
+{
+  "id": "law-972",
+  "slug": "semantic-externalism",
+  "name": "Semantic Externalism",
+  "aliases": [
+    "Content externalism",
+    "Anti-individualism",
+    "Meanings ain't in the head"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "What your words and thoughts mean depends partly on your environment, not just what is in your head.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-09e0f986739bcc50",
+    "src-700d8dba0a11d2d0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Semantic_externalism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "972",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Semantic_externalism",
+    "legacyUrl": "lawtome/laws/semantic-externalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/semantic-externalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

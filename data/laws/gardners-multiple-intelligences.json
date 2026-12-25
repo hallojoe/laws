@@ -1,0 +1,57 @@
+{
+  "id": "law-879",
+  "slug": "gardners-multiple-intelligences",
+  "name": "Gardner's Multiple Intelligences",
+  "aliases": [
+    "Theory of multiple intelligences",
+    "Multiple intelligences"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Gardner argued intelligence is not one thing but several, from linguistic to musical to interpersonal.",
+  "origin": {
+    "year": 1983,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7800b605a529b5f3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-41548f49f3d4b05b",
+    "src-2a94d57cd25c0f5e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Theory_of_multiple_intelligences",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "879",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Howard Gardner",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Theory_of_multiple_intelligences",
+    "legacyUrl": "lawtome/laws/gardners-multiple-intelligences/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gardners-multiple-intelligences/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

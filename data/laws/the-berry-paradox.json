@@ -1,0 +1,57 @@
+{
+  "id": "law-698",
+  "slug": "the-berry-paradox",
+  "name": "The Berry Paradox",
+  "aliases": [
+    "Berry's paradox",
+    "The smallest undefinable integer"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "The smallest number not describable in under sixty letters is just described, in under sixty letters.",
+  "origin": {
+    "year": 1908,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3fc0c6d50548ebef",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8b2d5ddc7be03b1e",
+    "src-83f765587657c692"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Berry_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "698",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "G. G. Berry",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Berry_paradox",
+    "legacyUrl": "lawtome/laws/the-berry-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-berry-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

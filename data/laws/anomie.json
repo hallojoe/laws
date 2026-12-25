@@ -1,0 +1,52 @@
+{
+  "id": "law-898",
+  "slug": "anomie",
+  "name": "Anomie",
+  "aliases": [
+    "Normlessness",
+    "Anomic condition"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "When shared norms weaken or break down, people lose their moral bearings and society drifts toward disorder.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-95294afefc2f5458",
+    "src-8fd92c58011de68a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Anomie",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "898",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Anomie",
+    "legacyUrl": "lawtome/laws/anomie/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/anomie/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

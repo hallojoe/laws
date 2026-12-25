@@ -1,0 +1,1695 @@
+[
+  {
+    "id": "rel-70014b873bced821",
+    "from": "law-913",
+    "to": "law-918",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-hard-problem-of-consciousness",
+        "toSlug": "the-explanatory-gap",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-explanatory-gap",
+        "toSlug": "the-hard-problem-of-consciousness",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-700f54e2e5aa0524",
+    "from": "law-775",
+    "to": "law-777",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "helmholtz-resonance",
+        "toSlug": "beats",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-705d946f9e6fb2c9",
+    "from": "law-937",
+    "to": "law-938",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "justified-true-belief",
+        "toSlug": "foundationalism",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7089e1b07092089e",
+    "from": "law-866",
+    "to": "law-408",
+    "type": "legacy_consequence",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "pasteurs-swan-neck-flask-experiment",
+        "toSlug": "germ-theory-of-disease",
+        "kind": "consequence"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-70d41f3e8bd54488",
+    "from": "law-698",
+    "to": "law-700",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "hilberts-hotel",
+        "toSlug": "the-berry-paradox",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-713fa8b2c0083bac",
+    "from": "law-552",
+    "to": "law-558",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "wackernagels-law",
+        "toSlug": "the-comparative-method",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7141aa9db1729b0b",
+    "from": "law-1100",
+    "to": "law-1147",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-jahn-teller-effect",
+        "toSlug": "vsepr-theory",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7147ed87a4e6d959",
+    "from": "law-578",
+    "to": "law-591",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-mean-value-theorem",
+        "toSlug": "the-intermediate-value-theorem",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7155851163d10d5f",
+    "from": "law-602",
+    "to": "law-603",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-hall-effect",
+        "toSlug": "the-seebeck-effect",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-seebeck-effect",
+        "toSlug": "the-hall-effect",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7166a0efa3409729",
+    "from": "law-057",
+    "to": "law-072",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "clarkes-three-laws",
+        "toSlug": "moores-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-717cf895e8496ed7",
+    "from": "law-038",
+    "to": "law-1131",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "worse-is-better",
+        "toSlug": "galls-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7192f9b8b27b0ebe",
+    "from": "law-287",
+    "to": "law-212",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-conservation-of-momentum",
+        "toSlug": "newtons-laws-of-motion",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7197345e2a57a170",
+    "from": "law-357",
+    "to": "law-940",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "philosophical-skepticism",
+        "toSlug": "the-munchhausen-trilemma",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-71a75e5fe8c6c429",
+    "from": "law-081",
+    "to": "law-374",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "shirky-principle",
+        "toSlug": "iron-law-of-oligarchy",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-71a9335843650e0e",
+    "from": "law-258",
+    "to": "law-373",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "grimms-law",
+        "toSlug": "verners-law",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "verners-law",
+        "toSlug": "grimms-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72037b512d45dd57",
+    "from": "law-207",
+    "to": "law-439",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "swansons-law",
+        "toSlug": "wrights-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-725d1f08ebd1c5e6",
+    "from": "law-086",
+    "to": "law-662",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-texas-sharpshooter-fallacy",
+        "toSlug": "simpsons-paradox",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7272fba58451db8b",
+    "from": "law-859",
+    "to": "law-861",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "mendels-pea-experiments",
+        "toSlug": "the-hershey-chase-experiment",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7282795a5e2ab18c",
+    "from": "law-582",
+    "to": "law-588",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "cantors-diagonal-argument",
+        "toSlug": "the-continuum-hypothesis",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72945cbfed461499",
+    "from": "law-841",
+    "to": "law-877",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "attachment-theory",
+        "toSlug": "the-harlow-experiments",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72a08ab6e798d7a8",
+    "from": "law-787",
+    "to": "law-790",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-marangoni-effect",
+        "toSlug": "surface-tension",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72a4fb76184523a4",
+    "from": "law-1055",
+    "to": "law-243",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "status-quo-bias",
+        "toSlug": "the-endowment-effect",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72d75f97fe9ba921",
+    "from": "law-803",
+    "to": "law-804",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-karman-line",
+        "toSlug": "escape-velocity",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72d769d37145b6ad",
+    "from": "law-571",
+    "to": "law-563",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-traveling-salesman-problem",
+        "toSlug": "the-cook-levin-theorem",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72e8b7ab9fef1d65",
+    "from": "law-266",
+    "to": "law-719",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-principal-agent-problem",
+        "toSlug": "moral-hazard",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-72eb00e123ae4807",
+    "from": "law-656",
+    "to": "law-657",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-appeal-to-authority",
+        "toSlug": "the-genetic-fallacy",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-genetic-fallacy",
+        "toSlug": "the-appeal-to-authority",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7302916d64f69a13",
+    "from": "law-864",
+    "to": "law-863",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-avery-macleod-mccarty-experiment",
+        "toSlug": "the-griffith-experiment",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-73077845e2d2ed93",
+    "from": "law-977",
+    "to": "law-978",
+    "type": "tension_with",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "free-will",
+        "toSlug": "determinism",
+        "kind": "tension"
+      },
+      {
+        "fromSlug": "determinism",
+        "toSlug": "free-will",
+        "kind": "tension"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-737c5223d0dea1ed",
+    "from": "law-051",
+    "to": "law-056",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "dunbars-number",
+        "toSlug": "metcalfes-law",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "metcalfes-law",
+        "toSlug": "dunbars-number",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-73a3500f2d9ae5c1",
+    "from": "law-862",
+    "to": "law-869",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-meselson-stahl-experiment",
+        "toSlug": "photo-51",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "photo-51",
+        "toSlug": "the-meselson-stahl-experiment",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-73fa2a326b34c01c",
+    "from": "law-248",
+    "to": "law-295",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-von-restorff-effect",
+        "toSlug": "the-serial-position-effect",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-74175d5f0319dca1",
+    "from": "law-ext-law-of-unintended-consequences",
+    "to": "law-ext-senge-law-1-past-solutions",
+    "type": "related_to",
+    "reviewStatus": "draft",
+    "legacyEdges": [],
+    "sourceIds": [
+      "src-7e6cf2381eb60576",
+      "src-bc740ee3772e8ded"
+    ],
+    "rationale": "Cross-disciplinary connection for exploration; not a claim of historical influence."
+  },
+  {
+    "id": "rel-7424fc23e8aa52bd",
+    "from": "law-914",
+    "to": "law-922",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "qualia",
+        "toSlug": "the-knowledge-argument",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-74744b6d0a2caea3",
+    "from": "law-1042",
+    "to": "law-1166",
+    "type": "tension_with",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-solow-swan-model",
+        "toSlug": "verdoorns-law",
+        "kind": "tension"
+      },
+      {
+        "fromSlug": "verdoorns-law",
+        "toSlug": "the-solow-swan-model",
+        "kind": "tension"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7488f5c0c83a042e",
+    "from": "law-409",
+    "to": "law-621",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-hygiene-hypothesis",
+        "toSlug": "kochs-postulates",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-748d96a18327090f",
+    "from": "law-057",
+    "to": "law-117",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "kryders-law",
+        "toSlug": "moores-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-74bcfa5995fe8e4f",
+    "from": "law-215",
+    "to": "law-371",
+    "type": "tension_with",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-second-law-of-thermodynamics",
+        "toSlug": "parrondos-paradox",
+        "kind": "tension"
+      },
+      {
+        "fromSlug": "parrondos-paradox",
+        "toSlug": "the-second-law-of-thermodynamics",
+        "kind": "tension"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-752a6b8ba089223d",
+    "from": "law-473",
+    "to": "law-481",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-baroreceptor-reflex",
+        "toSlug": "the-frank-starling-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-754a23abcd82b50d",
+    "from": "law-833",
+    "to": "law-841",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-harlow-experiments",
+        "toSlug": "the-milgram-experiment",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-759742584d089b96",
+    "from": "law-829",
+    "to": "law-827",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "metamerism",
+        "toSlug": "trichromacy",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-75a8b923ffa485a5",
+    "from": "law-338",
+    "to": "law-540",
+    "type": "legacy_consequence",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-species-area-relationship",
+        "toSlug": "island-biogeography",
+        "kind": "consequence"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-75c75eba04aaf554",
+    "from": "law-255",
+    "to": "law-257",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-hagen-poiseuille-equation",
+        "toSlug": "the-law-of-laplace",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-761dd829eac9c0cf",
+    "from": "law-560",
+    "to": "law-561",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-turing-machine",
+        "toSlug": "the-lambda-calculus",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-lambda-calculus",
+        "toSlug": "the-turing-machine",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-76478bd757fb7ce1",
+    "from": "law-993",
+    "to": "law-998",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-sublime",
+        "toSlug": "the-paradox-of-tragedy",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-765d425df5974d13",
+    "from": "law-901",
+    "to": "law-904",
+    "type": "legacy_consequence",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-protestant-ethic",
+        "toSlug": "the-iron-cage",
+        "kind": "consequence"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-767f72e18dd2d4a7",
+    "from": "law-630",
+    "to": "law-631",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-reasonable-person-standard",
+        "toSlug": "proximate-cause",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-76c727e4d38736d2",
+    "from": "law-098",
+    "to": "law-106",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "millers-law",
+        "toSlug": "ebbinghaus-forgetting-curve",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "ebbinghaus-forgetting-curve",
+        "toSlug": "millers-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-76db0c8d2747d933",
+    "from": "law-682",
+    "to": "law-922",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-inverted-spectrum",
+        "toSlug": "the-knowledge-argument",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-770d06a11a08f22f",
+    "from": "law-664",
+    "to": "law-669",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "schrodingers-cat",
+        "toSlug": "maxwells-demon",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "maxwells-demon",
+        "toSlug": "schrodingers-cat",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-77114e501189fcf6",
+    "from": "law-115",
+    "to": "law-432",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-network-effect",
+        "toSlug": "reeds-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7766cd86ca76cf98",
+    "from": "law-057",
+    "to": "law-118",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "koomeys-law",
+        "toSlug": "moores-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7778cfbf7254e2f1",
+    "from": "law-439",
+    "to": "law-438",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "swansons-law",
+        "toSlug": "the-experience-curve",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-778ed9aa09994244",
+    "from": "law-378",
+    "to": "law-158",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "olbers-paradox",
+        "toSlug": "hubbles-law",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-77ea8e21b4e19e0f",
+    "from": "law-810",
+    "to": "law-790",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "emulsion",
+        "toSlug": "surface-tension",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-77ed29abb414a521",
+    "from": "law-1140",
+    "to": "law-175",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-law-of-total-probability",
+        "toSlug": "bayes-theorem",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-77f559a7f575a869",
+    "from": "law-360",
+    "to": "law-916",
+    "type": "tension_with",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-chinese-room",
+        "toSlug": "functionalism",
+        "kind": "tension"
+      },
+      {
+        "fromSlug": "functionalism",
+        "toSlug": "the-chinese-room",
+        "kind": "tension"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7800fbce0ef1b950",
+    "from": "law-524",
+    "to": "law-610",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-ideal-rocket-equation",
+        "toSlug": "keplers-third-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-780beeae287843c8",
+    "from": "law-804",
+    "to": "law-213",
+    "type": "legacy_consequence",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "escape-velocity",
+        "toSlug": "newtons-law-of-universal-gravitation",
+        "kind": "consequence"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-78cb60eb9d3038e5",
+    "from": "law-408",
+    "to": "law-865",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "redis-experiment",
+        "toSlug": "germ-theory-of-disease",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-78cd34c9fa6eed43",
+    "from": "law-1212",
+    "to": "law-160",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-freundlich-adsorption-isotherm",
+        "toSlug": "le-chateliers-principle",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-78ddf7c9eb0f139f",
+    "from": "law-212",
+    "to": "law-213",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "newtons-laws-of-motion",
+        "toSlug": "newtons-law-of-universal-gravitation",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "newtons-law-of-universal-gravitation",
+        "toSlug": "newtons-laws-of-motion",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-78e2d9d0902c91fe",
+    "from": "law-190",
+    "to": "law-327",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "lotka-volterra-equations",
+        "toSlug": "the-competitive-exclusion-principle",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-78e40cca882bc55c",
+    "from": "law-144",
+    "to": "law-146",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "faradays-law-of-induction",
+        "toSlug": "amperes-law",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "amperes-law",
+        "toSlug": "faradays-law-of-induction",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-78fc4df0e9d86bbe",
+    "from": "law-680",
+    "to": "law-688",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "pascals-wager",
+        "toSlug": "pascals-mugging",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "pascals-mugging",
+        "toSlug": "pascals-wager",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-78fcb80821486b1a",
+    "from": "law-041",
+    "to": "law-1219",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "knuths-optimization-principle",
+        "toSlug": "pareto-principle",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7906638785a3c2d1",
+    "from": "law-343",
+    "to": "law-623",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "lead-time-bias",
+        "toSlug": "survivorship-bias",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-79d57ded0097ce43",
+    "from": "law-538",
+    "to": "law-539",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "batesian-mimicry",
+        "toSlug": "mullerian-mimicry",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "mullerian-mimicry",
+        "toSlug": "batesian-mimicry",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7a5db9d99667d6af",
+    "from": "law-943",
+    "to": "law-953",
+    "type": "tension_with",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-analytic-synthetic-distinction",
+        "toSlug": "the-duhem-quine-thesis",
+        "kind": "tension"
+      },
+      {
+        "fromSlug": "the-duhem-quine-thesis",
+        "toSlug": "the-analytic-synthetic-distinction",
+        "kind": "tension"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7a8a3391d95bba5f",
+    "from": "law-448",
+    "to": "law-449",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-simulation-argument",
+        "toSlug": "the-doomsday-argument",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7a8c1ebf6117b889",
+    "from": "law-825",
+    "to": "law-828",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "simultaneous-contrast",
+        "toSlug": "the-opponent-process-theory",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7a930dfa5af466bc",
+    "from": "law-023",
+    "to": "law-076",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "alders-razor",
+        "toSlug": "occams-razor",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7aac59526adf0804",
+    "from": "law-630",
+    "to": "law-632",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-eggshell-skull-rule",
+        "toSlug": "the-reasonable-person-standard",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7acd6c46ddd15a58",
+    "from": "law-967",
+    "to": "law-969",
+    "type": "legacy_consequence",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-causal-theory-of-reference",
+        "toSlug": "rigid-designation",
+        "kind": "consequence"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7b0d1f759d852b93",
+    "from": "law-126",
+    "to": "law-196",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "renschs-rule",
+        "toSlug": "bergmanns-rule",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7b10ad0887bc8966",
+    "from": "law-1059",
+    "to": "law-1060",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "functional-fixedness",
+        "toSlug": "the-einstellung-effect",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-einstellung-effect",
+        "toSlug": "functional-fixedness",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7b1b4efde8156afb",
+    "from": "law-257",
+    "to": "law-366",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "stokes-law",
+        "toSlug": "the-hagen-poiseuille-equation",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7b26cfd80416030e",
+    "from": "law-161",
+    "to": "law-172",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "hesss-law",
+        "toSlug": "nernst-equation",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7b354f9b93a0db4d",
+    "from": "law-837",
+    "to": "law-845",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "learned-helplessness",
+        "toSlug": "operant-conditioning",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7b6d35ebd3b06dcd",
+    "from": "law-808",
+    "to": "law-818",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "caramelization",
+        "toSlug": "the-smoke-point",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-smoke-point",
+        "toSlug": "caramelization",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7bce5fd32d27833d",
+    "from": "law-966",
+    "to": "law-259",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "conversational-implicature",
+        "toSlug": "the-gricean-maxims",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7bde2c65ae05f13b",
+    "from": "law-077",
+    "to": "law-102",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "halo-effect",
+        "toSlug": "matthew-effect",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7bde39fbb7bbca15",
+    "from": "law-201",
+    "to": "law-417",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "comparative-advantage",
+        "toSlug": "the-law-of-one-price",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7c38a92c110cacf2",
+    "from": "law-263",
+    "to": "law-274",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-nash-equilibrium",
+        "toSlug": "the-minimax-theorem",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-minimax-theorem",
+        "toSlug": "the-nash-equilibrium",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7c39d3dc0182cd32",
+    "from": "law-779",
+    "to": "law-780",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-rule-of-thirds",
+        "toSlug": "form-follows-function",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "form-follows-function",
+        "toSlug": "the-rule-of-thirds",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7c694d3847468446",
+    "from": "law-328",
+    "to": "law-333",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-allee-effect",
+        "toSlug": "genetic-drift",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7d5ddedb0db9b35d",
+    "from": "law-452",
+    "to": "law-455",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-gaia-hypothesis",
+        "toSlug": "the-faint-young-sun-paradox",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-faint-young-sun-paradox",
+        "toSlug": "the-gaia-hypothesis",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7d6969cad6314fa8",
+    "from": "law-1164",
+    "to": "law-426",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-tiebout-model",
+        "toSlug": "the-median-voter-theorem",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7dafb1afc57a0d61",
+    "from": "law-073",
+    "to": "law-074",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "sagan-standard",
+        "toSlug": "russells-teapot",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "russells-teapot",
+        "toSlug": "sagan-standard",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7db9df5876b33d4a",
+    "from": "law-1168",
+    "to": "law-426",
+    "type": "legacy_cause",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "directors-law",
+        "toSlug": "the-median-voter-theorem",
+        "kind": "cause"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7dc4dd4e2ad5e000",
+    "from": "law-086",
+    "to": "law-088",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "simpsons-paradox",
+        "toSlug": "berksons-paradox",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "berksons-paradox",
+        "toSlug": "simpsons-paradox",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7dd76da7e3f99511",
+    "from": "law-651",
+    "to": "law-759",
+    "type": "tension_with",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-straw-man",
+        "toSlug": "the-principle-of-charity",
+        "kind": "tension"
+      },
+      {
+        "fromSlug": "the-principle-of-charity",
+        "toSlug": "the-straw-man",
+        "kind": "tension"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7de5fe5531a5682b",
+    "from": "law-629",
+    "to": "law-633",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "habeas-corpus",
+        "toSlug": "double-jeopardy",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "double-jeopardy",
+        "toSlug": "habeas-corpus",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7de7223aae3141d0",
+    "from": "law-1193",
+    "to": "law-213",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-roche-limit",
+        "toSlug": "newtons-law-of-universal-gravitation",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7e067709c9cb5ee7",
+    "from": "law-178",
+    "to": "law-513",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-ellsberg-paradox",
+        "toSlug": "the-st-petersburg-paradox",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7e2e9b9745545e79",
+    "from": "law-284",
+    "to": "law-607",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-de-broglie-wavelength",
+        "toSlug": "the-photoelectric-effect",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7e52ccdc92d57c42",
+    "from": "law-876",
+    "to": "law-883",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "blooms-taxonomy",
+        "toSlug": "cognitive-load-theory",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "cognitive-load-theory",
+        "toSlug": "blooms-taxonomy",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7e7032d6ca639b38",
+    "from": "law-263",
+    "to": "law-427",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-game-of-chicken",
+        "toSlug": "the-nash-equilibrium",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7ea42f7574fbaa83",
+    "from": "law-885",
+    "to": "law-888",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-social-contract",
+        "toSlug": "the-general-will",
+        "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-general-will",
+        "toSlug": "the-social-contract",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7eba73b755a8a261",
+    "from": "law-047",
+    "to": "law-130",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "sods-law",
+        "toSlug": "murphys-law",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7ef4eb1a9740d8bc",
+    "from": "law-654",
+    "to": "law-663",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-fallacy-fallacy",
+        "toSlug": "begging-the-question",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7f1900b3ba76671d",
+    "from": "law-886",
+    "to": "law-887",
+    "type": "tension_with",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "the-categorical-imperative",
+        "toSlug": "the-harm-principle",
+        "kind": "tension"
+      },
+      {
+        "fromSlug": "the-harm-principle",
+        "toSlug": "the-categorical-imperative",
+        "kind": "tension"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7fc5620659114118",
+    "from": "law-239",
+    "to": "law-343",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "survivorship-bias",
+        "toSlug": "the-availability-heuristic",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "rel-7fd06828ea2ac0c6",
+    "from": "law-214",
+    "to": "law-283",
+    "type": "related_to",
+    "reviewStatus": "imported",
+    "legacyEdges": [
+      {
+        "fromSlug": "mass-energy-equivalence",
+        "toSlug": "the-conservation-of-energy",
+        "kind": "kindred"
+      }
+    ],
+    "sourceIds": []
+  }
+]

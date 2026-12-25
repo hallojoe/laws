@@ -1,0 +1,57 @@
+{
+  "id": "law-513",
+  "slug": "the-ellsberg-paradox",
+  "name": "The Ellsberg Paradox",
+  "aliases": [
+    "Ambiguity aversion",
+    "The three-colour urn"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "People will pay to avoid unknown odds, preferring a known gamble even when it cannot be squared with any consistent belief.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ada9bb244eadd456",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c77d30ec1f3c69e6",
+    "src-3d9f68a90bc8c61b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ellsberg_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "513",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Daniel Ellsberg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ellsberg_paradox",
+    "legacyUrl": "lawtome/laws/the-ellsberg-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ellsberg-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

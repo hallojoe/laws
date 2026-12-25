@@ -1,0 +1,53 @@
+{
+  "id": "law-926",
+  "slug": "virtue-ethics",
+  "name": "Virtue Ethics",
+  "aliases": [
+    "Aretaic ethics",
+    "Character ethics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Ethics begins not with rules or outcomes but with character: what kind of person should I be?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6898ee5e3d77d994",
+    "src-b6863af805fe4132",
+    "src-52cfe32cf6ff71ee"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Virtue_ethics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "926",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Virtue_ethics",
+    "legacyUrl": "lawtome/laws/virtue-ethics/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/virtue-ethics/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

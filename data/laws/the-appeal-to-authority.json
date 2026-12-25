@@ -1,0 +1,52 @@
+{
+  "id": "law-656",
+  "slug": "the-appeal-to-authority",
+  "name": "The Appeal to Authority",
+  "aliases": [
+    "Argument from authority",
+    "Argumentum ad verecundiam"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Cite an authority's say-so as proof, even when they are no expert or the point is theirs to assert.",
+  "origin": {
+    "year": 1690,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d4c6b5ce539357f8",
+    "src-fe8e7b7d1a0d42b7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Argument_from_authority",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "656",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Argument_from_authority",
+    "legacyUrl": "lawtome/laws/the-appeal-to-authority/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-appeal-to-authority/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

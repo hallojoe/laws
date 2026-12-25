@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hallojoe/laws/schemas/source.schema.json",
+  "title": "source record schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^src-[0-9a-f]{16}$"
+      },
+      "citation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^https?://"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "type": {
+        "enum": [
+          "primary",
+          "secondary"
+        ]
+      },
+      "reviewStatus": {
+        "enum": [
+          "imported",
+          "draft",
+          "reviewed",
+          "verified"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "citation",
+      "url",
+      "type",
+      "reviewStatus"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 0
+}

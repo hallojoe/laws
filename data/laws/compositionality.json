@@ -1,0 +1,52 @@
+{
+  "id": "law-975",
+  "slug": "compositionality",
+  "name": "Compositionality",
+  "aliases": [
+    "The principle of compositionality",
+    "Frege's Principle"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The meaning of a whole is built from the meanings of its parts and how they are combined.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2ee5651837286402",
+    "src-356d1e685b30f4da"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principle_of_compositionality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "975",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principle_of_compositionality",
+    "legacyUrl": "lawtome/laws/compositionality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/compositionality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

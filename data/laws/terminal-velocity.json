@@ -1,0 +1,52 @@
+{
+  "id": "law-791",
+  "slug": "terminal-velocity",
+  "name": "Terminal Velocity",
+  "aliases": [
+    "Terminal speed",
+    "Free-fall terminal velocity"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A falling body speeds up only until drag matches gravity, then falls at a steady maximum speed.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-218b56676ae3eee1",
+    "src-0ce8149849de3b7e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Terminal_velocity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "791",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Terminal_velocity",
+    "legacyUrl": "lawtome/laws/terminal-velocity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/terminal-velocity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

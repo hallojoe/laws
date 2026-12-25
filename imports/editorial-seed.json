@@ -1,0 +1,1844 @@
+{
+  "sources": {
+    "hardy": [
+      "Hardy, N. Some Laws on Efficiency and Effectiveness. Millersville University faculty blog.",
+      "https://blogs.millersville.edu/nmollah/professionalism/some-laws-on-efficiency-and-effectiveness/",
+      "secondary"
+    ],
+    "kidlin": [
+      "Carr, D. Kidlin's law, explained; notes the uncertain attribution.",
+      "https://davidcarr.me/laws/kidlins-law/",
+      "secondary"
+    ],
+    "wilson": [
+      "Lee, S. 5 Most Famous Laws. LinkedIn post; evidence of contemporary circulation only.",
+      "https://www.linkedin.com/posts/shulinlee_5-most-famous-laws-activity-7311711271052054528-5oUf",
+      "secondary"
+    ],
+    "toc": [
+      "Lean Enterprise Institute. Theory of Constraints; identifies Goldratt and Cox's 1984 book The Goal as the popularizing work.",
+      "https://www.lean.org/lexicon-terms/theory-of-constraints/",
+      "secondary"
+    ],
+    "tocReview": [
+      "Rattner, S. (2006). What is the Theory of Constraints, and How Does it Compare to Lean Thinking? Lean Enterprise Institute.",
+      "https://www.lean.org/the-lean-post/articles/what-is-the-theory-of-constraints-and-how-does-it-compare-to-lean-thinking/",
+      "secondary"
+    ],
+    "larman": [
+      "Larman, C. Larman's Laws of Organizational Behavior. Author's published observations.",
+      "https://www.craiglarman.com/wiki/index.php?title=Larman%27s_Laws_of_Organizational_Behavior",
+      "primary"
+    ],
+    "weinberg": [
+      "Weinberg, G. M. (1985). The Secrets of Consulting. Dorset House.",
+      "https://www.geraldmweinberg.com/Bookstuff/Each_Book/Secrets.html",
+      "primary"
+    ],
+    "weinbergReview": [
+      "The Secrets of Consulting – Gerald Weinberg. Reading notes and formulations of the three laws.",
+      "https://www.hodler.co/books/2016-secrets-of-consulting/",
+      "secondary"
+    ],
+    "abilene": [
+      "Harvey, J. B. (1974). The Abilene paradox: The management of agreement. Organizational Dynamics 3(1), 63–80.",
+      "https://doi.org/10.1016/0090-2616(74)90005-9",
+      "primary"
+    ],
+    "carlson": [
+      "Carlson, S. (1951). Executive Behaviour: A Study of the Work Load and the Working Methods of Managing Directors.",
+      "https://wrap.warwick.ac.uk/id/eprint/59459/1/WRAP_THESIS_Johnson_2013.pdf#page=107",
+      "secondary"
+    ],
+    "pmi": [
+      "Kinser, J. (2008). The top 10 laws of project management. PMI Global Congress.",
+      "https://www.pmi.org/learning/library/ten-laws-project-management-literature-6968",
+      "secondary"
+    ],
+    "holes": [
+      "Healey, D. (1988). Speech, quoted in WIST Quotations. An attestation, not proof of original authorship.",
+      "https://wist.info/healey-denis/6373/",
+      "secondary"
+    ],
+    "holesHistory": [
+      "Law of holes. Historical attestations and alternate attributions.",
+      "https://en.wikipedia.org/wiki/Law_of_holes",
+      "secondary"
+    ],
+    "senge": [
+      "Senge, P. M. (1990). The Fifth Discipline: The Art & Practice of the Learning Organization. Doubleday. Chapter 4.",
+      "https://leeds-faculty.colorado.edu/larsenk/learnorg/senge.html",
+      "secondary"
+    ],
+    "sengeReview": [
+      "Reshef, Y. The Learning Organization: The Laws of the Fifth Discipline. University of Alberta teaching notes.",
+      "https://sites.ualberta.ca/~yreshef/orga432/print/senge.htm",
+      "secondary"
+    ],
+    "debt": [
+      "Fowler, M. (2019). Technical Debt. Describes Ward Cunningham's metaphor and maintenance costs.",
+      "https://martinfowler.com/bliki/TechnicalDebt.html",
+      "secondary"
+    ],
+    "student": [
+      "Improving focus and predictability with critical chain project management. Project Management Institute.",
+      "https://www.pmi.org/learning/library/2019/04/07/15/22/critical-chain-project-management-5852",
+      "secondary"
+    ],
+    "loaf": [
+      "Latané, B., Williams, K., and Harkins, S. (1979). Many hands make light the work: The causes and consequences of social loafing. Journal of Personality and Social Psychology 37(6), 822–832.",
+      "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Latane_et_al_1979_Many_hands_make_light_the_work.pdf",
+      "primary"
+    ],
+    "merton": [
+      "Merton, R. K. (1936). The Unanticipated Consequences of Purposive Social Action. American Sociological Review 1(6), 894–904.",
+      "https://doi.org/10.2307/2084615",
+      "primary"
+    ],
+    "mertonReview": [
+      "Anticipation, Action and Consequences: On the Basis of Robert K. Merton's Unanticipated Consequences of Purposive Social Action.",
+      "https://www.jstage.jst.go.jp/article/jsr1950/21/3/21_3_2/_article",
+      "secondary"
+    ],
+    "selfFulfill": [
+      "Merton, R. K. (1948). The Self-Fulfilling Prophecy. The Antioch Review 8(2), 193–210.",
+      "https://doi.org/10.2307/4609267",
+      "primary"
+    ],
+    "brooks": [
+      "University of Michigan annotated bibliography: Fred Brooks, The Mythical Man-Month, anniversary edition. Discusses group communication and staffing.",
+      "https://pne.people.si.umich.edu/kellogg/027a.html",
+      "secondary"
+    ],
+    "ringle": [
+      "APA Dictionary of Psychology. Ringelmann effect.",
+      "https://dictionary.apa.org/ringelmann-effect",
+      "secondary"
+    ],
+    "amdahl": [
+      "Dive Into Systems. Performance Basics: Amdahl's Law.",
+      "https://diveintosystems.org/book/C14-SharedMemory/performance_basics.html",
+      "secondary"
+    ],
+    "gunther": [
+      "UNSW lecture notes (2011). Scalability: Gunther's Universal Scalability Law.",
+      "https://cgi.cse.unsw.edu.au/~cs9242/11/lectures/07-multiprocessingx6.pdf",
+      "secondary"
+    ],
+    "knoll": [
+      "Knoll's Law of Media Accuracy. Wiktionary, with attestations and a cross-reference to Gell-Mann amnesia.",
+      "https://en.wiktionary.org/wiki/Knoll%27s_Law_of_Media_Accuracy",
+      "secondary"
+    ],
+    "danth": [
+      "Hardaker, C. (2012). Trolling in computer-mediated communication. Lancaster University dissertation, glossary of internet adages.",
+      "https://www.lancaster.ac.uk/staff/hardakec/hardaker_c_2012_trolling_in_cmc_impoliteness_deception_manipulation.pdf#page=377",
+      "secondary"
+    ]
+  },
+  "additions": [
+    {
+      "slug": "kidlins-law",
+      "name": "Kidlin's Law",
+      "type": "adage",
+      "domains": [
+        "planning",
+        "management"
+      ],
+      "themes": [
+        "problem-solving",
+        "clarity",
+        "decision-making"
+      ],
+      "statement": "A precisely stated problem is easier to solve.",
+      "summary": "Putting a vague concern into specific words makes assumptions and desired outcomes easier to examine.",
+      "limitations": [
+        "A clear description may still be wrong or incomplete; writing it down does not guarantee a solution."
+      ],
+      "sourceKeys": [
+        "hardy",
+        "kidlin"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "unknown",
+        "contributors": []
+      },
+      "evidenceType": "folklore",
+      "evidenceStatus": "unverified",
+      "aliases": [
+        "Kidlin's problem-statement rule"
+      ],
+      "related": [
+        [
+          "occams-razor",
+          "complements",
+          "Both favor removing unnecessary complexity from reasoning."
+        ]
+      ]
+    },
+    {
+      "slug": "gilberts-law",
+      "name": "Gilbert's Law",
+      "type": "adage",
+      "domains": [
+        "management",
+        "planning"
+      ],
+      "themes": [
+        "ownership",
+        "productivity"
+      ],
+      "statement": "Accepting a task entails taking responsibility for finding an effective way to accomplish it.",
+      "summary": "The emphasis is on initiative rather than waiting for exhaustive instructions.",
+      "limitations": [
+        "Responsibility must be paired with authority, resources and clear constraints."
+      ],
+      "sourceKeys": [
+        "hardy"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "unknown",
+        "contributors": []
+      },
+      "evidenceType": "folklore",
+      "evidenceStatus": "unverified",
+      "aliases": [],
+      "related": [
+        [
+          "brooks-law",
+          "tension_with",
+          "Ownership is useful, but a team cannot always overcome systemic limits through effort."
+        ]
+      ]
+    },
+    {
+      "slug": "falklands-law",
+      "name": "Falkland's Law",
+      "type": "adage",
+      "domains": [
+        "planning",
+        "philosophy"
+      ],
+      "themes": [
+        "decision-making",
+        "uncertainty"
+      ],
+      "statement": "Avoid making a decision before it is necessary.",
+      "summary": "Deferring a reversible decision can preserve options while gathering relevant information.",
+      "limitations": [
+        "Waiting can create real costs or foreclose opportunities; some decisions are time-sensitive."
+      ],
+      "sourceKeys": [
+        "hardy"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "unknown",
+        "contributors": []
+      },
+      "evidenceType": "folklore",
+      "evidenceStatus": "unverified",
+      "aliases": [],
+      "related": [
+        [
+          "the-planning-fallacy",
+          "related_to",
+          "Both concern the timing and uncertainty of decisions."
+        ]
+      ]
+    },
+    {
+      "slug": "wilsons-law-knowledge",
+      "name": "Wilson's Law (knowledge and opportunity)",
+      "type": "adage",
+      "domains": [
+        "economics",
+        "planning"
+      ],
+      "themes": [
+        "learning",
+        "personal-growth"
+      ],
+      "statement": "Building knowledge and judgment can increase opportunities to create value.",
+      "summary": "This is a motivational maxim, not a financial or scientific law.",
+      "limitations": [
+        "Knowledge does not guarantee income; circumstances, opportunity and execution matter."
+      ],
+      "sourceKeys": [
+        "wilson"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "unknown",
+        "contributors": []
+      },
+      "evidenceType": "folklore",
+      "evidenceStatus": "unverified",
+      "aliases": [
+        "Wilson's Law"
+      ],
+      "related": []
+    },
+    {
+      "slug": "theory-of-constraints",
+      "name": "Theory of Constraints",
+      "type": "framework",
+      "domains": [
+        "management",
+        "engineering",
+        "economics"
+      ],
+      "themes": [
+        "bottlenecks",
+        "systems-thinking",
+        "productivity",
+        "throughput"
+      ],
+      "statement": "Improve overall performance by identifying and addressing the constraints on the system's goal.",
+      "summary": "Local improvements are not equivalent to improving system-wide throughput.",
+      "limitations": [
+        "A constraint can move over time and may be market demand or policy rather than physical capacity."
+      ],
+      "sourceKeys": [
+        "toc",
+        "tocReview"
+      ],
+      "origin": {
+        "year": 1984,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Eliyahu M. Goldratt",
+            "role": "popularized-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [
+        "TOC",
+        "Goldratt's Theory of Constraints"
+      ],
+      "related": [
+        [
+          "brooks-law",
+          "complements",
+          "Adding staff may be ineffective unless staffing is the limiting constraint."
+        ],
+        [
+          "amdahls-law",
+          "analogous_to",
+          "Both focus attention on a limiting part of a system."
+        ]
+      ]
+    },
+    {
+      "slug": "larmans-laws",
+      "name": "Larman's Laws of Organizational Behavior",
+      "type": "law",
+      "domains": [
+        "management",
+        "sociology",
+        "software"
+      ],
+      "themes": [
+        "organizational-change",
+        "incentives",
+        "power",
+        "systems-thinking"
+      ],
+      "statement": "Organizations often reshape change efforts to preserve existing roles and power structures.",
+      "summary": "Larman's experience-based observations suggest that established organizational structures influence behavior and can neutralize reforms.",
+      "limitations": [
+        "The proposed tendencies are not universal; organization size, incentives and leadership matter."
+      ],
+      "sourceKeys": [
+        "larman"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "verified",
+        "contributors": [
+          {
+            "name": "Craig Larman",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "conways-law",
+          "related_to",
+          "Both connect organizational structure to outcomes."
+        ],
+        [
+          "shirky-principle",
+          "related_to",
+          "Both describe institutional self-preservation."
+        ]
+      ]
+    },
+    {
+      "slug": "weinbergs-second-law-of-consulting",
+      "name": "Weinberg's Second Law of Consulting",
+      "type": "law",
+      "domains": [
+        "management",
+        "software",
+        "psychology"
+      ],
+      "themes": [
+        "consulting",
+        "human-behavior",
+        "problem-solving"
+      ],
+      "statement": "A problem that appears technical may have important human causes.",
+      "summary": "Diagnosing a situation requires attention to communication, incentives, expectations and stakeholders, not only technical details.",
+      "limitations": [
+        "Some problems really are predominantly technical; the saying is a heuristic."
+      ],
+      "sourceKeys": [
+        "weinberg",
+        "weinbergReview"
+      ],
+      "origin": {
+        "year": 1985,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Gerald M. Weinberg",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [
+        "Weinberg's people problem principle"
+      ],
+      "related": [
+        [
+          "conways-law",
+          "complements",
+          "Organizational communication can shape technical outcomes."
+        ]
+      ]
+    },
+    {
+      "slug": "abilene-paradox",
+      "name": "The Abilene Paradox",
+      "type": "paradox",
+      "domains": [
+        "management",
+        "psychology",
+        "sociology"
+      ],
+      "themes": [
+        "group-decisions",
+        "communication",
+        "conformity"
+      ],
+      "statement": "A group can collectively choose a course of action that each member privately opposes.",
+      "summary": "People misread one another's preferences and suppress their own disagreements, producing false consensus.",
+      "limitations": [
+        "Not all compromise or agreement is false consensus."
+      ],
+      "sourceKeys": [
+        "abilene"
+      ],
+      "origin": {
+        "year": 1974,
+        "yearPrecision": "reported",
+        "attributionStatus": "verified",
+        "contributors": [
+          {
+            "name": "Jerry B. Harvey",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "groupthink",
+          "related_to",
+          "Both concern group decision failures, but the Abilene paradox specifically involves privately unwanted consensus."
+        ]
+      ]
+    },
+    {
+      "slug": "carlsons-law",
+      "name": "Carlson's Law",
+      "type": "heuristic",
+      "domains": [
+        "management",
+        "planning",
+        "psychology"
+      ],
+      "themes": [
+        "attention",
+        "productivity",
+        "interruptions"
+      ],
+      "statement": "Fragmenting a concentration-intensive task can reduce efficiency.",
+      "summary": "Interruptions can create reorientation costs; Carlson's studies documented fragmented managerial work.",
+      "limitations": [
+        "The precise law's wording and attribution are uncertain; interruptions may also provide useful information."
+      ],
+      "sourceKeys": [
+        "carlson"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Sune Carlson",
+            "role": "associated-with"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unverified",
+      "aliases": [],
+      "related": [
+        [
+          "parkinsons-law",
+          "related_to",
+          "Both help examine the use of working time."
+        ]
+      ]
+    },
+    {
+      "slug": "augustines-law-bad-ideas",
+      "name": "Augustine's Law (bad ideas)",
+      "type": "adage",
+      "domains": [
+        "management",
+        "planning"
+      ],
+      "themes": [
+        "strategy",
+        "decision-making",
+        "execution"
+      ],
+      "statement": "Excellent execution cannot rescue a fundamentally misguided objective.",
+      "summary": "Choosing an appropriate goal is a separate problem from delivering it effectively.",
+      "limitations": [
+        "A weak initial idea may become useful if assumptions or objectives are revised."
+      ],
+      "sourceKeys": [
+        "pmi"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Norman R. Augustine",
+            "role": "attributed-to"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [
+        "Augustine's Law"
+      ],
+      "related": [
+        [
+          "goodharts-law",
+          "related_to",
+          "Both warn against optimizing the wrong objective."
+        ]
+      ]
+    },
+    {
+      "slug": "lakeins-law",
+      "name": "Lakein's Law",
+      "type": "adage",
+      "domains": [
+        "planning",
+        "management"
+      ],
+      "themes": [
+        "planning",
+        "productivity",
+        "risk"
+      ],
+      "statement": "Foregoing planning can make successful execution less likely.",
+      "summary": "Planning exposes dependencies, risks, responsibilities and resource constraints.",
+      "limitations": [
+        "Overplanning can delay feedback; the appropriate amount depends on uncertainty and reversibility."
+      ],
+      "sourceKeys": [
+        "pmi"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Alan Lakein",
+            "role": "attributed-to"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "the-planning-fallacy",
+          "complements",
+          "Planning benefits from realistic estimates and attention to actual outcomes."
+        ]
+      ]
+    },
+    {
+      "slug": "first-law-of-holes",
+      "name": "First Law of Holes",
+      "type": "adage",
+      "domains": [
+        "philosophy",
+        "management"
+      ],
+      "themes": [
+        "decision-making",
+        "risk",
+        "failure"
+      ],
+      "statement": "When an action worsens a difficult situation, stop repeating it.",
+      "summary": "Pause an escalating commitment and reconsider the mechanism creating the harm.",
+      "limitations": [
+        "Some short-term costs are necessary for long-term recovery; assess the actual mechanism."
+      ],
+      "sourceKeys": [
+        "holes",
+        "holesHistory"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Denis Healey",
+            "role": "popularized-by"
+          }
+        ]
+      },
+      "evidenceType": "folklore",
+      "evidenceStatus": "unverified",
+      "aliases": [
+        "Law of Holes",
+        "Healey's First Law of Holes"
+      ],
+      "related": [
+        [
+          "the-sunk-cost-fallacy",
+          "mitigates",
+          "Stopping escalation can reduce commitment driven by past costs."
+        ]
+      ]
+    },
+    {
+      "slug": "technical-debt",
+      "name": "Technical Debt",
+      "type": "mental-model",
+      "domains": [
+        "software",
+        "engineering",
+        "management"
+      ],
+      "themes": [
+        "complexity",
+        "maintainability",
+        "trade-offs"
+      ],
+      "statement": "A shortcut in software design can create extra future costs.",
+      "summary": "The debt metaphor describes how deferred internal quality work may make changes more expensive.",
+      "limitations": [
+        "Not all debt is harmful: a deliberate, time-limited compromise can be appropriate."
+      ],
+      "sourceKeys": [
+        "debt"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Ward Cunningham",
+            "role": "coined-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "the-lehman-laws",
+          "related_to",
+          "Both address the accumulation of complexity during software evolution."
+        ]
+      ]
+    },
+    {
+      "slug": "student-syndrome",
+      "name": "Student Syndrome",
+      "type": "heuristic",
+      "domains": [
+        "planning",
+        "management",
+        "psychology"
+      ],
+      "themes": [
+        "procrastination",
+        "time",
+        "risk"
+      ],
+      "statement": "People may defer starting work until its deadline is close, consuming schedule contingency.",
+      "summary": "A generous individual deadline does not guarantee the extra time will be used to protect against variation.",
+      "limitations": [
+        "Procrastination varies by person, incentives, uncertainty and task conditions."
+      ],
+      "sourceKeys": [
+        "student"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "unknown",
+        "contributors": []
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "parkinsons-law",
+          "related_to",
+          "Both describe behavioral responses to available time."
+        ],
+        [
+          "hofstadters-law",
+          "related_to",
+          "Late starts exacerbate underestimated task duration."
+        ]
+      ]
+    },
+    {
+      "slug": "social-loafing",
+      "name": "Social Loafing",
+      "type": "effect",
+      "domains": [
+        "psychology",
+        "sociology",
+        "management"
+      ],
+      "themes": [
+        "group-performance",
+        "motivation",
+        "accountability"
+      ],
+      "statement": "Individual effort can fall when contributions are pooled in a group.",
+      "summary": "Experiments suggest that reduced identifiability and motivation can lower effort, separately from coordination losses.",
+      "limitations": [
+        "Task significance, group identity, individual accountability and task type can reduce or reverse the effect."
+      ],
+      "sourceKeys": [
+        "loaf"
+      ],
+      "origin": {
+        "year": 1979,
+        "yearPrecision": "reported",
+        "attributionStatus": "verified",
+        "contributors": [
+          {
+            "name": "Bibb Latané, Kipling Williams and Stephen Harkins",
+            "role": "studied-by"
+          }
+        ]
+      },
+      "evidenceType": "empirical-research",
+      "evidenceStatus": "supported",
+      "aliases": [],
+      "related": [
+        [
+          "ringelmann-effect",
+          "explains",
+          "Motivational losses are one mechanism contributing to lower per-person group output."
+        ]
+      ]
+    },
+    {
+      "slug": "law-of-unintended-consequences",
+      "name": "Law of Unintended Consequences",
+      "type": "principle",
+      "domains": [
+        "sociology",
+        "economics",
+        "management"
+      ],
+      "themes": [
+        "feedback",
+        "systems-thinking",
+        "incentives"
+      ],
+      "statement": "Purposeful actions can have effects that were not anticipated by their designers.",
+      "summary": "Interactions, incomplete knowledge and changing incentives may produce indirect effects.",
+      "limitations": [
+        "Unanticipated consequences can be beneficial, harmful or neutral; not every consequence is unknowable."
+      ],
+      "sourceKeys": [
+        "merton",
+        "mertonReview"
+      ],
+      "origin": {
+        "year": 1936,
+        "yearPrecision": "reported",
+        "attributionStatus": "verified",
+        "contributors": [
+          {
+            "name": "Robert K. Merton",
+            "role": "studied-by"
+          }
+        ]
+      },
+      "evidenceType": "philosophical-argument",
+      "evidenceStatus": "unreviewed",
+      "aliases": [
+        "Unanticipated consequences of purposive social action"
+      ],
+      "related": [
+        [
+          "cobra-effect",
+          "generalizes",
+          "Perverse incentives are one class of unintended consequences."
+        ]
+      ]
+    },
+    {
+      "slug": "self-fulfilling-prophecy",
+      "name": "Self-Fulfilling Prophecy",
+      "type": "effect",
+      "domains": [
+        "sociology",
+        "psychology",
+        "economics"
+      ],
+      "themes": [
+        "expectations",
+        "feedback",
+        "human-behavior"
+      ],
+      "statement": "A belief can prompt actions that make the initially expected outcome more likely.",
+      "summary": "Expectations alter behavior and thereby influence the social conditions they predict.",
+      "limitations": [
+        "Expectations cannot override all external facts; self-defeating predictions are also possible."
+      ],
+      "sourceKeys": [
+        "selfFulfill",
+        "mertonReview"
+      ],
+      "origin": {
+        "year": 1948,
+        "yearPrecision": "reported",
+        "attributionStatus": "verified",
+        "contributors": [
+          {
+            "name": "Robert K. Merton",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "empirical-research",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "pygmalion-effect",
+          "related_to",
+          "Expectations affecting performance are an instance of expectation-mediated outcomes."
+        ]
+      ]
+    },
+    {
+      "slug": "knolls-law-of-media-accuracy",
+      "name": "Knoll's Law of Media Accuracy",
+      "type": "adage",
+      "domains": [
+        "media",
+        "psychology"
+      ],
+      "themes": [
+        "media-literacy",
+        "critical-thinking"
+      ],
+      "statement": "Reporting may seem reliable until it concerns something the reader knows firsthand.",
+      "summary": "The saying encourages applying consistent scrutiny across familiar and unfamiliar subjects.",
+      "limitations": [
+        "It is not a claim that all journalism is inaccurate."
+      ],
+      "sourceKeys": [
+        "knoll"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Erwin Knoll",
+            "role": "attributed-to"
+          }
+        ]
+      },
+      "evidenceType": "folklore",
+      "evidenceStatus": "unverified",
+      "aliases": [],
+      "related": [
+        [
+          "gell-mann-amnesia-effect",
+          "near_equivalent_to",
+          "Both concern selective awareness of errors in reporting."
+        ]
+      ]
+    },
+    {
+      "slug": "danths-law",
+      "name": "Danth's Law",
+      "type": "adage",
+      "domains": [
+        "media",
+        "logic"
+      ],
+      "themes": [
+        "communication",
+        "conflict"
+      ],
+      "statement": "Insisting that one has won a discussion is not evidence that one has won it.",
+      "summary": "The adage warns against treating self-declared victory as proof of persuasive reasoning.",
+      "limitations": [
+        "An explicit summary of an argument's outcome is not always boastful."
+      ],
+      "sourceKeys": [
+        "danth"
+      ],
+      "origin": {
+        "year": null,
+        "yearPrecision": "unknown",
+        "attributionStatus": "unknown",
+        "contributors": []
+      },
+      "evidenceType": "folklore",
+      "evidenceStatus": "unverified",
+      "aliases": [
+        "Parker's Law"
+      ],
+      "related": []
+    },
+    {
+      "slug": "senge-law-1-past-solutions",
+      "name": "Senge's Law 1: Past fixes and future problems",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "A solution that shifts rather than resolves a problem can create a later difficulty.",
+      "summary": "Trace downstream consequences and delays.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "law-of-unintended-consequences",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-2-system-resistance",
+      "name": "Senge's Law 2: System resistance",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "In a feedback system, increased intervention may trigger behavior that offsets the intervention.",
+      "summary": "Identify balancing feedback loops before increasing pressure.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "shirky-principle",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-3-short-term-improvement",
+      "name": "Senge's Law 3: Short-term improvement",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "Immediate improvement can hide delayed deterioration.",
+      "summary": "Track longer-term and system-wide outcomes.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "goodharts-law",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-4-obvious-solutions",
+      "name": "Senge's Law 4: Repeated fixes",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "A familiar quick fix can reproduce the conditions that made it necessary.",
+      "summary": "Examine recurring problems instead of repeating the same response.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "first-law-of-holes",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-5-harmful-remedy",
+      "name": "Senge's Law 5: Harmful remedies",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "An intervention may create a burden greater than the original problem.",
+      "summary": "Consider adverse effects and alternative interventions.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "cobra-effect",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-6-speed-and-delay",
+      "name": "Senge's Law 6: Speed and delay",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "Trying to accelerate beyond a system's sustainable pace can lead to slower overall progress.",
+      "summary": "Account for congestion, rework and capacity constraints.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "brooks-law",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-7-distance-of-causes",
+      "name": "Senge's Law 7: Distance of causes and effects",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "A system's important causes can be far from their effects in time or location.",
+      "summary": "Look beyond immediate events when diagnosing failures.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "law-of-unintended-consequences",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-8-leverage",
+      "name": "Senge's Law 8: Leverage points",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "A small, well-placed change can have a large systemic effect.",
+      "summary": "Seek the mechanism with the greatest influence on the goal.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "theory-of-constraints",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-9-tradeoffs-over-time",
+      "name": "Senge's Law 9: Trade-offs over time",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "Goals that seem incompatible at first may become compatible through changes across time.",
+      "summary": "Reconsider the time horizon and redesign rather than assuming a permanent dilemma.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "theory-of-constraints",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-10-whole-systems",
+      "name": "Senge's Law 10: Whole-system integrity",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "Separating an interacting system into parts can destroy the properties of the whole.",
+      "summary": "Evaluate dependencies and interaction effects rather than only local performance.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "conways-law",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    },
+    {
+      "slug": "senge-law-11-systemic-causes",
+      "name": "Senge's Law 11: Systemic causes rather than blame",
+      "type": "principle",
+      "domains": [
+        "management",
+        "sociology"
+      ],
+      "themes": [
+        "systems-thinking",
+        "feedback"
+      ],
+      "statement": "Recurring outcomes often arise from the system's structure, not merely an individual's faults.",
+      "summary": "Investigate conditions and incentives while retaining appropriate accountability.",
+      "limitations": [
+        "Systems-thinking heuristic; test proposed relationships in the actual context."
+      ],
+      "sourceKeys": [
+        "senge",
+        "sengeReview"
+      ],
+      "origin": {
+        "year": 1990,
+        "yearPrecision": "reported",
+        "attributionStatus": "probable",
+        "contributors": [
+          {
+            "name": "Peter M. Senge",
+            "role": "formulated-by"
+          }
+        ]
+      },
+      "evidenceType": "professional-observation",
+      "evidenceStatus": "unreviewed",
+      "aliases": [],
+      "related": [
+        [
+          "larmans-laws",
+          "related_to",
+          "Cross-disciplinary connection for exploration; not a claim of historical influence."
+        ]
+      ]
+    }
+  ],
+  "enrichments": {
+    "brooks-law": {
+      "aliases": [
+        "Brooks' Law"
+      ],
+      "domains": [
+        "software",
+        "management",
+        "engineering"
+      ],
+      "themes": [
+        "coordination",
+        "complexity",
+        "scalability",
+        "project-management"
+      ],
+      "summary": "Adding people late in a tightly coupled project can temporarily lower productive capacity as experienced people train newcomers and dependencies multiply.",
+      "mechanism": [
+        "Onboarding consumes time from experienced contributors.",
+        "As teams grow, potential pairwise communication channels grow as n(n−1)/2.",
+        "Sequential work cannot be divided arbitrarily."
+      ],
+      "limitations": [
+        "Independently partitionable work and targeted specialists may accelerate delivery.",
+        "The potential communication channel count is not actual communication traffic."
+      ],
+      "examples": [
+        {
+          "title": "Independent workstream",
+          "description": "A delayed team can benefit from a specialist who resolves a separable bottleneck without requiring substantial onboarding."
+        }
+      ],
+      "sourceKeys": [
+        "brooks"
+      ],
+      "simulationId": "team-communication",
+      "related": [
+        [
+          "ringelmann-effect",
+          "related_to",
+          "Group-level productivity may decline per member as coordination costs grow."
+        ],
+        [
+          "amdahls-law",
+          "analogous_to",
+          "Sequential dependencies put a ceiling on gains from parallel work."
+        ],
+        [
+          "the-universal-scalability-law",
+          "analogous_to",
+          "Both describe diminishing or negative returns from adding capacity."
+        ]
+      ]
+    },
+    "the-universal-scalability-law": {
+      "aliases": [
+        "Gunther's Law",
+        "Gunther's Universal Scalability Law",
+        "USL"
+      ],
+      "domains": [
+        "software",
+        "engineering"
+      ],
+      "themes": [
+        "scalability",
+        "complexity",
+        "throughput"
+      ],
+      "summary": "A model of relative system capacity accounting for serial contention and pairwise coherency overhead.",
+      "formula": {
+        "notation": "C(N)=N/[1+α(N−1)+βN(N−1)]",
+        "description": "N is the number of load units, α represents contention and β represents coherency cost."
+      },
+      "limitations": [
+        "The parameters must be fitted to observed data; the model is not a universal prediction for people."
+      ],
+      "sourceKeys": [
+        "gunther"
+      ]
+    },
+    "amdahls-law": {
+      "themes": [
+        "scalability",
+        "bottlenecks",
+        "throughput"
+      ],
+      "domains": [
+        "software",
+        "engineering",
+        "mathematics"
+      ],
+      "summary": "The unaccelerated portion of a fixed workload constrains the speedup achievable by parallelization.",
+      "formula": {
+        "notation": "S(N)=1/[(1−P)+P/N]",
+        "description": "P is the parallelizable fraction of the original execution time and N is the number of processors."
+      },
+      "limitations": [
+        "Assumes a fixed workload and ideal parallel acceleration with no additional overhead."
+      ],
+      "sourceKeys": [
+        "amdahl"
+      ]
+    },
+    "ringelmann-effect": {
+      "themes": [
+        "group-performance",
+        "coordination",
+        "motivation"
+      ],
+      "domains": [
+        "psychology",
+        "management"
+      ],
+      "summary": "Average effort or output per person can decrease when individuals work in larger groups.",
+      "limitations": [
+        "Total group output can still grow; coordination and motivation may contribute differently by task."
+      ],
+      "sourceKeys": [
+        "ringle"
+      ]
+    },
+    "cobra-effect": {
+      "themes": [
+        "incentives",
+        "feedback",
+        "systems-thinking"
+      ],
+      "domains": [
+        "economics",
+        "management"
+      ],
+      "originNotes": "The legacy namedAfter field identifies Horst Siebert, who popularized the term, not a namesake. The famous colonial cobra-bounty story is disputed; see the imported citations.",
+      "contributorRole": "popularized-by",
+      "limitations": [
+        "Use documented examples of perverse incentives rather than treating the disputed origin story as established history."
+      ]
+    },
+    "goodharts-law": {
+      "themes": [
+        "measurement",
+        "incentives",
+        "systems-thinking"
+      ],
+      "domains": [
+        "economics",
+        "management"
+      ],
+      "summary": "Performance metrics can lose their informative value if agents optimize the metric rather than the underlying objective.",
+      "limitations": [
+        "A well-designed measure can remain useful when combined with other evidence and reviewed regularly."
+      ]
+    },
+    "campbells-law": {
+      "themes": [
+        "measurement",
+        "incentives",
+        "systems-thinking"
+      ],
+      "domains": [
+        "sociology",
+        "management",
+        "economics"
+      ]
+    },
+    "conways-law": {
+      "themes": [
+        "organizational-change",
+        "communication",
+        "complexity"
+      ],
+      "domains": [
+        "software",
+        "management",
+        "engineering"
+      ],
+      "summary": "Designs often mirror the communication boundaries of the teams that create them."
+    },
+    "hofstadters-law": {
+      "themes": [
+        "planning",
+        "time",
+        "uncertainty"
+      ],
+      "domains": [
+        "planning",
+        "software",
+        "management"
+      ],
+      "limitations": [
+        "A humorous observation about estimation, not a mathematical guarantee of delay."
+      ]
+    },
+    "parkinsons-law": {
+      "themes": [
+        "productivity",
+        "time",
+        "planning"
+      ],
+      "domains": [
+        "management",
+        "planning"
+      ],
+      "limitations": [
+        "Some tasks require irreducible effort; shorter deadlines do not guarantee equivalent quality."
+      ]
+    },
+    "hanlons-razor": {
+      "themes": [
+        "critical-thinking",
+        "conflict",
+        "decision-making"
+      ]
+    },
+    "occams-razor": {
+      "themes": [
+        "critical-thinking",
+        "problem-solving",
+        "clarity"
+      ]
+    },
+    "pareto-principle": {
+      "themes": [
+        "productivity",
+        "bottlenecks",
+        "measurement"
+      ],
+      "limitations": [
+        "The 80/20 ratio is illustrative, not a fixed mathematical proportion for every dataset."
+      ]
+    },
+    "braess-paradox": {
+      "themes": [
+        "systems-thinking",
+        "complexity",
+        "bottlenecks"
+      ],
+      "domains": [
+        "planning",
+        "engineering",
+        "mathematics"
+      ]
+    },
+    "jevons-paradox": {
+      "themes": [
+        "systems-thinking",
+        "incentives",
+        "feedback"
+      ]
+    },
+    "the-planning-fallacy": {
+      "themes": [
+        "time",
+        "uncertainty",
+        "planning"
+      ]
+    },
+    "groupthink": {
+      "themes": [
+        "group-decisions",
+        "conformity",
+        "communication"
+      ]
+    },
+    "shirky-principle": {
+      "themes": [
+        "incentives",
+        "power",
+        "organizational-change"
+      ]
+    },
+    "the-sunk-cost-fallacy": {
+      "themes": [
+        "decision-making",
+        "risk",
+        "failure"
+      ]
+    },
+    "the-lehman-laws": {
+      "themes": [
+        "complexity",
+        "maintainability"
+      ]
+    },
+    "galls-law": {
+      "themes": [
+        "complexity",
+        "systems-thinking",
+        "maintainability"
+      ]
+    },
+    "murphys-law": {
+      "themes": [
+        "risk",
+        "planning",
+        "uncertainty"
+      ],
+      "limitations": [
+        "Recognize failure modes rather than treating bad outcomes as inevitable."
+      ]
+    },
+    "the-tragedy-of-the-commons": {
+      "themes": [
+        "incentives",
+        "systems-thinking",
+        "group-decisions"
+      ]
+    },
+    "chestertons-fence": {
+      "themes": [
+        "decision-making",
+        "organizational-change",
+        "critical-thinking"
+      ]
+    }
+  },
+  "collections": [
+    {
+      "id": "project-management",
+      "name": "Why projects go wrong",
+      "description": "Planning, staffing, bottlenecks and organizational behavior.",
+      "slugs": [
+        "brooks-law",
+        "theory-of-constraints",
+        "hofstadters-law",
+        "the-planning-fallacy",
+        "parkinsons-law",
+        "student-syndrome",
+        "carlsons-law",
+        "technical-debt",
+        "larmans-laws"
+      ]
+    },
+    {
+      "id": "counterintuitive-systems",
+      "name": "When more becomes less",
+      "description": "Mechanisms that make intuitive interventions backfire.",
+      "slugs": [
+        "brooks-law",
+        "amdahls-law",
+        "the-universal-scalability-law",
+        "ringelmann-effect",
+        "braess-paradox",
+        "jevons-paradox",
+        "cobra-effect",
+        "senge-law-6-speed-and-delay"
+      ]
+    },
+    {
+      "id": "fifth-discipline",
+      "name": "The laws of the Fifth Discipline",
+      "description": "Eleven paraphrased systems-thinking principles, in the order of Senge's discussion.",
+      "slugs": [
+        "senge-law-1-past-solutions",
+        "senge-law-2-system-resistance",
+        "senge-law-3-short-term-improvement",
+        "senge-law-4-obvious-solutions",
+        "senge-law-5-harmful-remedy",
+        "senge-law-6-speed-and-delay",
+        "senge-law-7-distance-of-causes",
+        "senge-law-8-leverage",
+        "senge-law-9-tradeoffs-over-time",
+        "senge-law-10-whole-systems",
+        "senge-law-11-systemic-causes"
+      ]
+    },
+    {
+      "id": "incentives",
+      "name": "Why good incentives go wrong",
+      "description": "Metrics, perverse incentives and unintended effects.",
+      "slugs": [
+        "goodharts-law",
+        "campbells-law",
+        "cobra-effect",
+        "shirky-principle",
+        "law-of-unintended-consequences",
+        "the-tragedy-of-the-commons"
+      ]
+    },
+    {
+      "id": "decision-making",
+      "name": "Better decisions",
+      "description": "Reasoning, problem definition, judgment and stopping rules.",
+      "slugs": [
+        "kidlins-law",
+        "falklands-law",
+        "occams-razor",
+        "hanlons-razor",
+        "first-law-of-holes",
+        "the-sunk-cost-fallacy",
+        "abilene-paradox",
+        "chestertons-fence"
+      ]
+    },
+    {
+      "id": "popular-maxims",
+      "name": "Popular maxims, carefully labeled",
+      "description": "Widely circulated sayings with uncertain or insufficiently documented origins.",
+      "slugs": [
+        "kidlins-law",
+        "gilberts-law",
+        "falklands-law",
+        "wilsons-law-knowledge",
+        "danths-law",
+        "first-law-of-holes",
+        "knolls-law-of-media-accuracy"
+      ]
+    }
+  ]
+}

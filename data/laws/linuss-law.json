@@ -1,0 +1,54 @@
+{
+  "id": "law-111",
+  "slug": "linuss-law",
+  "name": "Linus's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Given enough eyeballs, all bugs are shallow.",
+  "origin": {
+    "year": 1999,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d9d851e9ca7c872f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a8d063597aaef10f",
+    "src-6e8791480c8b1f76"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Linus%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "111",
+    "legacyCategory": "software",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Linus Torvalds",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Linus%27s_law",
+    "legacyUrl": "lawtome/laws/linuss-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/linuss-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

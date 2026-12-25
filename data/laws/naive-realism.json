@@ -1,0 +1,50 @@
+{
+  "id": "law-1203",
+  "slug": "naive-realism",
+  "name": "Naïve Realism",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People assume they see reality objectively and conclude that those who disagree must be uninformed, irrational, or biased.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e1b2cd3679214c2c",
+    "src-b323c4c63427d550",
+    "src-40be1f48ca1e5a4a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Na%C3%AFve_realism_(psychology)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1203",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Na%C3%AFve_realism_(psychology)",
+    "legacyUrl": "lawtome/laws/naive-realism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/naive-realism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

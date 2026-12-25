@@ -1,0 +1,49 @@
+{
+  "id": "law-1124",
+  "slug": "acid",
+  "name": "ACID",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "ACID is the set of atomicity, consistency, isolation, and durability properties that guarantee database transactions remain valid despite errors or failures.",
+  "origin": {
+    "year": 1983,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5d74b176124beeb4",
+    "src-94ce475eaa2bbbf4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/ACID",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1124",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/ACID",
+    "legacyUrl": "lawtome/laws/acid/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/acid/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

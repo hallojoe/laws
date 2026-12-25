@@ -1,0 +1,54 @@
+{
+  "id": "law-1144",
+  "slug": "markovs-inequality",
+  "name": "Markov's Inequality",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Markov’s inequality states that for a non-negative random variable X and a > 0, P(X ≥ a) ≤ E[X]/a.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-380443ce1912981c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f58373524795dd7c",
+    "src-77f86a88455b03fe"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Markov%27s_inequality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1144",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Andrey Markov",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Markov%27s_inequality",
+    "legacyUrl": "lawtome/laws/markovs-inequality/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/markovs-inequality/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

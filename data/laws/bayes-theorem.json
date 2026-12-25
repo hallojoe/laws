@@ -1,0 +1,54 @@
+{
+  "id": "law-175",
+  "slug": "bayes-theorem",
+  "name": "Bayes' Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Update your belief in a hypothesis by weighing how well it predicts the evidence.",
+  "origin": {
+    "year": 1763,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5d6431053ded1bcb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d49e3e189582e752",
+    "src-8b6516dd5096c4fb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "175",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Thomas Bayes",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bayes%27_theorem",
+    "legacyUrl": "lawtome/laws/bayes-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bayes-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

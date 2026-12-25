@@ -1,0 +1,55 @@
+{
+  "id": "law-329",
+  "slug": "hamiltons-rule",
+  "name": "Hamilton's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Help a relative when the benefit to them, weighted by kinship, outweighs the cost to you.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d6ad09e673915af0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-332228c93f7fb477",
+    "src-a65c0e1d483a0227",
+    "src-a51f0bc142b1c6ff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kin_selection",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "329",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "W. D. Hamilton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kin_selection",
+    "legacyUrl": "lawtome/laws/hamiltons-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hamiltons-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

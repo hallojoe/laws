@@ -1,0 +1,57 @@
+{
+  "id": "law-843",
+  "slug": "the-rosenhan-experiment",
+  "name": "The Rosenhan Experiment",
+  "aliases": [
+    "On Being Sane in Insane Places",
+    "Rosenhan's pseudopatient study"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Healthy people who faked a single symptom were admitted to psychiatric hospitals and diagnosed as mentally ill.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8ced0c15954c149b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c6f4acc492fa669a",
+    "src-ee2415bcf579f8c6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rosenhan_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "843",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "David Rosenhan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rosenhan_experiment",
+    "legacyUrl": "lawtome/laws/the-rosenhan-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rosenhan-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

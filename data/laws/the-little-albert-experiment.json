@@ -1,0 +1,52 @@
+{
+  "id": "law-835",
+  "slug": "the-little-albert-experiment",
+  "name": "The Little Albert Experiment",
+  "aliases": [
+    "Little Albert study",
+    "Watson and Rayner's conditioning of fear"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "By pairing a white rat with a frightening noise, researchers taught an infant to fear the rat and other furry things.",
+  "origin": {
+    "year": 1920,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f4ead5792284b8ff",
+    "src-46dd75570bbefbd9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "835",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Little_Albert_experiment",
+    "legacyUrl": "lawtome/laws/the-little-albert-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-little-albert-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

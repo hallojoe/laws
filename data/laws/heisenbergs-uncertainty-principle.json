@@ -1,0 +1,59 @@
+{
+  "id": "law-217",
+  "slug": "heisenbergs-uncertainty-principle",
+  "name": "Heisenberg's Uncertainty Principle",
+  "aliases": [
+    "The Heisenberg Uncertainty Principle",
+    "The uncertainty principle",
+    "Indeterminacy principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The more precisely you fix a particle's position, the less its momentum can be defined.",
+  "origin": {
+    "year": 1927,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ba15145c07614ca6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7eac8832f1d1df68",
+    "src-6f91d257ca55cc9d",
+    "src-2479129d2b73bbd3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Uncertainty_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "217",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Werner Heisenberg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Uncertainty_principle",
+    "legacyUrl": "lawtome/laws/heisenbergs-uncertainty-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/heisenbergs-uncertainty-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

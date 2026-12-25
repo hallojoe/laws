@@ -1,0 +1,52 @@
+{
+  "id": "law-971",
+  "slug": "the-picture-theory-of-language",
+  "name": "The Picture Theory of Language",
+  "aliases": [
+    "Picture theory of meaning",
+    "The Tractatus picture theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A meaningful sentence is a picture of a possible fact, sharing its logical structure.",
+  "origin": {
+    "year": 1921,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-0fd089320a2737ac",
+    "src-94f909276c48f485"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Picture_theory_of_language",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "971",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Picture_theory_of_language",
+    "legacyUrl": "lawtome/laws/the-picture-theory-of-language/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-picture-theory-of-language/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

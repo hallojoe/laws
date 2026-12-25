@@ -1,0 +1,57 @@
+{
+  "id": "law-833",
+  "slug": "the-milgram-experiment",
+  "name": "The Milgram Experiment",
+  "aliases": [
+    "Milgram obedience experiments",
+    "The obedience experiments"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Ordinary people, ordered by an authority, kept delivering shocks they thought were harming a stranger.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4d0e70c832fd653a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6aef0dcf2e8a1a81",
+    "src-f10273cef4195398"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Milgram_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "833",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Stanley Milgram",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Milgram_experiment",
+    "legacyUrl": "lawtome/laws/the-milgram-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-milgram-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

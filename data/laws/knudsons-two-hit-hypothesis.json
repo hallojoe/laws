@@ -1,0 +1,57 @@
+{
+  "id": "law-1159",
+  "slug": "knudsons-two-hit-hypothesis",
+  "name": "Knudson's Two-Hit Hypothesis",
+  "aliases": [
+    "The Knudson Two-Hit Hypothesis"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Knudson's two-hit hypothesis holds that cancer arises from a tumor suppressor gene only after both of its alleles have been inactivated by separate mutational hits.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-dca510c26b26b788",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ccb1efbb185b8a55",
+    "src-adb0ed931b411c75",
+    "src-05ccd8ee6aa6ca04"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Two-hit_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1159",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alfred G. Knudson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Two-hit_hypothesis",
+    "legacyUrl": "lawtome/laws/knudsons-two-hit-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/knudsons-two-hit-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

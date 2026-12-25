@@ -1,0 +1,53 @@
+{
+  "id": "law-777",
+  "slug": "beats",
+  "name": "Beats",
+  "aliases": [
+    "Acoustic beats",
+    "Beat frequency",
+    "The beat phenomenon"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Two tones a little apart in pitch throb together, waxing and waning at their frequency difference.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0da7c50d4f90ac3f",
+    "src-7658f64f8734fc7d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beat_(acoustics)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "777",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Beat_(acoustics)",
+    "legacyUrl": "lawtome/laws/beats/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/beats/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

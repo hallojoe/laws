@@ -1,0 +1,52 @@
+{
+  "id": "law-480",
+  "slug": "the-oxygen-hemoglobin-dissociation-curve",
+  "name": "The Oxygen-Hemoglobin Dissociation Curve",
+  "aliases": [
+    "The oxygen dissociation curve",
+    "The oxyhemoglobin dissociation curve"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Hemoglobin's oxygen saturation rises with oxygen pressure along an S-shaped curve, thanks to cooperative binding.",
+  "origin": {
+    "year": 1904,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ac5c92666e550428",
+    "src-cddbe9f3be7674b9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Oxygen%E2%80%93hemoglobin_dissociation_curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "480",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Oxygen%E2%80%93hemoglobin_dissociation_curve",
+    "legacyUrl": "lawtome/laws/the-oxygen-hemoglobin-dissociation-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-oxygen-hemoglobin-dissociation-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

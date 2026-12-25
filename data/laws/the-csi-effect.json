@@ -1,0 +1,49 @@
+{
+  "id": "law-1087",
+  "slug": "the-csi-effect",
+  "name": "The CSI Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Watching forensic-science TV dramas is claimed to raise jurors' expectations for scientific evidence, though empirical support for this is weak and contested.",
+  "origin": {
+    "year": 2004,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-211fda9cb67b32da",
+    "src-2fc7f0610866b2c3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/CSI_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1087",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/CSI_effect",
+    "legacyUrl": "lawtome/laws/the-csi-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-csi-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

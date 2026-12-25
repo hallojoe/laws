@@ -1,0 +1,57 @@
+{
+  "id": "law-863",
+  "slug": "the-griffith-experiment",
+  "name": "Griffith's Experiment",
+  "aliases": [
+    "Griffith's transformation experiment",
+    "The transforming principle experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Dead virulent bacteria could turn live harmless ones deadly, revealing that heredity can pass between organisms.",
+  "origin": {
+    "year": 1928,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-821748573ebe25e1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-422c1793f7c52711",
+    "src-50c20c524ae631f4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Griffith%27s_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "863",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Frederick Griffith",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Griffith%27s_experiment",
+    "legacyUrl": "lawtome/laws/the-griffith-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-griffith-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-435",
+  "slug": "menzeraths-law",
+  "name": "Menzerath's Law",
+  "aliases": [
+    "The Menzerath-Altmann law",
+    "The greater the whole, the smaller its parts"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The larger a language construct, the shorter, on average, its parts.",
+  "origin": {
+    "year": 1954,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-037beb8175d69a47",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-130cbe26bf53d368",
+    "src-0648b0b2c73150ac"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Menzerath%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "435",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Paul Menzerath and Gabriel Altmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Menzerath%27s_law",
+    "legacyUrl": "lawtome/laws/menzeraths-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/menzeraths-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

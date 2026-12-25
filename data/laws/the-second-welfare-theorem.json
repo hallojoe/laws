@@ -1,0 +1,49 @@
+{
+  "id": "law-1098",
+  "slug": "the-second-welfare-theorem",
+  "name": "The Second Fundamental Theorem of Welfare Economics",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "With convex preferences and production sets, every Pareto-efficient allocation can be achieved as a competitive equilibrium via lump-sum redistribution of endowments.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f7e7d0fd0aaee46f",
+    "src-0eeb3fc73764d10d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fundamental_theorems_of_welfare_economics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1098",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fundamental_theorems_of_welfare_economics",
+    "legacyUrl": "lawtome/laws/the-second-welfare-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-second-welfare-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

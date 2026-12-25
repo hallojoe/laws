@@ -1,0 +1,56 @@
+{
+  "id": "law-171",
+  "slug": "biot-savart-law",
+  "name": "The Biot–Savart Law",
+  "aliases": [
+    "The Biot–Savart–Laplace law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Each element of a current adds a magnetic field that fades with the square of distance.",
+  "origin": {
+    "year": 1820,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-430f4f60e5e8a4ea",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-64bd67f7eb299f29",
+    "src-2a5333bca3af644a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "171",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jean-Baptiste Biot and Félix Savart",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law",
+    "legacyUrl": "lawtome/laws/biot-savart-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/biot-savart-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-896",
+  "slug": "the-original-position",
+  "name": "The Original Position",
+  "aliases": [
+    "Rawls's original position"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "To find just principles, imagine choosing them without knowing who in society you will turn out to be.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cb7100034e1bd1a5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a607b7d27d374624",
+    "src-76d94e2184bfce0f",
+    "src-c0e89575d288a4ab"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Original_position",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "896",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "John Rawls",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Original_position",
+    "legacyUrl": "lawtome/laws/the-original-position/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-original-position/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

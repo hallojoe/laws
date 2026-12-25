@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hallojoe/laws/schemas/collection.schema.json",
+  "title": "collection record schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "conceptIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^law-(?:[0-9]+|ext-[a-z0-9-]+)$"
+        },
+        "minItems": 1
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "description",
+      "conceptIds"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 0
+}

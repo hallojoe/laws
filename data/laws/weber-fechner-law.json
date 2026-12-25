@@ -1,0 +1,56 @@
+{
+  "id": "law-099",
+  "slug": "weber-fechner-law",
+  "name": "The Weber–Fechner Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Perceived intensity grows with the logarithm of the stimulus, so we sense proportion, not amount.",
+  "origin": {
+    "year": 1860,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0bdc4f9a79b45aa4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-22a2f4384ff615a6",
+    "src-2258f601743f18f7",
+    "src-709a16055639875b",
+    "src-ae84e47cc66840c6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Weber%E2%80%93Fechner_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "099",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ernst Weber and Gustav Fechner",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Weber%E2%80%93Fechner_law",
+    "legacyUrl": "lawtome/laws/weber-fechner-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/weber-fechner-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

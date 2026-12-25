@@ -1,0 +1,52 @@
+{
+  "id": "law-649",
+  "slug": "the-google-effect",
+  "name": "The Google Effect",
+  "aliases": [
+    "Digital amnesia",
+    "Search-engine memory"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We forget facts we believe we can look up, remembering instead where to find them.",
+  "origin": {
+    "year": 2011,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-bd11be90d3fb7c4a",
+    "src-d87e082db0de3083"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Google_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "649",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Google_effect",
+    "legacyUrl": "lawtome/laws/the-google-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-google-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

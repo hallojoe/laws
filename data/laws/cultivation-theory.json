@@ -1,0 +1,52 @@
+{
+  "id": "law-730",
+  "slug": "cultivation-theory",
+  "name": "Cultivation Theory",
+  "aliases": [
+    "Cultivation analysis",
+    "Gerbner's cultivation theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The more television you watch, the more your sense of reality drifts toward the world as television shows it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-d77227ecc850c88a",
+    "src-c5610186de32ee6c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cultivation_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "730",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cultivation_theory",
+    "legacyUrl": "lawtome/laws/cultivation-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cultivation-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

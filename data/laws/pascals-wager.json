@@ -1,0 +1,57 @@
+{
+  "id": "law-680",
+  "slug": "pascals-wager",
+  "name": "Pascal's Wager",
+  "aliases": [
+    "The wager argument",
+    "Pascal's gambit"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Since believing in God risks little but may win infinite reward, a rational gambler should bet on God.",
+  "origin": {
+    "year": 1670,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2702cc0f2db2ce45",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7f946fa1dc5b5d3b",
+    "src-0fa7332be75f298d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pascal%27s_wager",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "680",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Blaise Pascal",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pascal%27s_wager",
+    "legacyUrl": "lawtome/laws/pascals-wager/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pascals-wager/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-455",
+  "slug": "the-faint-young-sun-paradox",
+  "name": "The Faint Young Sun Paradox",
+  "aliases": [
+    "The faint young Sun problem",
+    "The Sagan-Mullen paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The early Sun was far dimmer, yet the young Earth had liquid water instead of being frozen solid.",
+  "origin": {
+    "year": 1972,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7cf97862e7b66874",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3f7038eeef01baa0",
+    "src-60fb109ff4beb239"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Faint_young_Sun_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "455",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Carl Sagan and George Mullen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Faint_young_Sun_paradox",
+    "legacyUrl": "lawtome/laws/the-faint-young-sun-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-faint-young-sun-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

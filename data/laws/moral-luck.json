@@ -1,0 +1,51 @@
+{
+  "id": "law-933",
+  "slug": "moral-luck",
+  "name": "Moral Luck",
+  "aliases": [
+    "The problem of moral luck"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "We praise and blame people for things partly beyond their control, which seems to violate a basic principle.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-102a4742859094e0",
+    "src-169e87434f45edf9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moral_luck",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "933",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moral_luck",
+    "legacyUrl": "lawtome/laws/moral-luck/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-luck/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

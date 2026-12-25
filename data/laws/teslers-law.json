@@ -1,0 +1,57 @@
+{
+  "id": "law-377",
+  "slug": "teslers-law",
+  "name": "Tesler's Law",
+  "aliases": [
+    "The Law of Conservation of Complexity",
+    "The waterbed theory"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "Every system has irreducible complexity; you can move it around but never remove it.",
+  "origin": {
+    "year": 1984,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fc293cd42c08d15a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f3aa01b036bed42a",
+    "src-e3e50b113f79f33b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_conservation_of_complexity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "377",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Larry Tesler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_conservation_of_complexity",
+    "legacyUrl": "lawtome/laws/teslers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/teslers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

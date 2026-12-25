@@ -1,0 +1,55 @@
+{
+  "id": "law-218",
+  "slug": "the-pauli-exclusion-principle",
+  "name": "The Pauli Exclusion Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "No two identical fermions can occupy the same quantum state at once.",
+  "origin": {
+    "year": 1925,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-22056d7f0ba1ce09",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fb0c8135d79afbdf",
+    "src-32d9e3a394b85bb9",
+    "src-822e867cf264eb06"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "218",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Wolfgang Pauli",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle",
+    "legacyUrl": "lawtome/laws/the-pauli-exclusion-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pauli-exclusion-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

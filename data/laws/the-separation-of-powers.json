@@ -1,0 +1,57 @@
+{
+  "id": "law-890",
+  "slug": "the-separation-of-powers",
+  "name": "The Separation of Powers",
+  "aliases": [
+    "Separation of powers",
+    "Trias politica"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Dividing government into legislative, executive, and judicial branches keeps any one from holding all the power.",
+  "origin": {
+    "year": 1748,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7e4539925348be90",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-53fba4d320886705",
+    "src-a266ee24ff7178de"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Separation_of_powers",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "890",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Montesquieu",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Separation_of_powers",
+    "legacyUrl": "lawtome/laws/the-separation-of-powers/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-separation-of-powers/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

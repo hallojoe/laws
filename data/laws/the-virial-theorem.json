@@ -1,0 +1,57 @@
+{
+  "id": "law-531",
+  "slug": "the-virial-theorem",
+  "name": "The Virial Theorem",
+  "aliases": [
+    "Clausius's virial theorem",
+    "The 2T + V rule"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "In a stable, gravitationally bound system, the average kinetic energy is exactly half the magnitude of the potential energy.",
+  "origin": {
+    "year": 1870,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-74be5d7cecb4f5ce",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5f31a9d9eab33ba3",
+    "src-183867765cb0b064"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Virial_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "531",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Rudolf Clausius",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Virial_theorem",
+    "legacyUrl": "lawtome/laws/the-virial-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-virial-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

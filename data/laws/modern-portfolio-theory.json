@@ -1,0 +1,49 @@
+{
+  "id": "law-1049",
+  "slug": "modern-portfolio-theory",
+  "name": "Modern Portfolio Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Combining imperfectly correlated assets can lower a portfolio’s risk for a given expected return, tracing out an efficient frontier of optimal portfolios.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4c19969d385c8f97",
+    "src-9fc691254fa1c82b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1049",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+    "legacyUrl": "lawtome/laws/modern-portfolio-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/modern-portfolio-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

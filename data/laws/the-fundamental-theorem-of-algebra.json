@@ -1,0 +1,52 @@
+{
+  "id": "law-576",
+  "slug": "the-fundamental-theorem-of-algebra",
+  "name": "The Fundamental Theorem of Algebra",
+  "aliases": [
+    "FTA",
+    "d'Alembert-Gauss theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Every polynomial equation of degree one or more has a root among the complex numbers.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-96b4f63936524037",
+    "src-6bede799a65a3ceb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_algebra",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "576",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_algebra",
+    "legacyUrl": "lawtome/laws/the-fundamental-theorem-of-algebra/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-algebra/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-604",
+  "slug": "the-casimir-effect",
+  "name": "The Casimir Effect",
+  "aliases": [
+    "Casimir force",
+    "The Casimir-Polder force"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Two neutral plates held a whisker apart in a vacuum feel a faint force pushing them together.",
+  "origin": {
+    "year": 1948,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cca3b5324d9d01c0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-aa4926e17579e6b7",
+    "src-7f880523191d7a11"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Casimir_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "604",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hendrik Casimir",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Casimir_effect",
+    "legacyUrl": "lawtome/laws/the-casimir-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-casimir-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

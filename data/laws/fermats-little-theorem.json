@@ -1,0 +1,57 @@
+{
+  "id": "law-574",
+  "slug": "fermats-little-theorem",
+  "name": "Fermat's Little Theorem",
+  "aliases": [
+    "Fermat's theorem on primes",
+    "The a-to-the-p congruence"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "For a prime p and any integer a, a raised to the p leaves the same remainder as a itself when divided by p.",
+  "origin": {
+    "year": 1640,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-43fd78fc52638f8a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-041462bfc0a04db5",
+    "src-f00cb95f11924339"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fermat%27s_little_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "574",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pierre de Fermat",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fermat%27s_little_theorem",
+    "legacyUrl": "lawtome/laws/fermats-little-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fermats-little-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

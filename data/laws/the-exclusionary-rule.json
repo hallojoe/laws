@@ -1,0 +1,52 @@
+{
+  "id": "law-634",
+  "slug": "the-exclusionary-rule",
+  "name": "The Exclusionary Rule",
+  "aliases": [
+    "The rule against illegally obtained evidence",
+    "Suppression of evidence"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "Evidence the police obtain by violating your constitutional rights cannot be used against you.",
+  "origin": {
+    "year": 1914,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-0ae21a69d004f407",
+    "src-27548c24de45a81a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Exclusionary_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "634",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Exclusionary_rule",
+    "legacyUrl": "lawtome/laws/the-exclusionary-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-exclusionary-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

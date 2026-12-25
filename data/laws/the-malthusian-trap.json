@@ -1,0 +1,54 @@
+{
+  "id": "law-1044",
+  "slug": "the-malthusian-trap",
+  "name": "The Malthusian Trap",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Population grows exponentially while food supply grows only linearly, so any gain in resources is eventually erased by population growth back to subsistence.",
+  "origin": {
+    "year": 1798,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-db4cd8e58bd14b17",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-08812e9789b3fc49",
+    "src-0ba9a79d3c5eef97"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Malthusianism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1044",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Thomas Robert Malthus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Malthusianism",
+    "legacyUrl": "lawtome/laws/the-malthusian-trap/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-malthusian-trap/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

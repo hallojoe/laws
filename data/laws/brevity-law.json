@@ -1,0 +1,57 @@
+{
+  "id": "law-559",
+  "slug": "brevity-law",
+  "name": "The Brevity Law",
+  "aliases": [
+    "Zipf's law of abbreviation",
+    "The law of abbreviation"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The more often a word is used, the shorter it tends to be.",
+  "origin": {
+    "year": 1935,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d79fcd11241e1217",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-940e70685778e11e",
+    "src-06f83104117a9cd6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brevity_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "559",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George Kingsley Zipf",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Brevity_law",
+    "legacyUrl": "lawtome/laws/brevity-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/brevity-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

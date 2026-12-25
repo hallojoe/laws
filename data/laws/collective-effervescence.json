@@ -1,0 +1,56 @@
+{
+  "id": "law-908",
+  "slug": "collective-effervescence",
+  "name": "Collective Effervescence",
+  "aliases": [
+    "Durkheim's collective effervescence"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "When a crowd gathers in shared ritual, a surge of collective energy lifts people beyond themselves.",
+  "origin": {
+    "year": 1912,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-45daa07a0b18b6ac",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1c70477968b3a0ff",
+    "src-71fb03071257e7f5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Collective_effervescence",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "908",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Émile Durkheim",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Collective_effervescence",
+    "legacyUrl": "lawtome/laws/collective-effervescence/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/collective-effervescence/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

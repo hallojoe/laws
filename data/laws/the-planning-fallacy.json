@@ -1,0 +1,59 @@
+{
+  "id": "law-290",
+  "slug": "the-planning-fallacy",
+  "name": "The Planning Fallacy",
+  "aliases": [],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [
+    "time",
+    "uncertainty",
+    "planning"
+  ],
+  "statement": "We underestimate how long things will take, even knowing how long they took last time.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-58f5cd0a86d629c4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-551fb7e9c975ecab",
+    "src-78d059f53de24897",
+    "src-8f0b189c9f53dc8a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Planning_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "290",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Daniel Kahneman and Amos Tversky",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Planning_fallacy",
+    "legacyUrl": "lawtome/laws/the-planning-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-planning-fallacy/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

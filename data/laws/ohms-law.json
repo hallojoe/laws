@@ -1,0 +1,55 @@
+{
+  "id": "law-134",
+  "slug": "ohms-law",
+  "name": "Ohm's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The current through a conductor is proportional to the voltage across it.",
+  "origin": {
+    "year": 1827,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5608c8ed19712e7f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-644804516306bedb",
+    "src-c75c8c5d2a77cb1b",
+    "src-d95e052cda6646ba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "134",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Georg Simon Ohm",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+    "legacyUrl": "lawtome/laws/ohms-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ohms-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

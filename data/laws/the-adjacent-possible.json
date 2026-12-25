@@ -1,0 +1,57 @@
+{
+  "id": "law-504",
+  "slug": "the-adjacent-possible",
+  "name": "The Adjacent Possible",
+  "aliases": [
+    "Kauffman's adjacent possible",
+    "The expanding possible"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "At any moment a system can only reach what lies one step away, and each step taken opens up new steps that did not exist before.",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ff100b0fe4ac95ad",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-3facfb7360c03ab1",
+    "src-7bc742c3a0556fb5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stuart_Kauffman",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "504",
+    "legacyCategory": "biology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Stuart Kauffman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stuart_Kauffman",
+    "legacyUrl": "lawtome/laws/the-adjacent-possible/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-adjacent-possible/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

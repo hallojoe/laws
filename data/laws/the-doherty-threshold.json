@@ -1,0 +1,52 @@
+{
+  "id": "law-640",
+  "slug": "the-doherty-threshold",
+  "name": "The Doherty Threshold",
+  "aliases": [
+    "The 400ms threshold",
+    "Rapid response time"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Keep a computer's response under about four-tenths of a second and productivity leaps.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-99cf8227dd382945",
+    "src-007b00ddb2fd528b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://lawsofux.com/doherty-threshold/",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "640",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://lawsofux.com/doherty-threshold/",
+    "legacyUrl": "lawtome/laws/the-doherty-threshold/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doherty-threshold/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

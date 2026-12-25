@@ -1,0 +1,54 @@
+{
+  "id": "law-282",
+  "slug": "the-zeroth-law-of-thermodynamics",
+  "name": "The Zeroth Law of Thermodynamics",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Two things each in equilibrium with a third are in equilibrium with each other.",
+  "origin": {
+    "year": 1939,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-335032ab53b36db5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4d633292827f3c70",
+    "src-17cdbe3c22ee734a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zeroth_law_of_thermodynamics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "282",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ralph Fowler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zeroth_law_of_thermodynamics",
+    "legacyUrl": "lawtome/laws/the-zeroth-law-of-thermodynamics/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-zeroth-law-of-thermodynamics/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

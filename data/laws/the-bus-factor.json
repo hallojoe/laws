@@ -1,0 +1,54 @@
+{
+  "id": "law-1224",
+  "slug": "the-bus-factor",
+  "name": "The Bus Factor",
+  "aliases": [
+    "The truck factor",
+    "The lottery factor",
+    "Truck number",
+    "The circus factor"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The number of people who would have to vanish before a project stalls for want of anyone who knows how it works.",
+  "origin": {
+    "year": 1994,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f551884fc92c1d29",
+    "src-e590de180e7882da"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bus_factor",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1224",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bus_factor",
+    "legacyUrl": "lawtome/laws/the-bus-factor/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bus-factor/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

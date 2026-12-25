@@ -1,0 +1,49 @@
+{
+  "id": "law-1100",
+  "slug": "vsepr-theory",
+  "name": "VSEPR Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Valence electron pairs around a central atom arrange themselves to minimize mutual repulsion, determining molecular geometry.",
+  "origin": {
+    "year": 1957,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-5498d6506c8144fe",
+    "src-4987671efe38484c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/VSEPR_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1100",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/VSEPR_theory",
+    "legacyUrl": "lawtome/laws/vsepr-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/vsepr-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

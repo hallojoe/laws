@@ -1,0 +1,56 @@
+{
+  "id": "law-284",
+  "slug": "the-photoelectric-effect",
+  "name": "The Photoelectric Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Light ejects electrons only above a threshold frequency, however bright it is.",
+  "origin": {
+    "year": 1905,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4d2749fc79098d46",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-67ee8d3c8f273c42",
+    "src-4eaaed371df87af9",
+    "src-8f8800a726dd83dd",
+    "src-be8febc92381e0bf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Photoelectric_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "284",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Albert Einstein",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Photoelectric_effect",
+    "legacyUrl": "lawtome/laws/the-photoelectric-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-photoelectric-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

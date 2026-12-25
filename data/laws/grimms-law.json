@@ -1,0 +1,57 @@
+{
+  "id": "law-258",
+  "slug": "grimms-law",
+  "name": "Grimm's Law",
+  "aliases": [
+    "The First Germanic Consonant Shift"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "linguistics"
+  ],
+  "themes": [],
+  "statement": "The Germanic languages shifted their consonants in a regular chain away from their Indo-European roots.",
+  "origin": {
+    "year": 1822,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ad7ba21ebb9abdec",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f7ec9273381d8e6d",
+    "src-8a143487416ba4b5",
+    "src-e31bec56819d27ec"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Grimm%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "258",
+    "legacyCategory": "linguistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jacob Grimm",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Grimm%27s_law",
+    "legacyUrl": "lawtome/laws/grimms-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/grimms-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

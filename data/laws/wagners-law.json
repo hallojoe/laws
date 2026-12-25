@@ -1,0 +1,56 @@
+{
+  "id": "law-210",
+  "slug": "wagners-law",
+  "name": "Wagner's Law",
+  "aliases": [
+    "The law of increasing state activity"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "As a nation grows richer, government grows as a share of the economy.",
+  "origin": {
+    "year": 1883,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-61376aebb3748ba1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6d006a4e7e290d28",
+    "src-ff1638529d29005c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wagner%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "210",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Adolph Wagner",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wagner%27s_law",
+    "legacyUrl": "lawtome/laws/wagners-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wagners-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

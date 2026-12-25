@@ -1,0 +1,55 @@
+{
+  "id": "law-242",
+  "slug": "loss-aversion",
+  "name": "Loss Aversion",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Losses hurt more than equivalent gains please.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-58f5cd0a86d629c4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-20c6110c9d21ea36",
+    "src-f1632a8f94a91055",
+    "src-e7f3de4c4cca4d46"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Loss_aversion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "242",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Daniel Kahneman and Amos Tversky",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Loss_aversion",
+    "legacyUrl": "lawtome/laws/loss-aversion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/loss-aversion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

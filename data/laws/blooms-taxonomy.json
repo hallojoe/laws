@@ -1,0 +1,57 @@
+{
+  "id": "law-876",
+  "slug": "blooms-taxonomy",
+  "name": "Bloom's Taxonomy",
+  "aliases": [
+    "Taxonomy of Educational Objectives",
+    "Bloom's cognitive taxonomy"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Learning objectives climb from remembering facts to creating new work, in a ladder of thinking skills.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-164d76662ca2bb50",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-9333ad4917399e8f",
+    "src-1f54a9f8e6cdcbb6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bloom%27s_taxonomy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "876",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Benjamin Bloom",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bloom%27s_taxonomy",
+    "legacyUrl": "lawtome/laws/blooms-taxonomy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/blooms-taxonomy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

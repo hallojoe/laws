@@ -1,0 +1,52 @@
+{
+  "id": "law-934",
+  "slug": "the-golden-rule",
+  "name": "The Golden Rule",
+  "aliases": [
+    "Ethic of reciprocity",
+    "Do unto others"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Treat others as you would want them to treat you: the near-universal principle of reciprocity.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-0ca5ab223bc5d02c",
+    "src-c0fe66fc2f024eea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Golden_Rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "934",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Golden_Rule",
+    "legacyUrl": "lawtome/laws/the-golden-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-golden-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-706",
+  "slug": "the-ben-franklin-effect",
+  "name": "The Ben Franklin Effect",
+  "aliases": [
+    "The Benjamin Franklin effect",
+    "The favour effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Doing someone a favour makes you like them more, not the other way round.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-813b19bc7b7c2ece",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4c98f8322ca5be54",
+    "src-1443d3f8537ca922"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ben_Franklin_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "706",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Benjamin Franklin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ben_Franklin_effect",
+    "legacyUrl": "lawtome/laws/the-ben-franklin-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ben-franklin-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-968",
+  "slug": "the-private-language-argument",
+  "name": "The Private Language Argument",
+  "aliases": [
+    "Wittgenstein's private language argument"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A language only you could understand is impossible: meaning needs a public standard of correctness.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-d3f0a87acad76b2c",
+    "src-3866761bbfdf0fc9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Private_language_argument",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "968",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Private_language_argument",
+    "legacyUrl": "lawtome/laws/the-private-language-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-private-language-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

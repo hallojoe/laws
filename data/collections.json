@@ -1,0 +1,93 @@
+[
+  {
+    "id": "counterintuitive-systems",
+    "name": "When more becomes less",
+    "description": "Mechanisms that make intuitive interventions backfire.",
+    "conceptIds": [
+      "law-035",
+      "law-108",
+      "law-1128",
+      "law-105",
+      "law-370",
+      "law-092",
+      "law-005",
+      "law-ext-senge-law-6-speed-and-delay"
+    ]
+  },
+  {
+    "id": "decision-making",
+    "name": "Better decisions",
+    "description": "Reasoning, problem definition, judgment and stopping rules.",
+    "conceptIds": [
+      "law-ext-kidlins-law",
+      "law-ext-falklands-law",
+      "law-023",
+      "law-017",
+      "law-ext-first-law-of-holes",
+      "law-289",
+      "law-ext-abilene-paradox",
+      "law-060"
+    ]
+  },
+  {
+    "id": "fifth-discipline",
+    "name": "The laws of the Fifth Discipline",
+    "description": "Eleven paraphrased systems-thinking principles, in the order of Senge's discussion.",
+    "conceptIds": [
+      "law-ext-senge-law-1-past-solutions",
+      "law-ext-senge-law-2-system-resistance",
+      "law-ext-senge-law-3-short-term-improvement",
+      "law-ext-senge-law-4-obvious-solutions",
+      "law-ext-senge-law-5-harmful-remedy",
+      "law-ext-senge-law-6-speed-and-delay",
+      "law-ext-senge-law-7-distance-of-causes",
+      "law-ext-senge-law-8-leverage",
+      "law-ext-senge-law-9-tradeoffs-over-time",
+      "law-ext-senge-law-10-whole-systems",
+      "law-ext-senge-law-11-systemic-causes"
+    ]
+  },
+  {
+    "id": "incentives",
+    "name": "Why good incentives go wrong",
+    "description": "Metrics, perverse incentives and unintended effects.",
+    "conceptIds": [
+      "law-014",
+      "law-002",
+      "law-005",
+      "law-374",
+      "law-ext-law-of-unintended-consequences",
+      "law-264"
+    ]
+  },
+  {
+    "id": "popular-maxims",
+    "name": "Popular maxims, carefully labeled",
+    "description": "Widely circulated sayings with uncertain or insufficiently documented origins.",
+    "conceptIds": [
+      "law-ext-kidlins-law",
+      "law-ext-gilberts-law",
+      "law-ext-falklands-law",
+      "law-ext-wilsons-law-knowledge",
+      "law-ext-danths-law",
+      "law-ext-first-law-of-holes",
+      "law-ext-knolls-law-of-media-accuracy"
+    ]
+  },
+  {
+    "id": "project-management",
+    "name": "Why projects go wrong",
+    "description": "Planning, staffing, bottlenecks and organizational behavior.",
+    "conceptIds": [
+      "law-035",
+      "law-ext-theory-of-constraints",
+      "law-020",
+      "law-290",
+      "law-026",
+      "law-ext-student-syndrome",
+      "law-ext-carlsons-law",
+      "law-ext-technical-debt",
+      "law-ext-larmans-laws"
+    ]
+  }
+]

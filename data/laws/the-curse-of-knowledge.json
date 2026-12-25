@@ -1,0 +1,49 @@
+{
+  "id": "law-392",
+  "slug": "the-curse-of-knowledge",
+  "name": "The Curse of Knowledge",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Once you know something, you cannot imagine what it is like not to know it.",
+  "origin": {
+    "year": 1989,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8872524a39462af0",
+    "src-a18be99c4cffcc42"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Curse_of_knowledge",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "392",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Curse_of_knowledge",
+    "legacyUrl": "lawtome/laws/the-curse-of-knowledge/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-curse-of-knowledge/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

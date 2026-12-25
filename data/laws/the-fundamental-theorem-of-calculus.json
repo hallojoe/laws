@@ -1,0 +1,52 @@
+{
+  "id": "law-577",
+  "slug": "the-fundamental-theorem-of-calculus",
+  "name": "The Fundamental Theorem of Calculus",
+  "aliases": [
+    "FTC",
+    "Newton-Leibniz theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Differentiation and integration are inverse operations; each undoes the other.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-821f985d2caa548b",
+    "src-356641ff4298ad39"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "577",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus",
+    "legacyUrl": "lawtome/laws/the-fundamental-theorem-of-calculus/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-calculus/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

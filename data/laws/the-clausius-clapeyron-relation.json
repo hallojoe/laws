@@ -1,0 +1,55 @@
+{
+  "id": "law-310",
+  "slug": "the-clausius-clapeyron-relation",
+  "name": "The Clausius-Clapeyron Relation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The slope of a phase-boundary line is set by the latent heat and the volume change.",
+  "origin": {
+    "year": 1834,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1a9b86c7b5c612d9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9d60b70d1a7e71a7",
+    "src-044d60c8d97698a2",
+    "src-2a2b4309d56042e7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Clausius%E2%80%93Clapeyron_relation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "310",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Rudolf Clausius and Benoit Clapeyron",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Clausius%E2%80%93Clapeyron_relation",
+    "legacyUrl": "lawtome/laws/the-clausius-clapeyron-relation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-clausius-clapeyron-relation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

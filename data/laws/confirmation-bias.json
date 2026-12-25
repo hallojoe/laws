@@ -1,0 +1,54 @@
+{
+  "id": "law-240",
+  "slug": "confirmation-bias",
+  "name": "Confirmation Bias",
+  "aliases": [],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We seek, read, and remember evidence that confirms what we already believe.",
+  "origin": {
+    "year": 1960,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ef536fbd82ed6187",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2f9a189404c20862",
+    "src-d58b816c08aa2126"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "240",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Peter Wason",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Confirmation_bias",
+    "legacyUrl": "lawtome/laws/confirmation-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/confirmation-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

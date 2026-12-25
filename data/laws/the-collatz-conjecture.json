@@ -1,0 +1,57 @@
+{
+  "id": "law-583",
+  "slug": "the-collatz-conjecture",
+  "name": "The Collatz Conjecture",
+  "aliases": [
+    "The 3n+1 problem",
+    "The hailstone conjecture"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Halve it if even, triple it and add one if odd, and every number falls back to one.",
+  "origin": {
+    "year": 1937,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-70c88464a8b2606a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-fa5112d827b27dfa",
+    "src-d25f7fa24ad15780"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "583",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Lothar Collatz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+    "legacyUrl": "lawtome/laws/the-collatz-conjecture/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-collatz-conjecture/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

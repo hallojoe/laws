@@ -1,0 +1,52 @@
+{
+  "id": "law-693",
+  "slug": "the-german-tank-problem",
+  "name": "The German Tank Problem",
+  "aliases": [
+    "Serial number estimation",
+    "Maximum estimation problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "From a handful of captured serial numbers you can estimate how many tanks the enemy built, and do it startlingly well.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-43fc5d6f302904cd",
+    "src-ef566e25dd62f67b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_tank_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "693",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/German_tank_problem",
+    "legacyUrl": "lawtome/laws/the-german-tank-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-german-tank-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

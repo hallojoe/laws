@@ -1,0 +1,55 @@
+{
+  "id": "law-325",
+  "slug": "the-broken-windows-theory",
+  "name": "The Broken Windows Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Visible disorder invites more disorder, and eventually serious crime.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1ab9207ca4271b32",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-69cfd11cbf6f76ee",
+    "src-6066a75c01c60a4e",
+    "src-0366a4b79feba3bd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Broken_windows_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "325",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "James Q. Wilson and George Kelling",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Broken_windows_theory",
+    "legacyUrl": "lawtome/laws/the-broken-windows-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-broken-windows-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

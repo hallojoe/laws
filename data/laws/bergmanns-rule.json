@@ -1,0 +1,55 @@
+{
+  "id": "law-126",
+  "slug": "bergmanns-rule",
+  "name": "Bergmann's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Within a related group, animals in colder climates tend to be larger.",
+  "origin": {
+    "year": 1847,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5c8ee2092ee07d5b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-178732638c6e0171",
+    "src-f09235bc66cf06d6",
+    "src-fb1de9190314b343"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bergmann%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "126",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Carl Bergmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bergmann%27s_rule",
+    "legacyUrl": "lawtome/laws/bergmanns-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bergmanns-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

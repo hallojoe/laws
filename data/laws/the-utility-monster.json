@@ -1,0 +1,57 @@
+{
+  "id": "law-671",
+  "slug": "the-utility-monster",
+  "name": "The Utility Monster",
+  "aliases": [
+    "Nozick's utility monster",
+    "The pleasure monster"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If one being gained far more happiness from each resource than anyone else, strict utilitarianism would tell everyone to feed it everything.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-38d6848f2b7d84b5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-74621df1ad375ad3",
+    "src-71888d7423e4553e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Utility_monster",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "671",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Robert Nozick",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Utility_monster",
+    "legacyUrl": "lawtome/laws/the-utility-monster/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-utility-monster/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

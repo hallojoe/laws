@@ -1,0 +1,57 @@
+{
+  "id": "law-523",
+  "slug": "the-schwarzschild-radius",
+  "name": "The Schwarzschild Radius",
+  "aliases": [
+    "The gravitational radius",
+    "The event-horizon radius"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Compress any mass inside this radius and not even light can escape, and it becomes a black hole.",
+  "origin": {
+    "year": 1916,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-001f459caf5390fa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6dd603de19150214",
+    "src-c802138457d56a0e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Schwarzschild_radius",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "523",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Karl Schwarzschild",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Schwarzschild_radius",
+    "legacyUrl": "lawtome/laws/the-schwarzschild-radius/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-schwarzschild-radius/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

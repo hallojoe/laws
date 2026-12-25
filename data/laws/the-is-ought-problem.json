@@ -1,0 +1,59 @@
+{
+  "id": "law-930",
+  "slug": "the-is-ought-problem",
+  "name": "The Is-Ought Problem",
+  "aliases": [
+    "Hume's Law",
+    "Hume's Guillotine",
+    "The is–ought problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "You cannot logically derive what ought to be from what merely is; facts alone do not entail values.",
+  "origin": {
+    "year": 1740,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b4d6b9fe5f7e8770",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-ae81bdb02130628a",
+    "src-f19245f5d8c46e5f",
+    "src-f4fd06c89205a502"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "930",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "David Hume",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem",
+    "legacyUrl": "lawtome/laws/the-is-ought-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-is-ought-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

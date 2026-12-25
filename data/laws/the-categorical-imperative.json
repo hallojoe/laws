@@ -1,0 +1,58 @@
+{
+  "id": "law-886",
+  "slug": "the-categorical-imperative",
+  "name": "The Categorical Imperative",
+  "aliases": [
+    "Kant's categorical imperative",
+    "The supreme principle of morality"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Act only on a rule you could will everyone to follow, and treat people as ends, never merely as means.",
+  "origin": {
+    "year": 1785,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b011251963ec1c9b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f3ee4926a1ba1c6c",
+    "src-d426337c530fda52",
+    "src-9f15a601833ebfeb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Categorical_imperative",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "886",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Immanuel Kant",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Categorical_imperative",
+    "legacyUrl": "lawtome/laws/the-categorical-imperative/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-categorical-imperative/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-725",
+  "slug": "the-money-illusion",
+  "name": "The Money Illusion",
+  "aliases": [
+    "Money illusion",
+    "Nominal illusion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "People judge money by its face value and forget that inflation quietly shrinks what it buys.",
+  "origin": {
+    "year": 1928,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e005a7cca283f206",
+    "src-0061c2a1795cfc2b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Money_illusion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "725",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Money_illusion",
+    "legacyUrl": "lawtome/laws/the-money-illusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-money-illusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

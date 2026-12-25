@@ -1,0 +1,53 @@
+{
+  "id": "law-770",
+  "slug": "the-harmonic-series",
+  "name": "The Harmonic Series",
+  "aliases": [
+    "The overtone series",
+    "Harmonics",
+    "Partials"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A vibrating string sounds not one note but a whole ladder of integer-multiple frequencies at once.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cdfc9146ea0fa8ac",
+    "src-1b607db1d821497f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Harmonic_series_(music)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "770",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Harmonic_series_(music)",
+    "legacyUrl": "lawtome/laws/the-harmonic-series/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harmonic-series/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

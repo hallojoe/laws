@@ -1,0 +1,57 @@
+{
+  "id": "law-404",
+  "slug": "the-central-dogma-of-molecular-biology",
+  "name": "The Central Dogma of Molecular Biology",
+  "aliases": [
+    "The central dogma",
+    "Crick's central dogma"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Sequence information can flow from nucleic acids into protein, but never back out of protein.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e1a37ae139940d6b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-740e4081dc1faeff",
+    "src-c5f1797c273fc60a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Central_dogma_of_molecular_biology",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "404",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Francis Crick",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Central_dogma_of_molecular_biology",
+    "legacyUrl": "lawtome/laws/the-central-dogma-of-molecular-biology/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-central-dogma-of-molecular-biology/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

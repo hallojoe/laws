@@ -1,0 +1,52 @@
+{
+  "id": "law-720",
+  "slug": "rent-seeking",
+  "name": "Rent-Seeking",
+  "aliases": [
+    "Rent seeking",
+    "Unproductive profit-seeking"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Grabbing a bigger slice of the pie by working the system, instead of baking a bigger pie.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-c7f004d5773cd45f",
+    "src-f27403cfc6af3549"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rent-seeking",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "720",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rent-seeking",
+    "legacyUrl": "lawtome/laws/rent-seeking/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/rent-seeking/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

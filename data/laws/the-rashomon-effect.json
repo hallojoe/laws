@@ -1,0 +1,49 @@
+{
+  "id": "law-1205",
+  "slug": "the-rashomon-effect",
+  "name": "The Rashomon Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Different witnesses to a single event produce contradictory yet sincerely held accounts shaped by their own subjective perspective.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-af6046bedae42124",
+    "src-ab11b61a4074057c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rashomon_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1205",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rashomon_effect",
+    "legacyUrl": "lawtome/laws/the-rashomon-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rashomon-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

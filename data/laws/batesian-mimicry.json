@@ -1,0 +1,57 @@
+{
+  "id": "law-538",
+  "slug": "batesian-mimicry",
+  "name": "Batesian Mimicry",
+  "aliases": [
+    "Protective mimicry",
+    "The palatable mimic"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "A harmless species evolves to look like a dangerous one, borrowing a warning it never earned.",
+  "origin": {
+    "year": 1862,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-efb2f7934171b92d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4fa6e46db4c2476b",
+    "src-16838dcd89f39453"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Batesian_mimicry",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "538",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Walter Bates",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Batesian_mimicry",
+    "legacyUrl": "lawtome/laws/batesian-mimicry/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/batesian-mimicry/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

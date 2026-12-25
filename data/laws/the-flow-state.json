@@ -1,0 +1,57 @@
+{
+  "id": "law-650",
+  "slug": "the-flow-state",
+  "name": "Flow",
+  "aliases": [
+    "The flow state",
+    "Being in the zone"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Fully absorbed in a task that matches your skill, you lose yourself and time seems to vanish.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b6c1c3b071b484d2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-53c90f0f9789fa51",
+    "src-6affa481b2a9d29f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Flow_(psychology)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "650",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Mihaly Csikszentmihalyi",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Flow_(psychology)",
+    "legacyUrl": "lawtome/laws/the-flow-state/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-flow-state/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

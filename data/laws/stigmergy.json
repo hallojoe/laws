@@ -1,0 +1,57 @@
+{
+  "id": "law-507",
+  "slug": "stigmergy",
+  "name": "Stigmergy",
+  "aliases": [
+    "Indirect coordination",
+    "The work incites the work"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Agents coordinate not by talking but by leaving traces in a shared environment that prompt the next action.",
+  "origin": {
+    "year": 1959,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8112c196415df6f0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-41bbbcecec8f179a",
+    "src-b0ca0f6a938f1f50"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stigmergy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "507",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pierre-Paul Grassé",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stigmergy",
+    "legacyUrl": "lawtome/laws/stigmergy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/stigmergy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

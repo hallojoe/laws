@@ -1,0 +1,53 @@
+{
+  "id": "law-1227",
+  "slug": "the-impostor-phenomenon",
+  "name": "The Impostor Phenomenon",
+  "aliases": [
+    "Impostor syndrome",
+    "Imposter syndrome",
+    "The impostor experience"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People who are demonstrably competent can persistently believe their success is a fraud they have not yet been found out for.",
+  "origin": {
+    "year": 1978,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-11492241fcfdd4c7",
+    "src-d9bed46c1c237ad2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Impostor_syndrome",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1227",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Impostor_syndrome",
+    "legacyUrl": "lawtome/laws/the-impostor-phenomenon/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-impostor-phenomenon/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-1214",
+  "slug": "yagni",
+  "name": "YAGNI",
+  "aliases": [
+    "You Aren't Gonna Need It",
+    "You Ain't Gonna Need It",
+    "You're NOT gonna need it"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Build a capability when you actually need it, never when you merely foresee needing it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4e732af68a6a352c",
+    "src-55708815bd16340f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1214",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it",
+    "legacyUrl": "lawtome/laws/yagni/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/yagni/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

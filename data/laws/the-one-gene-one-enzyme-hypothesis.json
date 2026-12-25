@@ -1,0 +1,56 @@
+{
+  "id": "law-411",
+  "slug": "the-one-gene-one-enzyme-hypothesis",
+  "name": "The One Gene-One Enzyme Hypothesis",
+  "aliases": [
+    "One gene-one polypeptide"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Each gene works by directing the making of one specific enzyme.",
+  "origin": {
+    "year": 1941,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-59e73ffe98a10b50",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1b59d96984bd2917",
+    "src-6c8dfb5721b48f85"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/One_gene%E2%80%93one_enzyme_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "411",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George Beadle and Edward Tatum",
+    "legacySameAs": "https://en.wikipedia.org/wiki/One_gene%E2%80%93one_enzyme_hypothesis",
+    "legacyUrl": "lawtome/laws/the-one-gene-one-enzyme-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-one-gene-one-enzyme-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

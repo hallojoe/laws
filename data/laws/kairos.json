@@ -1,0 +1,52 @@
+{
+  "id": "law-756",
+  "slug": "kairos",
+  "name": "Kairos",
+  "aliases": [
+    "The opportune moment",
+    "The right time"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Persuasion depends not just on what is said but on saying it at the right, opportune moment.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-280f8798801a3712",
+    "src-52beb7fea2ba5bb8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kairos",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "756",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kairos",
+    "legacyUrl": "lawtome/laws/kairos/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kairos/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

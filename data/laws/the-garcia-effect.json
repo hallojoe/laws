@@ -1,0 +1,54 @@
+{
+  "id": "law-1063",
+  "slug": "the-garcia-effect",
+  "name": "The Garcia Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A single pairing of a novel taste with later illness can produce a lasting aversion to that taste, even after long delays.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-61dd3851a55a9093",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9a2069e2dcd37604",
+    "src-24ce3a4b5f8eb989"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditioned_taste_aversion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1063",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Garcia",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Conditioned_taste_aversion",
+    "legacyUrl": "lawtome/laws/the-garcia-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-garcia-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

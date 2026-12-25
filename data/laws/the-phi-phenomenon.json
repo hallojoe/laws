@@ -1,0 +1,52 @@
+{
+  "id": "law-746",
+  "slug": "the-phi-phenomenon",
+  "name": "The Phi Phenomenon",
+  "aliases": [
+    "Apparent motion",
+    "Wertheimer's phi"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Flash two lights in quick succession and the eye sees a single light moving, motion present in neither frame.",
+  "origin": {
+    "year": 1912,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8d8472f9e4164d77",
+    "src-8b09727ec3c1d7e4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Phi_phenomenon",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "746",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Phi_phenomenon",
+    "legacyUrl": "lawtome/laws/the-phi-phenomenon/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-phi-phenomenon/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

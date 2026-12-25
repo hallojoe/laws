@@ -1,0 +1,51 @@
+{
+  "id": "law-993",
+  "slug": "the-sublime",
+  "name": "The Sublime",
+  "aliases": [
+    "The sublime in aesthetics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The overwhelming greatness that stirs awe and even terror, exceeding the merely beautiful.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-1d7305e778b20d31",
+    "src-9f4c3232bdda1b58"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sublime_(philosophy)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "993",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sublime_(philosophy)",
+    "legacyUrl": "lawtome/laws/the-sublime/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sublime/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

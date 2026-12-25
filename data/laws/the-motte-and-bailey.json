@@ -1,0 +1,57 @@
+{
+  "id": "law-658",
+  "slug": "the-motte-and-bailey",
+  "name": "The Motte-and-Bailey",
+  "aliases": [
+    "Motte-and-bailey fallacy",
+    "Motte-and-bailey doctrine"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Advance a bold claim, retreat to a modest one when challenged, then quietly reclaim the bold one.",
+  "origin": {
+    "year": 2005,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-00f07755b0d06f8b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-892e5b19d8181b6f",
+    "src-bb0f383ba848c591"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Motte-and-bailey_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "658",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Nicholas Shackel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Motte-and-bailey_fallacy",
+    "legacyUrl": "lawtome/laws/the-motte-and-bailey/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-motte-and-bailey/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

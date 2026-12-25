@@ -1,0 +1,58 @@
+{
+  "id": "law-457",
+  "slug": "continental-drift",
+  "name": "Continental Drift",
+  "aliases": [
+    "Wegener's continental drift",
+    "The drift hypothesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "The continents were once joined and have since drifted apart across the face of the Earth.",
+  "origin": {
+    "year": 1912,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-78e7139cca271bf2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-38203dd9f5e75c6f",
+    "src-727144a80d106bca",
+    "src-41d9c1a00eb6b1ee"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Continental_drift",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "457",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alfred Wegener",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Continental_drift",
+    "legacyUrl": "lawtome/laws/continental-drift/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/continental-drift/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

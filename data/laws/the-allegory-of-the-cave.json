@@ -1,0 +1,52 @@
+{
+  "id": "law-678",
+  "slug": "the-allegory-of-the-cave",
+  "name": "The Allegory of the Cave",
+  "aliases": [
+    "Plato's cave",
+    "The myth of the cave"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Prisoners chained to face a wall mistake the shadows cast on it for the whole of reality.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8fb2031085aa7502",
+    "src-a2cf966bfc53de19"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "678",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+    "legacyUrl": "lawtome/laws/the-allegory-of-the-cave/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-allegory-of-the-cave/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

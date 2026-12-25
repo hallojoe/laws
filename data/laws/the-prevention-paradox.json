@@ -1,0 +1,57 @@
+{
+  "id": "law-620",
+  "slug": "the-prevention-paradox",
+  "name": "The Prevention Paradox",
+  "aliases": [
+    "Rose's prevention paradox",
+    "The population-strategy paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "A measure that saves many across a population offers almost nothing to any one person taking it.",
+  "origin": {
+    "year": 1981,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a1d71ab5bda108a7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b9817a825b6ea0c0",
+    "src-503f488b01ca6f9d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Prevention_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "620",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Geoffrey Rose",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Prevention_paradox",
+    "legacyUrl": "lawtome/laws/the-prevention-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-prevention-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

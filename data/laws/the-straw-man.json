@@ -1,0 +1,52 @@
+{
+  "id": "law-651",
+  "slug": "the-straw-man",
+  "name": "The Straw Man",
+  "aliases": [
+    "Straw man fallacy",
+    "Straw man argument"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Beat a distorted, feeble version of your opponent's argument and pretend you've defeated the real one.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2b78cac22d85d6b4",
+    "src-db54341ecd34f1dc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Straw_man",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "651",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Straw_man",
+    "legacyUrl": "lawtome/laws/the-straw-man/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-straw-man/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

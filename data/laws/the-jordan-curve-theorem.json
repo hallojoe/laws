@@ -1,0 +1,57 @@
+{
+  "id": "law-597",
+  "slug": "the-jordan-curve-theorem",
+  "name": "The Jordan Curve Theorem",
+  "aliases": [
+    "Jordan's theorem",
+    "The simple closed curve theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Every simple loop drawn in the plane splits it cleanly into an inside and an outside.",
+  "origin": {
+    "year": 1887,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e035fa209d8cb1c6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3b76e499211361ab",
+    "src-58a44d289c0862ee"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jordan_curve_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "597",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Camille Jordan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Jordan_curve_theorem",
+    "legacyUrl": "lawtome/laws/the-jordan-curve-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-jordan-curve-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

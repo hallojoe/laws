@@ -1,0 +1,57 @@
+{
+  "id": "law-379",
+  "slug": "fermi-paradox",
+  "name": "The Fermi Paradox",
+  "aliases": [
+    "Where is everybody?",
+    "The Great Silence"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The galaxy should be full of civilizations, yet we see no sign of any. Where is everybody?",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0a9ab0faad98c014",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c6c81d28507047a6",
+    "src-2eee69adc88418e7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fermi_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "379",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Enrico Fermi",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fermi_paradox",
+    "legacyUrl": "lawtome/laws/fermi-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fermi-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

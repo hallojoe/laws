@@ -1,0 +1,52 @@
+{
+  "id": "law-924",
+  "slug": "consequentialism",
+  "name": "Consequentialism",
+  "aliases": [
+    "Teleological ethics",
+    "Outcome-based ethics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "An action is right or wrong solely according to its consequences; the best outcome makes the right act.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a06c9eecdd0feeaa",
+    "src-0dacdba4a1124d7e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Consequentialism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "924",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Consequentialism",
+    "legacyUrl": "lawtome/laws/consequentialism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/consequentialism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

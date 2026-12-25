@@ -1,0 +1,58 @@
+{
+  "id": "law-333",
+  "slug": "genetic-drift",
+  "name": "Genetic Drift",
+  "aliases": [
+    "The Sewall Wright effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Allele frequencies wander by pure chance, and in small populations they wander far.",
+  "origin": {
+    "year": 1931,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-83c2b77acea0e930",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4878a645ccd60fbf",
+    "src-d72127ca6efa9fa8",
+    "src-337fd3c341259f09",
+    "src-08f95c19b2571bb7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Genetic_drift",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "333",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Sewall Wright",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Genetic_drift",
+    "legacyUrl": "lawtome/laws/genetic-drift/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/genetic-drift/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

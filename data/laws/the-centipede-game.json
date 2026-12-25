@@ -1,0 +1,57 @@
+{
+  "id": "law-428",
+  "slug": "the-centipede-game",
+  "name": "The Centipede Game",
+  "aliases": [
+    "Rosenthal's centipede",
+    "The share-or-quit game"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Two players can keep passing a growing pot, but backward reasoning says grab it all on the very first move.",
+  "origin": {
+    "year": 1981,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-67b88f77b6a60b19",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-88bd8a03f98ba3c1",
+    "src-d8792210c6a25f62"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Centipede_game",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "428",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Rosenthal",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Centipede_game",
+    "legacyUrl": "lawtome/laws/the-centipede-game/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-centipede-game/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

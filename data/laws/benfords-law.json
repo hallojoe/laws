@@ -1,0 +1,57 @@
+{
+  "id": "law-082",
+  "slug": "benfords-law",
+  "name": "Benford's Law",
+  "aliases": [
+    "The first-digit law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "In real-world data spanning many orders of magnitude, the leading digit is a 1 about 30% of the time.",
+  "origin": {
+    "year": 1938,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2067d4dbb14f3f11",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-dd59e18299b3dbd4",
+    "src-d3b345b12a664283",
+    "src-4e8fc21a350c9e94"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Benford%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "082",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Frank Benford",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Benford%27s_law",
+    "legacyUrl": "lawtome/laws/benfords-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/benfords-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

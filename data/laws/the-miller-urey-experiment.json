@@ -1,0 +1,57 @@
+{
+  "id": "law-860",
+  "slug": "the-miller-urey-experiment",
+  "name": "The Miller-Urey Experiment",
+  "aliases": [
+    "Miller-Urey experiment",
+    "Miller experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Sparks through a flask of simple gases produced amino acids, showing life's building blocks can form from lifeless chemistry.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-98a8414e4ce7af08",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-67c1eb0e399c7514",
+    "src-3e7c640ed0ea0714"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "860",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Stanley Miller and Harold Urey",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
+    "legacyUrl": "lawtome/laws/the-miller-urey-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-miller-urey-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

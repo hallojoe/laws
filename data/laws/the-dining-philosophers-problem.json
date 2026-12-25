@@ -1,0 +1,57 @@
+{
+  "id": "law-568",
+  "slug": "the-dining-philosophers-problem",
+  "name": "The Dining Philosophers Problem",
+  "aliases": [
+    "Dining philosophers",
+    "The five philosophers"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Five philosophers share five forks, each needing both neighbours' forks to eat, and a naive protocol leaves them all stuck.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-23ef86a9cdab4ffb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4ad47cfbbdd429cd",
+    "src-971137b7b0859ee1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dining_philosophers_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "568",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Edsger Dijkstra",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dining_philosophers_problem",
+    "legacyUrl": "lawtome/laws/the-dining-philosophers-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-dining-philosophers-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

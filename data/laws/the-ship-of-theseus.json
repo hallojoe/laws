@@ -1,0 +1,52 @@
+{
+  "id": "law-353",
+  "slug": "the-ship-of-theseus",
+  "name": "The Ship of Theseus",
+  "aliases": [
+    "Theseus's paradox",
+    "The ship of Theseus paradox"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Replace every plank of a ship one at a time, and it is unclear whether the result is the same ship.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-056d1d2c79b40d72",
+    "src-3752df3129158e23"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "353",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+    "legacyUrl": "lawtome/laws/the-ship-of-theseus/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ship-of-theseus/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

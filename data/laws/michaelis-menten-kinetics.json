@@ -1,0 +1,57 @@
+{
+  "id": "law-389",
+  "slug": "michaelis-menten-kinetics",
+  "name": "Michaelis-Menten Kinetics",
+  "aliases": [
+    "The Michaelis-Menten equation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "An enzyme's rate rises with substrate, then levels off as the enzyme saturates.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0c81703082e88e96",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1bc920368b956130",
+    "src-c615289f27d7e21d",
+    "src-082cca3a87278c2c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "389",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Leonor Michaelis and Maud Menten",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics",
+    "legacyUrl": "lawtome/laws/michaelis-menten-kinetics/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/michaelis-menten-kinetics/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

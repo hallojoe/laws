@@ -1,0 +1,55 @@
+{
+  "id": "law-061",
+  "slug": "poes-law",
+  "name": "Poe's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Without a clear signal of intent, a sincere expression of extremism is indistinguishable from a parody of it.",
+  "origin": {
+    "year": 2005,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-090087b3736f4fad",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-88d4f4b95b7abd0f",
+    "src-545a7e6e5cd7bed0",
+    "src-73e671106773597a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poe%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "061",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Nathan Poe",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Poe%27s_law",
+    "legacyUrl": "lawtome/laws/poes-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/poes-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

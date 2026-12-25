@@ -1,0 +1,52 @@
+{
+  "id": "law-836",
+  "slug": "classical-conditioning",
+  "name": "Classical Conditioning",
+  "aliases": [
+    "Pavlovian conditioning",
+    "Respondent conditioning"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Pair a bell with food often enough and the bell alone will make the dog salivate.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-94fa9956e47ee6c4",
+    "src-cf0a6902af609b1c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Classical_conditioning",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "836",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Classical_conditioning",
+    "legacyUrl": "lawtome/laws/classical-conditioning/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/classical-conditioning/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

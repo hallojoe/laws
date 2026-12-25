@@ -1,0 +1,55 @@
+{
+  "id": "law-204",
+  "slug": "the-coase-theorem",
+  "name": "The Coase Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "With clear property rights and costless bargaining, people reach an efficient outcome no matter who starts with the rights.",
+  "origin": {
+    "year": 1960,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7c9985c6172ee880",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1db5ddfa2816e654",
+    "src-0267a172804208d0",
+    "src-bc377489ac89fa93"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coase_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "204",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Ronald Coase",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Coase_theorem",
+    "legacyUrl": "lawtome/laws/the-coase-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coase-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

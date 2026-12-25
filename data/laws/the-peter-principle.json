@@ -1,0 +1,54 @@
+{
+  "id": "law-032",
+  "slug": "the-peter-principle",
+  "name": "The Peter Principle",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [],
+  "statement": "In a hierarchy, every employee tends to rise to his level of incompetence.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-754ba8402d08a6ca",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f4b770a262031bd8",
+    "src-ebbcfec6883acd5c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peter_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "032",
+    "legacyCategory": "management",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Laurence J. Peter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Peter_principle",
+    "legacyUrl": "lawtome/laws/the-peter-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-peter-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

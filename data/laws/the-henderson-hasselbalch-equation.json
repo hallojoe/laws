@@ -1,0 +1,57 @@
+{
+  "id": "law-479",
+  "slug": "the-henderson-hasselbalch-equation",
+  "name": "The Henderson-Hasselbalch Equation",
+  "aliases": [
+    "The buffer equation",
+    "The bicarbonate buffer equation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A buffer's pH equals the acid's pKa plus the log of the base-to-acid ratio.",
+  "origin": {
+    "year": 1916,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-280497cf81a7bec5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8706f79a873a2608",
+    "src-17ee09e51b7db37f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Henderson%E2%80%93Hasselbalch_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "479",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lawrence Henderson and Karl Hasselbalch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Henderson%E2%80%93Hasselbalch_equation",
+    "legacyUrl": "lawtome/laws/the-henderson-hasselbalch-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-henderson-hasselbalch-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

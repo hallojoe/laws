@@ -1,0 +1,50 @@
+{
+  "id": "law-1200",
+  "slug": "flashbulb-memory",
+  "name": "Flashbulb Memory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A shocking, consequential event can imprint a vivid, confidently held memory of the moment one learned of it, though not necessarily an accurate one.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9ecbce2d802bbe8f",
+    "src-063e36bf4746cf6d",
+    "src-f3e0ce35288729df"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Flashbulb_memory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1200",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Flashbulb_memory",
+    "legacyUrl": "lawtome/laws/flashbulb-memory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/flashbulb-memory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

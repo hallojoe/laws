@@ -1,0 +1,55 @@
+{
+  "id": "law-162",
+  "slug": "arrhenius-equation",
+  "name": "The Arrhenius Equation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A reaction's rate climbs exponentially as the temperature rises.",
+  "origin": {
+    "year": 1889,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fad04ad97f39443f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4b7d0ce339eb1309",
+    "src-10b86e78e240cf2a",
+    "src-8c8cc5707f4fbf0a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Arrhenius_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "162",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Svante Arrhenius",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Arrhenius_equation",
+    "legacyUrl": "lawtome/laws/arrhenius-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/arrhenius-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

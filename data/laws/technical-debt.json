@@ -1,0 +1,49 @@
+{
+  "id": "law-ext-technical-debt",
+  "slug": "technical-debt",
+  "name": "Technical Debt",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "editorial",
+  "domains": [
+    "software",
+    "engineering",
+    "management"
+  ],
+  "themes": [
+    "complexity",
+    "maintainability",
+    "trade-offs"
+  ],
+  "statement": "A shortcut in software design can create extra future costs.",
+  "summary": "The debt metaphor describes how deferred internal quality work may make changes more expensive.",
+  "limitations": [
+    "Not all debt is harmful: a deliberate, time-limited compromise can be appropriate."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-c6db345ba87bf421",
+        "role": "coined-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-e9d37a82bf9ee114"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

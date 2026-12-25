@@ -1,0 +1,52 @@
+{
+  "id": "law-839",
+  "slug": "the-marshmallow-test",
+  "name": "The Marshmallow Test",
+  "aliases": [
+    "Stanford marshmallow experiment",
+    "Mischel's delay-of-gratification study"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A child offered one treat now or two if they wait reveals a capacity for delayed gratification, once thought to predict success.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-bc39f61c788ca08e",
+    "src-ba0f0c3a2d3e94b8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "839",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+    "legacyUrl": "lawtome/laws/the-marshmallow-test/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-marshmallow-test/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-381",
+  "slug": "zenos-paradoxes",
+  "name": "Zeno's Paradoxes",
+  "aliases": [
+    "Zeno's paradoxes of motion",
+    "Achilles and the tortoise"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "To cross a room you must first cross half, then half again, so motion seems impossible.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e78c2bd7eba7fb51",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-dedca987ea595819",
+    "src-e7f27ab6571cab18"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "381",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Zeno of Elea",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+    "legacyUrl": "lawtome/laws/zenos-paradoxes/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/zenos-paradoxes/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

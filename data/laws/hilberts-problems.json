@@ -1,0 +1,57 @@
+{
+  "id": "law-1006",
+  "slug": "hilberts-problems",
+  "name": "Hilbert's Problems",
+  "aliases": [
+    "Hilbert's 23 problems",
+    "The 1900 problems"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A list of 23 problems posed in 1900 that set the agenda for 20th-century mathematics.",
+  "origin": {
+    "year": 1900,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-43f90f4fc2b4d5e5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5d27ba89c3a3c99b",
+    "src-9f4caf0721322571"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hilbert%27s_problems",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1006",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "David Hilbert",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hilbert%27s_problems",
+    "legacyUrl": "lawtome/laws/hilberts-problems/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hilberts-problems/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

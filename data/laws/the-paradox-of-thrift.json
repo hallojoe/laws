@@ -1,0 +1,52 @@
+{
+  "id": "law-727",
+  "slug": "the-paradox-of-thrift",
+  "name": "The Paradox of Thrift",
+  "aliases": [
+    "The paradox of saving",
+    "Keynes's thrift paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "If everyone saves more at once in a slump, incomes fall and total saving may not rise at all.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-d1c836384c9ab3e2",
+    "src-529b2988b72730de"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "727",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
+    "legacyUrl": "lawtome/laws/the-paradox-of-thrift/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-thrift/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

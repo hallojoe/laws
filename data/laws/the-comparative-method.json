@@ -1,0 +1,52 @@
+{
+  "id": "law-552",
+  "slug": "the-comparative-method",
+  "name": "The Comparative Method",
+  "aliases": [
+    "Comparative reconstruction",
+    "The method of regular correspondences"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Compare related languages for regular sound correspondences, and you can prove common descent and rebuild their lost ancestor.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fbe630a805df469e",
+    "src-2543f2e58eb4a427"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Comparative_method_(linguistics)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "552",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Comparative_method_(linguistics)",
+    "legacyUrl": "lawtome/laws/the-comparative-method/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-comparative-method/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

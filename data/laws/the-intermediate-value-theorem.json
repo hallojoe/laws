@@ -1,0 +1,52 @@
+{
+  "id": "law-578",
+  "slug": "the-intermediate-value-theorem",
+  "name": "The Intermediate Value Theorem",
+  "aliases": [
+    "IVT",
+    "Bolzano's theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A continuous function that takes two values also takes every value in between.",
+  "origin": {
+    "year": 1817,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-21044432f4e3bb84",
+    "src-9a4aed942e100792"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Intermediate_value_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "578",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Intermediate_value_theorem",
+    "legacyUrl": "lawtome/laws/the-intermediate-value-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-intermediate-value-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

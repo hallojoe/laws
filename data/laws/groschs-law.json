@@ -1,0 +1,54 @@
+{
+  "id": "law-119",
+  "slug": "groschs-law",
+  "name": "Grosch's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "Computer power rises as the square of the price, so bigger machines were the bargain.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6f446549daae81d7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-cc444aca78f53de8",
+    "src-2ff0fb8da8b6d22f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Grosch%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "119",
+    "legacyCategory": "technology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Herbert Grosch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Grosch%27s_law",
+    "legacyUrl": "lawtome/laws/groschs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/groschs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

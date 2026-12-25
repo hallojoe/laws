@@ -1,0 +1,58 @@
+{
+  "id": "law-331",
+  "slug": "the-baldwin-effect",
+  "name": "The Baldwin Effect",
+  "aliases": [
+    "Organic selection",
+    "Baldwinian evolution"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "What a species first learns to do, it may over generations be born able to do.",
+  "origin": {
+    "year": 1896,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0820c8b5c5a9f06b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-76bec046a39dc888",
+    "src-2bcf856c6fd4e226",
+    "src-de2213596c987937"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Baldwin_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "331",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "James Mark Baldwin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Baldwin_effect",
+    "legacyUrl": "lawtome/laws/the-baldwin-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-baldwin-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

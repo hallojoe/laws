@@ -1,0 +1,52 @@
+{
+  "id": "law-811",
+  "slug": "protein-denaturation",
+  "name": "Protein Denaturation",
+  "aliases": [
+    "Denaturation",
+    "Protein unfolding"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Heat, acid, or whisking unravels a protein's folded shape while leaving its chain intact.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8119a49601ca8074",
+    "src-2b0d2ed8bae19a8a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Denaturation_(biochemistry)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "811",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Denaturation_(biochemistry)",
+    "legacyUrl": "lawtome/laws/protein-denaturation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/protein-denaturation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

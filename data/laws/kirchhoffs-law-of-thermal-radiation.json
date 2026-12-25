@@ -1,0 +1,55 @@
+{
+  "id": "law-169",
+  "slug": "kirchhoffs-law-of-thermal-radiation",
+  "name": "Kirchhoff's Law of Thermal Radiation",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "At equilibrium, a good absorber of a wavelength is an equally good emitter.",
+  "origin": {
+    "year": 1859,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f4f35455a00fa833",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-948641397f04e243",
+    "src-1f0c1df20856c39c",
+    "src-4a36f73d766ace77"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff's_law_of_thermal_radiation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "169",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gustav Kirchhoff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kirchhoff's_law_of_thermal_radiation",
+    "legacyUrl": "lawtome/laws/kirchhoffs-law-of-thermal-radiation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kirchhoffs-law-of-thermal-radiation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

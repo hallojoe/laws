@@ -1,0 +1,57 @@
+{
+  "id": "law-888",
+  "slug": "the-general-will",
+  "name": "The General Will",
+  "aliases": [
+    "Volonté générale",
+    "Rousseau's general will"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Legitimate law expresses the general will, the community's shared aim at the common good, not just the sum of private interests.",
+  "origin": {
+    "year": 1762,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d7fe02c73689d46d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4123d19c675e3eb6",
+    "src-8a8f266ab5776184"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/General_will",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "888",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Jean-Jacques Rousseau",
+    "legacySameAs": "https://en.wikipedia.org/wiki/General_will",
+    "legacyUrl": "lawtome/laws/the-general-will/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-general-will/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

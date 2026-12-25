@@ -1,0 +1,56 @@
+{
+  "id": "law-179",
+  "slug": "the-gamblers-fallacy",
+  "name": "The Gambler's Fallacy",
+  "aliases": [
+    "The Monte Carlo fallacy"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Believing a run of one outcome makes the opposite 'due' in independent trials.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b2be8b29b656555f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3c4147ec440a01da",
+    "src-7e48bddef2acb924"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gambler%27s_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "179",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "The Monte Carlo Casino",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gambler%27s_fallacy",
+    "legacyUrl": "lawtome/laws/the-gamblers-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gamblers-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

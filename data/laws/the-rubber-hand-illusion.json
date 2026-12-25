@@ -1,0 +1,52 @@
+{
+  "id": "law-744",
+  "slug": "the-rubber-hand-illusion",
+  "name": "The Rubber Hand Illusion",
+  "aliases": [
+    "Body ownership illusion",
+    "Botvinick-Cohen illusion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Watch a fake hand stroked in time with your hidden one, and your brain starts to feel the rubber hand is yours.",
+  "origin": {
+    "year": 1998,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bf9f9a2289b3517c",
+    "src-7b97467f00efa195"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rubber_hand_illusion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "744",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rubber_hand_illusion",
+    "legacyUrl": "lawtome/laws/the-rubber-hand-illusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rubber-hand-illusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

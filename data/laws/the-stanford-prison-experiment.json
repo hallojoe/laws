@@ -1,0 +1,52 @@
+{
+  "id": "law-834",
+  "slug": "the-stanford-prison-experiment",
+  "name": "The Stanford Prison Experiment",
+  "aliases": [
+    "SPE",
+    "Zimbardo's prison study"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Students playing guards turned cruel in a mock prison, in a study now largely discredited.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-607e0531e15d47b3",
+    "src-1238e92f72220705"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "834",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
+    "legacyUrl": "lawtome/laws/the-stanford-prison-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stanford-prison-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

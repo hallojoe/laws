@@ -1,0 +1,52 @@
+{
+  "id": "law-580",
+  "slug": "the-hairy-ball-theorem",
+  "name": "The Hairy Ball Theorem",
+  "aliases": [
+    "The hedgehog theorem",
+    "You can't comb a hairy ball flat"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "You cannot comb the hair on a ball flat without leaving at least one cowlick.",
+  "origin": {
+    "year": 1912,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-eb27d2dde83d5e0f",
+    "src-2d97c66fc86e7151"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hairy_ball_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "580",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hairy_ball_theorem",
+    "legacyUrl": "lawtome/laws/the-hairy-ball-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hairy-ball-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

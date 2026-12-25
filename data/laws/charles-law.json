@@ -1,0 +1,54 @@
+{
+  "id": "law-309",
+  "slug": "charles-law",
+  "name": "Charles's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "At constant pressure, a gas expands in step with its absolute temperature.",
+  "origin": {
+    "year": 1787,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-90098f478088361d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-822b505fd4278ca1",
+    "src-e8bd3d41e4eff7f3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Charles%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "309",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jacques Charles",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Charles%27s_law",
+    "legacyUrl": "lawtome/laws/charles-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/charles-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

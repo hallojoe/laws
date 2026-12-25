@@ -1,0 +1,57 @@
+{
+  "id": "law-1005",
+  "slug": "the-poincare-conjecture",
+  "name": "The Poincaré Conjecture",
+  "aliases": [
+    "Poincaré conjecture",
+    "The only solved Millennium Problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Any closed 3D space with no holes is topologically a sphere; proved by Perelman.",
+  "origin": {
+    "year": 1904,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-379d70bcebc9beaa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8f41e234b57a19c2",
+    "src-be8692870dc95d6d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1005",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henri Poincaré",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture",
+    "legacyUrl": "lawtome/laws/the-poincare-conjecture/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-poincare-conjecture/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

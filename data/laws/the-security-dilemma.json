@@ -1,0 +1,57 @@
+{
+  "id": "law-488",
+  "slug": "the-security-dilemma",
+  "name": "The Security Dilemma",
+  "aliases": [
+    "The spiral model",
+    "Hobbesian fear"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "One state arming for its own safety makes others feel less safe, spiralling toward conflict no one intended.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d0b5977b9445ef21",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6f28585dfe270c87",
+    "src-a76bc8558c401907"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Security_dilemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "488",
+    "legacyCategory": "planning",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "John Herz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Security_dilemma",
+    "legacyUrl": "lawtome/laws/the-security-dilemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-security-dilemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

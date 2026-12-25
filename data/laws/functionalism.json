@@ -1,0 +1,52 @@
+{
+  "id": "law-916",
+  "slug": "functionalism",
+  "name": "Functionalism",
+  "aliases": [
+    "Functionalism (philosophy of mind)",
+    "Machine-state functionalism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A mental state is defined by what it does, its causal role, not by what it is made of.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-707cdc9e9ac61ce0",
+    "src-d3287318e4371782"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Functionalism_(philosophy_of_mind)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "916",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Functionalism_(philosophy_of_mind)",
+    "legacyUrl": "lawtome/laws/functionalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/functionalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

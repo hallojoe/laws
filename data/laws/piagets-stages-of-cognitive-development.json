@@ -1,0 +1,57 @@
+{
+  "id": "law-872",
+  "slug": "piagets-stages-of-cognitive-development",
+  "name": "Piaget's Stages of Cognitive Development",
+  "aliases": [
+    "Piaget's theory of cognitive development",
+    "Piagetian stages"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Children's thinking develops through four distinct stages, each a new way of understanding the world.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-dc5303037285b9a9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f1f0204e6e0ded6c",
+    "src-4d982e79642df263"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "872",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Jean Piaget",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development",
+    "legacyUrl": "lawtome/laws/piagets-stages-of-cognitive-development/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/piagets-stages-of-cognitive-development/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

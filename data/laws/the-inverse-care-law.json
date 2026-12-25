@@ -1,0 +1,57 @@
+{
+  "id": "law-619",
+  "slug": "the-inverse-care-law",
+  "name": "The Inverse Care Law",
+  "aliases": [
+    "Tudor Hart's law",
+    "The inverse care principle"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Good medical care tends to be least available exactly where the need for it is greatest.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-50288435e8162abf",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-439f1e766dc5bad8",
+    "src-d520bf2c2bbe5b1a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Inverse_care_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "619",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Julian Tudor Hart",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Inverse_care_law",
+    "legacyUrl": "lawtome/laws/the-inverse-care-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-inverse-care-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

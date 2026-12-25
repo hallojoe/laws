@@ -1,0 +1,52 @@
+{
+  "id": "law-711",
+  "slug": "the-false-consensus-effect",
+  "name": "The False-Consensus Effect",
+  "aliases": [
+    "False consensus bias",
+    "The consensus bias"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People assume their own views and habits are far more common than they really are.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-356717be960f0e64",
+    "src-08cedfb16f3daa67"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/False_consensus_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "711",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/False_consensus_effect",
+    "legacyUrl": "lawtome/laws/the-false-consensus-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-false-consensus-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-238",
+  "slug": "the-anchoring-effect",
+  "name": "The Anchoring Effect",
+  "aliases": [
+    "Anchoring bias"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The first number you hear drags your estimate toward it, even when it's irrelevant.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-19cecd50146bd9ae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5a663636d459ff5c",
+    "src-44c2d0ebc9542285"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Anchoring_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "238",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Amos Tversky and Daniel Kahneman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Anchoring_effect",
+    "legacyUrl": "lawtome/laws/the-anchoring-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-anchoring-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "law-077",
+  "slug": "matthew-effect",
+  "name": "The Matthew Effect",
+  "aliases": [
+    "Cumulative advantage",
+    "The Matthew principle"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "To those who have, more is given: advantage accumulates and the eminent gain more than their share.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cc7e282f39963745",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a689a2bad4cb2074",
+    "src-5a4402738a70518d",
+    "src-3146067b46ed4e65"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Matthew_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "077",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "the Gospel of Matthew",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Matthew_effect",
+    "legacyUrl": "lawtome/laws/matthew-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/matthew-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-371",
+  "slug": "parrondos-paradox",
+  "name": "Parrondo's Paradox",
+  "aliases": [
+    "Parrondo's games"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Two games that each lose on their own can, played in the right sequence, win.",
+  "origin": {
+    "year": 1996,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ff5c684af2ad8a38",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9c19829e31b8e9b8",
+    "src-09606d82daa0758c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Parrondo%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "371",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Juan Parrondo",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Parrondo%27s_paradox",
+    "legacyUrl": "lawtome/laws/parrondos-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/parrondos-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

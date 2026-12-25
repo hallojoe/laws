@@ -1,0 +1,58 @@
+{
+  "id": "law-673",
+  "slug": "the-gettier-problem",
+  "name": "The Gettier Problem",
+  "aliases": [
+    "Gettier cases",
+    "Gettier counterexamples"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "You can have a justified true belief and still not know, if it is true only by luck.",
+  "origin": {
+    "year": 1963,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cec9d7b0e0110516",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-13dd1fb2066617e4",
+    "src-0864ee126f5b6678",
+    "src-132081a8c037adae"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gettier_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "673",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Edmund Gettier",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gettier_problem",
+    "legacyUrl": "lawtome/laws/the-gettier-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gettier-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

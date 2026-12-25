@@ -1,0 +1,58 @@
+{
+  "id": "law-758",
+  "slug": "the-socratic-method",
+  "name": "The Socratic Method",
+  "aliases": [
+    "Elenchus",
+    "Socratic questioning",
+    "The method of elenchus"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Truth is pursued not by lecturing but by relentless questions that expose contradictions in what one believes.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f5644c47b7f29519",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-16aaab10c52049a2",
+    "src-3d7cd60b88982a59"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Socratic_method",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "758",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Socrates",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Socratic_method",
+    "legacyUrl": "lawtome/laws/the-socratic-method/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-socratic-method/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

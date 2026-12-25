@@ -1,0 +1,49 @@
+{
+  "id": "law-1081",
+  "slug": "students-t-distribution",
+  "name": "Student's t-distribution",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Student's t-distribution generalizes the normal distribution with heavier tails, letting statisticians estimate means from small samples of unknown variance.",
+  "origin": {
+    "year": 1908,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f767f05c60b988c2",
+    "src-490cfb692f5b5f83"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Student%27s_t-distribution",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1081",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Student%27s_t-distribution",
+    "legacyUrl": "lawtome/laws/students-t-distribution/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/students-t-distribution/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

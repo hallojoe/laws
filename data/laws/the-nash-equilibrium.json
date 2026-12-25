@@ -1,0 +1,54 @@
+{
+  "id": "law-263",
+  "slug": "the-nash-equilibrium",
+  "name": "The Nash Equilibrium",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A stable outcome where no player can do better by changing strategy alone.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9407a6577a709091",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-95dd23413aa1f373",
+    "src-e372dcb30cbfb1a1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nash_equilibrium",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "263",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Forbes Nash",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nash_equilibrium",
+    "legacyUrl": "lawtome/laws/the-nash-equilibrium/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nash-equilibrium/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

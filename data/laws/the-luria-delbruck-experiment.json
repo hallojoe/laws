@@ -1,0 +1,57 @@
+{
+  "id": "law-870",
+  "slug": "the-luria-delbruck-experiment",
+  "name": "The Luria-Delbrück Experiment",
+  "aliases": [
+    "Luria-Delbrück experiment",
+    "The fluctuation test"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Wild swings in how many resistant bacteria appeared proved that mutations arise at random, before any selection.",
+  "origin": {
+    "year": 1943,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4ad5bd9ab81426a8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-53199813be114725",
+    "src-6330f3e05091c2ea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Luria%E2%80%93Delbr%C3%BCck_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "870",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Salvador Luria and Max Delbrück",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Luria%E2%80%93Delbr%C3%BCck_experiment",
+    "legacyUrl": "lawtome/laws/the-luria-delbruck-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-luria-delbruck-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

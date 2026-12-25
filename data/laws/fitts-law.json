@@ -1,0 +1,54 @@
+{
+  "id": "law-095",
+  "slug": "fitts-law",
+  "name": "Fitts's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The time to point at a target grows with its distance and shrinks with its size.",
+  "origin": {
+    "year": 1954,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7e7f3b552c83511b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-10cac23d30436deb",
+    "src-103e505acd9dadcc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fitts%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "095",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Paul Fitts",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fitts%27s_law",
+    "legacyUrl": "lawtome/laws/fitts-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fitts-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

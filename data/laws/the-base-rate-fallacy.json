@@ -1,0 +1,57 @@
+{
+  "id": "law-181",
+  "slug": "the-base-rate-fallacy",
+  "name": "The Base Rate Fallacy",
+  "aliases": [
+    "Base rate neglect"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Judging a case on its specifics while ignoring how common it is to begin with.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-19cecd50146bd9ae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-938c5b4625146f78",
+    "src-efa65c465de1a2d4",
+    "src-7b4b2772fcece174"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "181",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Amos Tversky and Daniel Kahneman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+    "legacyUrl": "lawtome/laws/the-base-rate-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-base-rate-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

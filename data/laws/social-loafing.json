@@ -1,0 +1,49 @@
+{
+  "id": "law-ext-social-loafing",
+  "slug": "social-loafing",
+  "name": "Social Loafing",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "editorial",
+  "domains": [
+    "psychology",
+    "sociology",
+    "management"
+  ],
+  "themes": [
+    "group-performance",
+    "motivation",
+    "accountability"
+  ],
+  "statement": "Individual effort can fall when contributions are pooled in a group.",
+  "summary": "Experiments suggest that reduced identifiability and motivation can lower effort, separately from coordination losses.",
+  "limitations": [
+    "Task significance, group identity, individual accountability and task type can reduce or reverse the effect."
+  ],
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "verified",
+    "contributors": [
+      {
+        "personId": "person-dad6136bfdde1421",
+        "role": "studied-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "empirical-research",
+    "status": "supported"
+  },
+  "sourceIds": [
+    "src-6b47e71826ccb7f2"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

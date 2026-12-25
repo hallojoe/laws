@@ -1,0 +1,59 @@
+{
+  "id": "law-1218",
+  "slug": "the-law-of-demeter",
+  "name": "The Law of Demeter",
+  "aliases": [
+    "The principle of least knowledge",
+    "Only talk to your immediate friends",
+    "Don't talk to strangers",
+    "The one-dot rule"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Each unit should talk only to its immediate friends, and never to strangers.",
+  "origin": {
+    "year": 1987,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5d179f233f6fc3c9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b82613928a352234",
+    "src-d6acceb1702d77cf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_Demeter",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1218",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Demeter",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_Demeter",
+    "legacyUrl": "lawtome/laws/the-law-of-demeter/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-demeter/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-764",
+  "slug": "the-law-of-noncontradiction",
+  "name": "The Law of Noncontradiction",
+  "aliases": [
+    "Principle of non-contradiction",
+    "LNC",
+    "The law of contradiction"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "A proposition and its negation cannot both be true at the same time and in the same respect.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-0a2c2cf225a4d88c",
+    "src-5ff1b90d723b527b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_noncontradiction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "764",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_noncontradiction",
+    "legacyUrl": "lawtome/laws/the-law-of-noncontradiction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-noncontradiction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

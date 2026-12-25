@@ -1,0 +1,53 @@
+{
+  "id": "law-1223",
+  "slug": "the-principle-of-least-astonishment",
+  "name": "The Principle of Least Astonishment",
+  "aliases": [
+    "The principle of least surprise",
+    "POLA",
+    "Least surprise",
+    "Rule of least surprise"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "A component should behave the way most of its users already expect, so that using it produces no surprise.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ab83cc83e35a84c9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principle_of_least_astonishment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1223",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principle_of_least_astonishment",
+    "legacyUrl": "lawtome/laws/the-principle-of-least-astonishment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-least-astonishment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

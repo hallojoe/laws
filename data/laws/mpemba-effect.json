@@ -1,0 +1,57 @@
+{
+  "id": "law-386",
+  "slug": "mpemba-effect",
+  "name": "The Mpemba Effect",
+  "aliases": [
+    "Hot water freezing faster"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Hot water is sometimes claimed to freeze faster than cold, but the effect may not be real.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3f6dde6f0b707d25",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1aa8d8858eb0d4e3",
+    "src-16cd2c7a47998760",
+    "src-62ce5e6a6ed3953c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mpemba_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "386",
+    "legacyCategory": "physics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Erasto Mpemba",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mpemba_effect",
+    "legacyUrl": "lawtome/laws/mpemba-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mpemba-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

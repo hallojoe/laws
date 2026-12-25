@@ -1,0 +1,57 @@
+{
+  "id": "law-502",
+  "slug": "the-law-of-requisite-variety",
+  "name": "The Law of Requisite Variety",
+  "aliases": [
+    "Ashby's law",
+    "Only variety can absorb variety"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "To control a system, a regulator must command at least as much variety as the disturbances it has to counter.",
+  "origin": {
+    "year": 1956,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ef8a4adc4568c56e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6b0867d411175cc6",
+    "src-50ce77acfa9037a2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Variety_(cybernetics)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "502",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "W. Ross Ashby",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Variety_(cybernetics)",
+    "legacyUrl": "lawtome/laws/the-law-of-requisite-variety/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-requisite-variety/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

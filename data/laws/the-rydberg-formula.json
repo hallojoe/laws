@@ -1,0 +1,55 @@
+{
+  "id": "law-313",
+  "slug": "the-rydberg-formula",
+  "name": "The Rydberg Formula",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A hydrogen line's wavelength comes from the difference of two inverse squares.",
+  "origin": {
+    "year": 1888,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5b096988cf095cde",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4fef1c75c4dc0c1b",
+    "src-df1a251ff7c164f5",
+    "src-01295e9e01d74084"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rydberg_formula",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "313",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Johannes Rydberg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rydberg_formula",
+    "legacyUrl": "lawtome/laws/the-rydberg-formula/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rydberg-formula/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

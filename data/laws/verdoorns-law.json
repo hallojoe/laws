@@ -1,0 +1,54 @@
+{
+  "id": "law-1166",
+  "slug": "verdoorns-law",
+  "name": "Verdoorn's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Labor productivity growth is positively related to output growth, with productivity generally rising proportionally to roughly the square root of output growth.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2ca7fb5dc26a181b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2c6788ef973af245",
+    "src-5d95c427b1e807b1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Verdoorn%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1166",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Petrus Johannes Verdoorn",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Verdoorn%27s_law",
+    "legacyUrl": "lawtome/laws/verdoorns-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/verdoorns-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

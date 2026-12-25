@@ -1,0 +1,52 @@
+{
+  "id": "law-736",
+  "slug": "the-third-person-effect",
+  "name": "The Third-Person Effect",
+  "aliases": [
+    "Third-person perception",
+    "The influence-on-others bias"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "People think persuasive media sway everyone else far more than they sway themselves.",
+  "origin": {
+    "year": 1983,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c86978a7ea2a4865",
+    "src-b0fd3ae277e9b424"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Third-person_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "736",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Third-person_effect",
+    "legacyUrl": "lawtome/laws/the-third-person-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-third-person-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

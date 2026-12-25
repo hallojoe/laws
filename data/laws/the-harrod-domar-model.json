@@ -1,0 +1,54 @@
+{
+  "id": "law-1043",
+  "slug": "the-harrod-domar-model",
+  "name": "The Harrod–Domar Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "An economy’s growth rate is set by its savings rate divided by its capital-output ratio, with no automatic tendency toward balanced growth.",
+  "origin": {
+    "year": 1939,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d470130355443a5d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-3b3605c1c40e4a2b",
+    "src-705df6b57816514b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Harrod%E2%80%93Domar_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1043",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Roy Harrod and Evsey Domar",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Harrod%E2%80%93Domar_model",
+    "legacyUrl": "lawtome/laws/the-harrod-domar-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harrod-domar-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-100",
+  "slug": "zeigarnik-effect",
+  "name": "The Zeigarnik Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People remember unfinished tasks better than completed ones.",
+  "origin": {
+    "year": 1927,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cb800e4819af0762",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-39561fc8a6ba995e",
+    "src-82de44e8d4dca61e",
+    "src-a3e95a54b5eddc2a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zeigarnik_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "100",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Bluma Zeigarnik",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Zeigarnik_effect",
+    "legacyUrl": "lawtome/laws/zeigarnik-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/zeigarnik-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

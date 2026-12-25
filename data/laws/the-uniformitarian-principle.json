@@ -1,0 +1,58 @@
+{
+  "id": "law-459",
+  "slug": "the-uniformitarian-principle",
+  "name": "The Uniformitarian Principle",
+  "aliases": [
+    "Uniformitarianism",
+    "The present is the key to the past",
+    "Actualism"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "The same natural processes at work today have always shaped the Earth: the present is the key to the past.",
+  "origin": {
+    "year": 1832,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8b7a3228c8ff0c9e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-53700ff56b2b55a3",
+    "src-b60dadb6480b42f0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Uniformitarianism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "459",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "James Hutton and Charles Lyell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Uniformitarianism",
+    "legacyUrl": "lawtome/laws/the-uniformitarian-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-uniformitarian-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

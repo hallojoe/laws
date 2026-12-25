@@ -1,0 +1,52 @@
+{
+  "id": "law-818",
+  "slug": "the-smoke-point",
+  "name": "The Smoke Point",
+  "aliases": [
+    "Burning point",
+    "Oil smoke point"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Every cooking oil has a temperature where it starts to break down and smoke bitterly.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-88563e3222d90fcc",
+    "src-1e7a1b6d2535162f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Smoke_point",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "818",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Smoke_point",
+    "legacyUrl": "lawtome/laws/the-smoke-point/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-smoke-point/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

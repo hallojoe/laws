@@ -1,0 +1,52 @@
+{
+  "id": "law-845",
+  "slug": "learned-helplessness",
+  "name": "Learned Helplessness",
+  "aliases": [
+    "Seligman's learned helplessness"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "An animal or person repeatedly subjected to unavoidable harm stops trying to escape, even when escape becomes possible.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e5c3c930091b94c2",
+    "src-25eca6f6cde7e198",
+    "src-fef8c3d7e808e74d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Learned_helplessness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "845",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Learned_helplessness",
+    "legacyUrl": "lawtome/laws/learned-helplessness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/learned-helplessness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

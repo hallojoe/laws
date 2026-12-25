@@ -1,0 +1,56 @@
+{
+  "id": "law-206",
+  "slug": "gibrats-law",
+  "name": "Gibrat's Law",
+  "aliases": [
+    "The law of proportionate effect"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A firm's growth rate does not depend on how big it already is.",
+  "origin": {
+    "year": 1931,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cf0506f638c232d4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-cd35bd3c102f0676",
+    "src-eda50ab4464087aa"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gibrat%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "206",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Robert Gibrat",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gibrat%27s_law",
+    "legacyUrl": "lawtome/laws/gibrats-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/gibrats-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

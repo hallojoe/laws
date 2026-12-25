@@ -1,0 +1,57 @@
+{
+  "id": "law-788",
+  "slug": "the-leidenfrost-effect",
+  "name": "The Leidenfrost Effect",
+  "aliases": [
+    "Film boiling",
+    "Leidenfrost phenomenon"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "On a surface far hotter than boiling, a water droplet rides its own vapor and lingers.",
+  "origin": {
+    "year": 1756,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-28a683bf88c56af9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e4e661c3c189e5a5",
+    "src-7e9f547cc6c78d46"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Leidenfrost_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "788",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Johann Gottlob Leidenfrost",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Leidenfrost_effect",
+    "legacyUrl": "lawtome/laws/the-leidenfrost-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-leidenfrost-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

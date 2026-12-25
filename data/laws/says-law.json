@@ -1,0 +1,58 @@
+{
+  "id": "law-091",
+  "slug": "says-law",
+  "name": "Say's Law",
+  "aliases": [
+    "The law of markets",
+    "Supply creates its own demand"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Producing a good creates the income and means to buy other goods.",
+  "origin": {
+    "year": 1803,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ced69647d2d04bd5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-86c24a07ba2cd5b9",
+    "src-308743de0c4ee4cc",
+    "src-e05b5c7e29b228d4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Say%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "091",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Jean-Baptiste Say",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Say%27s_law",
+    "legacyUrl": "lawtome/laws/says-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/says-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

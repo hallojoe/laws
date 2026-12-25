@@ -1,0 +1,57 @@
+{
+  "id": "law-1003",
+  "slug": "goldbachs-conjecture",
+  "name": "Goldbach's Conjecture",
+  "aliases": [
+    "The strong Goldbach conjecture",
+    "The binary Goldbach conjecture"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Every even number greater than 2 is the sum of two primes.",
+  "origin": {
+    "year": 1742,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-68a912e40bb2fb8a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-29b10e320dcc1350",
+    "src-70ba9cfb0be46d81"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1003",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Christian Goldbach",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+    "legacyUrl": "lawtome/laws/goldbachs-conjecture/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/goldbachs-conjecture/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

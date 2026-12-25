@@ -1,0 +1,58 @@
+{
+  "id": "law-1228",
+  "slug": "the-friedman-doctrine",
+  "name": "The Friedman Doctrine",
+  "aliases": [
+    "Shareholder theory",
+    "Shareholder primacy",
+    "The social responsibility of business is to increase its profits"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A company's one social responsibility is to increase its profits for its owners, so long as it stays within the rules of the game: open and free competition, without deception or fraud.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a44f513446853b56",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-bc54f339e013701f",
+    "src-e713f21d60c89a93"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Friedman_doctrine",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1228",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Milton Friedman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Friedman_doctrine",
+    "legacyUrl": "lawtome/laws/the-friedman-doctrine/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-friedman-doctrine/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

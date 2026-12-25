@@ -1,0 +1,57 @@
+{
+  "id": "law-859",
+  "slug": "mendels-pea-experiments",
+  "name": "Mendel's Pea Experiments",
+  "aliases": [
+    "Mendel's pea plant experiments",
+    "Mendel's hybridization experiments"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "By breeding pea plants and counting their traits, Mendel uncovered the hidden rules by which inheritance works.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9cc53ee6b043c8a4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b4130363e96c28a9",
+    "src-42bdc3f125e5dc2b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "859",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gregor Mendel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+    "legacyUrl": "lawtome/laws/mendels-pea-experiments/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mendels-pea-experiments/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

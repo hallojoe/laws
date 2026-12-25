@@ -1,0 +1,52 @@
+{
+  "id": "law-812",
+  "slug": "fermentation",
+  "name": "Fermentation",
+  "aliases": [
+    "Food fermentation",
+    "Anaerobic fermentation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Microbes eat sugars without air and leave behind alcohol, acids, and gas that preserve and flavour food.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-91feb6c5058c0ff3",
+    "src-9cd25141f69e302f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fermentation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "812",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fermentation",
+    "legacyUrl": "lawtome/laws/fermentation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fermentation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

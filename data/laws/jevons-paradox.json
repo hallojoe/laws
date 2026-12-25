@@ -1,0 +1,59 @@
+{
+  "id": "law-092",
+  "slug": "jevons-paradox",
+  "name": "The Jevons Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [
+    "systems-thinking",
+    "incentives",
+    "feedback"
+  ],
+  "statement": "Making a resource more efficient to use can increase, not decrease, how much of it is used.",
+  "origin": {
+    "year": 1865,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8a665b89354cdfd7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-584a309b238e83dd",
+    "src-aeb1c5ba108d0914",
+    "src-33a139de84803a10"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jevons_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "092",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "William Stanley Jevons",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Jevons_paradox",
+    "legacyUrl": "lawtome/laws/jevons-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/jevons-paradox/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

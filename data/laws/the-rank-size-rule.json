@@ -1,0 +1,57 @@
+{
+  "id": "law-437",
+  "slug": "the-rank-size-rule",
+  "name": "The Rank-Size Rule",
+  "aliases": [
+    "Zipf's law for cities",
+    "The Auerbach-Lotka-Zipf law"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A country's nth-largest city tends to be about one-nth the size of its largest.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fbe5f1f05fe38b4e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-be3a340b44f2e8a1",
+    "src-ceedf617362be09d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "437",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Felix Auerbach, Alfred Lotka, and George Kingsley Zipf",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution",
+    "legacyUrl": "lawtome/laws/the-rank-size-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rank-size-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

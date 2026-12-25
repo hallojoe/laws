@@ -1,0 +1,55 @@
+{
+  "id": "law-102",
+  "slug": "halo-effect",
+  "name": "The Halo Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "One good impression bleeds into judgements of unrelated qualities.",
+  "origin": {
+    "year": 1920,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d0cdae1c46ae0142",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a5443f5ece9fa8d8",
+    "src-c1940e093a16a6a3",
+    "src-9112e5942e784116"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Halo_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "102",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edward Thorndike",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Halo_effect",
+    "legacyUrl": "lawtome/laws/halo-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/halo-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

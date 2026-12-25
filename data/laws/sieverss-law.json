@@ -1,0 +1,54 @@
+{
+  "id": "law-1173",
+  "slug": "sieverss-law",
+  "name": "Sievers's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "linguistics"
+  ],
+  "themes": [],
+  "statement": "In Proto-Indo-European, the glides *y and *w were syllabic (*iy, *uw) after a heavy syllable but non-syllabic after a light syllable.",
+  "origin": {
+    "year": 1878,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-aceccd514183fdd7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1eb5f9fc8135f6da",
+    "src-5c1c4e674b6dab95"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sievers%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1173",
+    "legacyCategory": "linguistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Eduard Sievers",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sievers%27s_law",
+    "legacyUrl": "lawtome/laws/sieverss-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sieverss-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-828",
+  "slug": "the-opponent-process-theory",
+  "name": "The Opponent-Process Theory",
+  "aliases": [
+    "Opponent process",
+    "Hering's theory of colour vision"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Colour is coded in opposing pairs, so we never see a reddish-green or a yellowish-blue.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3ad011755f03ee23",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a77c2e7921804a3b",
+    "src-863ca010ed04dc46"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opponent_process",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "828",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ewald Hering",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Opponent_process",
+    "legacyUrl": "lawtome/laws/the-opponent-process-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-opponent-process-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

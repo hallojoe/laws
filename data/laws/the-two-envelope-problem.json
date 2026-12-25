@@ -1,0 +1,52 @@
+{
+  "id": "law-690",
+  "slug": "the-two-envelope-problem",
+  "name": "The Two Envelopes Problem",
+  "aliases": [
+    "The exchange paradox",
+    "The envelope paradox"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A flawed calculation says the other envelope is always worth more, so you should switch forever.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e36e80321abee270",
+    "src-e10e2aea2113556c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Two_envelopes_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "690",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Two_envelopes_problem",
+    "legacyUrl": "lawtome/laws/the-two-envelope-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-two-envelope-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

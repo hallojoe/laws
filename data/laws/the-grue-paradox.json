@@ -1,0 +1,52 @@
+{
+  "id": "law-697",
+  "slug": "the-grue-paradox",
+  "name": "The Grue Paradox",
+  "aliases": [
+    "The new riddle of induction",
+    "Goodman's grue"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The same green emeralds that support all emeralds are green equally support that they are grue, which predicts blue.",
+  "origin": {
+    "year": 1955,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f7578792dba45af8",
+    "src-2ee12640c64ecb92"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/New_riddle_of_induction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "697",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/New_riddle_of_induction",
+    "legacyUrl": "lawtome/laws/the-grue-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-grue-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

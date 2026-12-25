@@ -1,0 +1,55 @@
+{
+  "id": "law-216",
+  "slug": "noethers-theorem",
+  "name": "Noether's Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Every continuous symmetry of a physical system yields a conserved quantity.",
+  "origin": {
+    "year": 1918,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f9be67fc32d6de52",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-502770a925397457",
+    "src-24fa238ad61f6bf0",
+    "src-c4c118eca8ae4d2a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Noether%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "216",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Emmy Noether",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Noether%27s_theorem",
+    "legacyUrl": "lawtome/laws/noethers-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/noethers-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

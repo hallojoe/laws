@@ -1,0 +1,57 @@
+{
+  "id": "law-364",
+  "slug": "the-veil-of-ignorance",
+  "name": "The Veil of Ignorance",
+  "aliases": [
+    "Rawls's veil of ignorance"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Choose the rules of society without knowing which person in it you will be.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cb7100034e1bd1a5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9126dc760214df58",
+    "src-46e10e645ce18122",
+    "src-8a131f5b43c46521"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Veil_of_ignorance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "364",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "John Rawls",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Veil_of_ignorance",
+    "legacyUrl": "lawtome/laws/the-veil-of-ignorance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-veil-of-ignorance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

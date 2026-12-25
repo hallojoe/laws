@@ -1,0 +1,52 @@
+{
+  "id": "law-747",
+  "slug": "the-cafe-wall-illusion",
+  "name": "The Café Wall Illusion",
+  "aliases": [
+    "Cafe wall illusion",
+    "The Munsterberg illusion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Rows of offset dark and light tiles make the perfectly straight lines between them look sloped.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-73e5e3f1de5a5183",
+    "src-66007a5f13f3ed49"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_wall_illusion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "747",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Caf%C3%A9_wall_illusion",
+    "legacyUrl": "lawtome/laws/the-cafe-wall-illusion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cafe-wall-illusion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

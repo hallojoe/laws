@@ -1,0 +1,52 @@
+{
+  "id": "law-976",
+  "slug": "personal-identity",
+  "name": "Personal Identity",
+  "aliases": [
+    "The problem of personal identity",
+    "Diachronic identity of persons"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "What makes you the same person over time: your body, your memories, or something else?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c409dc0891ee791e",
+    "src-32b97649124053ff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Personal_identity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "976",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Personal_identity",
+    "legacyUrl": "lawtome/laws/personal-identity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/personal-identity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

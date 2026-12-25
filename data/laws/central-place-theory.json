@@ -1,0 +1,54 @@
+{
+  "id": "law-1162",
+  "slug": "central-place-theory",
+  "name": "Central Place Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Settlements form a hierarchy of central places whose hexagonal market areas are set by each good's threshold demand and maximum travel range.",
+  "origin": {
+    "year": 1933,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-52bac50d44ae8ceb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-85c762112568745b",
+    "src-c0183cac656bcfa6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Central_place_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1162",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Walter Christaller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Central_place_theory",
+    "legacyUrl": "lawtome/laws/central-place-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/central-place-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

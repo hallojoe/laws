@@ -1,0 +1,57 @@
+{
+  "id": "law-1139",
+  "slug": "kolmogorovs-zero-one-law",
+  "name": "Kolmogorov's Zero–One Law",
+  "aliases": [
+    "The Kolmogorov Zero-One Law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Any tail event of a sequence of independent random variables has probability exactly 0 or exactly 1, never anything in between.",
+  "origin": {
+    "year": 1933,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ed04188d38ce1a8f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-23e79e29ffb7516b",
+    "src-3549699a7a24c104",
+    "src-128f61f5b190e53f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kolmogorov%27s_zero%E2%80%93one_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1139",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Andrey Kolmogorov",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kolmogorov%27s_zero%E2%80%93one_law",
+    "legacyUrl": "lawtome/laws/kolmogorovs-zero-one-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kolmogorovs-zero-one-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-986",
+  "slug": "eternalism",
+  "name": "Eternalism",
+  "aliases": [
+    "The block universe",
+    "Four-dimensionalism about time"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Past, present, and future all equally exist; the flow of time is a perspective, not a fact.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-16168ed8c0f400c2",
+    "src-2ae8fca11bd30b4f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "986",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)",
+    "legacyUrl": "lawtome/laws/eternalism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/eternalism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

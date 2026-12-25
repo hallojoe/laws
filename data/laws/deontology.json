@@ -1,0 +1,52 @@
+{
+  "id": "law-925",
+  "slug": "deontology",
+  "name": "Deontology",
+  "aliases": [
+    "Deontological ethics",
+    "Duty-based ethics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Some acts are right or wrong in themselves, by rule or duty, whatever consequences they produce.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-90d10211e68f9a8b",
+    "src-29bd8ff700221179"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deontology",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "925",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Deontology",
+    "legacyUrl": "lawtome/laws/deontology/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/deontology/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

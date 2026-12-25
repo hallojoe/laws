@@ -1,0 +1,51 @@
+{
+  "id": "law-429",
+  "slug": "the-dictator-game",
+  "name": "The Dictator Game",
+  "aliases": [
+    "The dictator experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Given money to split with a powerless stranger, people give away more than pure self-interest predicts.",
+  "origin": {
+    "year": 1994,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-32658fe7da295ddd",
+    "src-21b7d5fdb2dcc2e3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dictator_game",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "429",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dictator_game",
+    "legacyUrl": "lawtome/laws/the-dictator-game/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-dictator-game/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

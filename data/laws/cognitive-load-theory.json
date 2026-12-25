@@ -1,0 +1,58 @@
+{
+  "id": "law-883",
+  "slug": "cognitive-load-theory",
+  "name": "Cognitive Load Theory",
+  "aliases": [
+    "Sweller's cognitive load theory",
+    "CLT"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Because working memory is tiny, teaching should avoid overloading it so knowledge can take root.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-62fe2fc22897cca4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b3edfc268463de10",
+    "src-bddd97b239bddb60",
+    "src-509dd7dde975b50f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cognitive_load",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "883",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Sweller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cognitive_load",
+    "legacyUrl": "lawtome/laws/cognitive-load-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cognitive-load-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

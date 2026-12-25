@@ -1,0 +1,57 @@
+{
+  "id": "law-848",
+  "slug": "the-millikan-oil-drop-experiment",
+  "name": "The Millikan Oil-Drop Experiment",
+  "aliases": [
+    "Millikan oil drop experiment",
+    "Oil-drop experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "By balancing gravity against an electric field on tiny oil droplets, the experiment measured the charge of a single electron.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fd4f88356935d193",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f80b24e4528c50e2",
+    "src-d33fc4121a1cfd90"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "848",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert A. Millikan",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Oil_drop_experiment",
+    "legacyUrl": "lawtome/laws/the-millikan-oil-drop-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-millikan-oil-drop-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

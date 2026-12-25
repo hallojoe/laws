@@ -1,0 +1,53 @@
+{
+  "id": "law-878",
+  "slug": "the-theory-of-mind",
+  "name": "Theory of Mind",
+  "aliases": [
+    "Mentalizing",
+    "Mind-reading (folk psychology)"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "To understand others, we grasp that they have beliefs and desires of their own, which may differ from ours.",
+  "origin": {
+    "year": 1978,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e494392705597739",
+    "src-544d83d5994870f7",
+    "src-6252b642d5510814"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Theory_of_mind",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "878",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Theory_of_mind",
+    "legacyUrl": "lawtome/laws/the-theory-of-mind/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-theory-of-mind/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

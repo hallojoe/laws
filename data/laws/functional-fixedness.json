@@ -1,0 +1,54 @@
+{
+  "id": "law-1059",
+  "slug": "functional-fixedness",
+  "name": "Functional Fixedness",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People fixate on an object's conventional use, which blocks them from seeing how it could solve a problem in an unconventional way.",
+  "origin": {
+    "year": 1935,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-35fd7235ce24247b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ae93a2e621f4ffc0",
+    "src-18ccb7ef859ce5d1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Functional_fixedness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1059",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Karl Duncker",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Functional_fixedness",
+    "legacyUrl": "lawtome/laws/functional-fixedness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/functional-fixedness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

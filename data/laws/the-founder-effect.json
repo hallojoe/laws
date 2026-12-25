@@ -1,0 +1,55 @@
+{
+  "id": "law-332",
+  "slug": "the-founder-effect",
+  "name": "The Founder Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "A population started by a few carries only a chance sliver of the original's genes.",
+  "origin": {
+    "year": 1954,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-becd7794e21b8b2a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1da3a4671fde2e91",
+    "src-9011b0ff02912d09",
+    "src-ce76ffb684eb37e0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Founder_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "332",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ernst Mayr",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Founder_effect",
+    "legacyUrl": "lawtome/laws/the-founder-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-founder-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

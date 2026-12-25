@@ -1,0 +1,54 @@
+{
+  "id": "law-156",
+  "slug": "raoults-law",
+  "name": "Raoult's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A solute lowers a solvent's vapour pressure in proportion to how much solvent remains.",
+  "origin": {
+    "year": 1887,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-01154f00523b4562",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f64eb441d79015bb",
+    "src-ef365fdbb2c277f5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raoult%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "156",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "François-Marie Raoult",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Raoult%27s_law",
+    "legacyUrl": "lawtome/laws/raoults-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/raoults-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

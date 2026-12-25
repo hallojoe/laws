@@ -1,0 +1,52 @@
+{
+  "id": "law-655",
+  "slug": "the-slippery-slope",
+  "name": "The Slippery Slope",
+  "aliases": [
+    "Slippery slope argument",
+    "The thin end of the wedge"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Claim one small step must lead, unstoppably, to some disastrous end, without showing why.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-cc0c1ebd9d95abb3",
+    "src-e81c4ba8c2f90096"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Slippery_slope",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "655",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Slippery_slope",
+    "legacyUrl": "lawtome/laws/the-slippery-slope/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-slippery-slope/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

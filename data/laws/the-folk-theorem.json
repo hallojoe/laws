@@ -1,0 +1,49 @@
+{
+  "id": "law-272",
+  "slug": "the-folk-theorem",
+  "name": "The Folk Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "In a game repeated forever, almost any outcome can be held in place if players are patient enough.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-686ba52e73c1c9f0",
+    "src-47f86df9afbe40a7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Folk_theorem_(game_theory)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "272",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Folk_theorem_(game_theory)",
+    "legacyUrl": "lawtome/laws/the-folk-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-folk-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

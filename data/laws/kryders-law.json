@@ -1,0 +1,55 @@
+{
+  "id": "law-117",
+  "slug": "kryders-law",
+  "name": "Kryder's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "Disk storage density grows exponentially, once even faster than transistor counts.",
+  "origin": {
+    "year": 2005,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-762c3edb31701661",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-51f97bc869ff032e",
+    "src-791a3e3e008e96e4",
+    "src-340c375105fac1a3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mark_Kryder",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "117",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Mark Kryder",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mark_Kryder",
+    "legacyUrl": "lawtome/laws/kryders-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kryders-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

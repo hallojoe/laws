@@ -1,0 +1,52 @@
+{
+  "id": "law-713",
+  "slug": "deindividuation",
+  "name": "Deindividuation",
+  "aliases": [
+    "Loss of self in the crowd",
+    "Crowd anonymity effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Submerged in a crowd and stripped of identity, people do things they never would alone.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9e416486413f00f8",
+    "src-d7775efb36c3fb79"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deindividuation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "713",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Deindividuation",
+    "legacyUrl": "lawtome/laws/deindividuation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/deindividuation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

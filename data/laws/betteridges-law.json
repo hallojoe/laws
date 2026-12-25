@@ -1,0 +1,55 @@
+{
+  "id": "law-050",
+  "slug": "betteridges-law",
+  "name": "Betteridge's Law of Headlines",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Any headline that ends in a question mark can be answered by the word no.",
+  "origin": {
+    "year": 2009,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2b53d96a58e81ce4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-4146993ea180d7ac",
+    "src-ea06159fe5d89479",
+    "src-776152efabc58ec5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "050",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Ian Betteridge",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines",
+    "legacyUrl": "lawtome/laws/betteridges-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/betteridges-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

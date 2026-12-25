@@ -1,0 +1,56 @@
+{
+  "id": "law-260",
+  "slug": "the-sapir-whorf-hypothesis",
+  "name": "The Sapir-Whorf Hypothesis",
+  "aliases": [
+    "Linguistic relativity"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The language you speak shapes the way you think.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-139761d69297783c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-8fd8a4599d87f3bb",
+    "src-a6867e934b3e63f9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Linguistic_relativity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "260",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Edward Sapir and Benjamin Lee Whorf",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Linguistic_relativity",
+    "legacyUrl": "lawtome/laws/the-sapir-whorf-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sapir-whorf-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

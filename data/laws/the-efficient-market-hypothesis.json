@@ -1,0 +1,55 @@
+{
+  "id": "law-320",
+  "slug": "the-efficient-market-hypothesis",
+  "name": "The Efficient-Market Hypothesis",
+  "aliases": [],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Asset prices already reflect all available information, so you can't reliably beat the market.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c2f31de94a98374b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c5c3e7edd42cb52f",
+    "src-29291907360b8955",
+    "src-b53675ad4e51971b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Efficient-market_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "320",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Eugene Fama",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Efficient-market_hypothesis",
+    "legacyUrl": "lawtome/laws/the-efficient-market-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-efficient-market-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

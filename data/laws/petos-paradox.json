@@ -1,0 +1,54 @@
+{
+  "id": "law-195",
+  "slug": "petos-paradox",
+  "name": "Peto's Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Whales have vastly more cells than mice, yet no more cancer.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-21b39716bd25cc28",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e37ddcd67e4ec184",
+    "src-12c1d1da2d715f7c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peto's_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "195",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Richard Peto",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Peto's_paradox",
+    "legacyUrl": "lawtome/laws/petos-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/petos-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

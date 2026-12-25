@@ -1,0 +1,57 @@
+{
+  "id": "law-573",
+  "slug": "euclids-theorem",
+  "name": "Euclid's Theorem",
+  "aliases": [
+    "The infinitude of primes",
+    "Infinitely many primes"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "There are infinitely many prime numbers, however far up the number line you look.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0dd36bc5a8529e63",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9637855cfa019b6a",
+    "src-4e2b507733a8c1b9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Euclid%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "573",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Euclid",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Euclid%27s_theorem",
+    "legacyUrl": "lawtome/laws/euclids-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/euclids-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-821",
+  "slug": "subtractive-color",
+  "name": "Subtractive Color",
+  "aliases": [
+    "Subtractive color mixing",
+    "CMYK color"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Pigments make colour by absorbing light, so mixing them all darkens toward black.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-963eff2ec7a91490",
+    "src-49faeea90b481993"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subtractive_color",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "821",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Subtractive_color",
+    "legacyUrl": "lawtome/laws/subtractive-color/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/subtractive-color/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

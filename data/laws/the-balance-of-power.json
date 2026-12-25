@@ -1,0 +1,52 @@
+{
+  "id": "law-490",
+  "slug": "the-balance-of-power",
+  "name": "The Balance of Power",
+  "aliases": [
+    "Balancing",
+    "The balance-of-power system"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "States act to keep any one power from dominating, so coalitions form against whoever grows too strong.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4d18d670c0a0f172",
+    "src-ffedcb948822d37e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Balance_of_power_(international_relations)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "490",
+    "legacyCategory": "planning",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Balance_of_power_(international_relations)",
+    "legacyUrl": "lawtome/laws/the-balance-of-power/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-balance-of-power/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

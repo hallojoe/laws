@@ -1,0 +1,57 @@
+{
+  "id": "law-546",
+  "slug": "batesons-rule",
+  "name": "Bateson's Rule",
+  "aliases": [
+    "The mirror-symmetry rule",
+    "Bateson's law of duplication"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "When an extra limb sprouts beside a normal one, the pair come out as mirror images of each other.",
+  "origin": {
+    "year": 1894,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-564cdb6ca86aac66",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-cb565e6f8faa4a3d",
+    "src-496f9ecec037d2ec"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/William_Bateson",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "546",
+    "legacyCategory": "biology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "William Bateson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/William_Bateson",
+    "legacyUrl": "lawtome/laws/batesons-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/batesons-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

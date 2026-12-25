@@ -1,0 +1,52 @@
+{
+  "id": "law-984",
+  "slug": "causation",
+  "name": "Causation",
+  "aliases": [
+    "Causality",
+    "The causal relation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The relation by which one thing brings about another, harder to analyze than it looks.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6571006bfd22a43d",
+    "src-a04ee321c4b2c657"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Causality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "984",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Causality",
+    "legacyUrl": "lawtome/laws/causation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/causation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

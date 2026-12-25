@@ -1,0 +1,52 @@
+{
+  "id": "law-776",
+  "slug": "the-precedence-effect",
+  "name": "The Precedence Effect",
+  "aliases": [
+    "The Haas effect",
+    "The law of the first wavefront"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "When a sound and its echoes arrive close together, we locate it by the first to reach us.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e4f1b9857f2bdb53",
+    "src-370002032b675a9d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "776",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Precedence_effect",
+    "legacyUrl": "lawtome/laws/the-precedence-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-precedence-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

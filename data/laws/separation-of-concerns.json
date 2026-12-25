@@ -1,0 +1,56 @@
+{
+  "id": "law-1222",
+  "slug": "separation-of-concerns",
+  "name": "Separation of Concerns",
+  "aliases": [
+    "The separation of concerns"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Study one aspect of a subject at a time, in isolation, even though the aspects are not truly independent. It is the only available technique for ordering one's thoughts effectively.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3a6c72f8b149a7ae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-00c52b38315dc816",
+    "src-29ff70f99cde53eb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Separation_of_concerns",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1222",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Edsger W. Dijkstra",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Separation_of_concerns",
+    "legacyUrl": "lawtome/laws/separation-of-concerns/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/separation-of-concerns/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

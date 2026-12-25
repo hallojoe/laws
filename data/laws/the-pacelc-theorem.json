@@ -1,0 +1,49 @@
+{
+  "id": "law-1123",
+  "slug": "the-pacelc-theorem",
+  "name": "The PACELC Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "If a partition occurs, choose availability or consistency; else, choose latency or consistency.",
+  "origin": {
+    "year": 2010,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b4c5151a8931243c",
+    "src-d7ec92fed63cce7c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/PACELC_design_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1123",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/PACELC_design_principle",
+    "legacyUrl": "lawtome/laws/the-pacelc-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pacelc-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

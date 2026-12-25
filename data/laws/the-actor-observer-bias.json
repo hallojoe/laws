@@ -1,0 +1,49 @@
+{
+  "id": "law-1204",
+  "slug": "the-actor-observer-bias",
+  "name": "The Actor-Observer Bias",
+  "aliases": [],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People tend to attribute their own actions to the situation but others' identical actions to enduring disposition.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-05d2e657fb1ce609",
+    "src-74e1e1e08f38210a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Actor%E2%80%93observer_asymmetry",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1204",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Actor%E2%80%93observer_asymmetry",
+    "legacyUrl": "lawtome/laws/the-actor-observer-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-actor-observer-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

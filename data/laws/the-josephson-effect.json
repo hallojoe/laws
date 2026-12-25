@@ -1,0 +1,54 @@
+{
+  "id": "law-1145",
+  "slug": "the-josephson-effect",
+  "name": "The Josephson Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A supercurrent of Cooper pairs can tunnel between two superconductors separated by a thin barrier, even with zero applied voltage.",
+  "origin": {
+    "year": 1962,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a51115d638ac835c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-61e27c1c6f7c1822",
+    "src-0ae1e2102bc73ede"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Josephson_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1145",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Brian Josephson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Josephson_effect",
+    "legacyUrl": "lawtome/laws/the-josephson-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-josephson-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

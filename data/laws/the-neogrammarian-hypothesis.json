@@ -1,0 +1,52 @@
+{
+  "id": "law-553",
+  "slug": "the-neogrammarian-hypothesis",
+  "name": "The Neogrammarian Hypothesis",
+  "aliases": [
+    "The regularity of sound change",
+    "Ausnahmslosigkeit der Lautgesetze"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Sound change is regular and exceptionless, hitting every word that meets its conditions, so apparent exceptions have other causes.",
+  "origin": {
+    "year": 1878,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-affb01387bb909ea",
+    "src-59849d15bf2d660b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Neogrammarian",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "553",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Neogrammarian",
+    "legacyUrl": "lawtome/laws/the-neogrammarian-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-neogrammarian-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

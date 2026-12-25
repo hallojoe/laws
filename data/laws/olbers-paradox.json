@@ -1,0 +1,56 @@
+{
+  "id": "law-378",
+  "slug": "olbers-paradox",
+  "name": "Olbers' Paradox",
+  "aliases": [
+    "The dark night sky paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "If the universe were infinite and eternal, the night sky would blaze as bright as the Sun.",
+  "origin": {
+    "year": 1823,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1e69f9249fd45316",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-80ce4d0b203a5819",
+    "src-f7c5497569528a93"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Olbers%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "378",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Heinrich Wilhelm Olbers",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Olbers%27s_paradox",
+    "legacyUrl": "lawtome/laws/olbers-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/olbers-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-942",
+  "slug": "empiricism",
+  "name": "Empiricism",
+  "aliases": [
+    "British empiricism",
+    "Epistemological empiricism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Knowledge comes from experience: the mind begins as a blank slate written on by the senses.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-23f5002e0c2afca0",
+    "src-3a3d8c102499b726"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Empiricism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "942",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Empiricism",
+    "legacyUrl": "lawtome/laws/empiricism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/empiricism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

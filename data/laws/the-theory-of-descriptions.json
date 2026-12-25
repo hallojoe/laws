@@ -1,0 +1,57 @@
+{
+  "id": "law-964",
+  "slug": "the-theory-of-descriptions",
+  "name": "The Theory of Descriptions",
+  "aliases": [
+    "Russell's theory of descriptions",
+    "On Denoting"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The phrase the so-and-so is not a name but a disguised claim that exactly one thing fits.",
+  "origin": {
+    "year": 1905,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d2f23e3b34ce16ad",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b8587602d62ca5a0",
+    "src-c2c639fe36e1bbcc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Theory_of_descriptions",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "964",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Bertrand Russell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Theory_of_descriptions",
+    "legacyUrl": "lawtome/laws/the-theory-of-descriptions/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-theory-of-descriptions/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

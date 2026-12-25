@@ -1,0 +1,54 @@
+{
+  "id": "law-1094",
+  "slug": "the-minsky-moment",
+  "name": "The Minsky Moment",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Long periods of financial stability encourage rising leverage and risk-taking that eventually produce a sudden, self-reinforcing collapse in asset values.",
+  "origin": {
+    "year": 1998,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-20c55a4f52465f59",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f40c09f55c579a4f",
+    "src-6577a6d2631c3df8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Minsky_moment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1094",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Hyman Minsky",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Minsky_moment",
+    "legacyUrl": "lawtome/laws/the-minsky-moment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-minsky-moment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

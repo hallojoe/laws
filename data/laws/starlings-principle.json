@@ -1,0 +1,58 @@
+{
+  "id": "law-475",
+  "slug": "starlings-principle",
+  "name": "Starling's Principle",
+  "aliases": [
+    "The Starling equation",
+    "Starling forces",
+    "Capillary fluid exchange"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Fluid crosses a capillary wall according to the balance of hydrostatic and oncotic pressures.",
+  "origin": {
+    "year": 1896,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f771e03cf3cdd996",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bb0bf6d92786f2db",
+    "src-b22d52e0c5f9ba3e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Starling_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "475",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ernest Starling",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Starling_equation",
+    "legacyUrl": "lawtome/laws/starlings-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/starlings-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

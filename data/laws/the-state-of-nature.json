@@ -1,0 +1,52 @@
+{
+  "id": "law-891",
+  "slug": "the-state-of-nature",
+  "name": "The State of Nature",
+  "aliases": [
+    "State of nature",
+    "The natural condition of mankind"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Imagining people without any government is a way to reason about why we have one and what it owes us.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-bc97d3c124c8100f",
+    "src-ece7e6cdf951f3a7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/State_of_nature",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "891",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/State_of_nature",
+    "legacyUrl": "lawtome/laws/the-state-of-nature/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-state-of-nature/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

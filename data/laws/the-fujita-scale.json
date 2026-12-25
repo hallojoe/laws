@@ -1,0 +1,54 @@
+{
+  "id": "law-1120",
+  "slug": "the-fujita-scale",
+  "name": "The Fujita Scale",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "The Fujita scale rates tornado intensity from F0 to F5 by the severity of damage a tornado inflicts, not by directly measured wind speed.",
+  "origin": {
+    "year": 1971,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-23d7980be51b944d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9b1b1ffe564f5a30",
+    "src-77a48382e040054c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fujita_scale",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1120",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Tetsuya Fujita",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fujita_scale",
+    "legacyUrl": "lawtome/laws/the-fujita-scale/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fujita-scale/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

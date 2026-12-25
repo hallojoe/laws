@@ -1,0 +1,57 @@
+{
+  "id": "law-463",
+  "slug": "snowball-earth",
+  "name": "Snowball Earth",
+  "aliases": [
+    "Snowball Earth hypothesis",
+    "Cryogenian glaciation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "At times in the deep past, ice may have spread from the poles all the way to the equator, freezing the whole planet.",
+  "origin": {
+    "year": 1992,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-04e1fa5c36234e86",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-0b9e212dbcbc917b",
+    "src-16cd2ed0690efe66"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Snowball_Earth",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "463",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Joseph Kirschvink",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Snowball_Earth",
+    "legacyUrl": "lawtome/laws/snowball-earth/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/snowball-earth/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

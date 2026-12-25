@@ -1,0 +1,69 @@
+{
+  "id": "law-108",
+  "slug": "amdahls-law",
+  "name": "Amdahl's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software",
+    "engineering",
+    "mathematics"
+  ],
+  "themes": [
+    "scalability",
+    "bottlenecks",
+    "throughput"
+  ],
+  "statement": "The speedup from parallelising a task is capped by the part that stays sequential.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-102704758025992f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e1b82d80b43745fa",
+    "src-ca71042ad2f9ad98",
+    "src-c7d525babf24a35c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Amdahl%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "108",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gene Amdahl",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Amdahl%27s_law",
+    "legacyUrl": "lawtome/laws/amdahls-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/amdahls-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "summary": "The unaccelerated portion of a fixed workload constrains the speedup achievable by parallelization.",
+  "limitations": [
+    "Assumes a fixed workload and ideal parallel acceleration with no additional overhead."
+  ],
+  "formula": {
+    "notation": "S(N)=1/[(1−P)+P/N]",
+    "description": "P is the parallelizable fraction of the original execution time and N is the number of processors."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-090",
+  "slug": "greshams-law",
+  "name": "Gresham's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Bad money drives out good.",
+  "origin": {
+    "year": 1858,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a6bdfc4c2d3adf52",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-554c4f6fe912dd99",
+    "src-bc0c700f73e7ecc5",
+    "src-3b3a65c0e7eba426",
+    "src-3367375e752f95b8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gresham%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "090",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Thomas Gresham",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gresham%27s_law",
+    "legacyUrl": "lawtome/laws/greshams-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/greshams-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

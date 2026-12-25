@@ -1,0 +1,57 @@
+{
+  "id": "law-283",
+  "slug": "mass-energy-equivalence",
+  "name": "Mass-Energy Equivalence",
+  "aliases": [
+    "E equals m c squared"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Mass is a form of energy; a body's rest energy is its mass times the speed of light squared.",
+  "origin": {
+    "year": 1905,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4d2749fc79098d46",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3a82ef34f768a55a",
+    "src-516376f7737541a5",
+    "src-8b900af6c52aa514"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "283",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Albert Einstein",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence",
+    "legacyUrl": "lawtome/laws/mass-energy-equivalence/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mass-energy-equivalence/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

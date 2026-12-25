@@ -1,0 +1,51 @@
+{
+  "id": "law-591",
+  "slug": "the-mean-value-theorem",
+  "name": "The Mean Value Theorem",
+  "aliases": [
+    "Lagrange's mean value theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Over any interval, a smooth curve has some point where its slope equals the average slope.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-14b6312a75eefea4",
+    "src-b7246ef10e1a863b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mean_value_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "591",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mean_value_theorem",
+    "legacyUrl": "lawtome/laws/the-mean-value-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mean-value-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

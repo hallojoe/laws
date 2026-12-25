@@ -1,0 +1,52 @@
+{
+  "id": "law-505",
+  "slug": "cascading-failure",
+  "name": "Cascading Failure",
+  "aliases": [
+    "The domino failure",
+    "Cascade collapse"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "One component fails, its load falls on the rest, and the overload topples them in turn until much of the system is gone.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-783c1a0aa33e7758",
+    "src-7ff22f1da33d5813"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cascading_failure",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "505",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cascading_failure",
+    "legacyUrl": "lawtome/laws/cascading-failure/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cascading-failure/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

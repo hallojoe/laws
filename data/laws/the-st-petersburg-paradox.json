@@ -1,0 +1,49 @@
+{
+  "id": "law-178",
+  "slug": "the-st-petersburg-paradox",
+  "name": "The St. Petersburg Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A gamble worth infinite expected money is one a sensible person will barely pay for.",
+  "origin": {
+    "year": 1738,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-d97ce87527aabe93",
+    "src-a626a564e24cc6d2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Petersburg_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "178",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/St._Petersburg_paradox",
+    "legacyUrl": "lawtome/laws/the-st-petersburg-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-st-petersburg-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "law-1054",
+  "slug": "the-recognition-heuristic",
+  "name": "The Recognition Heuristic",
+  "aliases": [],
+  "type": "heuristic",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "When choosing which of two options scores higher on some criterion, people infer that the one they recognize has the higher value.",
+  "origin": {
+    "year": 1999,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-61495233ca8ccc1d",
+    "src-6543638432dacb7e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Recognition_heuristic",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1054",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Recognition_heuristic",
+    "legacyUrl": "lawtome/laws/the-recognition-heuristic/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-recognition-heuristic/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

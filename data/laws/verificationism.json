@@ -1,0 +1,52 @@
+{
+  "id": "law-973",
+  "slug": "verificationism",
+  "name": "Verificationism",
+  "aliases": [
+    "The verifiability theory of meaning",
+    "The verification principle"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A statement is meaningful only if it can be verified by experience, or is true by definition.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-18ade8160b95824c",
+    "src-cf9783c6b4127db8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Verificationism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "973",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Verificationism",
+    "legacyUrl": "lawtome/laws/verificationism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/verificationism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-547",
+  "slug": "universal-grammar",
+  "name": "Universal Grammar",
+  "aliases": [
+    "The language faculty",
+    "UG"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "The capacity for language is innate, and all human languages share a deep structure wired into the mind.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f0d557211538e4bf",
+    "src-65cff86bc0f689f5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Universal_grammar",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "547",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Universal_grammar",
+    "legacyUrl": "lawtome/laws/universal-grammar/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/universal-grammar/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

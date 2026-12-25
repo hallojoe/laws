@@ -1,0 +1,57 @@
+{
+  "id": "law-664",
+  "slug": "schrodingers-cat",
+  "name": "Schrödinger's Cat",
+  "aliases": [
+    "The cat paradox",
+    "Schrodinger's cat"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A cat in a sealed box, its fate tied to a quantum event, is somehow both alive and dead until observed.",
+  "origin": {
+    "year": 1935,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-77d08bc9dd744e63",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7daec91ee9ca2b20",
+    "src-f91732f81f871d72"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "664",
+    "legacyCategory": "physics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Erwin Schrödinger",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+    "legacyUrl": "lawtome/laws/schrodingers-cat/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/schrodingers-cat/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

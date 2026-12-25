@@ -1,0 +1,54 @@
+{
+  "id": "law-1115",
+  "slug": "walthers-law",
+  "name": "Walther's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Facies that occur in conformable vertical succession must have formed in laterally adjacent depositional environments.",
+  "origin": {
+    "year": 1894,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-be5b3bcacfb29aa4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ed24c52d011b0693",
+    "src-5d3ea687a4e7a3a5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Facies",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1115",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Johannes Walther",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Facies",
+    "legacyUrl": "lawtome/laws/walthers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/walthers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

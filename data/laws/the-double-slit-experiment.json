@@ -1,0 +1,52 @@
+{
+  "id": "law-846",
+  "slug": "the-double-slit-experiment",
+  "name": "The Double-Slit Experiment",
+  "aliases": [
+    "Young's double-slit experiment",
+    "Two-slit experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Send particles one at a time through two slits and they still build an interference pattern, as if each passed through both.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1e604def1ee12e2d",
+    "src-a5a90718f75a7ef2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "846",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Double-slit_experiment",
+    "legacyUrl": "lawtome/laws/the-double-slit-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-double-slit-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

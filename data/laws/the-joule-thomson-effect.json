@@ -1,0 +1,52 @@
+{
+  "id": "law-608",
+  "slug": "the-joule-thomson-effect",
+  "name": "The Joule-Thomson Effect",
+  "aliases": [
+    "Joule-Kelvin effect",
+    "Throttling cooling"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Let a real gas expand through a valve without adding heat, and most gases cool.",
+  "origin": {
+    "year": 1852,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-253fcc62516a78a0",
+    "src-654bc2ab12d8aa89"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Joule%E2%80%93Thomson_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "608",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Joule%E2%80%93Thomson_effect",
+    "legacyUrl": "lawtome/laws/the-joule-thomson-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-joule-thomson-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

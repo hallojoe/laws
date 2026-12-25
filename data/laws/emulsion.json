@@ -1,0 +1,52 @@
+{
+  "id": "law-810",
+  "slug": "emulsion",
+  "name": "Emulsion",
+  "aliases": [
+    "Emulsification",
+    "Oil-in-water emulsion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Beat oil into water hard enough, with a binder, and the two unmixable liquids hold together.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d7aa43e5d295fccb",
+    "src-017f015bce059ac1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Emulsion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "810",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Emulsion",
+    "legacyUrl": "lawtome/laws/emulsion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/emulsion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

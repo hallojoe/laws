@@ -1,0 +1,51 @@
+{
+  "id": "law-270",
+  "slug": "the-stag-hunt",
+  "name": "The Stag Hunt",
+  "aliases": [
+    "The assurance game"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Both can win big by cooperating, or play safe alone, but only if each trusts the other.",
+  "origin": {
+    "year": 1755,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3d1fbcfe737bbd6c",
+    "src-bd0d8af6731d0bf4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stag_hunt",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "270",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stag_hunt",
+    "legacyUrl": "lawtome/laws/the-stag-hunt/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stag-hunt/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

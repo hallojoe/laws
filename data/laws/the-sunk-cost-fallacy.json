@@ -1,0 +1,57 @@
+{
+  "id": "law-289",
+  "slug": "the-sunk-cost-fallacy",
+  "name": "The Sunk Cost Fallacy",
+  "aliases": [
+    "The Concorde fallacy",
+    "Throwing good money after bad"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [
+    "decision-making",
+    "risk",
+    "failure"
+  ],
+  "statement": "We keep going because of what we've already spent, which we can never get back.",
+  "origin": {
+    "year": 1985,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-acb6537fe56556bd",
+    "src-65e87f2170a00d4b",
+    "src-d3cb461fdc7868d9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sunk_cost",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "289",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sunk_cost",
+    "legacyUrl": "lawtome/laws/the-sunk-cost-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sunk-cost-fallacy/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

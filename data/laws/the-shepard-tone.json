@@ -1,0 +1,57 @@
+{
+  "id": "law-742",
+  "slug": "the-shepard-tone",
+  "name": "The Shepard Tone",
+  "aliases": [
+    "Shepard scale",
+    "The auditory barber pole"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A tone that seems to rise forever yet never actually gets any higher.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-28b5aaaba5dbed21",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5669cdb32812a085",
+    "src-99b5e40ed3274c10"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shepard_tone",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "742",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Roger Shepard",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Shepard_tone",
+    "legacyUrl": "lawtome/laws/the-shepard-tone/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-shepard-tone/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

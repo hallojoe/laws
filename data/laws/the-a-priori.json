@@ -1,0 +1,52 @@
+{
+  "id": "law-946",
+  "slug": "the-a-priori",
+  "name": "The A Priori",
+  "aliases": [
+    "A priori knowledge",
+    "A priori justification"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Some things can be known by reason alone, independently of experience.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4adcec70d954f286",
+    "src-41850e1c4a2a835e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/A_priori_and_a_posteriori",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "946",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/A_priori_and_a_posteriori",
+    "legacyUrl": "lawtome/laws/the-a-priori/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-a-priori/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

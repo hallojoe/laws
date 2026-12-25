@@ -1,0 +1,54 @@
+{
+  "id": "law-189",
+  "slug": "mullers-ratchet",
+  "name": "Muller's Ratchet",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Without sex to reset it, a genome can only accumulate damage, never shed it.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8c1ab23f7c3dbb5d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1c02359b581b3585",
+    "src-24f930447c009d12"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Muller%27s_ratchet",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "189",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hermann J. Muller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Muller%27s_ratchet",
+    "legacyUrl": "lawtome/laws/mullers-ratchet/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mullers-ratchet/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

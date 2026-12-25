@@ -1,0 +1,47 @@
+{
+  "id": "law-999",
+  "slug": "the-aesthetic-attitude",
+  "name": "The Aesthetic Attitude",
+  "aliases": [
+    "Disinterested attention",
+    "Psychical distance"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A special disinterested way of attending to things, contemplating them for their own sake.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-310e12c8e46764fa",
+    "src-143fb4854b8cf23b"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "999",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": null,
+    "legacyUrl": "lawtome/laws/the-aesthetic-attitude/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aesthetic-attitude/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

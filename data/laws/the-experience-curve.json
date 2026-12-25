@@ -1,0 +1,57 @@
+{
+  "id": "law-438",
+  "slug": "the-experience-curve",
+  "name": "The Experience Curve",
+  "aliases": [
+    "The experience curve effect",
+    "The BCG experience curve"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [],
+  "statement": "Each time cumulative production doubles, unit costs fall by a roughly constant percentage.",
+  "origin": {
+    "year": 1968,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e1d600c8ab18f89a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ee39351ed11cc9bc",
+    "src-46d78c20c0ba9a86"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Experience_curve_effects",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "438",
+    "legacyCategory": "management",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Bruce Henderson and the Boston Consulting Group",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Experience_curve_effects",
+    "legacyUrl": "lawtome/laws/the-experience-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-experience-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

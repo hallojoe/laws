@@ -1,0 +1,57 @@
+{
+  "id": "law-187",
+  "slug": "fishers-principle",
+  "name": "Fisher's Principle",
+  "aliases": [
+    "The Darwin-Dusing-Fisher argument"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Natural selection pushes the sex ratio toward an even split.",
+  "origin": {
+    "year": 1930,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f792ce3f74128971",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5f17737e08c538b0",
+    "src-febc554f62f9f9e1",
+    "src-90a6cc3d6d9ebc57"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fisher%27s_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "187",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ronald A. Fisher",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fisher%27s_principle",
+    "legacyUrl": "lawtome/laws/fishers-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fishers-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

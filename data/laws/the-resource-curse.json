@@ -1,0 +1,52 @@
+{
+  "id": "law-722",
+  "slug": "the-resource-curse",
+  "name": "The Resource Curse",
+  "aliases": [
+    "The paradox of plenty",
+    "The poverty paradox"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Countries rich in oil and minerals often grow slower, govern worse, and stay poorer than resource-poor ones.",
+  "origin": {
+    "year": 1993,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-66a93c60706f4746",
+    "src-11d384e0891fbe5e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Resource_curse",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "722",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Resource_curse",
+    "legacyUrl": "lawtome/laws/the-resource-curse/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-resource-curse/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

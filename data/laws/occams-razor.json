@@ -1,0 +1,62 @@
+{
+  "id": "law-023",
+  "slug": "occams-razor",
+  "name": "Occam's Razor",
+  "aliases": [
+    "Ockham's Razor",
+    "Law of Parsimony"
+  ],
+  "type": "razor",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [
+    "critical-thinking",
+    "problem-solving",
+    "clarity"
+  ],
+  "statement": "Entities should not be multiplied beyond necessity.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3a0e26628dd65540",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e47c93e2d6eab82c",
+    "src-541b7c981ef3bd3e",
+    "src-805c0f8e6cd288d4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "023",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "William of Ockham",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+    "legacyUrl": "lawtome/laws/occams-razor/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/occams-razor/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1172",
+  "slug": "bartholomaes-law",
+  "name": "Bartholomae's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "linguistics"
+  ],
+  "themes": [],
+  "statement": "In Indo-Iranian, an obstruent cluster containing a voiced aspirate became voiced and aspirated throughout, with aspiration surfacing on the last stop.",
+  "origin": {
+    "year": 1883,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-bb4420a019f26c3a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2a64b4f0764764da",
+    "src-0901aa68ccda225a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bartholomae%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1172",
+    "legacyCategory": "linguistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Christian Bartholomae",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bartholomae%27s_law",
+    "legacyUrl": "lawtome/laws/bartholomaes-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bartholomaes-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

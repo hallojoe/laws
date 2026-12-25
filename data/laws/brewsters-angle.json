@@ -1,0 +1,58 @@
+{
+  "id": "law-367",
+  "slug": "brewsters-angle",
+  "name": "Brewster's Angle",
+  "aliases": [
+    "The polarizing angle",
+    "Brewster's law"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "At one special angle, light reflecting off glass or water comes back fully polarized.",
+  "origin": {
+    "year": 1815,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7fdc656b0f52e915",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b891dba4ba347546",
+    "src-34bdc286fdfe1a24",
+    "src-0660afe5779240a3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brewster%27s_angle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "367",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "David Brewster",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Brewster%27s_angle",
+    "legacyUrl": "lawtome/laws/brewsters-angle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/brewsters-angle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

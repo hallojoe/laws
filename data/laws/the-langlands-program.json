@@ -1,0 +1,57 @@
+{
+  "id": "law-1014",
+  "slug": "the-langlands-program",
+  "name": "The Langlands Program",
+  "aliases": [
+    "Langlands program",
+    "A grand unified theory of mathematics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A vast web of conjectures linking number theory, geometry, and representation theory.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c6afce538e3f4eed",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b3cf8543df43a619",
+    "src-92cfe385b58d730b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Langlands_program",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1014",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Robert Langlands",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Langlands_program",
+    "legacyUrl": "lawtome/laws/the-langlands-program/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-langlands-program/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

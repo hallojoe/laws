@@ -1,0 +1,54 @@
+{
+  "id": "law-140",
+  "slug": "newtons-law-of-cooling",
+  "name": "Newton's Law of Cooling",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A body loses heat at a rate proportional to how much hotter it is than its surroundings.",
+  "origin": {
+    "year": 1701,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-78d6bbfb5d8d76dd",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4e2dab4d7f942aeb",
+    "src-8c000397bedb7b99"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "140",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Isaac Newton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling",
+    "legacyUrl": "lawtome/laws/newtons-law-of-cooling/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/newtons-law-of-cooling/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

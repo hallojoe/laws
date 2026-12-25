@@ -1,0 +1,54 @@
+{
+  "id": "law-176",
+  "slug": "the-monty-hall-problem",
+  "name": "The Monty Hall Problem",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "When the host reveals a goat, switching doors doubles your chance of the car.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cf238391fa1a53bf",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e7f112e823c11e5e",
+    "src-a806885824ec7892"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "176",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Monty Hall",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+    "legacyUrl": "lawtome/laws/the-monty-hall-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-monty-hall-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

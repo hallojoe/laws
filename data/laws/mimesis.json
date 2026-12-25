@@ -1,0 +1,52 @@
+{
+  "id": "law-994",
+  "slug": "mimesis",
+  "name": "Mimesis",
+  "aliases": [
+    "Imitation",
+    "The imitation theory of art"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Art as the imitation or representation of nature, life, and human action.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a3509c7442f5634e",
+    "src-a13392f51dff30fb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mimesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "994",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mimesis",
+    "legacyUrl": "lawtome/laws/mimesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mimesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

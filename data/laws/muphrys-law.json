@@ -1,0 +1,54 @@
+{
+  "id": "law-131",
+  "slug": "muphrys-law",
+  "name": "Muphry's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Any criticism of someone's writing will itself contain an error.",
+  "origin": {
+    "year": 1992,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-25fab269360a9b33",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-0d5321362dbc0180",
+    "src-eb0256f8cf2081f6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Muphry%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "131",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "A misspelling of Murphy",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Muphry%27s_law",
+    "legacyUrl": "lawtome/laws/muphrys-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/muphrys-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

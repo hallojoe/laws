@@ -1,0 +1,52 @@
+{
+  "id": "law-991",
+  "slug": "the-intentional-fallacy",
+  "name": "The Intentional Fallacy",
+  "aliases": [
+    "Anti-intentionalism",
+    "Wimsatt and Beardsley on intention"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Judging a work by what the author intended is a mistake: the meaning is in the text, not the mind.",
+  "origin": {
+    "year": 1946,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a670dfa9fdea21b3",
+    "src-faee9fe4054bbcfe"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Authorial_intent",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "991",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Authorial_intent",
+    "legacyUrl": "lawtome/laws/the-intentional-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-intentional-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

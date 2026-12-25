@@ -1,0 +1,49 @@
+{
+  "id": "law-1053",
+  "slug": "the-affect-heuristic",
+  "name": "The Affect Heuristic",
+  "aliases": [],
+  "type": "heuristic",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People judge risks and benefits by consulting their immediate gut feeling toward something rather than analyzing it.",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-efe5007cd3ec4dc2",
+    "src-7732b39a37cf4688"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Affect_heuristic",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1053",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Affect_heuristic",
+    "legacyUrl": "lawtome/laws/the-affect-heuristic/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-affect-heuristic/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

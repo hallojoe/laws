@@ -1,0 +1,47 @@
+{
+  "id": "law-989",
+  "slug": "the-definition-of-art",
+  "name": "The Definition of Art",
+  "aliases": [
+    "What is art",
+    "Defining art"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "What makes something a work of art, and whether art can be defined at all.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-eccb56b7606307c1",
+    "src-20155d85a99bf463"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "989",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": null,
+    "legacyUrl": "lawtome/laws/the-definition-of-art/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-definition-of-art/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-562",
+  "slug": "the-entscheidungsproblem",
+  "name": "The Entscheidungsproblem",
+  "aliases": [
+    "The decision problem",
+    "Hilbert's decision problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Hilbert asked for an algorithm to decide whether any logical statement is valid; in 1936 it was proved impossible.",
+  "origin": {
+    "year": 1928,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7e7a03e318d0c9a5",
+    "src-8f176224543450a6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entscheidungsproblem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "562",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Entscheidungsproblem",
+    "legacyUrl": "lawtome/laws/the-entscheidungsproblem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-entscheidungsproblem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

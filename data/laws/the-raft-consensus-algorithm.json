@@ -1,0 +1,49 @@
+{
+  "id": "law-1134",
+  "slug": "the-raft-consensus-algorithm",
+  "name": "The Raft Consensus Algorithm",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Raft achieves distributed consensus on a replicated log by electing a single leader per term who unilaterally manages log replication to followers.",
+  "origin": {
+    "year": 2014,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bd6be115a789b883",
+    "src-400f203016c76162"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1134",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
+    "legacyUrl": "lawtome/laws/the-raft-consensus-algorithm/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-raft-consensus-algorithm/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

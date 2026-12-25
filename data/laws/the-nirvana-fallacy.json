@@ -1,0 +1,49 @@
+{
+  "id": "law-1074",
+  "slug": "the-nirvana-fallacy",
+  "name": "The Nirvana Fallacy",
+  "aliases": [],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "The nirvana fallacy rejects a workable solution by comparing it only to an idealized, unrealistic alternative rather than the real options.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-9f50aa31b9138f5b",
+    "src-61d1b3bc3ff37d8a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nirvana_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1074",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nirvana_fallacy",
+    "legacyUrl": "lawtome/laws/the-nirvana-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nirvana-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

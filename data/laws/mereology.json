@@ -1,0 +1,52 @@
+{
+  "id": "law-987",
+  "slug": "mereology",
+  "name": "Mereology",
+  "aliases": [
+    "The theory of parts and wholes",
+    "Calculus of individuals"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The formal theory of parts and wholes, and of when some things compose a further thing.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-974ceb837d2bdf31",
+    "src-9b629a1fc227fe7d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mereology",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "987",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mereology",
+    "legacyUrl": "lawtome/laws/mereology/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mereology/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

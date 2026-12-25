@@ -1,0 +1,52 @@
+{
+  "id": "law-543",
+  "slug": "the-metabolic-theory-of-ecology",
+  "name": "The Metabolic Theory of Ecology",
+  "aliases": [
+    "MTE",
+    "Metabolic scaling ecology"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "How fast an organism burns energy, set by its size and temperature, may govern the pace of ecology from cells to ecosystems.",
+  "origin": {
+    "year": 2004,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-44550231d5966ad3",
+    "src-f74c6e2590722ed7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Metabolic_theory_of_ecology",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "543",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Metabolic_theory_of_ecology",
+    "legacyUrl": "lawtome/laws/the-metabolic-theory-of-ecology/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-metabolic-theory-of-ecology/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

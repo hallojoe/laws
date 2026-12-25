@@ -1,0 +1,55 @@
+{
+  "id": "law-080",
+  "slug": "putts-law",
+  "name": "Putt's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [],
+  "statement": "Technology is dominated by two types of people: those who understand what they do not manage, and those who manage what they do not understand.",
+  "origin": {
+    "year": 1981,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-573d27f8890d5816",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-cfbe91d135c27b4b",
+    "src-1e571025bd00ecdb",
+    "src-2d4e3c581ce670c2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Putt%27s_Law_and_the_Successful_Technocrat",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "080",
+    "legacyCategory": "management",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Archibald Putt",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Putt%27s_Law_and_the_Successful_Technocrat",
+    "legacyUrl": "lawtome/laws/putts-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/putts-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

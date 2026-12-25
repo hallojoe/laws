@@ -1,0 +1,54 @@
+{
+  "id": "law-1141",
+  "slug": "anscombes-quartet",
+  "name": "Anscombe's Quartet",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Four datasets can share nearly identical mean, variance, correlation, and regression line, yet look completely different when graphed.",
+  "origin": {
+    "year": 1973,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-723422dda78e491b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6e7743fd0b67f97b",
+    "src-1e92d99b6545e0c5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Anscombe%27s_quartet",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1141",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Francis Anscombe",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Anscombe%27s_quartet",
+    "legacyUrl": "lawtome/laws/anscombes-quartet/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/anscombes-quartet/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-094",
+  "slug": "okuns-law",
+  "name": "Okun's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A one-point rise in unemployment goes with output falling roughly two percent below its potential.",
+  "origin": {
+    "year": 1962,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c5759fb21f315b48",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-44c3f1ddc9603b0b",
+    "src-24787914830164e2",
+    "src-0342c0bcc6c9158e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Okun%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "094",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Arthur Okun",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Okun%27s_law",
+    "legacyUrl": "lawtome/laws/okuns-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/okuns-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

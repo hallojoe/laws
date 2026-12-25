@@ -1,0 +1,57 @@
+{
+  "id": "law-857",
+  "slug": "the-cathode-ray-experiment",
+  "name": "Thomson's Cathode Ray Experiment",
+  "aliases": [
+    "J.J. Thomson's cathode ray experiment",
+    "Discovery of the electron"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "By deflecting cathode rays with electric and magnetic fields, Thomson found particles far lighter than any atom: the electron.",
+  "origin": {
+    "year": 1897,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-62110f8be6be4421",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-91d93013b893a1fd",
+    "src-bf92fa84086628f6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/J._J._Thomson",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "857",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "J. J. Thomson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/J._J._Thomson",
+    "legacyUrl": "lawtome/laws/the-cathode-ray-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cathode-ray-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

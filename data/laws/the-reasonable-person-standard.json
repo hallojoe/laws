@@ -1,0 +1,52 @@
+{
+  "id": "law-630",
+  "slug": "the-reasonable-person-standard",
+  "name": "The Reasonable Person Standard",
+  "aliases": [
+    "The reasonable person",
+    "The man on the Clapham omnibus"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "Conduct is judged not by what you thought was fine but by what an ordinarily prudent person would do.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d1a01f13e8dbd905",
+    "src-d9954e8bc06bcb99"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reasonable_person",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "630",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reasonable_person",
+    "legacyUrl": "lawtome/laws/the-reasonable-person-standard/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-reasonable-person-standard/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

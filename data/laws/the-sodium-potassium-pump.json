@@ -1,0 +1,57 @@
+{
+  "id": "law-472",
+  "slug": "the-sodium-potassium-pump",
+  "name": "The Sodium-Potassium Pump",
+  "aliases": [
+    "The Na+/K+-ATPase",
+    "The sodium pump"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "An ATP-powered pump drives sodium out of the cell and potassium in, three for two, building the gradients life runs on.",
+  "origin": {
+    "year": 1957,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-92eb1f36f3d1fde4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a5c198949e3a06ea",
+    "src-4d20ebb282960be0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sodium%E2%80%93potassium_pump",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "472",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jens Christian Skou",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sodium%E2%80%93potassium_pump",
+    "legacyUrl": "lawtome/laws/the-sodium-potassium-pump/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sodium-potassium-pump/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

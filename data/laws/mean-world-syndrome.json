@@ -1,0 +1,49 @@
+{
+  "id": "law-1085",
+  "slug": "mean-world-syndrome",
+  "name": "Mean World Syndrome",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Heavy exposure to violent media content cultivates an exaggerated belief that the world is more dangerous than it actually is.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f8a8e9ea02e430e8",
+    "src-fdef6b81b7a1a7cf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mean_world_syndrome",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1085",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mean_world_syndrome",
+    "legacyUrl": "lawtome/laws/mean-world-syndrome/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/mean-world-syndrome/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

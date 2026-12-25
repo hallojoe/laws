@@ -1,0 +1,55 @@
+{
+  "id": "law-097",
+  "slug": "yerkes-dodson-law",
+  "name": "The Yerkes–Dodson Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Performance rises with arousal up to a point, then falls, and the peak comes sooner for harder tasks.",
+  "origin": {
+    "year": 1908,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4aceb6b1a13104c3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-57fceb9d07d33a9f",
+    "src-ad45844f75cc14f1",
+    "src-ea42bab48fe9a9c6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "097",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Robert Yerkes and John Dodson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law",
+    "legacyUrl": "lawtome/laws/yerkes-dodson-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/yerkes-dodson-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1111",
+  "slug": "fajans-rules",
+  "name": "Fajans' Rules",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Fajans’ rules predict that bonds become more covalent when a small, highly charged cation polarizes a large, easily deformed anion.",
+  "origin": {
+    "year": 1923,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1d0708e0aefe16ee",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4f4ba48f5dc8e851",
+    "src-eb6a5f8c31c01f46"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fajans%27_rules",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1111",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Kazimierz Fajans",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fajans%27_rules",
+    "legacyUrl": "lawtome/laws/fajans-rules/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/fajans-rules/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

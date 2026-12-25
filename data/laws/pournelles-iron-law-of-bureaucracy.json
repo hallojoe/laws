@@ -1,0 +1,56 @@
+{
+  "id": "law-440",
+  "slug": "pournelles-iron-law-of-bureaucracy",
+  "name": "Pournelle's Iron Law of Bureaucracy",
+  "aliases": [
+    "The iron law of bureaucracy"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "In any bureaucracy, those devoted to the organization itself end up controlling it, not those devoted to its goals.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ef27b4ddf826a25f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-6e87abfbc20a532d",
+    "src-580881652fbf73fb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jerry_Pournelle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "440",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Jerry Pournelle",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Jerry_Pournelle",
+    "legacyUrl": "lawtome/laws/pournelles-iron-law-of-bureaucracy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pournelles-iron-law-of-bureaucracy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

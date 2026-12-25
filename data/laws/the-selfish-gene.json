@@ -1,0 +1,58 @@
+{
+  "id": "law-535",
+  "slug": "the-selfish-gene",
+  "name": "The Selfish Gene",
+  "aliases": [
+    "The gene's-eye view",
+    "Gene-centred evolution"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Look at evolution from the gene's point of view, and organisms are survival machines built to copy their genes.",
+  "origin": {
+    "year": 1976,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-21af09b76ea120fd",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ebb9d2a4ed63a8be",
+    "src-0f80a87b2ea6ebdd",
+    "src-d5d5efc2e9c81628"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Selfish_Gene",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "535",
+    "legacyCategory": "biology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Richard Dawkins",
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Selfish_Gene",
+    "legacyUrl": "lawtome/laws/the-selfish-gene/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-selfish-gene/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

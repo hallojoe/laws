@@ -1,0 +1,49 @@
+{
+  "id": "law-1131",
+  "slug": "worse-is-better",
+  "name": "Worse Is Better",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "In \"worse is better\" design, implementation simplicity is valued above completeness, consistency, and even correctness.",
+  "origin": {
+    "year": 1989,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-0a417b8bbfac8521",
+    "src-b5ad756c62fb98a2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Worse_is_better",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1131",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Worse_is_better",
+    "legacyUrl": "lawtome/laws/worse-is-better/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/worse-is-better/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

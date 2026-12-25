@@ -1,0 +1,54 @@
+{
+  "id": "law-1187",
+  "slug": "paris-law",
+  "name": "Paris' Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "In the stable regime, a fatigue crack's growth rate per cycle scales as a power of the stress-intensity range: da/dN = C(ΔK)^m.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2c7306472dc88845",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-80fefdef20c1597d",
+    "src-b10411f373dcd41d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paris%27_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1187",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Paul C. Paris",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Paris%27_law",
+    "legacyUrl": "lawtome/laws/paris-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/paris-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1157",
+  "slug": "wolffs-law",
+  "name": "Wolff's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Healthy bone adapts its internal and external structure to the mechanical loads placed upon it, strengthening under increased stress and weakening under reduced stress.",
+  "origin": {
+    "year": 1892,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-86cb907d8f6b264b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d4789692c86a9fb0",
+    "src-9325dc8a6a37b068"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wolff%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1157",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Julius Wolff",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wolff%27s_law",
+    "legacyUrl": "lawtome/laws/wolffs-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wolffs-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

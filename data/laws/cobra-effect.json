@@ -1,0 +1,68 @@
+{
+  "id": "law-005",
+  "slug": "cobra-effect",
+  "name": "The Cobra Effect",
+  "aliases": [
+    "Perverse incentive"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics",
+    "management"
+  ],
+  "themes": [
+    "incentives",
+    "feedback",
+    "systems-thinking"
+  ],
+  "statement": "A reward offered to solve a problem can end up paying people to manufacture it.",
+  "origin": {
+    "year": 2001,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-640428b9b5c872a3",
+        "role": "popularized-by"
+      }
+    ],
+    "notes": "The legacy namedAfter field identifies Horst Siebert, who popularized the term, not a namesake. The famous colonial cobra-bounty story is disputed; see the imported citations."
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-bca340e297e544d0",
+    "src-f59d782682d3cb04",
+    "src-d5038e654a8e9327",
+    "src-3817606c68ab5696",
+    "src-c41afeb001748326"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Perverse_incentive",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "005",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Horst Siebert",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Perverse_incentive",
+    "legacyUrl": "lawtome/laws/cobra-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cobra-effect/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "limitations": [
+    "Use documented examples of perverse incentives rather than treating the disputed origin story as established history."
+  ]
+}

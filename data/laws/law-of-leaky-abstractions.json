@@ -1,0 +1,51 @@
+{
+  "id": "law-376",
+  "slug": "law-of-leaky-abstractions",
+  "name": "The Law of Leaky Abstractions",
+  "aliases": [
+    "Leaky abstraction"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "All non-trivial abstractions, to some degree, are leaky.",
+  "origin": {
+    "year": 2002,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-d0fe373b554e7e65",
+    "src-6827fce3bdf22de9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Leaky_abstraction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "376",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Leaky_abstraction",
+    "legacyUrl": "lawtome/laws/law-of-leaky-abstractions/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/law-of-leaky-abstractions/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

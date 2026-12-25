@@ -1,0 +1,58 @@
+{
+  "id": "law-410",
+  "slug": "the-endosymbiotic-theory",
+  "name": "The Endosymbiotic Theory",
+  "aliases": [
+    "Symbiogenesis",
+    "The endosymbiont hypothesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Mitochondria and chloroplasts were once free-living bacteria that came to live inside other cells.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1f25d59e9ff26794",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4a735066200d227c",
+    "src-34bc470dda00da93",
+    "src-2fb84e3957b1b267"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Symbiogenesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "410",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lynn Margulis",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Symbiogenesis",
+    "legacyUrl": "lawtome/laws/the-endosymbiotic-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-endosymbiotic-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

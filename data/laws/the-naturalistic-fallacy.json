@@ -1,0 +1,57 @@
+{
+  "id": "law-931",
+  "slug": "the-naturalistic-fallacy",
+  "name": "The Naturalistic Fallacy",
+  "aliases": [
+    "Moore's naturalistic fallacy",
+    "The open question argument"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "You cannot define good as any natural property; that goodness just is pleasure or the like is a fallacy.",
+  "origin": {
+    "year": 1903,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-8b47e1273d7ee23d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-307e0c6820d1bd32",
+    "src-78e4935906967c37"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Naturalistic_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "931",
+    "legacyCategory": "logic",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "G. E. Moore",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Naturalistic_fallacy",
+    "legacyUrl": "lawtome/laws/the-naturalistic-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-naturalistic-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

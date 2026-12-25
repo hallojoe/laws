@@ -1,0 +1,57 @@
+{
+  "id": "law-449",
+  "slug": "the-simulation-argument",
+  "name": "The Simulation Argument",
+  "aliases": [
+    "Bostrom's simulation argument",
+    "The simulation trilemma"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "At least one holds: civilizations die before maturity, mature ones shun ancestor-simulations, or we are almost certainly simulated.",
+  "origin": {
+    "year": 2003,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-32243730e4552536",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-82f7062feb515cb5",
+    "src-e9e84e72f2c7cbd0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Simulation_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "449",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Nick Bostrom",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Simulation_hypothesis",
+    "legacyUrl": "lawtome/laws/the-simulation-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-simulation-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

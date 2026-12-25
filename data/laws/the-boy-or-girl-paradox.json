@@ -1,0 +1,52 @@
+{
+  "id": "law-691",
+  "slug": "the-boy-or-girl-paradox",
+  "name": "The Boy or Girl Paradox",
+  "aliases": [
+    "The two-child problem",
+    "Mr. Smith's children"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Told a family of two has at least one boy, the chance both are boys is one in three, not one in two.",
+  "origin": {
+    "year": 1959,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b8519fee4e7d0740",
+    "src-7d61be125db5ae18"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Boy_or_girl_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "691",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Boy_or_girl_paradox",
+    "legacyUrl": "lawtome/laws/the-boy-or-girl-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-boy-or-girl-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

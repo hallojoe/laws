@@ -1,0 +1,52 @@
+{
+  "id": "law-894",
+  "slug": "the-noble-lie",
+  "name": "The Noble Lie",
+  "aliases": [
+    "Gennaion pseudos",
+    "Plato's noble lie"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Plato imagined rulers spreading a useful myth to bind citizens together and reconcile them to their place.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b79cd087a1876181",
+    "src-9c2969183b207c32"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Noble_lie",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "894",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Noble_lie",
+    "legacyUrl": "lawtome/laws/the-noble-lie/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-noble-lie/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

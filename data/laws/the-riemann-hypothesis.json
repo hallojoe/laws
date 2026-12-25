@@ -1,0 +1,57 @@
+{
+  "id": "law-581",
+  "slug": "the-riemann-hypothesis",
+  "name": "The Riemann Hypothesis",
+  "aliases": [
+    "RH",
+    "The Riemann zeta conjecture"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Every nontrivial zero of the Riemann zeta function lies exactly on the critical line, half.",
+  "origin": {
+    "year": 1859,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d80d455b12456745",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-803a8c956ed7824f",
+    "src-951f0edd90c89ff7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "581",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Bernhard Riemann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+    "legacyUrl": "lawtome/laws/the-riemann-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-riemann-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

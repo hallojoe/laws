@@ -1,0 +1,57 @@
+{
+  "id": "law-358",
+  "slug": "newcombs-paradox",
+  "name": "Newcomb's Paradox",
+  "aliases": [
+    "Newcomb's problem"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Two rules of rational choice, dominance and expected value, give opposite answers to the same decision.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-401358a1a573c5f3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-95389056624fbabc",
+    "src-4d8bdaa14e575317",
+    "src-bd7654fe0e703224"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Newcomb%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "358",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "William Newcomb",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Newcomb%27s_paradox",
+    "legacyUrl": "lawtome/laws/newcombs-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/newcombs-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

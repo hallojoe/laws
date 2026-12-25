@@ -1,0 +1,55 @@
+{
+  "id": "law-226",
+  "slug": "the-church-turing-thesis",
+  "name": "The Church-Turing Thesis",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Anything that can be computed by any mechanical procedure can be computed by a Turing machine.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-aa5d730b2857c8f9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-091d9f3f838168c5",
+    "src-225724716c92bf47",
+    "src-570ba4616eb4cec7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "226",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Alonzo Church and Alan Turing",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis",
+    "legacyUrl": "lawtome/laws/the-church-turing-thesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-church-turing-thesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

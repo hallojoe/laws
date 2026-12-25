@@ -1,0 +1,57 @@
+{
+  "id": "law-789",
+  "slug": "the-tyndall-effect",
+  "name": "The Tyndall Effect",
+  "aliases": [
+    "Tyndall scattering",
+    "The Tyndall phenomenon"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Fine suspended particles scatter a light beam sideways, making its path glow visibly through the haze.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-aa21f3688f40a00e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-4c22711568dc440b",
+    "src-acc170b380246165"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tyndall_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "789",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Tyndall",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tyndall_effect",
+    "legacyUrl": "lawtome/laws/the-tyndall-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tyndall-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

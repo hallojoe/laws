@@ -1,0 +1,57 @@
+{
+  "id": "law-861",
+  "slug": "the-hershey-chase-experiment",
+  "name": "The Hershey-Chase Experiment",
+  "aliases": [
+    "Hershey-Chase experiment",
+    "The Waring blender experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "By tagging a virus's DNA and protein separately, Hershey and Chase showed it is the DNA that carries heredity.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6ebb4b6bcdd1b771",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a8a879a631a7f39c",
+    "src-6330f3e05091c2ea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hershey%E2%80%93Chase_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "861",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alfred Hershey and Martha Chase",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hershey%E2%80%93Chase_experiment",
+    "legacyUrl": "lawtome/laws/the-hershey-chase-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hershey-chase-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

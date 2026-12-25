@@ -1,0 +1,55 @@
+{
+  "id": "law-085",
+  "slug": "regression-to-the-mean",
+  "name": "Regression to the Mean",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Extreme measurements tend to be followed by ones closer to the average.",
+  "origin": {
+    "year": 1886,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f22c8e506b84b80e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b809b21e954bdfbc",
+    "src-d6520a997a4263a7",
+    "src-d55cbd7e1bba3a10"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "085",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Francis Galton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
+    "legacyUrl": "lawtome/laws/regression-to-the-mean/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/regression-to-the-mean/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

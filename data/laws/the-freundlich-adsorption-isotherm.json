@@ -1,0 +1,54 @@
+{
+  "id": "law-1212",
+  "slug": "the-freundlich-adsorption-isotherm",
+  "name": "The Freundlich Adsorption Isotherm",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "On a heterogeneous surface, the amount adsorbed grows as an empirical power law of gas pressure or solute concentration, without a saturation limit.",
+  "origin": {
+    "year": 1909,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d63d5345b0eaab2b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b105c3e7df65d099",
+    "src-bed56fd75957c9dd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Freundlich_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1212",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Herbert Freundlich",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Freundlich_equation",
+    "legacyUrl": "lawtome/laws/the-freundlich-adsorption-isotherm/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-freundlich-adsorption-isotherm/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

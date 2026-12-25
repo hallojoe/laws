@@ -1,0 +1,55 @@
+{
+  "id": "law-056",
+  "slug": "metcalfes-law",
+  "name": "Metcalfe's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "The value of a network grows with the square of the number of its users.",
+  "origin": {
+    "year": 1993,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d16c1fe020726dfa",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8af9ed9db52b925f",
+    "src-4f5ba69a669fb95c",
+    "src-792dff91c34cfc73"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Metcalfe%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "056",
+    "legacyCategory": "technology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Robert Metcalfe",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Metcalfe%27s_law",
+    "legacyUrl": "lawtome/laws/metcalfes-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/metcalfes-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

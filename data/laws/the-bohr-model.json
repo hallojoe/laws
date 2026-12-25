@@ -1,0 +1,57 @@
+{
+  "id": "law-522",
+  "slug": "the-bohr-model",
+  "name": "The Bohr Model",
+  "aliases": [
+    "The Bohr atom",
+    "The Rutherford-Bohr model"
+  ],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Electrons circle the nucleus only in fixed, quantized orbits, jumping between them by emitting or absorbing a single photon.",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e33f84272c9d6151",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0c7c7c72abf9fd50",
+    "src-95fcc3699b7fbf4b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bohr_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "522",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Niels Bohr",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bohr_model",
+    "legacyUrl": "lawtome/laws/the-bohr-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bohr-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

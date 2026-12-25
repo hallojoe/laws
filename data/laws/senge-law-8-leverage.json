@@ -1,0 +1,48 @@
+{
+  "id": "law-ext-senge-law-8-leverage",
+  "slug": "senge-law-8-leverage",
+  "name": "Senge's Law 8: Leverage points",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "sociology"
+  ],
+  "themes": [
+    "systems-thinking",
+    "feedback"
+  ],
+  "statement": "A small, well-placed change can have a large systemic effect.",
+  "summary": "Seek the mechanism with the greatest influence on the goal.",
+  "limitations": [
+    "Systems-thinking heuristic; test proposed relationships in the actual context."
+  ],
+  "origin": {
+    "year": 1990,
+    "yearPrecision": "reported",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-2a73867e53ba5288",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-7e6cf2381eb60576",
+    "src-bc740ee3772e8ded"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

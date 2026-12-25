@@ -1,0 +1,52 @@
+{
+  "id": "law-778",
+  "slug": "the-critical-band",
+  "name": "The Critical Band",
+  "aliases": [
+    "Auditory filter",
+    "Critical bandwidth"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The ear hears in overlapping frequency bands; tones sharing a band interfere, tones in different bands do not.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8da33d3bd873b815",
+    "src-e9872831aa5accc3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_band",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "778",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Critical_band",
+    "legacyUrl": "lawtome/laws/the-critical-band/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-critical-band/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

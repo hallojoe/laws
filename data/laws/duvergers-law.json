@@ -1,0 +1,54 @@
+{
+  "id": "law-209",
+  "slug": "duvergers-law",
+  "name": "Duverger's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Winner-take-all elections tend to produce two dominant parties.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6c1ef25b2d54c39d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0de6a397a44323d9",
+    "src-e4ffc754c483d7be"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Duverger%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "209",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Maurice Duverger",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Duverger%27s_law",
+    "legacyUrl": "lawtome/laws/duvergers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/duvergers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

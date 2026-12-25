@@ -1,0 +1,56 @@
+{
+  "id": "law-443",
+  "slug": "the-great-filter",
+  "name": "The Great Filter",
+  "aliases": [
+    "Hanson's Great Filter"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Somewhere between dead matter and a galaxy-spanning civilization lies at least one barrier almost nothing gets past.",
+  "origin": {
+    "year": 1998,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1684be045817b27a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-7df5de59c69364cf",
+    "src-fb338711cb9c0f77"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Filter",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "443",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Robin Hanson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Great_Filter",
+    "legacyUrl": "lawtome/laws/the-great-filter/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-great-filter/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

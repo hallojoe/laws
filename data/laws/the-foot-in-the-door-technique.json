@@ -1,0 +1,52 @@
+{
+  "id": "law-707",
+  "slug": "the-foot-in-the-door-technique",
+  "name": "The Foot-in-the-Door Technique",
+  "aliases": [
+    "Foot in the door",
+    "The FITD technique"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Agree to a small request first, and you become far more likely to grant a big one later.",
+  "origin": {
+    "year": 1966,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1c27259d3811c5bf",
+    "src-579e6a36b16bcf08"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "707",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique",
+    "legacyUrl": "lawtome/laws/the-foot-in-the-door-technique/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-foot-in-the-door-technique/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

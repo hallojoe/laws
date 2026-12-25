@@ -1,0 +1,51 @@
+{
+  "id": "law-550",
+  "slug": "the-cooperative-principle",
+  "name": "The Cooperative Principle",
+  "aliases": [
+    "Gricean pragmatics"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "We assume our conversational partner is cooperating, and from that assumption we infer what they really mean.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-59c637e9296ed5bf",
+    "src-d1ba5ac5e1720d03"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cooperative_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "550",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cooperative_principle",
+    "legacyUrl": "lawtome/laws/the-cooperative-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cooperative-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

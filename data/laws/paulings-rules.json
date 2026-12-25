@@ -1,0 +1,54 @@
+{
+  "id": "law-1110",
+  "slug": "paulings-rules",
+  "name": "Pauling's Rules",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Pauling’s rules are five principles, published in 1929, that predict and rationalize the crystal structures of ionic compounds from ionic radii and charge.",
+  "origin": {
+    "year": 1929,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d8af9be2bc01dbc0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-ca004cd36e520b95",
+    "src-b303219e9f4dc734"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pauling%27s_rules",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1110",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Linus Pauling",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pauling%27s_rules",
+    "legacyUrl": "lawtome/laws/paulings-rules/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/paulings-rules/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-555",
+  "slug": "the-sonority-hierarchy",
+  "name": "The Sonority Hierarchy",
+  "aliases": [
+    "The sonority scale",
+    "The sonority sequencing principle"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Sounds rank by how open and resonant they are, and a syllable rises to a sonority peak at its vowel and falls away.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e2c3f34a828f6c18",
+    "src-06c232c595d2f803"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sonority_hierarchy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "555",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sonority_hierarchy",
+    "legacyUrl": "lawtome/laws/the-sonority-hierarchy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sonority-hierarchy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

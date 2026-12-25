@@ -1,0 +1,52 @@
+{
+  "id": "law-997",
+  "slug": "the-paradox-of-fiction",
+  "name": "The Paradox of Fiction",
+  "aliases": [
+    "Being moved by fiction",
+    "The paradox of emotional response to fiction"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "How can we feel real emotions for characters we know do not exist?",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-91a195b8257a57f2",
+    "src-9458654037f95ffa"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_fiction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "997",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Paradox_of_fiction",
+    "legacyUrl": "lawtome/laws/the-paradox-of-fiction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-fiction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

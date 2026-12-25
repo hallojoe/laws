@@ -1,0 +1,51 @@
+{
+  "id": "law-949",
+  "slug": "the-problem-of-other-minds",
+  "name": "The Problem of Other Minds",
+  "aliases": [
+    "Other minds"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "I know my own mind directly, but can only observe others' behavior: how do I know they have minds at all?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e6eb68270d7ae619",
+    "src-37dea34041c838ea"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Problem_of_other_minds",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "949",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Problem_of_other_minds",
+    "legacyUrl": "lawtome/laws/the-problem-of-other-minds/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-other-minds/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

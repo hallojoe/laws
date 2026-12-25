@@ -1,0 +1,57 @@
+{
+  "id": "law-484",
+  "slug": "the-ooda-loop",
+  "name": "The OODA Loop",
+  "aliases": [
+    "Boyd's cycle",
+    "Observe-Orient-Decide-Act"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "Whoever cycles through observe, orient, decide, and act faster and truer gets inside the other's decisions.",
+  "origin": {
+    "year": 1995,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2926c82a00eb3b38",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-472936bde024fa7f",
+    "src-f3dd30c2f046a534"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/OODA_loop",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "484",
+    "legacyCategory": "planning",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "John Boyd",
+    "legacySameAs": "https://en.wikipedia.org/wiki/OODA_loop",
+    "legacyUrl": "lawtome/laws/the-ooda-loop/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ooda-loop/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

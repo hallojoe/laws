@@ -1,0 +1,54 @@
+{
+  "id": "law-1207",
+  "slug": "the-heckscher-ohlin-model",
+  "name": "The Heckscher-Ohlin Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Countries export goods that intensively use their locally abundant factor of production and import goods intensive in their scarce factors.",
+  "origin": {
+    "year": 1933,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-70f838f8a4b28086",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6865796a830f67f0",
+    "src-a830d2e78335bcad"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Heckscher%E2%80%93Ohlin_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1207",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Eli Heckscher and Bertil Ohlin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Heckscher%E2%80%93Ohlin_model",
+    "legacyUrl": "lawtome/laws/the-heckscher-ohlin-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-heckscher-ohlin-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-768",
+  "slug": "the-circle-of-fifths",
+  "name": "The Circle of Fifths",
+  "aliases": [
+    "Circle of fourths",
+    "The cycle of fifths"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Arrange the twelve tones by perfect fifths and they close into a circle mapping every key.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f693384b3fb170a9",
+    "src-ef2e312d1f8cf9b3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Circle_of_fifths",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "768",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Circle_of_fifths",
+    "legacyUrl": "lawtome/laws/the-circle-of-fifths/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-circle-of-fifths/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

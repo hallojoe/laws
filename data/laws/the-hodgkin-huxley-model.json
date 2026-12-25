@@ -1,0 +1,57 @@
+{
+  "id": "law-469",
+  "slug": "the-hodgkin-huxley-model",
+  "name": "The Hodgkin-Huxley Model",
+  "aliases": [
+    "The Hodgkin-Huxley equations",
+    "The conductance-based model of the action potential"
+  ],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "The nerve impulse arises from voltage-gated sodium and potassium currents, captured in a set of equations.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-bc818ab62dd42ee8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1298aadb0add4441",
+    "src-59d4cf3dfc27dc43"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "469",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alan Hodgkin and Andrew Huxley",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model",
+    "legacyUrl": "lawtome/laws/the-hodgkin-huxley-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hodgkin-huxley-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

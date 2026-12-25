@@ -1,0 +1,57 @@
+{
+  "id": "law-751",
+  "slug": "the-kanizsa-triangle",
+  "name": "The Kanizsa Triangle",
+  "aliases": [
+    "Illusory contours",
+    "Subjective contours"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Three notched circles conjure a bright white triangle with crisp edges that are not actually there.",
+  "origin": {
+    "year": 1955,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-812949414eb771bb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d87cfd5e7741d4dc",
+    "src-668df581203c8ccf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Illusory_contours",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "751",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gaetano Kanizsa",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Illusory_contours",
+    "legacyUrl": "lawtome/laws/the-kanizsa-triangle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kanizsa-triangle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

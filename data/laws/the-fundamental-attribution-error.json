@@ -1,0 +1,52 @@
+{
+  "id": "law-395",
+  "slug": "the-fundamental-attribution-error",
+  "name": "The Fundamental Attribution Error",
+  "aliases": [
+    "Correspondence bias",
+    "The attribution effect"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We blame others' behaviour on their character and our own on the circumstances.",
+  "origin": {
+    "year": 1977,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-637bca8da904c33b",
+    "src-d4dfcdafb46b302d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fundamental_attribution_error",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "395",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fundamental_attribution_error",
+    "legacyUrl": "lawtome/laws/the-fundamental-attribution-error/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-attribution-error/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

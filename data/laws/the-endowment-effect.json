@@ -1,0 +1,54 @@
+{
+  "id": "law-243",
+  "slug": "the-endowment-effect",
+  "name": "The Endowment Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We value a thing more once we own it.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-01680036e6413de0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c59840cecf9f6b40",
+    "src-33724188b83978ca"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Endowment_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "243",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Richard Thaler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Endowment_effect",
+    "legacyUrl": "lawtome/laws/the-endowment-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-endowment-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

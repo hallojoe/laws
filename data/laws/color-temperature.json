@@ -1,0 +1,52 @@
+{
+  "id": "law-830",
+  "slug": "color-temperature",
+  "name": "Color Temperature",
+  "aliases": [
+    "Colour temperature",
+    "White point"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Light's colour is rated in kelvins, where, oddly, low numbers are warm and high numbers cool.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a114e0f81b62e5ce",
+    "src-11d9abb7e01c0b3d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Color_temperature",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "830",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Color_temperature",
+    "legacyUrl": "lawtome/laws/color-temperature/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/color-temperature/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

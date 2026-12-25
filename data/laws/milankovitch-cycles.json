@@ -1,0 +1,57 @@
+{
+  "id": "law-462",
+  "slug": "milankovitch-cycles",
+  "name": "Milankovitch Cycles",
+  "aliases": [
+    "Orbital forcing",
+    "The astronomical theory of ice ages"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Slow changes in Earth's orbit and tilt pace the ice ages by redistributing sunlight.",
+  "origin": {
+    "year": 1941,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ee73bc70a0bbe1b6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-31d1ac2d38d00ca7",
+    "src-12ee45e4ee07b05a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Milankovitch_cycles",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "462",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Milutin Milankovitch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Milankovitch_cycles",
+    "legacyUrl": "lawtome/laws/milankovitch-cycles/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/milankovitch-cycles/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

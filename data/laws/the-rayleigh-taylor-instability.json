@@ -1,0 +1,57 @@
+{
+  "id": "law-784",
+  "slug": "the-rayleigh-taylor-instability",
+  "name": "The Rayleigh-Taylor Instability",
+  "aliases": [
+    "RT instability",
+    "Rayleigh-Taylor instability"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Rest a heavy fluid on a light one and the boundary breaks into fingers and mushrooming plumes.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-93043a69fd1a274f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-35cb55fbebd01579",
+    "src-5c0457f2a38115b4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rayleigh%E2%80%93Taylor_instability",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "784",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lord Rayleigh and G. I. Taylor",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rayleigh%E2%80%93Taylor_instability",
+    "legacyUrl": "lawtome/laws/the-rayleigh-taylor-instability/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rayleigh-taylor-instability/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

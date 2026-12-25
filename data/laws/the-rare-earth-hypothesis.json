@@ -1,0 +1,58 @@
+{
+  "id": "law-451",
+  "slug": "the-rare-earth-hypothesis",
+  "name": "The Rare Earth Hypothesis",
+  "aliases": [
+    "Rare Earth",
+    "The rarity of complex life"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Microbial life may be common, but the chain of accidents needed for complex life makes it exceedingly rare.",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3e30092617b2f248",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-aa59e7a823dc26fe",
+    "src-0e6d5e80ccb4d02a",
+    "src-de23c5b96acf80c7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rare_Earth_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "451",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Peter Ward and Donald Brownlee",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rare_Earth_hypothesis",
+    "legacyUrl": "lawtome/laws/the-rare-earth-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rare-earth-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

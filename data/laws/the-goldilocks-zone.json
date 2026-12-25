@@ -1,0 +1,52 @@
+{
+  "id": "law-805",
+  "slug": "the-goldilocks-zone",
+  "name": "The Goldilocks Zone",
+  "aliases": [
+    "Circumstellar habitable zone",
+    "The habitable zone"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "Around each star lies a band not too hot, not too cold, where water could stay liquid.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a151c553a5a66039",
+    "src-c016d134478a14da"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Circumstellar_habitable_zone",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "805",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Circumstellar_habitable_zone",
+    "legacyUrl": "lawtome/laws/the-goldilocks-zone/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-goldilocks-zone/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "law-470",
+  "slug": "hebbs-rule",
+  "name": "Hebb's Rule",
+  "aliases": [
+    "Hebbian theory",
+    "Neurons that fire together wire together",
+    "The Hebb synapse"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "When one neuron repeatedly helps fire another, the connection between them strengthens.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-72b465bcd7e70f5e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6623e1dafc338cac",
+    "src-4f1785d50011e807",
+    "src-543e48b923549ec3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hebbian_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "470",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Donald Hebb",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hebbian_theory",
+    "legacyUrl": "lawtome/laws/hebbs-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hebbs-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

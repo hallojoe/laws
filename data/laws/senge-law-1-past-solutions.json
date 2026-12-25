@@ -1,0 +1,48 @@
+{
+  "id": "law-ext-senge-law-1-past-solutions",
+  "slug": "senge-law-1-past-solutions",
+  "name": "Senge's Law 1: Past fixes and future problems",
+  "aliases": [],
+  "type": "principle",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "sociology"
+  ],
+  "themes": [
+    "systems-thinking",
+    "feedback"
+  ],
+  "statement": "A solution that shifts rather than resolves a problem can create a later difficulty.",
+  "summary": "Trace downstream consequences and delays.",
+  "limitations": [
+    "Systems-thinking heuristic; test proposed relationships in the actual context."
+  ],
+  "origin": {
+    "year": 1990,
+    "yearPrecision": "reported",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-2a73867e53ba5288",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-7e6cf2381eb60576",
+    "src-bc740ee3772e8ded"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

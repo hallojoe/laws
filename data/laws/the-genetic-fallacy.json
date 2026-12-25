@@ -1,0 +1,52 @@
+{
+  "id": "law-657",
+  "slug": "the-genetic-fallacy",
+  "name": "The Genetic Fallacy",
+  "aliases": [
+    "Fallacy of origins",
+    "The fallacy of virtue"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Judge a claim by where it came from rather than by whether it is actually true.",
+  "origin": {
+    "year": 1934,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-454cd17fb113d4e5",
+    "src-e3236eddc248a1a3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Genetic_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "657",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Genetic_fallacy",
+    "legacyUrl": "lawtome/laws/the-genetic-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-genetic-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

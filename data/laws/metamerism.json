@@ -1,0 +1,52 @@
+{
+  "id": "law-829",
+  "slug": "metamerism",
+  "name": "Metamerism",
+  "aliases": [
+    "Color metamerism",
+    "Metameric matching"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Two colours built from different spectra can look identical, then diverge under different light.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-11911d08c722d382",
+    "src-6ef42ceaf160ce28"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Metamerism_(color)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "829",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Metamerism_(color)",
+    "legacyUrl": "lawtome/laws/metamerism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/metamerism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

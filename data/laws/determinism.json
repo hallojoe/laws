@@ -1,0 +1,52 @@
+{
+  "id": "law-978",
+  "slug": "determinism",
+  "name": "Determinism",
+  "aliases": [
+    "Causal determinism",
+    "Nomological determinism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Given the state of the world and the laws of nature, only one future is possible.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-2c7d7ff033310ce6",
+    "src-f6ba7244db20a4ba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Determinism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "978",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Determinism",
+    "legacyUrl": "lawtome/laws/determinism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/determinism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

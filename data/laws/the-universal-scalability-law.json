@@ -1,0 +1,67 @@
+{
+  "id": "law-1128",
+  "slug": "the-universal-scalability-law",
+  "name": "The Universal Scalability Law",
+  "aliases": [
+    "Gunther's Law",
+    "Gunther's Universal Scalability Law",
+    "USL"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software",
+    "engineering"
+  ],
+  "themes": [
+    "scalability",
+    "complexity",
+    "throughput"
+  ],
+  "statement": "The Universal Scalability Law models relative capacity as C(N) = N / (1 + a(N-1) + bN(N-1)), where a is contention and b is coherency delay.",
+  "origin": {
+    "year": 1993,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1f012adff6855625",
+    "src-07abbf91dc3884b7",
+    "src-66418d1a932c01b8"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Neil_J._Gunther",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1128",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Neil_J._Gunther",
+    "legacyUrl": "lawtome/laws/the-universal-scalability-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-universal-scalability-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "summary": "A model of relative system capacity accounting for serial contention and pairwise coherency overhead.",
+  "limitations": [
+    "The parameters must be fitted to observed data; the model is not a universal prediction for people."
+  ],
+  "formula": {
+    "notation": "C(N)=N/[1+α(N−1)+βN(N−1)]",
+    "description": "N is the number of load units, α represents contention and β represents coherency cost."
+  }
+}

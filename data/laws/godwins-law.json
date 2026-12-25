@@ -1,0 +1,57 @@
+{
+  "id": "law-052",
+  "slug": "godwins-law",
+  "name": "Godwin's Law",
+  "aliases": [
+    "Godwin's rule of Nazi analogies"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "As an online discussion grows longer, the probability of a comparison to Hitler or the Nazis approaches one.",
+  "origin": {
+    "year": 1990,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7ddebec112bebb33",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-c590ced95a7b6d13",
+    "src-bf8dd7649d8dc562",
+    "src-3b499328b18136ba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Godwin%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "052",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Mike Godwin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Godwin%27s_law",
+    "legacyUrl": "lawtome/laws/godwins-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/godwins-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-044",
+  "slug": "sturgeons-law",
+  "name": "Sturgeon's Law",
+  "aliases": [
+    "Sturgeon's Revelation"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Ninety percent of everything is crap.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3d4d922e3b7bcc24",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-a5d87c87d87a2f35",
+    "src-a14fdd7b3231aecd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sturgeon%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "044",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Theodore Sturgeon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Sturgeon%27s_law",
+    "legacyUrl": "lawtome/laws/sturgeons-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/sturgeons-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

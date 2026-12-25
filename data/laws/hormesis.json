@@ -1,0 +1,49 @@
+{
+  "id": "law-1160",
+  "slug": "hormesis",
+  "name": "Hormesis",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Hormesis is a biphasic dose-response in which low exposure to a stressor or toxin produces a beneficial effect while high exposure to the same agent is harmful.",
+  "origin": {
+    "year": 1943,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-5fd476135266e00d",
+    "src-365d1e81b3a46def"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hormesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1160",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hormesis",
+    "legacyUrl": "lawtome/laws/hormesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hormesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

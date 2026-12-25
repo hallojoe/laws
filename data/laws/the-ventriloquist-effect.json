@@ -1,0 +1,52 @@
+{
+  "id": "law-745",
+  "slug": "the-ventriloquist-effect",
+  "name": "The Ventriloquist Effect",
+  "aliases": [
+    "Spatial ventriloquism",
+    "Visual capture of sound"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We hear a sound as coming from wherever we see its likely source, so the voice seems to come from the moving puppet.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-45784fabd12fcf91",
+    "src-4c368fdc47778dc6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Visual_capture",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "745",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Visual_capture",
+    "legacyUrl": "lawtome/laws/the-ventriloquist-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ventriloquist-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

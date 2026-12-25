@@ -1,0 +1,54 @@
+{
+  "id": "law-118",
+  "slug": "koomeys-law",
+  "name": "Koomey's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "The computation you get per unit of energy has doubled about every year and a half.",
+  "origin": {
+    "year": 2011,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-920149e4abc79356",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6e71f49d3ef76737",
+    "src-1ba498aec85e805c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koomey%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "118",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jonathan Koomey",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Koomey%27s_law",
+    "legacyUrl": "lawtome/laws/koomeys-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/koomeys-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

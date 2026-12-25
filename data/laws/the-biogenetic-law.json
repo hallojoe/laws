@@ -1,0 +1,58 @@
+{
+  "id": "law-335",
+  "slug": "the-biogenetic-law",
+  "name": "The Biogenetic Law",
+  "aliases": [
+    "Recapitulation theory",
+    "Ontogeny recapitulates phylogeny"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "An embryo was said to replay the adult forms of its evolutionary ancestors.",
+  "origin": {
+    "year": 1866,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7ef6fe9a4ebd3aa0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-78f5b70eca3ccf38",
+    "src-2bcda339dd1df047",
+    "src-6e8ad39621cac3f4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Recapitulation_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "335",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Ernst Haeckel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Recapitulation_theory",
+    "legacyUrl": "lawtome/laws/the-biogenetic-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-biogenetic-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "law-724",
+  "slug": "diminishing-marginal-utility",
+  "name": "Diminishing Marginal Utility",
+  "aliases": [
+    "Gossen's first law",
+    "The law of diminishing utility",
+    "The Law of Diminishing Marginal Utility"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Each extra slice of cake gives you a little less pleasure than the one before.",
+  "origin": {
+    "year": 1854,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2a038c6266e611a8",
+    "src-8d9a8f371b2706d5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marginal_utility",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "724",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Marginal_utility",
+    "legacyUrl": "lawtome/laws/diminishing-marginal-utility/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/diminishing-marginal-utility/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

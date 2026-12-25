@@ -1,0 +1,52 @@
+{
+  "id": "law-869",
+  "slug": "photo-51",
+  "name": "Photo 51",
+  "aliases": [
+    "Photograph 51",
+    "The X-ray image of DNA"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "A single X-ray image of DNA revealed its telltale helical cross, a key clue to the double helix.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-293411f47906a61e",
+    "src-47e6ede7b761ea5d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Photo_51",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "869",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Photo_51",
+    "legacyUrl": "lawtome/laws/photo-51/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/photo-51/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

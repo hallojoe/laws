@@ -1,0 +1,62 @@
+{
+  "id": "law-047",
+  "slug": "murphys-law",
+  "name": "Murphy's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [
+    "risk",
+    "planning",
+    "uncertainty"
+  ],
+  "statement": "Anything that can go wrong will go wrong.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b937b576a19ce7e8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-ea32292404506296",
+    "src-a4030ec4d9010512",
+    "src-91b70b7fdc99381d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Murphy%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "047",
+    "legacyCategory": "planning",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Edward A. Murphy Jr.",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Murphy%27s_law",
+    "legacyUrl": "lawtome/laws/murphys-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/murphys-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  },
+  "limitations": [
+    "Recognize failure modes rather than treating bad outcomes as inevitable."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-670",
+  "slug": "twin-earth",
+  "name": "Twin Earth",
+  "aliases": [
+    "The Twin Earth thought experiment",
+    "Putnam's Twin Earth"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "On a planet identical to ours except that water is a different chemical, the word water would mean something different, though nothing in anyone's head has changed.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-9668aa0bebcf3179",
+    "src-a4ff7920e016942a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Twin_Earth_thought_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "670",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Twin_Earth_thought_experiment",
+    "legacyUrl": "lawtome/laws/twin-earth/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/twin-earth/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

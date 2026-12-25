@@ -1,0 +1,56 @@
+{
+  "id": "law-205",
+  "slug": "the-modigliani-miller-theorem",
+  "name": "The Modigliani-Miller Theorem",
+  "aliases": [
+    "The capital structure irrelevance principle"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "In an idealized market, how a firm is financed does not change what it is worth.",
+  "origin": {
+    "year": 1958,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cfa8ce3c19b3a816",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-fea94444856ca0a6",
+    "src-0e05aee40cc69742"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "205",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Franco Modigliani and Merton Miller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+    "legacyUrl": "lawtome/laws/the-modigliani-miller-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-modigliani-miller-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

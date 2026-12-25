@@ -1,0 +1,54 @@
+{
+  "id": "law-1142",
+  "slug": "the-bonferroni-correction",
+  "name": "The Bonferroni Correction",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "To control the family-wise error rate across m hypothesis tests, each individual test is judged significant only if its p-value is below alpha divided by m.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e447d2770b55893d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8fe2d8870b65ab89",
+    "src-6a3fe0ed3f732ab7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bonferroni_correction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1142",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Carlo Emilio Bonferroni",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bonferroni_correction",
+    "legacyUrl": "lawtome/laws/the-bonferroni-correction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bonferroni-correction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

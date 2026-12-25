@@ -1,0 +1,58 @@
+{
+  "id": "law-249",
+  "slug": "the-forer-effect",
+  "name": "The Forer Effect",
+  "aliases": [
+    "The Barnum effect",
+    "The fallacy of personal validation"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Vague descriptions that fit almost anyone feel uncannily personal.",
+  "origin": {
+    "year": 1949,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0162e662ae646a50",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9aca023cedcf4646",
+    "src-d72832351c39c49b",
+    "src-077b2263b85a888d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Barnum_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "249",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Bertram Forer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Barnum_effect",
+    "legacyUrl": "lawtome/laws/the-forer-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-forer-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

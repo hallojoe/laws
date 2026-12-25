@@ -1,0 +1,49 @@
+{
+  "id": "law-1097",
+  "slug": "the-first-welfare-theorem",
+  "name": "The First Fundamental Theorem of Welfare Economics",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "In a competitive economy with complete markets, no externalities, and locally non-satiated agents, every market equilibrium is Pareto efficient.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-5a8d4f6624ade384",
+    "src-1b42666708ae8805"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fundamental_theorems_of_welfare_economics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1097",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fundamental_theorems_of_welfare_economics",
+    "legacyUrl": "lawtome/laws/the-first-welfare-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-first-welfare-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

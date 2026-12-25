@@ -1,0 +1,55 @@
+{
+  "id": "law-1189",
+  "slug": "archards-wear-equation",
+  "name": "Archard's Wear Equation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The volume of material worn away in sliding contact is proportional to the normal load and sliding distance, and inversely proportional to hardness.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-735842dabf0b68fc",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8dbee9924d099ca4",
+    "src-399486e4173723f6",
+    "src-10d661b7099b79e5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Archard_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1189",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Frederick Archard",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Archard_equation",
+    "legacyUrl": "lawtome/laws/archards-wear-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/archards-wear-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

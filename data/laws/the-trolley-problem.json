@@ -1,0 +1,57 @@
+{
+  "id": "law-359",
+  "slug": "the-trolley-problem",
+  "name": "The Trolley Problem",
+  "aliases": [
+    "The trolley dilemma"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Most would divert a runaway trolley to kill one instead of five, but few would push a man to do the same.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-42b2098a4d8e4488",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-43139ddb4bc88a9d",
+    "src-099c0f850756fc3b",
+    "src-b059e77b9260c8d5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Trolley_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "359",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Philippa Foot",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Trolley_problem",
+    "legacyUrl": "lawtome/laws/the-trolley-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-trolley-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

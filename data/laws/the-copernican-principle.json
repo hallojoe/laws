@@ -1,0 +1,57 @@
+{
+  "id": "law-445",
+  "slug": "the-copernican-principle",
+  "name": "The Copernican Principle",
+  "aliases": [
+    "The principle of mediocrity",
+    "The Copernican assumption"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "We occupy no special or privileged place in the universe; assume our vantage point is typical.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5d953b6624f9925c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-aaf4046aa71831f8",
+    "src-b05408fefdeab1cc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Copernican_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "445",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Nicolaus Copernicus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Copernican_principle",
+    "legacyUrl": "lawtome/laws/the-copernican-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-copernican-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

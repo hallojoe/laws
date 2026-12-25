@@ -1,0 +1,47 @@
+{
+  "id": "law-998",
+  "slug": "the-paradox-of-tragedy",
+  "name": "The Paradox of Tragedy",
+  "aliases": [
+    "The paradox of negative emotion in art",
+    "Why we enjoy tragedy"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Why do we seek out and enjoy art that makes us feel sorrow, fear, and distress?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-de4598defa78e7b8",
+    "src-ccb9ad7f73fe0b15"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "998",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": null,
+    "legacyUrl": "lawtome/laws/the-paradox-of-tragedy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-tragedy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "law-600",
+  "slug": "reynolds-number",
+  "name": "The Reynolds Number",
+  "aliases": [
+    "Reynolds number",
+    "Re"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "One dimensionless ratio of inertia to viscosity tells whether a flow will be smooth or turbulent.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-98228089a5750a57",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-59227624890a0102",
+    "src-1eae169fa547dfa9",
+    "src-85985d653d746ef7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reynolds_number",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "600",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Osborne Reynolds",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reynolds_number",
+    "legacyUrl": "lawtome/laws/reynolds-number/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/reynolds-number/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

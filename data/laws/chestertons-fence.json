@@ -1,0 +1,59 @@
+{
+  "id": "law-060",
+  "slug": "chestertons-fence",
+  "name": "Chesterton's Fence",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [
+    "decision-making",
+    "organizational-change",
+    "critical-thinking"
+  ],
+  "statement": "Do not tear down a fence until you know why it was put up.",
+  "origin": {
+    "year": 1929,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5b0553b8309e0956",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e3fb33c9004fcf2f",
+    "src-5e2a2e1e45aac958",
+    "src-7e1b5415eb709c8b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/G._K._Chesterton",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "060",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "G. K. Chesterton",
+    "legacySameAs": "https://en.wikipedia.org/wiki/G._K._Chesterton",
+    "legacyUrl": "lawtome/laws/chestertons-fence/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/chestertons-fence/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

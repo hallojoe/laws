@@ -1,0 +1,52 @@
+{
+  "id": "law-676",
+  "slug": "the-teletransportation-paradox",
+  "name": "The Teletransportation Paradox",
+  "aliases": [
+    "Parfit's teletransporter",
+    "The duplicates paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If a machine scanned you, destroyed the original, and built an exact copy on Mars, it is unclear whether the person who steps out is you or merely a replica.",
+  "origin": {
+    "year": 1984,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-65042c2c3a94234a",
+    "src-bb39d4695fdc918b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Teletransportation_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "676",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Teletransportation_paradox",
+    "legacyUrl": "lawtome/laws/the-teletransportation-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-teletransportation-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

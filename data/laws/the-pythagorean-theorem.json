@@ -1,0 +1,54 @@
+{
+  "id": "law-223",
+  "slug": "the-pythagorean-theorem",
+  "name": "The Pythagorean Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "In a right triangle, the square of the longest side equals the sum of the squares of the other two.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6006e9b983c04efb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9402456086557cf6",
+    "src-d3f8dc075497a679"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "223",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Pythagoras of Samos",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+    "legacyUrl": "lawtome/laws/the-pythagorean-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pythagorean-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

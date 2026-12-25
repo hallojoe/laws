@@ -1,0 +1,54 @@
+{
+  "id": "law-1168",
+  "slug": "directors-law",
+  "name": "Director's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Public expenditures chiefly benefit the middle class, while the taxes financing them fall disproportionately on the rich and the poor.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-05b50dae986beee0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a30d003cf6ab43e2",
+    "src-1f618f47c2e0c99d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Director%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1168",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Aaron Director",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Director%27s_law",
+    "legacyUrl": "lawtome/laws/directors-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/directors-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

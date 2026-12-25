@@ -1,0 +1,57 @@
+{
+  "id": "law-368",
+  "slug": "rayleigh-scattering",
+  "name": "Rayleigh Scattering",
+  "aliases": [
+    "Rayleigh's scattering law"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Small particles scatter short blue light far more than long red light, so the sky is blue.",
+  "origin": {
+    "year": 1871,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7300f50b7e069cc9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-56b71d754ea1f6d7",
+    "src-53ce2ecedf89abd0",
+    "src-da1f8fbbf11008c9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "368",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Lord Rayleigh",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "legacyUrl": "lawtome/laws/rayleigh-scattering/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/rayleigh-scattering/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

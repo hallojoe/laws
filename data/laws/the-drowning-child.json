@@ -1,0 +1,52 @@
+{
+  "id": "law-677",
+  "slug": "the-drowning-child",
+  "name": "The Drowning Child",
+  "aliases": [
+    "The shallow pond",
+    "Singer's pond"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If you would ruin your clothes to save a drowning child at your feet, you cannot consistently refuse to give to save a dying child far away.",
+  "origin": {
+    "year": 1972,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-31faaf076726b975",
+    "src-a54e0c9d6392a77f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Famine,_Affluence,_and_Morality",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "677",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Famine,_Affluence,_and_Morality",
+    "legacyUrl": "lawtome/laws/the-drowning-child/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-drowning-child/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

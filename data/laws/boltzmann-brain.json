@@ -1,0 +1,52 @@
+{
+  "id": "law-450",
+  "slug": "boltzmann-brain",
+  "name": "The Boltzmann Brain",
+  "aliases": [
+    "The Boltzmann brain problem",
+    "The Boltzmann-Schutz hypothesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "In some cosmologies, brains fluctuating at random from chaos should vastly outnumber brains evolved by orderly history.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a09dcf355f2934af",
+    "src-e6f7cc9b5f159d91"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Boltzmann_brain",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "450",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Boltzmann_brain",
+    "legacyUrl": "lawtome/laws/boltzmann-brain/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/boltzmann-brain/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

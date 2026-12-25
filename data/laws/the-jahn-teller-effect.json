@@ -1,0 +1,55 @@
+{
+  "id": "law-1147",
+  "slug": "the-jahn-teller-effect",
+  "name": "The Jahn–Teller Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Any non-linear molecule or ion with a spatially degenerate electronic ground state will spontaneously distort its geometry to remove that degeneracy and lower its energy.",
+  "origin": {
+    "year": 1937,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-84d7d9f17280e6b3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a635f74f8d5fc6dd",
+    "src-842df8279aa84fa1",
+    "src-75a10975d56523df"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jahn%E2%80%93Teller_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1147",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hermann Arthur Jahn and Edward Teller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Jahn%E2%80%93Teller_effect",
+    "legacyUrl": "lawtome/laws/the-jahn-teller-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-jahn-teller-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

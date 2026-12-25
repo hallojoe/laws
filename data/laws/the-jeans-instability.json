@@ -1,0 +1,55 @@
+{
+  "id": "law-1197",
+  "slug": "the-jeans-instability",
+  "name": "The Jeans Instability",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A gas cloud collapses under its own gravity once its mass exceeds the Jeans mass, overwhelming thermal pressure.",
+  "origin": {
+    "year": 1902,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9977e69855620b3a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b8bda65ef04060a4",
+    "src-56c17cd76ecc81e5",
+    "src-45c8b1e66b00a40c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeans_instability",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1197",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "James Jeans",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Jeans_instability",
+    "legacyUrl": "lawtome/laws/the-jeans-instability/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-jeans-instability/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

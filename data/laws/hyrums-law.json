@@ -1,0 +1,57 @@
+{
+  "id": "law-055",
+  "slug": "hyrums-law",
+  "name": "Hyrum's Law",
+  "aliases": [
+    "The Law of Implicit Interfaces"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "With enough users of an API, every observable behaviour of your system will be depended on by somebody: whatever the contract says.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-83d8b833939d30d5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-a424f8664f93dea0",
+    "src-ab5f443801dc8b7a",
+    "src-5ed55c78c8a61bae"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyrum%27s_Law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "055",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Hyrum Wright",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hyrum%27s_Law",
+    "legacyUrl": "lawtome/laws/hyrums-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hyrums-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

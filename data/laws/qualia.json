@@ -1,0 +1,52 @@
+{
+  "id": "law-914",
+  "slug": "qualia",
+  "name": "Qualia",
+  "aliases": [
+    "Phenomenal qualities",
+    "The felt qualities of experience"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The redness of red, the sting of pain, the taste of coffee: the raw felt qualities of experience.",
+  "origin": {
+    "year": 1929,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-9f92494273bd7e54",
+    "src-6a106ce9e58466db"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Qualia",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "914",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Qualia",
+    "legacyUrl": "lawtome/laws/qualia/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/qualia/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

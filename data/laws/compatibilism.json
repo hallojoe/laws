@@ -1,0 +1,52 @@
+{
+  "id": "law-979",
+  "slug": "compatibilism",
+  "name": "Compatibilism",
+  "aliases": [
+    "Soft determinism",
+    "Reconciliationism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Free will and determinism can both be true: you can act freely even if your choice was caused.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-2a946a8379126ced",
+    "src-9dd3cf07bfcabc89"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Compatibilism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "979",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Compatibilism",
+    "legacyUrl": "lawtome/laws/compatibilism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/compatibilism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

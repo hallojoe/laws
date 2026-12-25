@@ -1,0 +1,52 @@
+{
+  "id": "law-806",
+  "slug": "retrograde-motion",
+  "name": "Retrograde Motion",
+  "aliases": [
+    "Apparent retrograde motion",
+    "Planetary retrogression"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "A planet seems to pause and drift backward against the stars as Earth overtakes it.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-012318e38666a069",
+    "src-9abf0713843471d1"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Apparent_retrograde_motion",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "806",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Apparent_retrograde_motion",
+    "legacyUrl": "lawtome/laws/retrograde-motion/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/retrograde-motion/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

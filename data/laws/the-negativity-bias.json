@@ -1,0 +1,52 @@
+{
+  "id": "law-401",
+  "slug": "the-negativity-bias",
+  "name": "The Negativity Bias",
+  "aliases": [
+    "Bad is stronger than good",
+    "Negativity dominance"
+  ],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Bad events, emotions, and news hit us harder than equally strong good ones.",
+  "origin": {
+    "year": 2001,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9ba49597e104ca3d",
+    "src-6d44fe241eefffca"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Negativity_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "401",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Negativity_bias",
+    "legacyUrl": "lawtome/laws/the-negativity-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-negativity-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

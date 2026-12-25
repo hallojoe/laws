@@ -1,0 +1,54 @@
+{
+  "id": "law-1114",
+  "slug": "the-mohorovicic-discontinuity",
+  "name": "The Mohorovičić Discontinuity",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "The Moho is the seismic-velocity boundary separating Earth's crust from the underlying mantle, averaging about 35 km deep beneath continents.",
+  "origin": {
+    "year": 1909,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fbbb7c44408d798e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-471a06142b7a0ada",
+    "src-e1c48d71a3e61b67"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1114",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Andrija Mohorovičić",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity",
+    "legacyUrl": "lawtome/laws/the-mohorovicic-discontinuity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mohorovicic-discontinuity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

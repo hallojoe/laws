@@ -1,0 +1,52 @@
+{
+  "id": "law-992",
+  "slug": "aesthetic-experience",
+  "name": "Aesthetic Experience",
+  "aliases": [
+    "The aesthetic",
+    "Aesthetic appreciation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The distinctive, valued experience we have in appreciating art or the beauty of nature.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-925d4f5e51b5da28",
+    "src-e43ba6e9ca795847"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Aesthetics",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "992",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Aesthetics",
+    "legacyUrl": "lawtome/laws/aesthetic-experience/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/aesthetic-experience/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

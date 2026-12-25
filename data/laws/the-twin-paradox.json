@@ -1,0 +1,49 @@
+{
+  "id": "law-1078",
+  "slug": "the-twin-paradox",
+  "name": "The Twin Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A twin who travels at relativistic speed and returns has aged less than the twin who stayed on Earth, due to time dilation.",
+  "origin": {
+    "year": 1911,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-759ed2940e47126e",
+    "src-7a34be2445e1da4e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Twin_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1078",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Twin_paradox",
+    "legacyUrl": "lawtome/laws/the-twin-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-twin-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-478",
+  "slug": "the-haldane-effect",
+  "name": "The Haldane Effect",
+  "aliases": [
+    "The Christiansen-Douglas-Haldane effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Deoxygenated blood carries more carbon dioxide, so unloading oxygen helps the blood pick up carbon dioxide.",
+  "origin": {
+    "year": 1914,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0329edf8c915a2fe",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-274731e42d90c3e6",
+    "src-3d2b304b968fcd5d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Haldane_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "478",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "John Scott Haldane",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Haldane_effect",
+    "legacyUrl": "lawtome/laws/the-haldane-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-haldane-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

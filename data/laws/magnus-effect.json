@@ -1,0 +1,57 @@
+{
+  "id": "law-385",
+  "slug": "magnus-effect",
+  "name": "The Magnus Effect",
+  "aliases": [
+    "Magnus force"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A spinning ball curves, because its spin pushes the air and the air pushes back sideways.",
+  "origin": {
+    "year": 1852,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9245e544f1e803ea",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-75fc3255ea07dc5b",
+    "src-b6bbeb41ef95e0e7",
+    "src-e5f2614485a247d2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Magnus_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "385",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Heinrich Gustav Magnus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Magnus_effect",
+    "legacyUrl": "lawtome/laws/magnus-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/magnus-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

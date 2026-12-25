@@ -1,0 +1,56 @@
+{
+  "id": "law-384",
+  "slug": "coriolis-effect",
+  "name": "The Coriolis Effect",
+  "aliases": [
+    "The Coriolis force"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "On a spinning Earth, moving air and water veer right in the north and left in the south.",
+  "origin": {
+    "year": 1835,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2a13f0f4a0378696",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2bdf34181a29693e",
+    "src-785e0f5f350d8a05"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coriolis_force",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "384",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gaspard-Gustave de Coriolis",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Coriolis_force",
+    "legacyUrl": "lawtome/laws/coriolis-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/coriolis-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

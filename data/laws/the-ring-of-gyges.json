@@ -1,0 +1,52 @@
+{
+  "id": "law-679",
+  "slug": "the-ring-of-gyges",
+  "name": "The Ring of Gyges",
+  "aliases": [
+    "Gyges' ring",
+    "The ring of invisibility"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If a ring made you invisible and unpunishable, would you still act justly, or would anyone in your place turn to injustice?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b982a8becbee1938",
+    "src-2d78c348591ef1de"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ring_of_Gyges",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "679",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ring_of_Gyges",
+    "legacyUrl": "lawtome/laws/the-ring-of-gyges/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ring-of-gyges/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

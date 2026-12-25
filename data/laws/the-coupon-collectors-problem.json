@@ -1,0 +1,52 @@
+{
+  "id": "law-509",
+  "slug": "the-coupon-collectors-problem",
+  "name": "The Coupon Collector's Problem",
+  "aliases": [
+    "The collector's problem",
+    "Completing the set"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Collecting the whole set takes far longer than the last few items, because the final ones almost never turn up.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ca4e1f39c5311ee7",
+    "src-ec020ded4c3c3aab"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coupon_collector%27s_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "509",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Coupon_collector%27s_problem",
+    "legacyUrl": "lawtome/laws/the-coupon-collectors-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coupon-collectors-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-408",
+  "slug": "germ-theory-of-disease",
+  "name": "The Germ Theory of Disease",
+  "aliases": [
+    "Germ theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Many diseases are caused by microorganisms that invade the body, not by bad air.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e9f8c3d53f02ebfb",
+    "src-613f4a6d30c20857"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Germ_theory_of_disease",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "408",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Germ_theory_of_disease",
+    "legacyUrl": "lawtome/laws/germ-theory-of-disease/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/germ-theory-of-disease/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

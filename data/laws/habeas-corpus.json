@@ -1,0 +1,52 @@
+{
+  "id": "law-629",
+  "slug": "habeas-corpus",
+  "name": "Habeas Corpus",
+  "aliases": [
+    "The Great Writ",
+    "The writ of habeas corpus"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "A detained person can demand that a court examine whether their imprisonment is lawful.",
+  "origin": {
+    "year": 1679,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-35d18492b3263bac",
+    "src-6a9bc910c2873a22"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Habeas_corpus",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "629",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Habeas_corpus",
+    "legacyUrl": "lawtome/laws/habeas-corpus/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/habeas-corpus/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

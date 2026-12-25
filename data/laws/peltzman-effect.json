@@ -1,0 +1,57 @@
+{
+  "id": "law-103",
+  "slug": "peltzman-effect",
+  "name": "The Peltzman Effect",
+  "aliases": [
+    "Risk compensation"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Making something safer leads people to behave more riskily, offsetting part of the gain.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d6da2b357af803e3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4aa90a1439e5b962",
+    "src-d5186f4df232094f",
+    "src-4f74e0a43c04bb82"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peltzman_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "103",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Sam Peltzman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Peltzman_effect",
+    "legacyUrl": "lawtome/laws/peltzman-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/peltzman-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

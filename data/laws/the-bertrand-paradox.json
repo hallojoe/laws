@@ -1,0 +1,57 @@
+{
+  "id": "law-694",
+  "slug": "the-bertrand-paradox",
+  "name": "The Bertrand Paradox",
+  "aliases": [
+    "Bertrand's chord paradox",
+    "The random chord paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Asked the chance a random chord is longer than a triangle's side, three natural methods give three different answers.",
+  "origin": {
+    "year": 1889,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-96957dba84adf970",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-c5eff2132b01dc49",
+    "src-ea674b74b4b4e7f6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bertrand_paradox_(probability)",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "694",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Joseph Bertrand",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bertrand_paradox_(probability)",
+    "legacyUrl": "lawtome/laws/the-bertrand-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bertrand-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

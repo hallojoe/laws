@@ -1,0 +1,52 @@
+{
+  "id": "law-837",
+  "slug": "operant-conditioning",
+  "name": "Operant Conditioning",
+  "aliases": [
+    "Instrumental conditioning",
+    "Skinnerian conditioning"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Behavior followed by reward tends to recur, and behavior followed by punishment tends to fade.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-04a4669d53bcc483",
+    "src-b9b7d9a3f0754c0d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operant_conditioning",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "837",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Operant_conditioning",
+    "legacyUrl": "lawtome/laws/operant-conditioning/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/operant-conditioning/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

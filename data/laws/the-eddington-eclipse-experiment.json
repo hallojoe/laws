@@ -1,0 +1,57 @@
+{
+  "id": "law-855",
+  "slug": "the-eddington-eclipse-experiment",
+  "name": "The Eddington Eclipse Experiment",
+  "aliases": [
+    "1919 eclipse expedition",
+    "Eddington experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "During a solar eclipse, starlight was seen to bend around the Sun by just the amount Einstein's gravity predicted.",
+  "origin": {
+    "year": 1919,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1b496377db771589",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6ec22723f2d996bd",
+    "src-9fd081097314724b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eddington_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "855",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Arthur Eddington",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eddington_experiment",
+    "legacyUrl": "lawtome/laws/the-eddington-eclipse-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eddington-eclipse-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

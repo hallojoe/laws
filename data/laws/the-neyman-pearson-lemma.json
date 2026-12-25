@@ -1,0 +1,54 @@
+{
+  "id": "law-1137",
+  "slug": "the-neyman-pearson-lemma",
+  "name": "The Neyman–Pearson Lemma",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Among all tests of a simple hypothesis against a simple alternative at a fixed significance level, the likelihood-ratio test is the most powerful.",
+  "origin": {
+    "year": 1933,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6e18a31125e5fc8b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f0b9fac7371d70b1",
+    "src-cf53224890d05f32"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Neyman%E2%80%93Pearson_lemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1137",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Jerzy Neyman and Egon Pearson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Neyman%E2%80%93Pearson_lemma",
+    "legacyUrl": "lawtome/laws/the-neyman-pearson-lemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-neyman-pearson-lemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-738",
+  "slug": "the-elaboration-likelihood-model",
+  "name": "The Elaboration Likelihood Model",
+  "aliases": [
+    "ELM",
+    "Central and peripheral routes"
+  ],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Persuasion travels one of two roads: careful thought about the argument, or a quick reaction to surface cues.",
+  "origin": {
+    "year": 1986,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1c560afe85d6b684",
+    "src-1929b1f0f299b552"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Elaboration_likelihood_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "738",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Elaboration_likelihood_model",
+    "legacyUrl": "lawtome/laws/the-elaboration-likelihood-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-elaboration-likelihood-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

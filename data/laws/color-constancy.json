@@ -1,0 +1,52 @@
+{
+  "id": "law-823",
+  "slug": "color-constancy",
+  "name": "Color Constancy",
+  "aliases": [
+    "Colour constancy",
+    "Colour perception constancy"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A red apple looks red in sunlight, shade, or lamplight, though the light it reflects differs wildly.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-b8034135a3729ed3",
+    "src-cf1cc568b49dbe26"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Color_constancy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "823",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Color_constancy",
+    "legacyUrl": "lawtome/laws/color-constancy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/color-constancy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

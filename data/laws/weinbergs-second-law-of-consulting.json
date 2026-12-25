@@ -1,0 +1,52 @@
+{
+  "id": "law-ext-weinbergs-second-law-of-consulting",
+  "slug": "weinbergs-second-law-of-consulting",
+  "name": "Weinberg's Second Law of Consulting",
+  "aliases": [
+    "Weinberg's people problem principle"
+  ],
+  "type": "law",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "software",
+    "psychology"
+  ],
+  "themes": [
+    "consulting",
+    "human-behavior",
+    "problem-solving"
+  ],
+  "statement": "A problem that appears technical may have important human causes.",
+  "summary": "Diagnosing a situation requires attention to communication, incentives, expectations and stakeholders, not only technical details.",
+  "limitations": [
+    "Some problems really are predominantly technical; the saying is a heuristic."
+  ],
+  "origin": {
+    "year": 1985,
+    "yearPrecision": "reported",
+    "attributionStatus": "probable",
+    "contributors": [
+      {
+        "personId": "person-77ddffbc4224efc2",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-456526f5f4c95fe7",
+    "src-edc2bef25aa878e4"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-957",
+  "slug": "the-pessimistic-induction",
+  "name": "The Pessimistic Induction",
+  "aliases": [
+    "Pessimistic meta-induction",
+    "The historical challenge to realism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The history of science is a graveyard of successful theories later found false, so today's may be too.",
+  "origin": {
+    "year": 1981,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-5b742961503d1f2b",
+    "src-7e1f4b4a064357fc"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pessimistic_induction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "957",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pessimistic_induction",
+    "legacyUrl": "lawtome/laws/the-pessimistic-induction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pessimistic-induction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-1096",
+  "slug": "the-arrow-debreu-model",
+  "name": "The Arrow–Debreu Model",
+  "aliases": [],
+  "type": "mental-model",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "The Arrow–Debreu model proves that, given convex preferences, convex production sets, and complete competitive markets, a general equilibrium price vector exists.",
+  "origin": {
+    "year": 1954,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f739e2f46ae6f366",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-4bd3a95043461372",
+    "src-bc09b42a2a3d6878",
+    "src-ddacd94c912b6eba"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Arrow%E2%80%93Debreu_model",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1096",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Kenneth Arrow and Gérard Debreu",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Arrow%E2%80%93Debreu_model",
+    "legacyUrl": "lawtome/laws/the-arrow-debreu-model/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-arrow-debreu-model/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

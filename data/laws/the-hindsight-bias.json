@@ -1,0 +1,52 @@
+{
+  "id": "law-394",
+  "slug": "the-hindsight-bias",
+  "name": "The Hindsight Bias",
+  "aliases": [
+    "The I-knew-it-all-along effect",
+    "Creeping determinism"
+  ],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Once you know how it turned out, it feels as if you knew it all along.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bdda3638239ff3b6",
+    "src-a7d59f67cb387e15"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hindsight_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "394",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hindsight_bias",
+    "legacyUrl": "lawtome/laws/the-hindsight-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hindsight-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

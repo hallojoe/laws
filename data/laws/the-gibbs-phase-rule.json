@@ -1,0 +1,58 @@
+{
+  "id": "law-280",
+  "slug": "the-gibbs-phase-rule",
+  "name": "The Gibbs Phase Rule",
+  "aliases": [
+    "The phase rule"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Degrees of freedom equal components minus phases, plus two.",
+  "origin": {
+    "year": 1875,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-fa853f07a960dcb9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cb6ff64a124bbc00",
+    "src-54a4bcb91b4cbe4f",
+    "src-4d6731adaba97a7f",
+    "src-a567d749d5e3533f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Phase_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "280",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Josiah Willard Gibbs",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Phase_rule",
+    "legacyUrl": "lawtome/laws/the-gibbs-phase-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gibbs-phase-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

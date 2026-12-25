@@ -1,0 +1,57 @@
+{
+  "id": "law-825",
+  "slug": "simultaneous-contrast",
+  "name": "Simultaneous Contrast",
+  "aliases": [
+    "The law of simultaneous contrast",
+    "Chevreul's law"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "The same colour looks different against different surroundings, shifting toward the opposite of its neighbour.",
+  "origin": {
+    "year": 1839,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1ad2fb2805c29e0e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-57bae285fcf68cd3",
+    "src-098f6d72a012cd28"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Contrast_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "825",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Michel-Eugène Chevreul",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Contrast_effect",
+    "legacyUrl": "lawtome/laws/simultaneous-contrast/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/simultaneous-contrast/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

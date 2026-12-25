@@ -1,0 +1,57 @@
+{
+  "id": "law-782",
+  "slug": "the-venturi-effect",
+  "name": "The Venturi Effect",
+  "aliases": [
+    "Venturi effect",
+    "The Venturi phenomenon"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Squeeze a flow through a narrow throat and it speeds up while its pressure drops.",
+  "origin": {
+    "year": 1797,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-243a4daf3689385d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ffc2126e06be0fcc",
+    "src-e135d8e3f661d821"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Venturi_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "782",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Giovanni Battista Venturi",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Venturi_effect",
+    "legacyUrl": "lawtome/laws/the-venturi-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-venturi-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

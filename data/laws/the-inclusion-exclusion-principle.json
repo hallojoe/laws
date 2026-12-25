@@ -1,0 +1,52 @@
+{
+  "id": "law-598",
+  "slug": "the-inclusion-exclusion-principle",
+  "name": "The Inclusion-Exclusion Principle",
+  "aliases": [
+    "Inclusion-exclusion",
+    "The sieve formula"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "To count a union, add the parts, subtract the overlaps, add back the triple overlaps, and so on.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-57245835b3b12413",
+    "src-157526616610055f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "598",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+    "legacyUrl": "lawtome/laws/the-inclusion-exclusion-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-inclusion-exclusion-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

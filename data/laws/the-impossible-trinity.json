@@ -1,0 +1,58 @@
+{
+  "id": "law-424",
+  "slug": "the-impossible-trinity",
+  "name": "The Impossible Trinity",
+  "aliases": [
+    "The trilemma",
+    "The open-economy trilemma",
+    "The Mundell-Fleming trilemma"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A country can have any two of a fixed exchange rate, free capital flows, and its own monetary policy, but never all three.",
+  "origin": {
+    "year": 1963,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d651f142347e3d6c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-f318ace44d963b02",
+    "src-82e63e6efd53dab4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Impossible_trinity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "424",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Robert Mundell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Impossible_trinity",
+    "legacyUrl": "lawtome/laws/the-impossible-trinity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-impossible-trinity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1155",
+  "slug": "levinthals-paradox",
+  "name": "Levinthal's Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "A protein could not find its correctly folded native state by randomly sampling all possible conformations within any realistic biological timescale.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-7e876928d7f9cbb2",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8c76221dc19bf717",
+    "src-08e6ba43dae777d9"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Levinthal%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1155",
+    "legacyCategory": "biology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Cyrus Levinthal",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Levinthal%27s_paradox",
+    "legacyUrl": "lawtome/laws/levinthals-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/levinthals-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

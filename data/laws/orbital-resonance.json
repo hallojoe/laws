@@ -1,0 +1,52 @@
+{
+  "id": "law-801",
+  "slug": "orbital-resonance",
+  "name": "Orbital Resonance",
+  "aliases": [
+    "Mean-motion resonance",
+    "Orbital commensurability"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "When orbits fall into whole-number ratios, bodies tug each other in rhythm, locking or clearing them.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-22266401130e702b",
+    "src-4a4dc691bd30d47b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Orbital_resonance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "801",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Orbital_resonance",
+    "legacyUrl": "lawtome/laws/orbital-resonance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/orbital-resonance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

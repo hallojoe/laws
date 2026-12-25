@@ -1,0 +1,56 @@
+{
+  "id": "law-413",
+  "slug": "the-monro-kellie-doctrine",
+  "name": "The Monro-Kellie Doctrine",
+  "aliases": [
+    "The Monro-Kellie hypothesis"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "The skull holds a fixed volume, so more of one thing inside means less of another or the pressure rises.",
+  "origin": {
+    "year": 1783,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-11f61ed8a8d949ca",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7562ae815b4869db",
+    "src-8bb03ad4b8acdc8e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Monro%E2%80%93Kellie_doctrine",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "413",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Alexander Monro and George Kellie",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Monro%E2%80%93Kellie_doctrine",
+    "legacyUrl": "lawtome/laws/the-monro-kellie-doctrine/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-monro-kellie-doctrine/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-682",
+  "slug": "the-inverted-spectrum",
+  "name": "The Inverted Spectrum",
+  "aliases": [
+    "Inverted qualia",
+    "Spectrum inversion"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Two people might see colours swapped, your red being their green, and neither could ever tell from behaviour or words.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-243d80b11be1d693",
+    "src-8198f5bf45888431"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Inverted_spectrum",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "682",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Inverted_spectrum",
+    "legacyUrl": "lawtome/laws/the-inverted-spectrum/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-inverted-spectrum/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

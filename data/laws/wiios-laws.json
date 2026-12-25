@@ -1,0 +1,54 @@
+{
+  "id": "law-120",
+  "slug": "wiios-laws",
+  "name": "Wiio's Laws",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Communication usually fails, except by accident.",
+  "origin": {
+    "year": 1978,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-301b250285d94b5c",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-fd2f362e2da98ae4",
+    "src-e52eb18836545612"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wiio%27s_laws",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "120",
+    "legacyCategory": "media",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Osmo Antero Wiio",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wiio%27s_laws",
+    "legacyUrl": "lawtome/laws/wiios-laws/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wiios-laws/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

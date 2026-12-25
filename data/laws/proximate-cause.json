@@ -1,0 +1,52 @@
+{
+  "id": "law-631",
+  "slug": "proximate-cause",
+  "name": "Proximate Cause",
+  "aliases": [
+    "Legal causation",
+    "Proximate causation"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "law"
+  ],
+  "themes": [],
+  "statement": "The law holds you liable only for harms closely enough connected to your act, not every distant ripple.",
+  "origin": {
+    "year": 1928,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-be437239aee2b0fb",
+    "src-4ec9b27ac58eac94"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Proximate_cause",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "631",
+    "legacyCategory": "law",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Proximate_cause",
+    "legacyUrl": "lawtome/laws/proximate-cause/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/proximate-cause/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

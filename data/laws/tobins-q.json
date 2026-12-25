@@ -1,0 +1,57 @@
+{
+  "id": "law-519",
+  "slug": "tobins-q",
+  "name": "Tobin's q",
+  "aliases": [
+    "The q ratio",
+    "The Brainard-Tobin q"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "When the market values a firm's capital above what it costs to replace, it pays to build more; below that, it does not.",
+  "origin": {
+    "year": 1969,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-66270bb98a4100c3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-7007315c5352e282",
+    "src-b29d48559fb462b3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tobin%27s_q",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "519",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "James Tobin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Tobin%27s_q",
+    "legacyUrl": "lawtome/laws/tobins-q/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/tobins-q/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

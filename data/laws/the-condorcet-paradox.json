@@ -1,0 +1,56 @@
+{
+  "id": "law-185",
+  "slug": "the-condorcet-paradox",
+  "name": "The Condorcet Paradox",
+  "aliases": [
+    "The paradox of voting"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Majority preferences can cycle even when every voter is perfectly rational.",
+  "origin": {
+    "year": 1785,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-39b6f26e020d2830",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-91a475970ea7975d",
+    "src-8c41c72bc725cecd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Condorcet_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "185",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "The Marquis de Condorcet",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Condorcet_paradox",
+    "legacyUrl": "lawtome/laws/the-condorcet-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-condorcet-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

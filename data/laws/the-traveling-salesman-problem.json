@@ -1,0 +1,52 @@
+{
+  "id": "law-571",
+  "slug": "the-traveling-salesman-problem",
+  "name": "The Traveling Salesman Problem",
+  "aliases": [
+    "TSP",
+    "The shortest-tour problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Find the shortest route that visits every city once and returns home; it is easy to state and famously hard to solve.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-daf6fd05b06afb4f",
+    "src-d13e18c203eed8d4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Travelling_salesman_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "571",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Travelling_salesman_problem",
+    "legacyUrl": "lawtome/laws/the-traveling-salesman-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-traveling-salesman-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

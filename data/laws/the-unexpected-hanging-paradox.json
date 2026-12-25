@@ -1,0 +1,52 @@
+{
+  "id": "law-695",
+  "slug": "the-unexpected-hanging-paradox",
+  "name": "The Unexpected Hanging Paradox",
+  "aliases": [
+    "The surprise examination paradox",
+    "The prediction paradox"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "A prisoner proves a surprise hanging is impossible, then is surprised anyway, exactly as promised.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-859d59d73f3ead99",
+    "src-b279802b382c1459"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Unexpected_hanging_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "695",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Unexpected_hanging_paradox",
+    "legacyUrl": "lawtome/laws/the-unexpected-hanging-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-unexpected-hanging-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

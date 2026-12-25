@@ -1,0 +1,57 @@
+{
+  "id": "law-603",
+  "slug": "the-seebeck-effect",
+  "name": "The Seebeck Effect",
+  "aliases": [
+    "Thermoelectric effect",
+    "The Seebeck coefficient"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A temperature difference across a material generates a voltage, turning heat straight into electricity.",
+  "origin": {
+    "year": 1821,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-da03f0fb0d1fc8c9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-138353e38dd2f589",
+    "src-f89442a5358a500b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thermoelectric_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "603",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Thomas Johann Seebeck",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Thermoelectric_effect",
+    "legacyUrl": "lawtome/laws/the-seebeck-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-seebeck-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

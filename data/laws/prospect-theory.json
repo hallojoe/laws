@@ -1,0 +1,50 @@
+{
+  "id": "law-1046",
+  "slug": "prospect-theory",
+  "name": "Prospect Theory",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "People evaluate outcomes as gains and losses relative to a reference point, weighting losses roughly 1.5–2.5 times more heavily than equivalent gains.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-6fa3e2ca55b3de5c",
+    "src-afc0d3708e4882ca",
+    "src-45fac9e9b18f649f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Prospect_theory",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1046",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Prospect_theory",
+    "legacyUrl": "lawtome/laws/prospect-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/prospect-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

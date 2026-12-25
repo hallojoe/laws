@@ -1,0 +1,58 @@
+{
+  "id": "law-225",
+  "slug": "kolmogorov-complexity",
+  "name": "Kolmogorov Complexity",
+  "aliases": [
+    "Algorithmic complexity",
+    "Solomonoff-Kolmogorov-Chaitin complexity"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The complexity of an object is the length of the shortest program that produces it.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ed04188d38ce1a8f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-854b8e695dd4adc3",
+    "src-a166784b0088b911",
+    "src-ec95a10a9162eb5c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kolmogorov_complexity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "225",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Andrey Kolmogorov",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Kolmogorov_complexity",
+    "legacyUrl": "lawtome/laws/kolmogorov-complexity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/kolmogorov-complexity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

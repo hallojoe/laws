@@ -1,0 +1,57 @@
+{
+  "id": "law-816",
+  "slug": "pasteurization",
+  "name": "Pasteurization",
+  "aliases": [
+    "Pasteurisation",
+    "Heat pasteurization"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Gently heating milk kills its dangerous germs without boiling it or making it sterile.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4f39e3e758a8fc0d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-387148ceaec9c660",
+    "src-c55ffbf901d3a60f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pasteurization",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "816",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Louis Pasteur",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Pasteurization",
+    "legacyUrl": "lawtome/laws/pasteurization/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/pasteurization/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-967",
+  "slug": "the-causal-theory-of-reference",
+  "name": "The Causal Theory of Reference",
+  "aliases": [
+    "Causal-historical theory of reference",
+    "The causal picture of names"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A name refers to its bearer through a chain of use tracing back to a first naming, not a description.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6953c49963c48917",
+    "src-a97e2372f38e4604"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Causal_theory_of_reference",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "967",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Causal_theory_of_reference",
+    "legacyUrl": "lawtome/laws/the-causal-theory-of-reference/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-causal-theory-of-reference/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

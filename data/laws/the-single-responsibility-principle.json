@@ -1,0 +1,57 @@
+{
+  "id": "law-1221",
+  "slug": "the-single-responsibility-principle",
+  "name": "The Single Responsibility Principle",
+  "aliases": [
+    "SRP",
+    "One reason to change"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "There should never be more than one reason for a class to change.",
+  "origin": {
+    "year": 2000,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-32f16fd5360bc783",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-20dbadc51fde0773",
+    "src-e0584ed56fffea87"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Single-responsibility_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1221",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Robert C. Martin",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Single-responsibility_principle",
+    "legacyUrl": "lawtome/laws/the-single-responsibility-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-single-responsibility-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

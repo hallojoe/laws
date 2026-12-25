@@ -1,0 +1,60 @@
+{
+  "id": "law-267",
+  "slug": "the-market-for-lemons",
+  "name": "The Market for Lemons",
+  "aliases": [
+    "Adverse selection",
+    "The Lemons Problem",
+    "The market for lemons",
+    "Akerlof's lemons"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "When buyers can't tell good from bad, the bad drives out the good.",
+  "origin": {
+    "year": 1970,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-70028a0c5ebc2e2a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3d453625caac06ef",
+    "src-2c80384ed8dc9bb8",
+    "src-38e5d23275ad41e4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Market_for_Lemons",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "267",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "George Akerlof",
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Market_for_Lemons",
+    "legacyUrl": "lawtome/laws/the-market-for-lemons/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-market-for-lemons/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

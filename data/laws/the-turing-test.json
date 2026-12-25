@@ -1,0 +1,58 @@
+{
+  "id": "law-921",
+  "slug": "the-turing-test",
+  "name": "The Turing Test",
+  "aliases": [
+    "The imitation game",
+    "Turing's test"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If a machine's typed conversation is indistinguishable from a human's, Turing proposed, it counts as thinking.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5a31c59866e50c7a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c19757cd9b30b907",
+    "src-c92c8a949496b19a",
+    "src-b567639e98c0d0e4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "921",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Alan Turing",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Turing_test",
+    "legacyUrl": "lawtome/laws/the-turing-test/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-turing-test/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

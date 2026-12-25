@@ -1,0 +1,52 @@
+{
+  "id": "law-618",
+  "slug": "the-nocebo-effect",
+  "name": "The Nocebo Effect",
+  "aliases": [
+    "Nocebo response",
+    "The harmful-expectation effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Expecting a harmless treatment to hurt you can make it produce real, unpleasant symptoms.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-bc0ff7adab12d13b",
+    "src-4d05294fe34cf319"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nocebo",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "618",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Nocebo",
+    "legacyUrl": "lawtome/laws/the-nocebo-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nocebo-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

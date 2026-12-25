@@ -1,0 +1,57 @@
+{
+  "id": "law-749",
+  "slug": "the-mccollough-effect",
+  "name": "The McCollough Effect",
+  "aliases": [
+    "Orientation-contingent colour aftereffect",
+    "McCollough aftereffect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Stare at colored stripes for minutes and black-and-white stripes look tinted for hours, days, even weeks afterward.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3a7333b5db5bcf33",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-68eab5756d3f272b",
+    "src-27099c074b544b1d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McCollough_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "749",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Celeste McCollough",
+    "legacySameAs": "https://en.wikipedia.org/wiki/McCollough_effect",
+    "legacyUrl": "lawtome/laws/the-mccollough-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mccollough-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

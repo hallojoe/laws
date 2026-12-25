@@ -1,0 +1,52 @@
+{
+  "id": "law-621",
+  "slug": "the-hygiene-hypothesis",
+  "name": "The Hygiene Hypothesis",
+  "aliases": [
+    "The old friends hypothesis",
+    "The microbial-deprivation hypothesis"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "Too little microbial exposure in early childhood may leave the immune system prone to allergies.",
+  "origin": {
+    "year": 1989,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b5cf4c960091f668",
+    "src-9728a262c60704d0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hygiene_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "621",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hygiene_hypothesis",
+    "legacyUrl": "lawtome/laws/the-hygiene-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hygiene-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

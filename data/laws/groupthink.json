@@ -1,0 +1,56 @@
+{
+  "id": "law-714",
+  "slug": "groupthink",
+  "name": "Groupthink",
+  "aliases": [
+    "Janis's groupthink",
+    "Concurrence-seeking"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [
+    "group-decisions",
+    "conformity",
+    "communication"
+  ],
+  "statement": "When a group prizes harmony over honest appraisal, it talks itself into bad decisions.",
+  "origin": {
+    "year": 1952,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-b936e31853837dda",
+    "src-617e596c0013337e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Groupthink",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "714",
+    "legacyCategory": "management",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Groupthink",
+    "legacyUrl": "lawtome/laws/groupthink/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/groupthink/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

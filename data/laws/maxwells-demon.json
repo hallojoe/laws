@@ -1,0 +1,57 @@
+{
+  "id": "law-669",
+  "slug": "maxwells-demon",
+  "name": "Maxwell's Demon",
+  "aliases": [
+    "Maxwell's sorting demon",
+    "The finite being"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A tiny gatekeeper sorting fast molecules from slow ones seems able to create order from disorder and cheat the second law of thermodynamics.",
+  "origin": {
+    "year": 1867,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b57e77bc2212e18e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4649934a4b5fab00",
+    "src-1cd9c657c9ee9a0d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maxwell%27s_demon",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "669",
+    "legacyCategory": "physics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "James Clerk Maxwell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Maxwell%27s_demon",
+    "legacyUrl": "lawtome/laws/maxwells-demon/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/maxwells-demon/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

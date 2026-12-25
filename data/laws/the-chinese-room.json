@@ -1,0 +1,57 @@
+{
+  "id": "law-360",
+  "slug": "the-chinese-room",
+  "name": "The Chinese Room",
+  "aliases": [
+    "The Chinese room argument",
+    "Searle's Chinese room"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Following rules to manipulate symbols can pass for understanding without any understanding at all.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3c48b1b853b98242",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-ed8f9a5df125ac1f",
+    "src-61f8dd8603fa9c00"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chinese_room",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "360",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "John Searle",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Chinese_room",
+    "legacyUrl": "lawtome/laws/the-chinese-room/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-chinese-room/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "law-002",
+  "slug": "campbells-law",
+  "name": "Campbell's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology",
+    "management",
+    "economics"
+  ],
+  "themes": [
+    "measurement",
+    "incentives",
+    "systems-thinking"
+  ],
+  "statement": "The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5fdf42c7b7865951",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-338bf295586568b3",
+    "src-612a2c0a2859693c",
+    "src-36154d5fade73709",
+    "src-6b9b4ccfd9a1b69d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Campbell%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "002",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Donald T. Campbell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Campbell%27s_law",
+    "legacyUrl": "lawtome/laws/campbells-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/campbells-law/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

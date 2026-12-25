@@ -1,0 +1,57 @@
+{
+  "id": "law-482",
+  "slug": "the-fog-of-war",
+  "name": "The Fog of War",
+  "aliases": [
+    "Clausewitzian uncertainty",
+    "The uncertainty of war"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "planning"
+  ],
+  "themes": [],
+  "statement": "In war, information is pervasively uncertain, so commanders must act on conjecture, not knowledge.",
+  "origin": {
+    "year": 1832,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-af20240f1f055695",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2062bc1b46e3c901",
+    "src-c625276513cb9b0b"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fog_of_war",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "482",
+    "legacyCategory": "planning",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Carl von Clausewitz",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fog_of_war",
+    "legacyUrl": "lawtome/laws/the-fog-of-war/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fog-of-war/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-844",
+  "slug": "the-skinner-box",
+  "name": "The Skinner Box",
+  "aliases": [
+    "Operant conditioning chamber",
+    "Conditioning chamber"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "A small chamber with a lever and a food dispenser lets an animal's behavior be shaped and measured by its consequences.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e541d7f99c1bb6d3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8fda2acc53015f52",
+    "src-a91f25a734e69259"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operant_conditioning_chamber",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "844",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "B. F. Skinner",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Operant_conditioning_chamber",
+    "legacyUrl": "lawtome/laws/the-skinner-box/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-skinner-box/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

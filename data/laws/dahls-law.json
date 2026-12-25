@@ -1,0 +1,54 @@
+{
+  "id": "law-1174",
+  "slug": "dahls-law",
+  "name": "Dahl's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "linguistics"
+  ],
+  "themes": [],
+  "statement": "In some Northeast Bantu languages, a voiceless stop became voiced when the next syllable also began with a voiceless stop (dissimilation).",
+  "origin": {
+    "year": 1903,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-f51c5703bbb52801",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-487a5aaa61a468a8",
+    "src-bb1d64e56a7610cb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dahl%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1174",
+    "legacyCategory": "linguistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edmund Dahl",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Dahl%27s_law",
+    "legacyUrl": "lawtome/laws/dahls-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/dahls-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

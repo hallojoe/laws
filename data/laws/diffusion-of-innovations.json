@@ -1,0 +1,49 @@
+{
+  "id": "law-1084",
+  "slug": "diffusion-of-innovations",
+  "name": "Diffusion of Innovations",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "New ideas and technologies spread through a social system over time via distinct adopter categories, from innovators to laggards.",
+  "origin": {
+    "year": 1962,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f3710fd91ae429e3",
+    "src-ee01d4c057dc636a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1084",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+    "legacyUrl": "lawtome/laws/diffusion-of-innovations/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/diffusion-of-innovations/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

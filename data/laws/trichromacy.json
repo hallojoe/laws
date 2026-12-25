@@ -1,0 +1,52 @@
+{
+  "id": "law-827",
+  "slug": "trichromacy",
+  "name": "Trichromacy",
+  "aliases": [
+    "Trichromatic color vision",
+    "The Young-Helmholtz theory"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Human colour vision runs on just three kinds of cone, so three primaries can recreate any hue.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-c83b0dc21e4128e4",
+    "src-cfd0821800d2334a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Trichromacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "827",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Trichromacy",
+    "legacyUrl": "lawtome/laws/trichromacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/trichromacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

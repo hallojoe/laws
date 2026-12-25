@@ -1,0 +1,56 @@
+{
+  "id": "law-726",
+  "slug": "the-fisher-effect",
+  "name": "The Fisher Effect",
+  "aliases": [
+    "Fisher hypothesis"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "When expected inflation rises, nominal interest rates rise with it, leaving the real return unchanged.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cbd5766173cefdab",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-dbebd467c0cf95c9",
+    "src-2f28193cd8a74ce2"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fisher_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "726",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Irving Fisher",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fisher_equation",
+    "legacyUrl": "lawtome/laws/the-fisher-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fisher-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

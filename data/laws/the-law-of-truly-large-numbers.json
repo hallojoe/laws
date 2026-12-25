@@ -1,0 +1,55 @@
+{
+  "id": "law-252",
+  "slug": "the-law-of-truly-large-numbers",
+  "name": "The Law of Truly Large Numbers",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "With enough chances, even the wildly unlikely is bound to happen.",
+  "origin": {
+    "year": 1989,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-6bb34eada63dae6b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6f9d895d9ec694a3",
+    "src-552d30960beb8fb8",
+    "src-aef18936b26df018"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_truly_large_numbers",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "252",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Persi Diaconis and Frederick Mosteller",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_truly_large_numbers",
+    "legacyUrl": "lawtome/laws/the-law-of-truly-large-numbers/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-truly-large-numbers/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-684",
+  "slug": "the-swampman",
+  "name": "The Swampman",
+  "aliases": [
+    "Davidson's Swampman",
+    "Swamp man"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "If lightning by freak chance assembled an exact copy of you, its thoughts would mean nothing, because it has no history.",
+  "origin": {
+    "year": 1987,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-02a27f8729b4cbcd",
+    "src-0dc289604edb25ae"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Swampman",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "684",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Swampman",
+    "legacyUrl": "lawtome/laws/the-swampman/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-swampman/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-373",
+  "slug": "verners-law",
+  "name": "Verner's Law",
+  "aliases": [
+    "Verner's exception"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "linguistics"
+  ],
+  "themes": [],
+  "statement": "Grimm's law's exceptions dissolve once you know where the ancient word-accent fell.",
+  "origin": {
+    "year": 1875,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e55e9a1b832b8929",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9a9a8ee611312a08",
+    "src-314d7ad8e6023a06"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Verner%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "373",
+    "legacyCategory": "linguistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Karl Verner",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Verner%27s_law",
+    "legacyUrl": "lawtome/laws/verners-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/verners-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

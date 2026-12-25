@@ -1,0 +1,51 @@
+{
+  "id": "law-399",
+  "slug": "the-ikea-effect",
+  "name": "The IKEA Effect",
+  "aliases": [
+    "When labor leads to love"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "We value the things we build ourselves more than they are objectively worth.",
+  "origin": {
+    "year": 2012,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a6ecba38b96707ee",
+    "src-a9b08a384704535a"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/IKEA_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "399",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/IKEA_effect",
+    "legacyUrl": "lawtome/laws/the-ikea-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ikea-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

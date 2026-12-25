@@ -1,0 +1,58 @@
+{
+  "id": "law-146",
+  "slug": "amperes-law",
+  "name": "Ampère's Law",
+  "aliases": [
+    "Ampère's circuital law",
+    "The Ampère–Maxwell law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "An electric current is wrapped by a magnetic field proportional to the current enclosed.",
+  "origin": {
+    "year": 1826,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-48b762470f968dc9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0f2aae45c40135b7",
+    "src-ad06a87fa1876945",
+    "src-f2b0715cacef440e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "146",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "André-Marie Ampère",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law",
+    "legacyUrl": "lawtome/laws/amperes-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/amperes-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

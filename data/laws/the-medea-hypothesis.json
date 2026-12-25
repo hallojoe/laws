@@ -1,0 +1,56 @@
+{
+  "id": "law-453",
+  "slug": "the-medea-hypothesis",
+  "name": "The Medea Hypothesis",
+  "aliases": [
+    "The anti-Gaia hypothesis"
+  ],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "Life is ultimately self-destructive, repeatedly poisoning its own world rather than nurturing it.",
+  "origin": {
+    "year": 2009,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-24627259c4e44f2f",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-20147839f0a4c5eb",
+    "src-9598502d4665c277"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Medea_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "453",
+    "legacyCategory": "biology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Peter Ward",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Medea_hypothesis",
+    "legacyUrl": "lawtome/laws/the-medea-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-medea-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

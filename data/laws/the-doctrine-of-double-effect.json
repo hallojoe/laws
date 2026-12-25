@@ -1,0 +1,52 @@
+{
+  "id": "law-928",
+  "slug": "the-doctrine-of-double-effect",
+  "name": "The Doctrine of Double Effect",
+  "aliases": [
+    "Principle of double effect",
+    "Double effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "It can be permissible to cause a harm as a foreseen side effect that would be wrong to cause as a means.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-1ff064e1235bc88b",
+    "src-e36a79c2fa015ec4"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Principle_of_double_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "928",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Principle_of_double_effect",
+    "legacyUrl": "lawtome/laws/the-doctrine-of-double-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doctrine-of-double-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

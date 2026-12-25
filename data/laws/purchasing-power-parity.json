@@ -1,0 +1,58 @@
+{
+  "id": "law-420",
+  "slug": "purchasing-power-parity",
+  "name": "Purchasing Power Parity",
+  "aliases": [
+    "PPP",
+    "The purchasing-power-parity theory of exchange rates"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Exchange rates should adjust until the same basket of goods costs the same across countries.",
+  "origin": {
+    "year": 1918,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b26001f8f7fe6412",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-e1908cefead236dd",
+    "src-aa726c39b34035df",
+    "src-629a6267aace8bdd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Purchasing_power_parity",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "420",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gustav Cassel",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Purchasing_power_parity",
+    "legacyUrl": "lawtome/laws/purchasing-power-parity/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/purchasing-power-parity/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

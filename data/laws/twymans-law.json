@@ -1,0 +1,54 @@
+{
+  "id": "law-087",
+  "slug": "twymans-law",
+  "name": "Twyman's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Any figure that looks interesting or different is usually wrong.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-300c2193a88501c1",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8a35303974f410cb",
+    "src-208f83e142d1b15f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Twyman%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "087",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Tony Twyman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Twyman%27s_law",
+    "legacyUrl": "lawtome/laws/twymans-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/twymans-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

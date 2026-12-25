@@ -1,0 +1,58 @@
+{
+  "id": "law-814",
+  "slug": "the-scoville-scale",
+  "name": "The Scoville Scale",
+  "aliases": [
+    "Scoville Heat Units",
+    "SHU",
+    "Scoville organoleptic test"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Chili heat is graded in Scoville units, from a bland zero to millions for the fiercest peppers.",
+  "origin": {
+    "year": 1912,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-03e02bf592245ebf",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-08c72d8712abf949",
+    "src-e1073a7d5127fbbb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Scoville_scale",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "814",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Wilbur Scoville",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Scoville_scale",
+    "legacyUrl": "lawtome/laws/the-scoville-scale/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-scoville-scale/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

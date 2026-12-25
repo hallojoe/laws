@@ -1,0 +1,57 @@
+{
+  "id": "law-723",
+  "slug": "the-cantillon-effect",
+  "name": "The Cantillon Effect",
+  "aliases": [
+    "Cantillon's effect",
+    "The injection-point effect"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "New money helps whoever spends it first, before prices rise, and hurts those who get it last.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-54720f18c2085b42",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-f3009c291f3ae45f",
+    "src-f938738c9e44df86"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cantillon_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "723",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Richard Cantillon",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cantillon_effect",
+    "legacyUrl": "lawtome/laws/the-cantillon-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cantillon-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

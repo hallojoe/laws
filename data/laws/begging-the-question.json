@@ -1,0 +1,52 @@
+{
+  "id": "law-654",
+  "slug": "begging-the-question",
+  "name": "Begging the Question",
+  "aliases": [
+    "Petitio principii",
+    "Circular argument"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "Assume the very thing you are trying to prove, so the argument proves nothing.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-13b1ac7ca4cea16a",
+    "src-8b39da1f3c2b8199"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Begging_the_question",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "654",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Begging_the_question",
+    "legacyUrl": "lawtome/laws/begging-the-question/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/begging-the-question/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

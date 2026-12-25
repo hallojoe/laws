@@ -1,0 +1,50 @@
+{
+  "id": "law-321",
+  "slug": "the-random-walk-hypothesis",
+  "name": "The Random Walk Hypothesis",
+  "aliases": [],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Stock prices wander unpredictably; the past path does not forecast the next step.",
+  "origin": {
+    "year": 1900,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-0000ed595a7710b7",
+    "src-48e8711658843b14",
+    "src-370b3c1bab3d5345"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Random_walk_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "321",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Random_walk_hypothesis",
+    "legacyUrl": "lawtome/laws/the-random-walk-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-random-walk-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

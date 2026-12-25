@@ -1,0 +1,54 @@
+{
+  "id": "law-196",
+  "slug": "renschs-rule",
+  "name": "Rensch's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "As related species get bigger, the size gap between the sexes widens where males are larger.",
+  "origin": {
+    "year": 1950,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-e8940afa37c2be28",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-788363b84149be16",
+    "src-324b76393414c1b3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rensch%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "196",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Bernhard Rensch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rensch%27s_rule",
+    "legacyUrl": "lawtome/laws/renschs-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/renschs-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

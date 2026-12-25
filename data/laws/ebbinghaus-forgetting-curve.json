@@ -1,0 +1,55 @@
+{
+  "id": "law-106",
+  "slug": "ebbinghaus-forgetting-curve",
+  "name": "The Ebbinghaus Forgetting Curve",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Memory fades fastest right after learning, then the loss slows.",
+  "origin": {
+    "year": 1885,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-297b52b0ca7969f6",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-93be165ebad3b924",
+    "src-305c9f24be8dda2a",
+    "src-dfc4aab51a0baf97"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Forgetting_curve",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "106",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Hermann Ebbinghaus",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Forgetting_curve",
+    "legacyUrl": "lawtome/laws/ebbinghaus-forgetting-curve/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ebbinghaus-forgetting-curve/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

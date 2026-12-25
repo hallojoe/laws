@@ -1,0 +1,52 @@
+{
+  "id": "law-731",
+  "slug": "the-spiral-of-silence",
+  "name": "The Spiral of Silence",
+  "aliases": [
+    "Noelle-Neumann's spiral",
+    "The silence spiral"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Fearing isolation, people who sense they hold the minority view fall silent, making the majority seem even larger.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-114dbe50442d6076",
+    "src-eb5536bd40384ccb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spiral_of_silence",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "731",
+    "legacyCategory": "media",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Spiral_of_silence",
+    "legacyUrl": "lawtome/laws/the-spiral-of-silence/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-spiral-of-silence/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

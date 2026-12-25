@@ -1,0 +1,49 @@
+{
+  "id": "law-1058",
+  "slug": "belief-perseverance",
+  "name": "Belief Perseverance",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People tend to keep holding a belief even after the evidence that originally supported it has been thoroughly discredited.",
+  "origin": {
+    "year": 1975,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-1a2adec64c39cb18",
+    "src-519e8872a898788c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Belief_perseverance",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1058",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Belief_perseverance",
+    "legacyUrl": "lawtome/laws/belief-perseverance/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/belief-perseverance/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

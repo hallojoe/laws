@@ -1,0 +1,50 @@
+{
+  "id": "law-ext-larmans-laws",
+  "slug": "larmans-laws",
+  "name": "Larman's Laws of Organizational Behavior",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "sociology",
+    "software"
+  ],
+  "themes": [
+    "organizational-change",
+    "incentives",
+    "power",
+    "systems-thinking"
+  ],
+  "statement": "Organizations often reshape change efforts to preserve existing roles and power structures.",
+  "summary": "Larman's experience-based observations suggest that established organizational structures influence behavior and can neutralize reforms.",
+  "limitations": [
+    "The proposed tendencies are not universal; organization size, incentives and leadership matter."
+  ],
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "verified",
+    "contributors": [
+      {
+        "personId": "person-4194214415c1aa0a",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-3a55bcd8cfc5adca"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

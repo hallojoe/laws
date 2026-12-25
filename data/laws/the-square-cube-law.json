@@ -1,0 +1,55 @@
+{
+  "id": "law-318",
+  "slug": "the-square-cube-law",
+  "name": "The Square-Cube Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "As a thing grows, its volume outruns its surface: bulk beats strength.",
+  "origin": {
+    "year": 1638,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-34c1e8a1a85facdb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-0d7f140c4775bbaa",
+    "src-1e55531238e0e408",
+    "src-01b50c83c54ca341"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "318",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Galileo Galilei",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law",
+    "legacyUrl": "lawtome/laws/the-square-cube-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-square-cube-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "law-351",
+  "slug": "the-mcnamara-fallacy",
+  "name": "The McNamara Fallacy",
+  "aliases": [
+    "The quantitative fallacy"
+  ],
+  "type": "fallacy",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [],
+  "statement": "Measure what you can, then decide the rest doesn't matter, and finally that it doesn't exist.",
+  "origin": {
+    "year": 1972,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a48a29155a8d95a7",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Folk-adage"
+  },
+  "sourceIds": [
+    "src-e357d56ad99de4ec",
+    "src-6eee78c17369ce97"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McNamara_fallacy",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "351",
+    "legacyCategory": "management",
+    "legacyReliability": "Folk-adage",
+    "legacyNamedAfter": "Robert McNamara",
+    "legacySameAs": "https://en.wikipedia.org/wiki/McNamara_fallacy",
+    "legacyUrl": "lawtome/laws/the-mcnamara-fallacy/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mcnamara-fallacy/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

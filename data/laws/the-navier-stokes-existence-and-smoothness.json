@@ -1,0 +1,52 @@
+{
+  "id": "law-1007",
+  "slug": "the-navier-stokes-existence-and-smoothness",
+  "name": "Navier-Stokes Existence and Smoothness",
+  "aliases": [
+    "The Navier-Stokes problem",
+    "Do fluid equations blow up"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Do the equations of fluid flow always have smooth solutions, or can they blow up?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-06040248b32aacb2",
+    "src-d06097dba84e3ac5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1007",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness",
+    "legacyUrl": "lawtome/laws/the-navier-stokes-existence-and-smoothness/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-navier-stokes-existence-and-smoothness/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

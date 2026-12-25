@@ -1,0 +1,52 @@
+{
+  "id": "law-932",
+  "slug": "moral-relativism",
+  "name": "Moral Relativism",
+  "aliases": [
+    "Ethical relativism",
+    "Cultural relativism (moral)"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Right and wrong are not absolute but relative to a culture, society, or individual's standpoint.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-fb7dc0ce22ae532c",
+    "src-c4ba068cb823200e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moral_relativism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "932",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moral_relativism",
+    "legacyUrl": "lawtome/laws/moral-relativism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-relativism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

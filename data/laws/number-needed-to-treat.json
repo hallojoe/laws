@@ -1,0 +1,52 @@
+{
+  "id": "law-617",
+  "slug": "number-needed-to-treat",
+  "name": "Number Needed to Treat",
+  "aliases": [
+    "NNT",
+    "Number needed to treat to benefit"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "How many patients must be treated for one of them to benefit measures a therapy's real worth.",
+  "origin": {
+    "year": 1988,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-086279badace7ad0",
+    "src-f88b2bbf3260dac5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Number_needed_to_treat",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "617",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Number_needed_to_treat",
+    "legacyUrl": "lawtome/laws/number-needed-to-treat/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/number-needed-to-treat/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

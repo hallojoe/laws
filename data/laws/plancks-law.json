@@ -1,0 +1,55 @@
+{
+  "id": "law-152",
+  "slug": "plancks-law",
+  "name": "Planck's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A hot body's glow follows a fixed spectrum set only by its temperature.",
+  "origin": {
+    "year": 1900,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-bb8ce1ba1ca584ec",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-df01d4ac0a9dfb6a",
+    "src-a9fcc8e6682ccd88",
+    "src-eac56ce34c355759"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Planck%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "152",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Max Planck",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Planck%27s_law",
+    "legacyUrl": "lawtome/laws/plancks-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/plancks-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

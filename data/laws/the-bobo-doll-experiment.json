@@ -1,0 +1,52 @@
+{
+  "id": "law-838",
+  "slug": "the-bobo-doll-experiment",
+  "name": "The Bobo Doll Experiment",
+  "aliases": [
+    "Bandura's Bobo doll study",
+    "Bobo doll studies"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Children who watched an adult attack an inflatable doll went on to attack it the same way themselves.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-2dcd8b3047e5cb32",
+    "src-315b3c3e37c7d918"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bobo_doll_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "838",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bobo_doll_experiment",
+    "legacyUrl": "lawtome/laws/the-bobo-doll-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bobo-doll-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

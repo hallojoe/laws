@@ -1,0 +1,52 @@
+{
+  "id": "law-612",
+  "slug": "the-basic-reproduction-number",
+  "name": "The Basic Reproduction Number",
+  "aliases": [
+    "R0",
+    "R-nought"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "One infected person spreads a disease to this many others in a fully susceptible population.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3c77f9d893d055c6",
+    "src-cf43f15a4259bce0"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Basic_reproduction_number",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "612",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Basic_reproduction_number",
+    "legacyUrl": "lawtome/laws/the-basic-reproduction-number/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-basic-reproduction-number/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

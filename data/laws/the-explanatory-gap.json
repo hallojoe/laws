@@ -1,0 +1,56 @@
+{
+  "id": "law-918",
+  "slug": "the-explanatory-gap",
+  "name": "The Explanatory Gap",
+  "aliases": [
+    "Levine's explanatory gap"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Even a full account of the brain seems to leave unexplained why any of it feels like anything.",
+  "origin": {
+    "year": 1983,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5ce4e115ff865837",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-92168be569da9037",
+    "src-24a7f6c9fb404b63"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Explanatory_gap",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "918",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Joseph Levine",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Explanatory_gap",
+    "legacyUrl": "lawtome/laws/the-explanatory-gap/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-explanatory-gap/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

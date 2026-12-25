@@ -1,0 +1,54 @@
+{
+  "id": "law-1107",
+  "slug": "the-eyring-equation",
+  "name": "The Eyring Equation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "The Eyring equation gives the reaction rate constant as k = (kappa k_B T / h) exp(-DeltaG double-dagger / RT), from transition state theory.",
+  "origin": {
+    "year": 1935,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-46692deb20ee220d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-96dbf9dc8fe6fb22",
+    "src-56d96a024131b078"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eyring_equation",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1107",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Eyring",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Eyring_equation",
+    "legacyUrl": "lawtome/laws/the-eyring-equation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eyring-equation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

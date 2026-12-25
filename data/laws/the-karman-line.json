@@ -1,0 +1,57 @@
+{
+  "id": "law-803",
+  "slug": "the-karman-line",
+  "name": "The Kármán Line",
+  "aliases": [
+    "The edge of space",
+    "The 100 km line"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "astronomy"
+  ],
+  "themes": [],
+  "statement": "The conventional edge of space sits about a hundred kilometres up, where wings stop working.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-5c678b9cf3ba4a06",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-8dcbe681cbb00c1f",
+    "src-7d539aa14ff0beff"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "803",
+    "legacyCategory": "astronomy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Theodore von Kármán",
+    "legacySameAs": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line",
+    "legacyUrl": "lawtome/laws/the-karman-line/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-karman-line/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

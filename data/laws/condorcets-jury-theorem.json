@@ -1,0 +1,57 @@
+{
+  "id": "law-510",
+  "slug": "condorcets-jury-theorem",
+  "name": "Condorcet's Jury Theorem",
+  "aliases": [
+    "The jury theorem",
+    "Condorcet's theorem on majorities"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "If each voter is more likely right than wrong, a larger majority is almost certain to reach the correct verdict.",
+  "origin": {
+    "year": 1785,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-cdf9ad1b0b181dad",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-eb62709f92df526d",
+    "src-d45010a5e3facbeb"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Condorcet%27s_jury_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "510",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Marquis de Condorcet",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Condorcet%27s_jury_theorem",
+    "legacyUrl": "lawtome/laws/condorcets-jury-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/condorcets-jury-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

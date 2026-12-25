@@ -1,0 +1,54 @@
+{
+  "id": "law-1095",
+  "slug": "the-balassa-samuelson-effect",
+  "name": "The Balassa–Samuelson Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "Consumer prices tend to be systematically higher in more productive, developed countries because productivity gaps in tradable goods push up wages and prices in non-tradable services.",
+  "origin": {
+    "year": 1964,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b0f91cfc72255556",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-df8f29b0b6da2e8e",
+    "src-27624827b53218f5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Balassa%E2%80%93Samuelson_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1095",
+    "legacyCategory": "economics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Béla Balassa and Paul Samuelson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Balassa%E2%80%93Samuelson_effect",
+    "legacyUrl": "lawtome/laws/the-balassa-samuelson-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-balassa-samuelson-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "law-425",
+  "slug": "ricardian-equivalence",
+  "name": "Ricardian Equivalence",
+  "aliases": [
+    "The Barro-Ricardo equivalence proposition",
+    "Debt neutrality"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "How a government funds its spending, by taxes now or borrowing to be repaid later, makes no difference to the economy.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-616f49bbc4ce4b35",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-433a4c5ec833124c",
+    "src-1ecd0daaa6f9a634"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ricardian_equivalence",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "425",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Robert Barro",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ricardian_equivalence",
+    "legacyUrl": "lawtome/laws/ricardian-equivalence/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ricardian-equivalence/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

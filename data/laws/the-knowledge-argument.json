@@ -1,0 +1,60 @@
+{
+  "id": "law-922",
+  "slug": "the-knowledge-argument",
+  "name": "The Knowledge Argument",
+  "aliases": [
+    "Mary's Room",
+    "Mary the color scientist",
+    "The knowledge argument",
+    "Mary the colour scientist"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A scientist who knew every physical fact about color still learns something new when she first sees red.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-66ca2e32a06e1328",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-6e1bfec752139209",
+    "src-6aed59316e41cb33",
+    "src-9295c799e02859c3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_argument",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "922",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Frank Jackson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Knowledge_argument",
+    "legacyUrl": "lawtome/laws/the-knowledge-argument/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-knowledge-argument/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-927",
+  "slug": "utilitarianism",
+  "name": "Utilitarianism",
+  "aliases": [
+    "The greatest happiness principle",
+    "Benthamite ethics"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The right action is the one that produces the greatest happiness for the greatest number.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-f58493b5a0b41657",
+    "src-881b32ad47191e73"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Utilitarianism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "927",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Utilitarianism",
+    "legacyUrl": "lawtome/laws/utilitarianism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/utilitarianism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

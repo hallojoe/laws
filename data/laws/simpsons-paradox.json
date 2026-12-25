@@ -1,0 +1,57 @@
+{
+  "id": "law-086",
+  "slug": "simpsons-paradox",
+  "name": "Simpson's Paradox",
+  "aliases": [
+    "The Yule–Simpson effect"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "A trend that appears in every group of data can reverse when the groups are combined.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-4487802b95155461",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-df988c956bfb910f",
+    "src-7fc5d8f158310e83",
+    "src-f6e66d99a6b3c4c7"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "086",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Edward H. Simpson",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+    "legacyUrl": "lawtome/laws/simpsons-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/simpsons-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

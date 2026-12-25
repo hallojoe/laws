@@ -1,0 +1,52 @@
+{
+  "id": "law-1000",
+  "slug": "the-standard-of-taste",
+  "name": "The Standard of Taste",
+  "aliases": [
+    "The problem of taste",
+    "Hume on taste"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "Is there any objective standard for judgments of beauty, or is taste merely subjective?",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a5f909a952a50edb",
+    "src-490e0ff6b63f9190"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Of_the_Standard_of_Taste",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1000",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Of_the_Standard_of_Taste",
+    "legacyUrl": "lawtome/laws/the-standard-of-taste/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-standard-of-taste/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

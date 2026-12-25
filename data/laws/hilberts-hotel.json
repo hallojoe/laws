@@ -1,0 +1,57 @@
+{
+  "id": "law-700",
+  "slug": "hilberts-hotel",
+  "name": "Hilbert's Hotel",
+  "aliases": [
+    "Hilbert's paradox of the Grand Hotel",
+    "The infinite hotel"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A hotel with infinitely many rooms, every one occupied, can still make room for a new guest.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-43f90f4fc2b4d5e5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-b1e06bebdb94d9d9",
+    "src-6eed0b8706866c0d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "700",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "David Hilbert",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+    "legacyUrl": "lawtome/laws/hilberts-hotel/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/hilberts-hotel/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

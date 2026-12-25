@@ -1,0 +1,55 @@
+{
+  "id": "law-1183",
+  "slug": "moseleys-law",
+  "name": "Moseley's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "The square root of a characteristic X-ray emission frequency varies linearly with atomic number, √ν ∝ (Z − b).",
+  "origin": {
+    "year": 1913,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-df71736f58f22a05",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7428bd862f7d91d0",
+    "src-43aadd5c7090191a",
+    "src-0e9420cff570625d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moseley%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1183",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Moseley",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moseley%27s_law",
+    "legacyUrl": "lawtome/laws/moseleys-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moseleys-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

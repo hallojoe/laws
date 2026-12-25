@@ -1,0 +1,52 @@
+{
+  "id": "law-702",
+  "slug": "the-coastline-paradox",
+  "name": "The Coastline Paradox",
+  "aliases": [
+    "The Richardson effect",
+    "How long is the coast of Britain"
+  ],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "The shorter your measuring stick, the longer a coastline becomes, so it has no single true length.",
+  "origin": {
+    "year": 1967,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-7a8c53beebfdc230",
+    "src-611704808343281e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coastline_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "702",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Coastline_paradox",
+    "legacyUrl": "lawtome/laws/the-coastline-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coastline-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

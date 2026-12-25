@@ -1,0 +1,52 @@
+{
+  "id": "law-397",
+  "slug": "the-optimism-bias",
+  "name": "The Optimism Bias",
+  "aliases": [
+    "Unrealistic optimism",
+    "Comparative optimism"
+  ],
+  "type": "bias",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "We expect good things to happen to us and bad things to happen to other people.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-94bb3ddfb8df85b5",
+    "src-8f5e69b929f2afcf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Optimism_bias",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "397",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Optimism_bias",
+    "legacyUrl": "lawtome/laws/the-optimism-bias/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-optimism-bias/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

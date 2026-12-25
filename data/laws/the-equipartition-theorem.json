@@ -1,0 +1,52 @@
+{
+  "id": "law-530",
+  "slug": "the-equipartition-theorem",
+  "name": "The Equipartition Theorem",
+  "aliases": [
+    "Equipartition of energy",
+    "The half-kT rule"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "In a system at temperature T, every way of holding energy that counts quadratically gets the same average share, half of kT.",
+  "origin": {
+    "year": 1876,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-eaa5e8b684d2f878",
+    "src-adc2bc33aa39f88d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Equipartition_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "530",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Equipartition_theorem",
+    "legacyUrl": "lawtome/laws/the-equipartition-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-equipartition-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1133",
+  "slug": "lamports-happened-before-relation",
+  "name": "Lamport's Happened-Before Relation",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "The happened-before relation defines a partial causal order on distributed events using only message sends/receives and each process's own local sequence, with no shared clock.",
+  "origin": {
+    "year": 1978,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-afccd2860d428658",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3860d43e96e71d38",
+    "src-77d9ca9e43864aec"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Happened-before",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1133",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Leslie Lamport",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Happened-before",
+    "legacyUrl": "lawtome/laws/lamports-happened-before-relation/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/lamports-happened-before-relation/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

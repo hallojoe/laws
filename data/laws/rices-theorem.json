@@ -1,0 +1,55 @@
+{
+  "id": "law-232",
+  "slug": "rices-theorem",
+  "name": "Rice's Theorem",
+  "aliases": [],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Every non-trivial question about what a program does is undecidable.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b327980f8255cf7d",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-779f60c1ca5c9c43",
+    "src-8fb35916c73f99f8",
+    "src-a3278d1daaf2ca5f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rice%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "232",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Henry Gordon Rice",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Rice%27s_theorem",
+    "legacyUrl": "lawtome/laws/rices-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/rices-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

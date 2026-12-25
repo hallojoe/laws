@@ -1,0 +1,49 @@
+{
+  "id": "law-1083",
+  "slug": "the-grandfather-paradox",
+  "name": "The Grandfather Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "The grandfather paradox asks what happens if a time traveler kills their own grandfather before their parent is conceived.",
+  "origin": {
+    "year": 1943,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-c4b786860ea777dc",
+    "src-632e1e8f43ec8941"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Grandfather_paradox",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1083",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Grandfather_paradox",
+    "legacyUrl": "lawtome/laws/the-grandfather-paradox/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-grandfather-paradox/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

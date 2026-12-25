@@ -1,0 +1,57 @@
+{
+  "id": "law-596",
+  "slug": "the-euclidean-algorithm",
+  "name": "The Euclidean Algorithm",
+  "aliases": [
+    "Euclid's algorithm",
+    "The GCD algorithm"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "To find two numbers' greatest common divisor, keep replacing the larger by its remainder on the smaller.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-0dd36bc5a8529e63",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-db9204cda2672ed3",
+    "src-2386062aaf10ff28"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Euclidean_algorithm",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "596",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Euclid",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Euclidean_algorithm",
+    "legacyUrl": "lawtome/laws/the-euclidean-algorithm/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-euclidean-algorithm/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

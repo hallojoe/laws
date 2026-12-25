@@ -1,0 +1,54 @@
+{
+  "id": "law-1072",
+  "slug": "the-gish-gallop",
+  "name": "The Gish Gallop",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "logic"
+  ],
+  "themes": [],
+  "statement": "The Gish gallop overwhelms an opponent with a rapid barrage of arguments, regardless of merit, so none can be rebutted in time.",
+  "origin": {
+    "year": 1994,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9df38ca7db9cfb11",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-532d12101c49cf42",
+    "src-3abfa698906ca8ae"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gish_gallop",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1072",
+    "legacyCategory": "logic",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Duane Gish",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Gish_gallop",
+    "legacyUrl": "lawtome/laws/the-gish-gallop/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gish-gallop/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

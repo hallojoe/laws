@@ -1,0 +1,57 @@
+{
+  "id": "law-832",
+  "slug": "the-benham-top",
+  "name": "Benham's Top",
+  "aliases": [
+    "Benham's disc",
+    "Fechner colors"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Spin a black-and-white patterned disc and most people see phantom colours that are not there.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-83b23fe459dd8e7a",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-114278ef69cb48f5",
+    "src-500b4e18774f0c36"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fechner_color_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "832",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Charles Benham",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Fechner_color_effect",
+    "legacyUrl": "lawtome/laws/the-benham-top/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-benham-top/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

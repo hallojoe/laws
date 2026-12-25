@@ -1,0 +1,55 @@
+{
+  "id": "law-303",
+  "slug": "the-law-of-mass-action",
+  "name": "The Law of Mass Action",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "At equilibrium, the ratio of products to reactants, each raised to its coefficient, is fixed.",
+  "origin": {
+    "year": 1864,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-c3be5db6a66763f4",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cbf6677cd0d9e5fa",
+    "src-470b998b3ebd9085",
+    "src-0ff5f327b7518b59"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_mass_action",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "303",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Cato Guldberg and Peter Waage",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Law_of_mass_action",
+    "legacyUrl": "lawtome/laws/the-law-of-mass-action/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-mass-action/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

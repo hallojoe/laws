@@ -1,0 +1,57 @@
+{
+  "id": "law-556",
+  "slug": "the-arbitrariness-of-the-sign",
+  "name": "The Arbitrariness of the Sign",
+  "aliases": [
+    "Saussure's first principle",
+    "The arbitrary linguistic sign"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "There is no natural bond between a word's sound and its meaning; the link is pure convention.",
+  "origin": {
+    "year": 1916,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9ec5775249caa5f8",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-6c9b06b19c6cc96b",
+    "src-cd237176574e3598"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Arbitrariness",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "556",
+    "legacyCategory": "media",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Ferdinand de Saussure",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Arbitrariness",
+    "legacyUrl": "lawtome/laws/the-arbitrariness-of-the-sign/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-arbitrariness-of-the-sign/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

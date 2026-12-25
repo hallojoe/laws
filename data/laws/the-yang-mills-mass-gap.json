@@ -1,0 +1,52 @@
+{
+  "id": "law-1013",
+  "slug": "the-yang-mills-mass-gap",
+  "name": "The Yang-Mills Mass Gap",
+  "aliases": [
+    "Yang-Mills existence and mass gap",
+    "The mass gap problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "Prove the quantum theory behind the strong force exists and that its lightest particle is massive.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-e9b216134d8334b9",
+    "src-8b8207d558dceb77"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1013",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap",
+    "legacyUrl": "lawtome/laws/the-yang-mills-mass-gap/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-yang-mills-mass-gap/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

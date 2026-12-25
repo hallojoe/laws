@@ -1,0 +1,52 @@
+{
+  "id": "law-433",
+  "slug": "the-bullwhip-effect",
+  "name": "The Bullwhip Effect",
+  "aliases": [
+    "The Forrester effect",
+    "Demand amplification"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "management"
+  ],
+  "themes": [],
+  "statement": "Small wobbles in consumer demand swell into ever-larger swings in orders as they travel up a supply chain.",
+  "origin": {
+    "year": 1997,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-36f27ee980f90a1b",
+    "src-fa1972eff46f1d71"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bullwhip_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "433",
+    "legacyCategory": "management",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bullwhip_effect",
+    "legacyUrl": "lawtome/laws/the-bullwhip-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bullwhip-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

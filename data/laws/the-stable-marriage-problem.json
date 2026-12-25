@@ -1,0 +1,52 @@
+{
+  "id": "law-570",
+  "slug": "the-stable-marriage-problem",
+  "name": "The Stable Marriage Problem",
+  "aliases": [
+    "Stable matching",
+    "The Gale-Shapley problem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Given two groups ranking each other, you can always pair them so no two would rather abandon their partners for each other.",
+  "origin": {
+    "year": 1962,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-d6ed03d1d19c34c7",
+    "src-f49a36dec907c558"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stable_marriage_problem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "570",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stable_marriage_problem",
+    "legacyUrl": "lawtome/laws/the-stable-marriage-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stable-marriage-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

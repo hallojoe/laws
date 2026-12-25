@@ -1,0 +1,52 @@
+{
+  "id": "law-1011",
+  "slug": "the-classification-of-finite-simple-groups",
+  "name": "The Classification of Finite Simple Groups",
+  "aliases": [
+    "CFSG",
+    "The enormous theorem"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "A complete list of the building blocks of all finite groups, proved across tens of thousands of pages.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fba1a27fdce13e01",
+    "src-49ef0ef139b7424f"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Classification_of_finite_simple_groups",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1011",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Classification_of_finite_simple_groups",
+    "legacyUrl": "lawtome/laws/the-classification-of-finite-simple-groups/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-classification-of-finite-simple-groups/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-083",
+  "slug": "littlewoods-law",
+  "name": "Littlewood's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "You can expect a one-in-a-million 'miracle' about once a month.",
+  "origin": {
+    "year": 1953,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-2b39cf2b9f3f31c9",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-88b62ba1a156b94f",
+    "src-01c9d4fde2f1af27",
+    "src-d215930a32306c4c"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Littlewood%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "083",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "John Edensor Littlewood",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Littlewood%27s_law",
+    "legacyUrl": "lawtome/laws/littlewoods-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/littlewoods-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

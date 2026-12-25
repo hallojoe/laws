@@ -1,0 +1,57 @@
+{
+  "id": "law-592",
+  "slug": "ramseys-theorem",
+  "name": "Ramsey's Theorem",
+  "aliases": [
+    "Ramsey theory",
+    "The party theorem"
+  ],
+  "type": "theorem",
+  "typeStatus": "inferred",
+  "domains": [
+    "mathematics"
+  ],
+  "themes": [],
+  "statement": "In any large enough structure, complete disorder is impossible; some orderly pattern must appear.",
+  "origin": {
+    "year": 1930,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-af5bc4415e254483",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-8954852dbff88683",
+    "src-2aec5b840b981cd6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ramsey%27s_theorem",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "592",
+    "legacyCategory": "mathematics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Frank Plumpton Ramsey",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Ramsey%27s_theorem",
+    "legacyUrl": "lawtome/laws/ramseys-theorem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/ramseys-theorem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

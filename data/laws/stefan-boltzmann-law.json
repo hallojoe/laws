@@ -1,0 +1,55 @@
+{
+  "id": "law-150",
+  "slug": "stefan-boltzmann-law",
+  "name": "The Stefan–Boltzmann Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "A body radiates energy in proportion to the fourth power of its absolute temperature.",
+  "origin": {
+    "year": 1879,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-356cde294e509fdb",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-84a8a96fa5a1e995",
+    "src-6f9ee1cf0dd9b2a1",
+    "src-71fcddf706abd879"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "150",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Josef Stefan and Ludwig Boltzmann",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law",
+    "legacyUrl": "lawtome/laws/stefan-boltzmann-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/stefan-boltzmann-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "law-ext-abilene-paradox",
+  "slug": "abilene-paradox",
+  "name": "The Abilene Paradox",
+  "aliases": [],
+  "type": "paradox",
+  "typeStatus": "editorial",
+  "domains": [
+    "management",
+    "psychology",
+    "sociology"
+  ],
+  "themes": [
+    "group-decisions",
+    "communication",
+    "conformity"
+  ],
+  "statement": "A group can collectively choose a course of action that each member privately opposes.",
+  "summary": "People misread one another's preferences and suppress their own disagreements, producing false consensus.",
+  "limitations": [
+    "Not all compromise or agreement is false consensus."
+  ],
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "verified",
+    "contributors": [
+      {
+        "personId": "person-abb6bc32ea5e2728",
+        "role": "formulated-by"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "professional-observation",
+    "status": "unreviewed"
+  },
+  "sourceIds": [
+    "src-42fdcb8301072821"
+  ],
+  "externalLinks": [],
+  "provenance": {
+    "kind": "original-expansion"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

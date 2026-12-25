@@ -1,0 +1,57 @@
+{
+  "id": "law-518",
+  "slug": "the-taylor-rule",
+  "name": "The Taylor Rule",
+  "aliases": [
+    "The Taylor principle",
+    "Taylor's monetary rule"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "A central bank should raise its interest rate by more than one point for each point of inflation, adjusting also for economic slack.",
+  "origin": {
+    "year": 1993,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-754c6b33d2440025",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4a29a0712c485cdb",
+    "src-39dc48fd207edcdf"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Taylor_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "518",
+    "legacyCategory": "economics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "John B. Taylor",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Taylor_rule",
+    "legacyUrl": "lawtome/laws/the-taylor-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-taylor-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

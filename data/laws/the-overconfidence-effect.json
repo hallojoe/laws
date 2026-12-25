@@ -1,0 +1,53 @@
+{
+  "id": "law-1226",
+  "slug": "the-overconfidence-effect",
+  "name": "The Overconfidence Effect",
+  "aliases": [
+    "Overconfidence bias",
+    "Overprecision",
+    "The overconfidence bias"
+  ],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "People's confidence in their own judgements is reliably greater than the accuracy of those judgements.",
+  "origin": {
+    "year": 1960,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a45434205d320116",
+    "src-6a328c752d614f67"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Overconfidence_effect",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1226",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Overconfidence_effect",
+    "legacyUrl": "lawtome/laws/the-overconfidence-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-overconfidence-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

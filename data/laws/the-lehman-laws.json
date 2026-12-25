@@ -1,0 +1,60 @@
+{
+  "id": "law-441",
+  "slug": "the-lehman-laws",
+  "name": "Lehman's Laws of Software Evolution",
+  "aliases": [
+    "Lehman's laws",
+    "The laws of software evolution"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [
+    "complexity",
+    "maintainability"
+  ],
+  "statement": "Software that is actually used must keep changing, and grows more complex unless work is spent to fight it.",
+  "origin": {
+    "year": 1980,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ae788fbb77ec0c51",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-9e42d0c035e7ebda",
+    "src-f79a5cd38695defd"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lehman%27s_laws_of_software_evolution",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "441",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Meir Lehman",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Lehman%27s_laws_of_software_evolution",
+    "legacyUrl": "lawtome/laws/the-lehman-laws/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lehman-laws/"
+  },
+  "editorial": {
+    "status": "draft",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-231",
+  "slug": "the-byzantine-generals-problem",
+  "name": "The Byzantine Generals Problem",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "A system can reach agreement despite traitors only if fewer than a third of its members are faithless.",
+  "origin": {
+    "year": 1982,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-117f9efeef6c15a0",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-81c1b806abaad6f4",
+    "src-1d5cc6698f8f1317"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "231",
+    "legacyCategory": "software",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Leslie Lamport, Robert Shostak, and Marshall Pease",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Byzantine_fault",
+    "legacyUrl": "lawtome/laws/the-byzantine-generals-problem/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-byzantine-generals-problem/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

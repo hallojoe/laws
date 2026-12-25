@@ -1,0 +1,52 @@
+{
+  "id": "law-277",
+  "slug": "the-aufbau-principle",
+  "name": "The Aufbau Principle",
+  "aliases": [
+    "The building-up principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "Electrons fill the lowest-energy orbitals first, building an atom up from the bottom.",
+  "origin": {
+    "year": 1936,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-917c3c077e3116e9",
+    "src-e821d90529f7ed87",
+    "src-547f1f7e328e0528"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Aufbau_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "277",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Aufbau_principle",
+    "legacyUrl": "lawtome/laws/the-aufbau-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aufbau-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

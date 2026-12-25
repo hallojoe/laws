@@ -1,0 +1,52 @@
+{
+  "id": "law-965",
+  "slug": "speech-act-theory",
+  "name": "Speech Act Theory",
+  "aliases": [
+    "Illocutionary acts",
+    "Austin and Searle on speech acts"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "In saying something we do something: language performs actions, not just descriptions.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-4390a69b3dfeb7f9",
+    "src-5aacb9a944240327"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Speech_act",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "965",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Speech_act",
+    "legacyUrl": "lawtome/laws/speech-act-theory/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/speech-act-theory/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

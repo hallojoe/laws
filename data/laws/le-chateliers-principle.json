@@ -1,0 +1,56 @@
+{
+  "id": "law-160",
+  "slug": "le-chateliers-principle",
+  "name": "Le Chatelier's Principle",
+  "aliases": [
+    "The Le Chatelier–Braun principle"
+  ],
+  "type": "principle",
+  "typeStatus": "inferred",
+  "domains": [
+    "chemistry"
+  ],
+  "themes": [],
+  "statement": "A system at equilibrium, disturbed, shifts to partly counteract the disturbance.",
+  "origin": {
+    "year": 1884,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9a5ffd29df02ea57",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-156592ca2de3e440",
+    "src-340a679ea1566314"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "160",
+    "legacyCategory": "chemistry",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Henry Le Chatelier",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle",
+    "legacyUrl": "lawtome/laws/le-chateliers-principle/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/le-chateliers-principle/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

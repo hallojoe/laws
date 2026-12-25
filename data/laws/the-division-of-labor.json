@@ -1,0 +1,58 @@
+{
+  "id": "law-905",
+  "slug": "the-division-of-labor",
+  "name": "The Division of Labor",
+  "aliases": [
+    "The Division of Labour in Society",
+    "Durkheim's division of labor"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "sociology"
+  ],
+  "themes": [],
+  "statement": "Durkheim argued that specialization does more than boost output; it binds a modern society together through interdependence.",
+  "origin": {
+    "year": 1893,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-45daa07a0b18b6ac",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-aa29a815de111bd7",
+    "src-d9a660c46d30af42",
+    "src-1e61f7d169e4f137"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Division_of_Labour_in_Society",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "905",
+    "legacyCategory": "sociology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Émile Durkheim",
+    "legacySameAs": "https://en.wikipedia.org/wiki/The_Division_of_Labour_in_Society",
+    "legacyUrl": "lawtome/laws/the-division-of-labor/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-division-of-labor/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

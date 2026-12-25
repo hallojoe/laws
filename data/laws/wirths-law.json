@@ -1,0 +1,57 @@
+{
+  "id": "law-066",
+  "slug": "wirths-law",
+  "name": "Wirth's Law",
+  "aliases": [
+    "Reiser's law"
+  ],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "software"
+  ],
+  "themes": [],
+  "statement": "Software gets slower faster than hardware gets faster.",
+  "origin": {
+    "year": 1995,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-d9036cc0dd571bea",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-e6d108169cba9220",
+    "src-e5c74f599f306073",
+    "src-427f7cfc93c837b6"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wirth%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "066",
+    "legacyCategory": "software",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Niklaus Wirth",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Wirth%27s_law",
+    "legacyUrl": "lawtome/laws/wirths-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/wirths-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "law-057",
+  "slug": "moores-law",
+  "name": "Moore's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "technology"
+  ],
+  "themes": [],
+  "statement": "The number of transistors on a chip roughly doubles every two years.",
+  "origin": {
+    "year": 1965,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-32c126182bc0cc5e",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-5b9f66d60d8b58a0",
+    "src-de8676764d736550",
+    "src-3349385875d26e12"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moore%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "057",
+    "legacyCategory": "technology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Gordon Moore",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moore%27s_law",
+    "legacyUrl": "lawtome/laws/moores-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moores-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

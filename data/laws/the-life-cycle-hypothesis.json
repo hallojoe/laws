@@ -1,0 +1,54 @@
+{
+  "id": "law-1093",
+  "slug": "the-life-cycle-hypothesis",
+  "name": "The Life-Cycle Hypothesis",
+  "aliases": [],
+  "type": "hypothesis",
+  "typeStatus": "inferred",
+  "domains": [
+    "economics"
+  ],
+  "themes": [],
+  "statement": "People plan consumption and saving across their whole lifetime, saving during working years to fund stable consumption after retirement.",
+  "origin": {
+    "year": 1954,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-20411abb00d9feed",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-a1bda80b60a688dd",
+    "src-6a268964aec48182"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Life-cycle_hypothesis",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1093",
+    "legacyCategory": "economics",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "Franco Modigliani and Richard Brumberg",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Life-cycle_hypothesis",
+    "legacyUrl": "lawtome/laws/the-life-cycle-hypothesis/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-life-cycle-hypothesis/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

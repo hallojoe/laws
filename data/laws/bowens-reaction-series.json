@@ -1,0 +1,54 @@
+{
+  "id": "law-1117",
+  "slug": "bowens-reaction-series",
+  "name": "Bowen's Reaction Series",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "earth-science"
+  ],
+  "themes": [],
+  "statement": "Silicate minerals crystallize from cooling basaltic magma in a predictable sequence, from high-temperature mafic to low-temperature felsic phases.",
+  "origin": {
+    "year": 1922,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-dde918c9a0d6794b",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-3ea27ee8617bc706",
+    "src-9cdca09acf829a38"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bowen%27s_reaction_series",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1117",
+    "legacyCategory": "earth-science",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Norman L. Bowen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Bowen%27s_reaction_series",
+    "legacyUrl": "lawtome/laws/bowens-reaction-series/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/bowens-reaction-series/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

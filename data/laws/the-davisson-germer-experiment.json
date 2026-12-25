@@ -1,0 +1,57 @@
+{
+  "id": "law-858",
+  "slug": "the-davisson-germer-experiment",
+  "name": "The Davisson-Germer Experiment",
+  "aliases": [
+    "Davisson-Germer experiment",
+    "Electron diffraction experiment"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "physics"
+  ],
+  "themes": [],
+  "statement": "Electrons fired at a nickel crystal diffracted like waves, confirming that matter itself has a wavelength.",
+  "origin": {
+    "year": 1927,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3be427bdb2efa8f3",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-cbe1144307f4dc45",
+    "src-3dbe94252134e3df"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Davisson%E2%80%93Germer_experiment",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "858",
+    "legacyCategory": "physics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Clinton Davisson and Lester Germer",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Davisson%E2%80%93Germer_experiment",
+    "legacyUrl": "lawtome/laws/the-davisson-germer-experiment/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-davisson-germer-experiment/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

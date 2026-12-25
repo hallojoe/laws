@@ -1,0 +1,57 @@
+{
+  "id": "law-748",
+  "slug": "troxler-fading",
+  "name": "Troxler's Fading",
+  "aliases": [
+    "The Troxler effect",
+    "Peripheral fading"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Fix your gaze and hold it still, and unchanging things in the corner of your eye quietly fade from view.",
+  "origin": {
+    "year": 1804,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-922a3cceb21b96cc",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-ed5575a60d12d580",
+    "src-44cedf9c771d9902"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Troxler%27s_fading",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "748",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Ignaz Troxler",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Troxler%27s_fading",
+    "legacyUrl": "lawtome/laws/troxler-fading/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/troxler-fading/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

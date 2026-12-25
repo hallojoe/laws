@@ -1,0 +1,52 @@
+{
+  "id": "law-616",
+  "slug": "the-therapeutic-index",
+  "name": "The Therapeutic Index",
+  "aliases": [
+    "Therapeutic window",
+    "Margin of safety"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "A drug's safety is the gap between the dose that helps and the dose that harms.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fd16ea0326cf0631",
+    "src-6898e68098f7979e"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Therapeutic_index",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "616",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Therapeutic_index",
+    "legacyUrl": "lawtome/laws/the-therapeutic-index/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-therapeutic-index/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

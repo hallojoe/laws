@@ -1,0 +1,54 @@
+{
+  "id": "law-1138",
+  "slug": "the-borel-cantelli-lemma",
+  "name": "The Borel–Cantelli Lemma",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "If the probabilities of a sequence of events sum to a finite value, then almost surely only finitely many of the events occur.",
+  "origin": {
+    "year": 1909,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a7c237e339beddb5",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-227abe862243e44c",
+    "src-c725df4c62e09832"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Borel%E2%80%93Cantelli_lemma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1138",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Émile Borel and Francesco Paolo Cantelli",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Borel%E2%80%93Cantelli_lemma",
+    "legacyUrl": "lawtome/laws/the-borel-cantelli-lemma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-borel-cantelli-lemma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "law-944",
+  "slug": "reliabilism",
+  "name": "Reliabilism",
+  "aliases": [
+    "Process reliabilism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "A belief is justified when it is produced by a reliable, truth-conducive process.",
+  "origin": {
+    "year": 1979,
+    "yearPrecision": "reported",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-8682f809cd199883",
+    "src-1abe08e13e3f2777"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reliabilism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "944",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Reliabilism",
+    "legacyUrl": "lawtome/laws/reliabilism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/reliabilism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

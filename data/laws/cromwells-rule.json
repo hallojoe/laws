@@ -1,0 +1,54 @@
+{
+  "id": "law-089",
+  "slug": "cromwells-rule",
+  "name": "Cromwell's Rule",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "statistics"
+  ],
+  "themes": [],
+  "statement": "Never assign a probability of exactly 0 or 1 to anything that is not logically certain.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-1b8a236f389fb265",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-2fa27e8d9bdb451b",
+    "src-9352f243fa888af5"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cromwell%27s_rule",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "089",
+    "legacyCategory": "statistics",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Oliver Cromwell",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Cromwell%27s_rule",
+    "legacyUrl": "lawtome/laws/cromwells-rule/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/cromwells-rule/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

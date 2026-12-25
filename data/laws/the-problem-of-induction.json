@@ -1,0 +1,57 @@
+{
+  "id": "law-361",
+  "slug": "the-problem-of-induction",
+  "name": "The Problem of Induction",
+  "aliases": [
+    "Hume's problem",
+    "The problem of inductive justification"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "That the future will resemble the past cannot be justified without assuming the very thing in question.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-b4d6b9fe5f7e8770",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-782ffc522df58f10",
+    "src-e5943a48ef66a1fe"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Problem_of_induction",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "361",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": "David Hume",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Problem_of_induction",
+    "legacyUrl": "lawtome/laws/the-problem-of-induction/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-induction/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

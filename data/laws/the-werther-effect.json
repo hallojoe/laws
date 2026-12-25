@@ -1,0 +1,54 @@
+{
+  "id": "law-1086",
+  "slug": "the-werther-effect",
+  "name": "The Werther Effect",
+  "aliases": [],
+  "type": "effect",
+  "typeStatus": "inferred",
+  "domains": [
+    "media"
+  ],
+  "themes": [],
+  "statement": "Widely publicized suicides, especially of celebrities, are followed by a measurable spike in copycat suicides using similar methods.",
+  "origin": {
+    "year": 1974,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-3d09e308ad8a78ae",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-a12d1edc93ef760e",
+    "src-09e7d4d36424a76d"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Copycat_suicide",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1086",
+    "legacyCategory": "media",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Werther (Goethe’s character)",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Copycat_suicide",
+    "legacyUrl": "lawtome/laws/the-werther-effect/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-werther-effect/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "law-929",
+  "slug": "moral-realism",
+  "name": "Moral Realism",
+  "aliases": [
+    "Moral objectivism",
+    "Ethical realism"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "philosophy"
+  ],
+  "themes": [],
+  "statement": "There are objective moral facts: some moral claims are simply true, independent of what anyone thinks.",
+  "origin": {
+    "year": null,
+    "yearPrecision": "unknown",
+    "attributionStatus": "unknown",
+    "contributors": []
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Contested"
+  },
+  "sourceIds": [
+    "src-0fca56af05caaeb5",
+    "src-ac2a7705d40d6db3"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moral_realism",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "929",
+    "legacyCategory": "philosophy",
+    "legacyReliability": "Contested",
+    "legacyNamedAfter": null,
+    "legacySameAs": "https://en.wikipedia.org/wiki/Moral_realism",
+    "legacyUrl": "lawtome/laws/moral-realism/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-realism/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "law-1154",
+  "slug": "anfinsens-dogma",
+  "name": "Anfinsen's Dogma",
+  "aliases": [],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "biology"
+  ],
+  "themes": [],
+  "statement": "A protein's native three-dimensional structure is determined entirely by its amino acid sequence.",
+  "origin": {
+    "year": 1961,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-02190bae755d3464",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-fdaa577f3dfd6265",
+    "src-6baec4ea8f154358"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Anfinsen%27s_dogma",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1154",
+    "legacyCategory": "biology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Christian B. Anfinsen",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Anfinsen%27s_dogma",
+    "legacyUrl": "lawtome/laws/anfinsens-dogma/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/anfinsens-dogma/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

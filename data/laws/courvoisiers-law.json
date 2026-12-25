@@ -1,0 +1,54 @@
+{
+  "id": "law-1175",
+  "slug": "courvoisiers-law",
+  "name": "Courvoisier's Law",
+  "aliases": [],
+  "type": "law",
+  "typeStatus": "inferred",
+  "domains": [
+    "medicine"
+  ],
+  "themes": [],
+  "statement": "A painless, palpably enlarged gallbladder with jaundice is unlikely to be due to gallstones.",
+  "origin": {
+    "year": 1890,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-9367b5cf01a64b91",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Heuristic"
+  },
+  "sourceIds": [
+    "src-503dfe5811c787c2",
+    "src-b550b94edf097fac"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Courvoisier%27s_law",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "1175",
+    "legacyCategory": "medicine",
+    "legacyReliability": "Heuristic",
+    "legacyNamedAfter": "Ludwig Georg Courvoisier",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Courvoisier%27s_law",
+    "legacyUrl": "lawtome/laws/courvoisiers-law/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/courvoisiers-law/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}

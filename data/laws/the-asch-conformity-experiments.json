@@ -1,0 +1,57 @@
+{
+  "id": "law-840",
+  "slug": "the-asch-conformity-experiments",
+  "name": "The Asch Conformity Experiments",
+  "aliases": [
+    "Asch conformity experiment",
+    "Asch line experiments"
+  ],
+  "type": "concept",
+  "typeStatus": "inferred",
+  "domains": [
+    "psychology"
+  ],
+  "themes": [],
+  "statement": "Faced with a group unanimously giving an obviously wrong answer, many people go along with it.",
+  "origin": {
+    "year": 1951,
+    "yearPrecision": "reported",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-798766f3a23ca565",
+        "role": "legacy-attribution"
+      }
+    ]
+  },
+  "evidence": {
+    "type": "unknown",
+    "status": "unreviewed",
+    "legacyClassification": "Empirical"
+  },
+  "sourceIds": [
+    "src-15b90079a52f468f",
+    "src-4232ae82d94dc540"
+  ],
+  "externalLinks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
+      "kind": "reference"
+    }
+  ],
+  "provenance": {
+    "kind": "imported",
+    "datasetId": "law-tome-2026-08-06",
+    "legacyNumber": "840",
+    "legacyCategory": "psychology",
+    "legacyReliability": "Empirical",
+    "legacyNamedAfter": "Solomon Asch",
+    "legacySameAs": "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
+    "legacyUrl": "lawtome/laws/the-asch-conformity-experiments/",
+    "originalPermalink": "https://www.conyso.com/lawtome/laws/the-asch-conformity-experiments/"
+  },
+  "editorial": {
+    "status": "imported",
+    "language": "en"
+  }
+}
