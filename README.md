@@ -1,6 +1,25 @@
-# Evergreen Laws — knowledge base v2
+# The Laws of Things
+
+*Understanding why things work the way they do.*
 
 A structured, extensible catalog of named laws, principles, effects, paradoxes, observations, and mental models. The purpose is to support exploration, cross-disciplinary relationships, and practical explanations, not to suggest every saying is scientifically established.
+
+## Website v1
+
+The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, and two illustrative experiments (Brooks's Law and Amdahl's Law).
+
+Build and serve the site locally with Node.js 22+:
+
+```sh
+npm run build:site
+npm run serve:site
+```
+
+Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Publishing
+
+The included GitHub Pages workflow builds and deploys the static site after changes reach `main`. In **Settings → Pages**, choose **GitHub Actions** as the publishing source; if necessary, manually run the **Deploy website to GitHub Pages** workflow. The default project URL is https://hallojoe.github.io/laws/ (or your configured custom domain). Relative asset paths support project subdirectories. CI runs catalog checks, website unit tests, a Chromium smoke test at desktop and mobile viewport sizes, and uploads a static preview and screenshots.
 
 ## Starting release
 
