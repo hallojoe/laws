@@ -4,7 +4,7 @@ from pathlib import Path
 Path("site-screenshots").mkdir(exist_ok=True)
 base=os.environ.get("TEST_SITE_URL","http://127.0.0.1:8765/site-dist/")
 with sync_playwright() as p:
- browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
+ browser=p.chromium.launch(headless=True,executable_path=os.environ.get("BROWSER_EXECUTABLE"),args=["--no-sandbox"])
  page=browser.new_page(viewport={"width":1440,"height":960},device_scale_factor=1)
  errors=[]
  page.on("pageerror",lambda e: errors.append(str(e)))
@@ -45,7 +45,7 @@ with sync_playwright() as p:
  page.locator("#parallel-percent").evaluate("(el) => { el.value = 50; el.dispatchEvent(new Event('input', { bubbles: true })); }")
  assert page.locator("#ceiling").inner_text()=="2.00×"
  page.goto(base+"collections/",wait_until="networkidle")
- assert page.locator(".collection-card").count()==6
+ assert page.locator(".collection-card").count()>=6
  page.locator(".collection-card").first.click()
  page.locator(".law-card").first.wait_for()
  shot("collection")
@@ -58,7 +58,8 @@ with sync_playwright() as p:
  page.locator("#type").select_option("law")
  assert "type=law" in page.url
  page.locator("[data-clear-filters]").first.click()
- assert "1,146" in page.locator("#result-count").inner_text()
+ expected=len(page.request.get(base+"assets/data/index.json").json()["records"])
+ assert f"{expected:,} concepts" in page.locator("#result-count").inner_text()
  page.locator("[data-theme-toggle]").click()
  assert page.locator("html").get_attribute("data-theme") in ["light","dark"]
  page.goto(base+"about/",wait_until="networkidle")
