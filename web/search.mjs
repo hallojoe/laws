@@ -47,7 +47,7 @@ export function searchRecords(records,query="",filters={}){
         if(best>0)matched++;
         score+=best;
       }
-      if(!score||(!title.includes(q)&&!aliases.includes(q)&&terms.length>2&&matched<Math.ceil(terms.length*.55)))continue;
+      if(!score||(!title.includes(q)&&!aliases.includes(q)&&terms.length>1&&matched<Math.ceil(terms.length*.55)))continue;
       score+=matched*3;
     }
     ranked.push({r,score});

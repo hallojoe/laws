@@ -18,6 +18,8 @@ test("site projection retains every canonical concept, source and relationship",
 test("search supports proper names, aliases, plain-language problems and filters",()=>{
   assert.equal(normalize("Brooks’s Law"),"brookss law");
   assert.equal(searchRecords(index.records,"Brooks' Law")[0].slug,"brooks-law");
+  assert.equal(searchRecords(index.records,"Brooks law")[0].slug,"brooks-law");
+  assert.ok(searchRecords(index.records,"Brooks law").length<20);
   assert.equal(searchRecords(index.records,"mythical man-month")[0].slug,"brooks-law");
   assert.equal(searchRecords(index.records,"Kidlin's Law")[0].slug,"kidlins-law");
   assert.ok(searchRecords(index.records,"adding resources to a delayed project").slice(0,20).some(r=>r.slug==="brooks-law"));
