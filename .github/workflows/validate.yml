@@ -15,3 +15,41 @@ jobs:
       - run: npm run validate
       - run: npm test
       - run: npm run build
+      - run: npm run build:site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website-preview
+          path: site-dist
+          include-hidden-files: true
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build:site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - name: Check browser availability
+        run: |
+          if command -v google-chrome && google-chrome --version; then
+            echo "BROWSER_EXECUTABLE=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            python -m playwright install chromium
+          fi
+      - name: Browser smoke tests (desktop and mobile)
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID"' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/site-dist/ >/dev/null && break; sleep 1; done
+          python tests/browser-smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: website-screenshots
+          path: site-screenshots
+          if-no-files-found: ignore
