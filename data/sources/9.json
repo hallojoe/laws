@@ -994,6 +994,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-9d62889f2d76bdb6",
+    "citation": "EPFL Transport and Mobility Laboratory. Decision Aid Methodologies in Transportation (2014), lecture 1, p. 10. Standard four-node example with flow-dependent travel times and 4,000 travelers.",
+    "url": "https://transp-or.epfl.ch/courses/decisionaid2014/slides/Optimization%201.pdf#page=10",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-9d83665d81dd2adb",
     "citation": "Panpsychism, Internet Encyclopedia of Philosophy. — the view that all things possess some mind-like quality, its history and varieties, and the combination problem.",
     "url": "https://iep.utm.edu/panpsych/",
