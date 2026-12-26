@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "An offensive can be pushed past the point where its strength is spent, turning victory into defeat.",
+  "statement": "Historical concept concerning the point at which additional gains cease to be sustainable as costs and constraints accumulate.",
   "origin": {
     "year": 1832,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-culminating-point-of-victory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Clausewitz's culminating point of victory is a historical strategic concept about the possibility that gains cease to be sustainable as costs and constraints accumulate. It challenges an assumption that further progress will always continue at the same rate or produce further net benefit. Outside its military origin, a useful nonviolent analogy is overextension: a growing initiative can outrun the capacity required to maintain its results.",
+  "mechanism": [
+    "Expansion creates ongoing support and coordination requirements, which may grow independently of the visible initial gains.",
+    "Apparent progress can conceal declining resilience or quality once an organization cannot sustain what it has already committed to."
+  ],
+  "examples": [
+    {
+      "title": "Nonprofit growth",
+      "description": "A volunteer organization opens new branches as requests increase. Staff cannot adequately support the added responsibilities, response quality deteriorates and earlier benefits become harder to maintain."
+    },
+    {
+      "title": "Product expansion",
+      "description": "A small team offers additional integrations after early success. Maintenance and support workloads increase faster than available capacity, leaving less time to improve the core product."
+    }
+  ],
+  "limitations": [
+    "The original idea is not a precisely calculable universal threshold, and the organizational analogy does not reproduce military context.",
+    "Some initiatives expand successfully when sustainable capacity grows with commitments; rising effort alone does not establish overextension."
+  ],
+  "applications": [
+    "Assess the ability to maintain existing commitments and compare the net service value of proposed nonviolent expansion with its ongoing resource burden."
+  ],
+  "questions": [
+    "At what point might adding another commitment undermine the quality of the outcomes we already deliver?"
+  ],
+  "visualizationId": "planning-the-culminating-point-of-victory"
 }

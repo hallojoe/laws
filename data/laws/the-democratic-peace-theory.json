@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Democracies almost never go to war with one another, one of the strongest regularities in international relations.",
+  "statement": "The dyadic democratic-peace hypothesis proposes a lower observed incidence of interstate war between states classified as democracies; evidence and causal explanations remain debated.",
   "origin": {
     "year": 1983,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-a125cdce83af9ff4",
-    "src-688b55ad44f2f6af"
+    "src-688b55ad44f2f6af",
+    "src-7ebaf0ba8be9ffad"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-democratic-peace-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Democratic peace theory is a debated empirical proposition in international-relations research. The widely studied dyadic version concerns a lower observed incidence of interstate war between states classified as democracies, rather than a claim that democracies never participate in war. Institutional constraints, norms of peaceful dispute resolution and mutual expectations are among proposed explanations.",
+  "mechanism": [
+    "Political institutions and domestic accountability may shape how policymakers consider serious disputes, but different theories propose different causal channels.",
+    "Researchers compare state-pair observations while accounting for regime definitions, historical context and alternative explanations such as shared interests and institutions."
+  ],
+  "examples": [
+    {
+      "title": "Comparative research design",
+      "description": "A research team constructs a clearly defined dataset of state-pair years, regime classifications and interstate conflict indicators. It compares rates using the relevant denominator, rather than comparing raw counts from groups of different sizes."
+    },
+    {
+      "title": "Counterexample investigation",
+      "description": "A class studies ambiguous classifications and periods of political transition to see whether conclusions change under reasonable alternative definitions of democracy and conflict."
+    }
+  ],
+  "limitations": [
+    "The finding depends on definitions, data coverage, rare-event measurement and controls for competing explanations; correlation does not establish a causal mechanism.",
+    "The dyadic proposition does not imply democratic states are generally peaceful in all relations or that they cannot engage in violence."
+  ],
+  "applications": [
+    "Examine research methods, competing hypotheses, uncertainty and peaceful diplomatic institutions; distinguish dyadic, monadic and systemic propositions."
+  ],
+  "questions": [
+    "Would the apparent association persist under different reasonable definitions, historical periods and relevant controls?"
+  ],
+  "formula": {
+    "notation": "Observed event rate = event-years / observed pair-years",
+    "description": "Illustrative descriptive rate for clearly defined observations. Different exposure counts, dependence between observations, and confounding require care; a rate difference by itself is not a causal explanation."
+  },
+  "visualizationId": "planning-the-democratic-peace-theory"
 }

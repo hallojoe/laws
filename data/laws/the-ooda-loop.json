@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Whoever cycles through observe, orient, decide, and act faster and truer gets inside the other's decisions.",
+  "statement": "Iteratively observe, orient, decide and act, using feedback to revise judgment instead of relying only on speed.",
   "origin": {
     "year": 1995,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ooda-loop/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The OODA loop, associated with John Boyd, is a model of adaptive decision-making organized around observation, orientation, decision and action. The steps are connected by feedback; orientation combines current information with experience, assumptions and context. In peaceful settings, the framework helps distinguish learning and updating one's understanding from rushing an irreversible decision.",
+  "mechanism": [
+    "New observations can challenge a person's existing interpretation, prompting reorientation rather than rigid adherence to an old plan.",
+    "Actions in an iterative learning process produce feedback that informs the next observation; the stages can overlap rather than follow a fixed linear script."
+  ],
+  "examples": [
+    {
+      "title": "Product usability",
+      "description": "A designer observes users struggling with navigation, considers competing explanations, chooses a small reversible change, tests it and gathers new observations before deciding what to revise next."
+    },
+    {
+      "title": "Study plan",
+      "description": "A learner reviews practice results, identifies which concepts are misunderstood, selects a targeted study exercise and evaluates progress in the next practice session."
+    }
+  ],
+  "limitations": [
+    "The loop is a conceptual model rather than a measured guarantee about decision speed or quality.",
+    "Faster cycles can repeat mistakes if observations are poor or assumptions remain unexamined; irreversible or important decisions may require independent review and more deliberation."
+  ],
+  "applications": [
+    "Use the framework for benign iterative learning, with explicit feedback, reversible experiments and attention to the quality of interpretation."
+  ],
+  "questions": [
+    "What information or assumption would cause us to revise our current understanding before the next decision?"
+  ],
+  "visualizationId": "planning-the-ooda-loop"
 }

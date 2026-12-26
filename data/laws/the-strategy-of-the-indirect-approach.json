@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Defeat the enemy not by attacking their strength head-on, but by dislocating their balance from an unexpected direction.",
+  "statement": "A historical strategic concept associated with Liddell Hart, whose interpretation and effectiveness are debated.",
   "origin": {
     "year": 1929,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-strategy-of-the-indirect-approach/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The indirect approach is a historical strategic concept associated with B. H. Liddell Hart, whose writing emphasized alternatives to treating a carefully defined problem as requiring a direct confrontation. Its historical interpretation and alleged effectiveness have been debated. A separate, nonviolent planning analogy is addressing the underlying constraint rather than repeating an unproductive dispute about symptoms.",
+  "mechanism": [
+    "Different ways of framing a problem can reveal alternative causes and solutions that are missed when only the most visible symptom is considered.",
+    "Historical explanations of outcomes can attribute too much significance to a preferred strategic theory and neglect context and counterexamples."
+  ],
+  "examples": [
+    {
+      "title": "Historical scholarship",
+      "description": "A historian compares Liddell Hart's own presentations with independent accounts and critical scholarship, investigating where the interpretation is supported and where retrospective selection may distort it."
+    },
+    {
+      "title": "Process redesign",
+      "description": "Two teams repeatedly disagree over late handoffs. They jointly examine the shared workflow and adopt a clearer handoff checklist, removing the source of repeated friction instead of escalating their arguments."
+    }
+  ],
+  "limitations": [
+    "Indirect action is not inherently more effective or ethical; transparent direct discussion may be much more appropriate.",
+    "The nonmilitary analogy does not validate historical military claims, and this presentation does not offer guidance for conducting conflict or manipulating opponents."
+  ],
+  "applications": [
+    "Study the concept in its historical context and use collaborative root-cause analysis for peaceful organizational problems."
+  ],
+  "questions": [
+    "Are we treating the visible disagreement as the problem, or can participants jointly improve the process that creates it?"
+  ],
+  "visualizationId": "planning-the-strategy-of-the-indirect-approach"
 }

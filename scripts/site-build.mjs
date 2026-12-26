@@ -56,7 +56,7 @@ export async function buildWebsite(out=join(ROOT,"site-dist")) {
   if(root!==resolve(ROOT,"site-dist"))throw Error("Website output must be site-dist inside the repository");
   const {data,report}=await verify(); const {index,details}=createSiteData(data);
   await rm(root,{recursive:true,force:true}); await mkdir(join(root,"assets","data","concepts"),{recursive:true});
-  for(const name of ["styles.css","app.mjs","search.mjs","contribute.mjs","technology-visuals.mjs","software-visuals.mjs","management-visuals.mjs","engineering-visuals.mjs","favicon.svg"])await copyFile(join(ROOT,"web",name),join(root,"assets",name));
+  for(const name of ["styles.css","app.mjs","search.mjs","contribute.mjs","technology-visuals.mjs","software-visuals.mjs","management-visuals.mjs","engineering-visuals.mjs","planning-visuals.mjs","favicon.svg"])await copyFile(join(ROOT,"web",name),join(root,"assets",name));
   await write(join(root,".nojekyll"),"");
   await write(join(root,"assets","data","index.json"),compact(index));
   await write(join(root,"assets","data","catalog.json"),compact({...data}));

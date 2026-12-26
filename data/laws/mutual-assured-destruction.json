@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "If both sides can annihilate each other even after being struck first, neither dares strike at all.",
+  "statement": "Cold War doctrine hypothesizing that reciprocal vulnerability to catastrophic nuclear retaliation could discourage initiation of nuclear conflict; not a guarantee of peace.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mutual-assured-destruction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mutual assured destruction, often abbreviated MAD, is a historical Cold War concept associated with the idea that reciprocal vulnerability to catastrophic nuclear retaliation could discourage initiation of nuclear conflict. It became part of debates about deterrence and strategic stability. The notion depends on uncertain beliefs about consequences and decision-making; it does not guarantee peace or remove the grave humanitarian consequences of nuclear weapons.",
+  "mechanism": [
+    "The concept's proposed explanation depends on leaders recognizing that a nuclear conflict could have catastrophic consequences for their own societies as well as others.",
+    "Its interpretation is complicated by uncertainty, accidents, failures of communication and the possibility that beliefs or objectives diverge."
+  ],
+  "examples": [
+    {
+      "title": "Cold War scholarship",
+      "description": "A historian examines public strategic debates, diplomatic archives and arms-control discussions to understand how reciprocal vulnerability was understood, while separating public doctrine from actual causal evidence."
+    },
+    {
+      "title": "Humanitarian and ethical analysis",
+      "description": "A policy course contrasts claims about strategic stability with the humanitarian, environmental and moral consequences of a deterrence failure, and examines the role of arms-control institutions in reducing risk."
+    }
+  ],
+  "limitations": [
+    "Absence of nuclear conflict is not proof that the doctrine alone caused restraint; diplomacy, institutions and other circumstances are relevant alternative explanations.",
+    "The catastrophic stakes make assumptions about perfect information and rationality particularly problematic. The concept does not provide operational instructions or an acceptable guarantee of safety."
+  ],
+  "applications": [
+    "Study historical doctrine, disarmament and arms-control debates, humanitarian consequences and uncertainty without turning the concept into strategic recommendations."
+  ],
+  "questions": [
+    "What does the concept assume about decision-makers, and what are the implications if those assumptions fail?"
+  ],
+  "visualizationId": "planning-mutual-assured-destruction"
 }

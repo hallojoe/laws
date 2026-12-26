@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "States act to keep any one power from dominating, so coalitions form against whoever grows too strong.",
+  "statement": "International-relations theories examine how shifts and concentrations of influence relate to diplomatic alignments and institutions.",
   "origin": {
     "year": 1979,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-balance-of-power/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The balance of power is a concept in international-relations theory concerning how distributions of influence and perceptions of dominance relate to state behavior. Different theories emphasize independent political decisions, alliances, institutions and constraints on concentrated power. A relatively balanced distribution is an analytical description, not an assurance of stability or a universal prediction of coalitions.",
+  "mechanism": [
+    "States may interpret changes in relative influence differently depending on their interests, relationships and political institutions.",
+    "Partnerships, diplomatic alignments and institutional arrangements can change as parties reassess autonomy, mutual interests and perceived risks."
+  ],
+  "examples": [
+    {
+      "title": "Regional organization",
+      "description": "In an imagined economic forum, smaller members develop shared procedural rules and collective representation because they want all members, including the largest, to participate under predictable rules."
+    },
+    {
+      "title": "Comparative history",
+      "description": "A researcher compares historical diplomatic alignments with changes in relative economic influence and tests whether common interests, institutions or shared identities explain them better than a simple power-balance account."
+    }
+  ],
+  "limitations": [
+    "Influence is multidimensional and cannot reliably be measured by a single number; perceived and actual influence may diverge.",
+    "States do not always balance against stronger actors, and a balance does not automatically prevent conflict or protect smaller participants."
+  ],
+  "applications": [
+    "Analyze documented diplomatic institutions and competing explanations for cooperation; examine how rules and transparent processes protect autonomy."
+  ],
+  "questions": [
+    "Which interests and institutions besides relative power might explain the observed relationships?"
+  ],
+  "visualizationId": "planning-the-balance-of-power"
 }

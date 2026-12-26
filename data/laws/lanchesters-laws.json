@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Under aimed fire, a force's combat power grows with the square of its numbers, rewarding concentration.",
+  "statement": "Historical mathematical models of aggregate attrition whose implications depend on idealized assumptions about interactions.",
   "origin": {
     "year": 1916,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-ff4f81c65fdb27ac",
-    "src-142172562252846c"
+    "src-142172562252846c",
+    "src-6563067d30102b83"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lanchesters-laws/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lanchester's laws are historical mathematical models of aggregate attrition in military operations research, developed in the early twentieth century. They illustrate how the structure of an assumed model changes its mathematical implications. They treat complicated interactions through highly idealized aggregate variables and are studied here as part of the history and limitations of mathematical modeling, not as a means of evaluating or conducting real-world conflict.",
+  "mechanism": [
+    "Different assumptions concerning the relationship between aggregate quantities and their rates of change lead to different families of mathematical models.",
+    "Reducing a complex situation to a small set of variables makes formal analysis possible but excludes factors whose omission may invalidate the interpretation."
+  ],
+  "examples": [
+    {
+      "title": "History of operations research",
+      "description": "A student reviews Lanchester's published work and its place in the development of quantitative operations research, distinguishing early theoretical abstractions from empirical evidence about actual events."
+    },
+    {
+      "title": "Modeling-method comparison",
+      "description": "A class compares a hypothetical process with a constant removal rate against one whose rate changes as an abstract stock changes. It discusses why fitting a mathematical curve does not establish that its assumptions hold outside the modeled process."
+    }
+  ],
+  "limitations": [
+    "These idealized models omit many conditions relevant to historical outcomes, including human decisions, uncertainty, institutions and civilian consequences.",
+    "Do not interpret the mathematical label or a squared quantity as a measure of real-world effectiveness; the models are not reliable universal predictors and the human consequences of conflict cannot be reduced to aggregate variables."
+  ],
+  "applications": [
+    "Study historical provenance, assumptions, validation and the ethics of quantitative abstraction; compare a model's limits with nonconflict examples of stock-and-flow reasoning."
+  ],
+  "questions": [
+    "Which significant aspects of a complex historical situation disappear when it is reduced to aggregate mathematical variables?"
+  ],
+  "visualizationId": "planning-lanchesters-laws"
 }

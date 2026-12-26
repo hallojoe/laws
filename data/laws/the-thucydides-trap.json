@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "When a rising power threatens to displace a ruling one, the resulting fear makes war dangerously likely.",
+  "statement": "Contested metaphor connecting changes in relative influence to perceived threat and risk of conflict; not a deterministic prediction.",
   "origin": {
     "year": 2012,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-c0b6de2e9b8e0ef8",
-    "src-a8f67dc527b1b85b"
+    "src-a8f67dc527b1b85b",
+    "src-cf566c3d1f3d51f3"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-thucydides-trap/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Thucydides trap is a contested contemporary international-relations metaphor linking shifts in relative power to perceptions of threat and the risk of conflict. It draws on a modern interpretation of Thucydides's account of ancient Greek history and has been advanced by Graham Allison and others. Scholars debate both the historical interpretation and whether comparative case selection supports a predictive theory.",
+  "mechanism": [
+    "Rapid changes in influence may change expectations about future relationships, producing uncertainty or perceived loss of autonomy.",
+    "Political choices, institutions, economic relationships and communication can alter the consequences of changing influence; the metaphor does not determine the outcome."
+  ],
+  "examples": [
+    {
+      "title": "Historical interpretation",
+      "description": "A history seminar examines the ancient source and contrasting modern interpretations, distinguishing what the text states from subsequent generalizations about international politics."
+    },
+    {
+      "title": "Comparative study",
+      "description": "A researcher compares peaceful and conflictual shifts in relative influence, records the criteria for selecting cases and tests whether conclusions change when ambiguous cases are included."
+    }
+  ],
+  "limitations": [
+    "Power transitions do not make war inevitable; causal claims and comparisons remain contested and are sensitive to case selection and definitions.",
+    "The metaphor can obscure local agency, institutions and diplomatic choices, or encourage fatalistic interpretations that impede peaceful alternatives."
+  ],
+  "applications": [
+    "Evaluate the evidence and critique alongside historical context, cooperation, diplomacy and peaceful management of change."
+  ],
+  "questions": [
+    "Would a different case definition, or inclusion of more peaceful transitions, change the conclusion attributed to the metaphor?"
+  ],
+  "visualizationId": "planning-the-thucydides-trap"
 }

@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "You prevent an attack by making its expected cost outweigh any gain, so the adversary chooses restraint.",
+  "statement": "Deterrence theory studies whether anticipated consequences discourage unwanted actions, under uncertain beliefs and circumstances.",
   "origin": {
     "year": 1946,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/deterrence-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Deterrence is a family of political and social theories concerned with whether anticipating adverse consequences discourages an unwanted action. In international relations it is studied as a theory of how expectations shape decisions under uncertainty, not as a guarantee of security. Perceived credibility, interpretation and alternatives matter alongside the consequences themselves.",
+  "mechanism": [
+    "People and institutions make decisions using their beliefs about likely consequences, which may differ from actual consequences.",
+    "Uncertainty, mistrust and competing interests may disrupt assumptions about predictable behavior and create escalation rather than restraint."
+  ],
+  "examples": [
+    {
+      "title": "Historical research",
+      "description": "A scholar examines Cold War diplomatic statements and archival records to understand whether leaders believed restraint was preferable, and compares that interpretation with other explanations for the absence of conflict."
+    },
+    {
+      "title": "Rules in a shared institution",
+      "description": "A university publishes a fair academic integrity policy, provides education and support, and uses an impartial review process. Researchers can ask whether knowledge of predictable rules changes reported behavior while distinguishing deterrence from other influences."
+    }
+  ],
+  "limitations": [
+    "Observing that an unwanted event did not occur cannot establish that deterrence caused its absence; the relevant counterfactual is unobserved.",
+    "Threats and fear can generate misinterpretation, undermine cooperation or make crises more dangerous. Political deterrence theory is descriptive and contested, not a recommended coercive technique."
+  ],
+  "applications": [
+    "Compare documented interpretations, legal and ethical constraints, confidence-building and peaceful prevention when studying claims about deterrence."
+  ],
+  "questions": [
+    "What evidence would distinguish restraint caused by expected consequences from restraint that would have occurred anyway?"
+  ],
+  "visualizationId": "planning-deterrence-theory"
 }

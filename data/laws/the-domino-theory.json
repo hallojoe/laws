@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Let one country fall to an ideology and its neighbours topple in turn, like a row of dominoes.",
+  "statement": "A historical, contested hypothesis that political transitions in one country can lead to similar changes in neighboring countries.",
   "origin": {
     "year": 1954,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-domino-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The domino theory was a Cold War foreign-policy hypothesis proposing that political change in one country could lead to aligned political changes in neighboring countries. It treats transitions as linked rather than independent, an analogy that became influential in political debate but has been widely criticized for oversimplifying differences among societies. Processes of diffusion, independent domestic developments and coincidence need to be distinguished.",
+  "mechanism": [
+    "Ideas, institutions and political movements can spread across borders through communication and relationships, but this is only one possible explanation for similarity.",
+    "Countries have distinct domestic conditions, actors and institutions; shared regional circumstances may produce parallel changes without a causal chain."
+  ],
+  "examples": [
+    {
+      "title": "Historical inquiry",
+      "description": "A researcher compares political transitions in a region and looks for evidence of specific causal connections, shared economic shocks or independent domestic developments instead of assuming adjacency establishes causation."
+    },
+    {
+      "title": "Nonpolitical analogy",
+      "description": "Several neighboring libraries adopt similar catalog systems. Some copy a nearby library's experience while others independently respond to a common software support deadline; similar timing does not demonstrate a single chain of influence."
+    }
+  ],
+  "limitations": [
+    "The falling-domino metaphor is simplistic and not a universal prediction about national political change.",
+    "Historical forecasts may reflect ideological assumptions, selection bias or neglect of local agency; political outcomes should not be inferred mechanically from proximity."
+  ],
+  "applications": [
+    "Study historical claims in context, investigate local evidence and consider alternative explanations before drawing conclusions about diffusion."
+  ],
+  "questions": [
+    "What evidence distinguishes genuine transmission from independent changes caused by shared circumstances?"
+  ],
+  "visualizationId": "planning-the-domino-theory"
 }

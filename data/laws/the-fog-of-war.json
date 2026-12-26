@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "In war, information is pervasively uncertain, so commanders must act on conjecture, not knowledge.",
+  "statement": "Incomplete, delayed or contradictory information creates pervasive uncertainty in conflict.",
   "origin": {
     "year": 1832,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fog-of-war/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The fog of war describes uncertainty, incomplete information and ambiguity surrounding events during conflict, a concept related to Clausewitz's discussion of the limited reliability of information. The phrase is also used metaphorically in complex nonmilitary situations where available reports differ and circumstances change. Knowing the limits of information is distinct from merely accumulating more of it.",
+  "mechanism": [
+    "Observations can be delayed, incomplete, mistaken or reported from different perspectives.",
+    "People interpret ambiguous evidence through existing assumptions; conflicting reports may not be resolvable immediately, even when additional information is available."
+  ],
+  "examples": [
+    {
+      "title": "Service incident",
+      "description": "A team investigating an ordinary software outage receives reports that disagree because they describe different time windows and customer groups. It records confirmed facts, uncertain hypotheses and data gaps rather than treating every report as equivalent."
+    },
+    {
+      "title": "Research reconstruction",
+      "description": "A historian comparing contemporary documents encounters contradictory accounts. The analysis states the source limitations and corroborates claims where possible rather than presenting an uncertain reconstruction as established fact."
+    }
+  ],
+  "limitations": [
+    "Uncertainty does not mean evidence is useless, and some facts can be established with high confidence.",
+    "The metaphor should not imply that lack of knowledge justifies reckless action; ethical and legal responsibilities remain, and the examples do not offer operational conflict guidance."
+  ],
+  "applications": [
+    "Maintain distinctions among verified facts, observations, hypotheses and unknowns in peaceful analysis and incident learning."
+  ],
+  "questions": [
+    "Which reported facts have been independently confirmed, and which depend on assumptions or incomplete observations?"
+  ],
+  "visualizationId": "planning-the-fog-of-war"
 }

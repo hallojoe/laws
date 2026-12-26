@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "One state arming for its own safety makes others feel less safe, spiralling toward conflict no one intended.",
+  "statement": "Perceived defensive actions can produce reciprocal mistrust and reduce both parties' perceived security, even without initially aggressive intentions.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-6f28585dfe270c87",
-    "src-a76bc8558c401907"
+    "src-a76bc8558c401907",
+    "src-10b85613bbd39ee0"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-security-dilemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The security dilemma is a concept in international relations describing how steps taken for one party's perceived security can be interpreted as threatening by another. Reciprocal responses may then diminish mutual confidence even when the original parties sought safety. International-relations scholars study the conditions under which transparency, institutions and cooperation can lessen the dilemma.",
+  "mechanism": [
+    "Inadequate information about intentions can make a party's protective decisions appear inconsistent with peaceful objectives.",
+    "Actions and interpretations feed back into one another, potentially turning mutual concerns into growing mistrust even when common interests remain."
+  ],
+  "examples": [
+    {
+      "title": "Hypothetical diplomacy",
+      "description": "Two governments disagree about the meaning of policy changes intended for domestic protection. A scholarly account contrasts the parties' stated concerns with independent evidence, then examines how dialogue and verification could clarify misunderstandings."
+    },
+    {
+      "title": "Organizational analogy",
+      "description": "Two departments separately introduce stricter document restrictions to protect privacy. Each interprets the other's restriction as unwillingness to collaborate, leading to repeated barriers until they agree on a common access and privacy policy."
+    }
+  ],
+  "limitations": [
+    "Some disagreements reflect actual conflicts of interest or deliberate wrongdoing rather than misunderstanding; the theory is not an explanation for every form of rivalry.",
+    "Perceived intentions cannot be inferred reliably from a single action. Cooperation depends on context, credible safeguards and institutions; it is not guaranteed."
+  ],
+  "applications": [
+    "Analyze documented perceptions, institutional trust, verification and peace-oriented confidence-building while distinguishing genuine conflicts from preventable misunderstandings."
+  ],
+  "questions": [
+    "What evidence would help participants distinguish a shared protective concern from an incompatible objective?"
+  ],
+  "visualizationId": "planning-the-security-dilemma"
 }

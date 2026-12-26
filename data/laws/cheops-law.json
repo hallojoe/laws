@@ -9,7 +9,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Nothing ever gets built on schedule or within budget.",
+  "statement": "Large projects can overrun planned budgets or schedules; early estimates do not guarantee outcomes.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-e77954386e560552",
-    "src-190dca11b7d055c7"
+    "src-190dca11b7d055c7",
+    "src-37b520fd5eb9a5a0"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cheops-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cheops's law is a humorous aphorism about the tendency for large projects to exceed their initial schedule or budget. It draws attention to the difference between an early estimate, a commitment and the eventual outcome. Research on infrastructure projects has documented systematic underestimation in observed samples, but the maxim itself is not a universal empirical law.",
+  "mechanism": [
+    "Initial estimates can omit dependencies, uncertainty, changes in requirements and the time needed to integrate work.",
+    "Optimism, incentives to obtain approval and insufficient contingency may produce forecasts that reflect a desired outcome more than a calibrated expectation."
+  ],
+  "examples": [
+    {
+      "title": "Renovation forecast",
+      "description": "A fictional renovation has a baseline budget of 100 cost units and an eight-week schedule. Unplanned repairs and approval delays add 15 units and two weeks, even though the team completes the agreed work."
+    },
+    {
+      "title": "Scope decision",
+      "description": "A library website is scheduled for a three-week launch based on the known features. An unplanned data migration requires additional work; the team compares a narrower launch with revising the delivery forecast rather than silently treating the old estimate as certain."
+    }
+  ],
+  "limitations": [
+    "Some projects finish on time or under budget; the maxim is deliberately exaggerated and does not specify a probability or magnitude of overrun.",
+    "Cost changes can reflect expanded scope, inflation, reporting conventions or external conditions rather than estimation error alone."
+  ],
+  "applications": [
+    "Use comparable past projects, explicit scope, uncertainty ranges and change control; distinguish baseline estimates from approved resources and current forecasts."
+  ],
+  "questions": [
+    "Which assumption about scope, duration or external dependency is most likely to make the original estimate inaccurate?"
+  ],
+  "formula": {
+    "notation": "Cost variance (%) = (forecast − baseline) / baseline × 100%",
+    "description": "Simple budget accounting for a positive baseline. A negative result indicates a forecast below baseline, not a guarantee of savings. This is not a formula for predicting project overruns."
+  },
+  "visualizationId": "planning-cheops-law"
 }

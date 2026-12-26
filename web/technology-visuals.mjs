@@ -3,6 +3,7 @@
 import { SOFTWARE_VISUALS } from "./software-visuals.mjs";
 import { MANAGEMENT_VISUALS } from "./management-visuals.mjs";
 import { ENGINEERING_VISUALS } from "./engineering-visuals.mjs";
+import { PLANNING_VISUALS } from "./planning-visuals.mjs";
 const fmt=(n,d=2)=>Number(n).toLocaleString("en",{maximumFractionDigits:d});
 const pct=(n,d=1)=>fmt(n*100,d)+"%";
 const ratio=n=>fmt(n)+"×";
@@ -105,7 +106,7 @@ export const TECHNOLOGY_VISUALS={
 
 const escape=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const esc=escape;
-export function getTechnologyVisualization(id){return Object.hasOwn(TECHNOLOGY_VISUALS,id)?TECHNOLOGY_VISUALS[id]:Object.hasOwn(SOFTWARE_VISUALS,id)?SOFTWARE_VISUALS[id]:Object.hasOwn(MANAGEMENT_VISUALS,id)?MANAGEMENT_VISUALS[id]:Object.hasOwn(ENGINEERING_VISUALS,id)?ENGINEERING_VISUALS[id]:null;}
+export function getTechnologyVisualization(id){return Object.hasOwn(TECHNOLOGY_VISUALS,id)?TECHNOLOGY_VISUALS[id]:Object.hasOwn(SOFTWARE_VISUALS,id)?SOFTWARE_VISUALS[id]:Object.hasOwn(MANAGEMENT_VISUALS,id)?MANAGEMENT_VISUALS[id]:Object.hasOwn(ENGINEERING_VISUALS,id)?ENGINEERING_VISUALS[id]:Object.hasOwn(PLANNING_VISUALS,id)?PLANNING_VISUALS[id]:null;}
 export function computeTechnologyVisualization(id,values={}){
  const cfg=getTechnologyVisualization(id);if(!cfg||cfg.kind!=="interactive")return null;
  const chosen={};for(const c of cfg.controls){const raw=Number(values[c.id]??c.value);chosen[c.id]=Number.isFinite(raw)?Math.min(c.max,Math.max(c.min,raw)):c.value;}

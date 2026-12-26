@@ -13,7 +13,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Two players race toward a collision; each wants the other to swerve, and mutual nerve is the worst outcome for both.",
+  "statement": "An anti-coordination game in which each prefers the other to accommodate, yet mutual refusal gives both worse outcomes than mutual accommodation.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-game-of-chicken/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The game of chicken is a two-player anti-coordination model in game theory. Each player prefers the other to accommodate their choice, yet both are worse off if neither accommodates than under mutual accommodation. Under standard payoff inequalities, two asymmetric pure-strategy Nash equilibria exist: one player accommodates and the other does not. The label is studied here through safe, nonviolent resource-allocation examples.",
+  "mechanism": [
+    "Preferences are interdependent because the value of each choice depends on what the other participant chooses.",
+    "The equilibrium structure can differ from a cooperative resolution: stability against a unilateral change does not itself imply fairness or the best joint outcome."
+  ],
+  "examples": [
+    {
+      "title": "Meeting room",
+      "description": "Two teams want the same meeting room. Each prefers keeping its preferred time while the other reschedules, but if neither changes the booking conflict both meetings are disrupted. A scheduling agreement can create a better practical outcome."
+    },
+    {
+      "title": "Project priorities",
+      "description": "Two departments want an analyst's time in the same week. Both could keep their full requests until neither project receives useful attention, or coordinate a fair allocation, change deadlines or find other resources."
+    }
+  ],
+  "limitations": [
+    "The standard game assumes a particular ordering of payoffs and does not represent all disputes; real interactions can allow communication, new options, repeated cooperation and unequal preferences.",
+    "Nash equilibrium is a formal individual-deviation condition, not an ethical recommendation to act aggressively or an instruction to engage in risky behavior."
+  ],
+  "applications": [
+    "Use low-stakes simulations to recognize coordination problems, compare joint outcomes and identify opportunities for consensual solutions."
+  ],
+  "questions": [
+    "Can changing the available choices eliminate the mutually undesirable outcome instead of forcing either party to lose?"
+  ],
+  "visualizationId": "planning-the-game-of-chicken"
 }

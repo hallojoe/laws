@@ -16,9 +16,11 @@
     "personal-growth"
   ],
   "statement": "Building knowledge and judgment can increase opportunities to create value.",
-  "summary": "This is a motivational maxim, not a financial or scientific law.",
+  "summary": "Wilson's law is a contemporary motivational maxim suggesting that developing relevant knowledge and judgment can help people recognize and create opportunities for value. The original source and attribution are uncertain, and knowledge is only one of many factors shaping outcomes. Its useful interpretation is about learning, applying skills and evaluating results, not promising financial gain.",
   "limitations": [
-    "Knowledge does not guarantee income; circumstances, opportunity and execution matter."
+    "Knowledge does not guarantee income; circumstances, opportunity and execution matter.",
+    "The attribution and original formulation are not independently established; this is a motivational saying, not a scientific or financial law.",
+    "Knowledge does not guarantee opportunity, productivity or income; access, resources, institutional conditions and the relevance of skills also matter."
   ],
   "origin": {
     "year": null,
@@ -40,5 +42,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Learning can improve understanding of problems, reveal alternative approaches and reduce the cost of avoidable mistakes.",
+    "Knowledge creates practical value when combined with appropriate opportunities, application, feedback and collaboration."
+  ],
+  "examples": [
+    {
+      "title": "Repair workshop",
+      "description": "A volunteer learns how to diagnose simple equipment faults and documents recurring issues. Applying that knowledge with the appropriate tools and supervision helps the group restore more usable items."
+    },
+    {
+      "title": "Process improvement",
+      "description": "A team studies accessibility testing, incorporates the learning into its review process and gathers user feedback. Its new knowledge becomes valuable through application rather than through accumulating training materials alone."
+    }
+  ],
+  "applications": [
+    "Choose learning goals tied to concrete responsibilities, create safe opportunities to practice and examine feedback about whether the learning helped."
+  ],
+  "questions": [
+    "What useful outcome can this new knowledge improve, and how will we recognize improvement?"
+  ],
+  "visualizationId": "planning-wilsons-law-knowledge"
 }
