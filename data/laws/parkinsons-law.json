@@ -14,7 +14,7 @@
     "time",
     "planning"
   ],
-  "statement": "Work expands so as to fill the time available for its completion.",
+  "statement": "Work can expand to fill the time allocated to it, especially when scope or completion criteria are unclear.",
   "origin": {
     "year": 1955,
     "yearPrecision": "reported",
@@ -58,6 +58,30 @@
     "language": "en"
   },
   "limitations": [
-    "Some tasks require irreducible effort; shorter deadlines do not guarantee equivalent quality."
-  ]
+    "Some tasks require irreducible effort; shorter deadlines do not guarantee equivalent quality.",
+    "Shorter deadlines do not automatically improve productivity; necessary effort, safety, quality and recovery cannot be compressed arbitrarily.",
+    "The original observation is satirical; work can also finish early or exceed a deadline because of real complexity."
+  ],
+  "summary": "Parkinson's law is a satirical observation that tasks and administrative activity can expand to occupy the time made available. Generous deadlines may encourage delay, unnecessary refinement or extra coordination. The saying is a prompt to examine scope and time incentives, not an exact equation for task duration.",
+  "mechanism": [
+    "When completion criteria are vague, additional polishing and approvals can fill unused time.",
+    "Long time allowances may postpone urgency or invite new activities that are not essential to the objective."
+  ],
+  "examples": [
+    {
+      "title": "Status report",
+      "description": "Given two weeks for a routine report, a team adds multiple optional revisions and formatting reviews; with a clear one-day scope, a useful simpler report could be finished sooner."
+    },
+    {
+      "title": "Meeting timebox",
+      "description": "A recurring one-hour meeting continues discussing resolved issues because the room is booked for an hour. A shorter agenda with explicit decision criteria permits an earlier finish."
+    }
+  ],
+  "applications": [
+    "Use clear completion criteria, sensible timeboxes and explicit trade-offs, while preserving sufficient resources for quality."
+  ],
+  "questions": [
+    "Which activities would disappear if the deadline or scope were different, and would that loss matter?"
+  ],
+  "visualizationId": "management-parkinsons-law"
 }

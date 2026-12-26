@@ -14,7 +14,7 @@
     "coordination",
     "motivation"
   ],
-  "statement": "As a group grows, each member pulls less of their own weight.",
+  "statement": "In some collective tasks, average individual effort or output tends to fall as group size increases, even when total group output grows.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -58,8 +58,35 @@
     "status": "draft",
     "language": "en"
   },
-  "summary": "Average effort or output per person can decrease when individuals work in larger groups.",
+  "summary": "The Ringelmann effect describes a reduction in average individual contribution as group size increases in certain collective tasks. Historical rope-pulling research and later experiments distinguish coordination losses from reduced motivation; total group output can still grow while output per person falls.",
   "limitations": [
-    "Total group output can still grow; coordination and motivation may contribute differently by task."
-  ]
+    "Total group output can still grow; coordination and motivation may contribute differently by task.",
+    "The effect depends on task, coordination, incentives and team design; collaboration can create gains beyond the sum of individual contributions.",
+    "Do not interpret the observed group shortfall as evidence that every participant is lazy or that a historical percentage applies universally."
+  ],
+  "mechanism": [
+    "Members may be unable to synchronize effort perfectly as the group grows.",
+    "Reduced identifiability or perceived significance of individual contribution may reduce motivation, although this mechanism is better isolated by social-loafing experiments."
+  ],
+  "examples": [
+    {
+      "title": "Assembly exercise",
+      "description": "Four workers could individually complete ten identical units in a shift. In a coordinated group they complete 34 rather than 40, averaging 8.5 each while still producing more total units than any one worker."
+    },
+    {
+      "title": "Shared task",
+      "description": "A group preparing a presentation spends time coordinating slides and integrating duplicated work; each person's effective output is lower than independent work would imply."
+    }
+  ],
+  "applications": [
+    "Compare per-person and total output, design clear coordination interfaces and distinguish process losses from motivation losses."
+  ],
+  "questions": [
+    "Is lower output per person caused by synchronization, motivation, interdependence or an invalid comparison?"
+  ],
+  "formula": {
+    "notation": "Average contribution = total group output / number of members",
+    "description": "Descriptive arithmetic, not an empirical prediction of individual effort or an adjustment for coordination."
+  },
+  "visualizationId": "management-ringelmann-effect"
 }

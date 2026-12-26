@@ -12,7 +12,7 @@
     "management"
   ],
   "themes": [],
-  "statement": "Each time cumulative production doubles, unit costs fall by a roughly constant percentage.",
+  "statement": "A common empirical model estimates a constant proportional reduction in real unit cost for each doubling of cumulative production.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-experience-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The experience curve models how inflation-adjusted unit cost can decline as cumulative production experience increases. A common representation assumes a constant cost multiplier for each doubling of cumulative output. Learning, process improvement, design standardization and scale-related changes may contribute; the multiplier is estimated for a specific context.",
+  "mechanism": [
+    "Repeated production can reveal opportunities for learning, reducing waste and improving task methods.",
+    "Design and process changes associated with greater cumulative output can reduce resource requirements; scale and experience may be difficult to separate empirically."
+  ],
+  "examples": [
+    {
+      "title": "Assembly line",
+      "description": "With an assumed 80% experience factor and an initial unit cost of 100, a doubling of cumulative production yields a modeled cost of 80, and a second doubling yields 64."
+    },
+    {
+      "title": "Repeated deployment",
+      "description": "A team records delivery effort over repeated installations and finds improvements from reusable tools and documented procedures. It fits an experience curve only if the historical data supports that approximation."
+    }
+  ],
+  "limitations": [
+    "The model is empirical and not a universal cost reduction rule; input prices, quality, technology and product changes can dominate or interrupt the trend.",
+    "Cumulative volume is not the same as production rate, and experience effects are not guaranteed indefinitely or across organizations."
+  ],
+  "applications": [
+    "Estimate the factor using comparable real cost and cumulative production data; test whether the trend remains plausible as conditions change."
+  ],
+  "questions": [
+    "Which observed cost reductions reflect transferable learning, scale, changed input prices or changes in what is measured?"
+  ],
+  "formula": {
+    "notation": "C(Q) = C₀ × r^log₂(Q/Q₀)",
+    "description": "C₀ is the starting real unit cost at cumulative volume Q₀, and r is the fitted fraction of unit cost retained after doubling. Example: r = 0.8 implies a 20% modeled decrease per doubling."
+  },
+  "visualizationId": "management-the-experience-curve"
 }

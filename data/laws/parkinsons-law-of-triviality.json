@@ -14,7 +14,7 @@
     "management"
   ],
   "themes": [],
-  "statement": "The time a committee spends on an item is inversely proportional to the money involved.",
+  "statement": "Committees may spend disproportionate time on familiar, relatively minor issues while neglecting more complex and consequential decisions.",
   "origin": {
     "year": 1957,
     "yearPrecision": "reported",
@@ -54,7 +54,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/parkinsons-law-of-triviality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Parkinson's law of triviality, or bikeshedding, suggests that groups can devote disproportionate attention to familiar, low-impact details while scarcely examining complex, consequential decisions. Ease of participation and confidence can shape discussion more than the decision's significance.",
+  "mechanism": [
+    "Members recognize simple topics and can contribute opinions without specialist knowledge.",
+    "Complex questions may be deferred, accepted on authority or discussed inadequately when preparation is missing."
+  ],
+  "examples": [
+    {
+      "title": "Budget meeting",
+      "description": "A board quickly approves a large architecture contract because few members understand the technical issues, then debates comparatively low-cost office furniture because everyone feels qualified to comment."
+    },
+    {
+      "title": "Release review",
+      "description": "A team spends most of its meeting debating a button color while giving little time to a poorly understood data-recovery plan whose failure would be much more consequential."
+    }
+  ],
+  "limitations": [
+    "A small-looking detail may have large accessibility, safety or stakeholder consequences; cost alone does not determine importance.",
+    "The original inverse-proportional phrasing is satirical rather than a quantitative relationship."
+  ],
+  "applications": [
+    "Allocate discussion time by risk and uncertainty, circulate complex proposals early and use appropriate expertise."
+  ],
+  "questions": [
+    "Is the discussion consuming time because the issue is important or because it is easy to have an opinion about?"
+  ],
+  "visualizationId": "management-parkinsons-law-of-triviality"
 }

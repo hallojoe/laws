@@ -16,9 +16,11 @@
     "accountability"
   ],
   "statement": "Individual effort can fall when contributions are pooled in a group.",
-  "summary": "Experiments suggest that reduced identifiability and motivation can lower effort, separately from coordination losses.",
+  "summary": "Social loafing concerns a possible reduction in individual effort when a person's contribution is pooled with others and less identifiable. Experiments distinguish this motivational effect from coordination losses: people can exert less effort even when synchronization is not the reason for reduced group performance.",
   "limitations": [
-    "Task significance, group identity, individual accountability and task type can reduce or reverse the effect."
+    "Task significance, group identity, individual accountability and task type can reduce or reverse the effect.",
+    "Social loafing varies across individuals, tasks, group norms, culture and identifiability; shared purpose can also increase motivation.",
+    "Reduced group performance alone cannot establish social loafing because coordination, workload or skills may explain it."
   ],
   "origin": {
     "year": 1979,
@@ -45,5 +47,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "When individual contributions are difficult to identify, the perceived link between effort and evaluation may weaken.",
+    "People may believe others will compensate or that their own contribution is less necessary, especially when goals feel unimportant."
+  ],
+  "examples": [
+    {
+      "title": "Shared report",
+      "description": "Several contributors are told to produce a report together without clear responsibilities. Some contribute less than when each section has a named owner and visible acceptance criteria."
+    },
+    {
+      "title": "Volunteer cleanup",
+      "description": "A group divides a shared task into meaningful, visible zones and tracks collective progress. Participants can see how their own work contributes to the common result, reducing ambiguity."
+    }
+  ],
+  "applications": [
+    "Make individual responsibilities and interdependence clear, connect tasks to shared purpose and use fair feedback rather than surveillance as a default."
+  ],
+  "questions": [
+    "Does each team member understand how their individual work changes the group's outcome?"
+  ],
+  "visualizationId": "management-social-loafing"
 }

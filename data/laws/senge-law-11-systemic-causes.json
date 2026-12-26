@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "Recurring outcomes often arise from the system's structure, not merely an individual's faults.",
-  "summary": "Investigate conditions and incentives while retaining appropriate accountability.",
+  "summary": "Recurring undesirable outcomes often reflect the structure of the system, including rules, incentives, information and constraints that shape individual behavior. This principle challenges reflexive blame by asking why the same outcomes persist when different people occupy the same role.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Systemic explanations do not remove individual accountability for misconduct or preventable errors.",
+    "Some failures are genuinely idiosyncratic; test whether the same behavior recurs across people under similar conditions."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Participants respond to the conditions and consequences built into a workflow; repeating incentives can reproduce repeating behavior.",
+    "Replacing individuals without altering the conditions may recreate the same problem."
+  ],
+  "examples": [
+    {
+      "title": "Missed reviews",
+      "description": "Several successive reviewers are blamed for late approvals. Analysis reveals that review work has no allocated time and the incentive system rewards other tasks, producing delay regardless of reviewer."
+    },
+    {
+      "title": "Inaccurate forecasts",
+      "description": "Sales teams repeatedly submit optimistic estimates because bonuses reward ambitious commitments while missed forecasts have little consequence. Aligning the process with evidence addresses the structural incentive."
+    }
+  ],
+  "applications": [
+    "Use blameless fact-finding alongside clear standards, identify structural contributors and assign responsibility for changing them."
+  ],
+  "questions": [
+    "Would another reasonable person in the same conditions be likely to produce a similar result?"
+  ],
+  "visualizationId": "management-senge-law-11-systemic-causes"
 }

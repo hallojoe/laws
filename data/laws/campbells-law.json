@@ -15,7 +15,7 @@
     "incentives",
     "systems-thinking"
   ],
-  "statement": "The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor.",
+  "statement": "When a quantitative social indicator carries high stakes, pressure to alter the indicator or the behavior it measures can weaken its validity and distort the underlying process.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -58,5 +58,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Campbell's law concerns the consequences of using quantitative indicators in social decision-making. As an indicator becomes more important for rewards, penalties or accountability, people may change the practices that generate the indicator, weakening its validity or harming the process it was intended to monitor.",
+  "mechanism": [
+    "High stakes attach incentives to the recorded measure, encouraging selection, manipulation or altered reporting.",
+    "Narrow indicators can reshape the activity itself, displacing valuable outcomes not represented in the measure."
+  ],
+  "examples": [
+    {
+      "title": "Service center",
+      "description": "A support team's bonus depends only on cases closed. Agents close difficult tickets before resolution; the dashboard improves while real customer problems recur."
+    },
+    {
+      "title": "School evaluation",
+      "description": "A fictional school is judged solely by a narrow test. Instruction shifts from broad understanding toward rehearsed items, raising scores without necessarily producing transferable learning."
+    }
+  ],
+  "limitations": [
+    "Indicators may remain useful when they align with the objective, are checked independently and are balanced with context.",
+    "The law warns of pressure and possible distortion, not a claim that every target necessarily produces fraud or harm."
+  ],
+  "applications": [
+    "Separate measurement from rewards when possible, monitor outcomes not merely counts, audit definitions and unintended effects."
+  ],
+  "questions": [
+    "What could a person do to improve the reported number without improving the underlying service?"
+  ],
+  "visualizationId": "management-campbells-law"
 }

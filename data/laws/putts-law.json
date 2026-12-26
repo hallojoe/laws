@@ -9,7 +9,7 @@
     "management"
   ],
   "themes": [],
-  "statement": "Technology is dominated by two types of people: those who understand what they do not manage, and those who manage what they do not understand.",
+  "statement": "A satirical observation that technical authority and technical understanding may become separated in organizations.",
   "origin": {
     "year": 1981,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/putts-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Putt's law is a satirical observation about separation of technical knowledge from managerial authority in technical organizations. The aphorism highlights the risk that those who understand implementation constraints may lack decision rights, while those with authority may lack sufficient context for technical judgment.",
+  "mechanism": [
+    "Organizations can split authority and specialist expertise across reporting lines, making information costly to transfer.",
+    "Promotion structures may move experienced specialists away from technical work or reward presentation over technical judgment."
+  ],
+  "examples": [
+    {
+      "title": "Infrastructure approval",
+      "description": "An engineer identifies a reliability constraint but cannot authorize a change; a budget owner has authority yet receives only a simplified summary of the trade-offs."
+    },
+    {
+      "title": "Product roadmap",
+      "description": "A steering committee commits to dates without involving the specialists who understand migration dependencies. A structured technical review reveals the assumptions before the commitment is finalized."
+    }
+  ],
+  "limitations": [
+    "The maxim is satire, not proof that managers lack expertise or specialists lack authority; capable technical managers are common.",
+    "Specialization and delegation are useful when decision-makers have access to relevant evidence and accountability."
+  ],
+  "applications": [
+    "Create clear technical decision rights, involve expertise early and maintain credible technical career paths."
+  ],
+  "questions": [
+    "Do the people deciding have access to the people and evidence needed to understand the technical trade-offs?"
+  ],
+  "visualizationId": "management-putts-law"
 }

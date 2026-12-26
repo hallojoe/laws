@@ -18,9 +18,11 @@
     "incentives"
   ],
   "statement": "Purposeful actions can have effects that were not anticipated by their designers.",
-  "summary": "Interactions, incomplete knowledge and changing incentives may produce indirect effects.",
+  "summary": "The principle of unintended consequences recognizes that purposeful actions can produce effects that were not anticipated by their designers. Merton's analysis emphasizes limited knowledge, error, competing interests and the way social systems respond to action. Unanticipated effects can be beneficial, harmful or neutral.",
   "limitations": [
-    "Unanticipated consequences can be beneficial, harmful or neutral; not every consequence is unknowable."
+    "Unanticipated consequences can be beneficial, harmful or neutral; not every consequence is unknowable.",
+    "Unintended does not necessarily mean unpredictable in principle or harmful; some effects can be anticipated with better analysis.",
+    "Not all later outcomes are caused by the policy; distinguish causal evidence from coincidence."
   ],
   "origin": {
     "year": 1936,
@@ -48,5 +50,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "People adapt their behavior in response to new incentives and rules, changing the setting in which the action operates.",
+    "Indirect effects and delays propagate through interacting parts of the system beyond the initial goal."
+  ],
+  "examples": [
+    {
+      "title": "Meeting-free day",
+      "description": "A policy creates protected focus time on Wednesday. Some teams shift all coordination to Tuesday and Thursday, creating congestion and delayed decisions on those days."
+    },
+    {
+      "title": "Remote onboarding",
+      "description": "A library of onboarding videos reduces repeated introductions but also gives employees a searchable reference that helps established staff learn unfamiliar processes, an unplanned benefit."
+    }
+  ],
+  "applications": [
+    "Map stakeholders, feedback and second-order effects, use reversible pilots and monitor outcome changes over time."
+  ],
+  "questions": [
+    "Who may respond differently once this policy is introduced, and what will that response change?"
+  ],
+  "visualizationId": "management-law-of-unintended-consequences"
 }

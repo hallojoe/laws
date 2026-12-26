@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "A small, well-placed change can have a large systemic effect.",
-  "summary": "Seek the mechanism with the greatest influence on the goal.",
+  "summary": "Leverage means finding a change whose position in the system gives it a disproportionate effect on the outcome. Rather than assuming bigger interventions yield bigger improvements, identify high-influence rules, information flows, constraints or feedback loops.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Leverage points may be difficult to identify and can create unintended effects; small interventions are not automatically high impact.",
+    "Some problems require substantial resources, infrastructure or long-term investment."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "A structural change can influence many downstream decisions without treating each symptom individually.",
+    "Better information or altered incentives can change repeated behavior at its source."
+  ],
+  "examples": [
+    {
+      "title": "Demand visibility",
+      "description": "A distributor repeatedly corrects replenishment errors downstream. Sharing reliable actual sales and inventory information with planners reduces the need for many separate manual corrections."
+    },
+    {
+      "title": "Decision rights",
+      "description": "A release waits days for several redundant approvals. Assigning clear authority for low-risk changes removes a repeated delay without increasing the number of staff."
+    }
+  ],
+  "applications": [
+    "Identify a recurring feedback loop, test a small structural intervention and monitor system-wide effects before scaling."
+  ],
+  "questions": [
+    "Which rule, information flow or constraint influences the largest number of recurring decisions?"
+  ],
+  "visualizationId": "management-senge-law-8-leverage"
 }

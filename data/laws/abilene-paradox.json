@@ -16,9 +16,11 @@
     "conformity"
   ],
   "statement": "A group can collectively choose a course of action that each member privately opposes.",
-  "summary": "People misread one another's preferences and suppress their own disagreements, producing false consensus.",
+  "summary": "The Abilene paradox occurs when a group agrees to an action that none of its members actually wants because each mistakenly believes the others favor it. The failure is not simply disagreement or bad judgment: the group has failed to communicate its real agreement to avoid the action.",
   "limitations": [
-    "Not all compromise or agreement is false consensus."
+    "Not all compromise or agreement is false consensus.",
+    "Silence can reflect uncertainty, genuine consent or indifference; the paradox requires a mismatch between private preferences and the chosen action.",
+    "It differs from groupthink, where cohesive pressure may also change members' judgments or suppress scrutiny; not every unanimous decision is false consensus."
   ],
   "origin": {
     "year": 1974,
@@ -45,5 +47,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "People infer others' preferences from silence, deference or polite assent.",
+    "Fear of seeming difficult or disloyal discourages disclosure of private objections."
+  ],
+  "examples": [
+    {
+      "title": "Unwanted workshop",
+      "description": "Four colleagues individually prefer a weekday session but accept a Saturday workshop because each thinks the others want it. An anonymous poll reveals unanimous preference for a weekday."
+    },
+    {
+      "title": "Unnecessary purchase",
+      "description": "A committee renews an unwanted software license because each member assumes another relies on it. Asking everyone to name their actual use reveals nobody needs it."
+    }
+  ],
+  "applications": [
+    "Collect independent preferences before announcing a group decision; normalize disagreement and explicitly check assumptions about others' wishes."
+  ],
+  "questions": [
+    "If everyone privately chose their preferred option, would the public decision change?"
+  ],
+  "visualizationId": "management-abilene-paradox"
 }

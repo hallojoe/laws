@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "Trying to accelerate beyond a system's sustainable pace can lead to slower overall progress.",
-  "summary": "Account for congestion, rework and capacity constraints.",
+  "summary": "Pushing a system beyond its sustainable capacity can slow overall progress through congestion, excessive work in progress, handoffs or rework. The aim is to optimize completed, useful results rather than maximize the apparent speed or utilization of every part.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "A sustainable capacity depends on variability, quality and workload; not all acceleration causes problems.",
+    "Adding real capacity, reducing work or redesigning the flow can produce genuine speed improvements."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "When arrivals temporarily exceed service capacity, unfinished work accumulates and waiting increases.",
+    "Rushing interdependent work can increase defects and rework, adding demand to already constrained resources."
+  ],
+  "examples": [
+    {
+      "title": "Approval queue",
+      "description": "A department submits 30 requests each day to a stage that completes 20. Although upstream output looks faster, the backlog grows by ten daily and end-to-end delay rises."
+    },
+    {
+      "title": "Concurrent projects",
+      "description": "A team starts six projects at once to appear responsive, but scarce reviewers must repeatedly switch contexts. Limiting active work allows several projects to finish earlier."
+    }
+  ],
+  "applications": [
+    "Track completion rate, queue length and lead time; regulate work entering constrained stages and address actual bottlenecks."
+  ],
+  "questions": [
+    "Are we increasing the rate of completed work, or merely starting more work than the system can finish?"
+  ],
+  "visualizationId": "management-senge-law-6-speed-and-delay"
 }

@@ -20,9 +20,11 @@
     "throughput"
   ],
   "statement": "Improve overall performance by identifying and addressing the constraints on the system's goal.",
-  "summary": "Local improvements are not equivalent to improving system-wide throughput.",
+  "summary": "The theory of constraints is a management framework for improving a system's performance relative to its goal by focusing on the factor that currently limits that performance. Its five focusing steps emphasize finding the constraint, using its available capacity well, aligning other activities, increasing constraint capacity if necessary and repeating when the constraint shifts.",
   "limitations": [
-    "A constraint can move over time and may be market demand or policy rather than physical capacity."
+    "A constraint can move over time and may be market demand or policy rather than physical capacity.",
+    "Real constraints can involve market demand, policies, resources, variability or multiple interacting bottlenecks, not merely a single slow machine.",
+    "Safety, quality, resilience and employee well-being remain constraints; maximizing throughput alone is not always the appropriate goal."
   ],
   "origin": {
     "year": 1984,
@@ -41,7 +43,8 @@
   },
   "sourceIds": [
     "src-d3b7ef6823132a06",
-    "src-447109e5657804af"
+    "src-447109e5657804af",
+    "src-6d6a98e9ca7a6a44"
   ],
   "externalLinks": [],
   "provenance": {
@@ -50,5 +53,30 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "For a simple serial process, the slowest effective stage limits steady-state throughput under sufficient demand and input supply.",
+    "Extra capacity at nonconstraints can increase queues or idle resources without improving completed output."
+  ],
+  "examples": [
+    {
+      "title": "Production line",
+      "description": "Three stages can process 12, 8 and 10 units per hour. In a simplified steady-state line, throughput cannot exceed eight. Improving the first stage alone does not raise that ceiling."
+    },
+    {
+      "title": "Release process",
+      "description": "A software team generates changes much faster than a necessary review stage can accept them. Reducing unnecessary reviewer work or increasing review capacity may improve release throughput more than adding developers."
+    }
+  ],
+  "applications": [
+    "Define the goal and system boundary, identify the constraint, exploit and subordinate to it, elevate it if worthwhile, then reassess."
+  ],
+  "questions": [
+    "If we improved this stage, would more useful work actually leave the entire system?"
+  ],
+  "formula": {
+    "notation": "Throughput ≤ min(c₁, c₂, …, cₙ)",
+    "description": "Ideal serial flow under sufficient input and demand, with stage capacities measured in comparable units; actual throughput can be lower."
+  },
+  "visualizationId": "management-theory-of-constraints"
 }

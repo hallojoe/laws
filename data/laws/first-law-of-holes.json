@@ -18,9 +18,11 @@
     "failure"
   ],
   "statement": "When an action worsens a difficult situation, stop repeating it.",
-  "summary": "Pause an escalating commitment and reconsider the mechanism creating the harm.",
+  "summary": "The first law of holes is a practical stopping rule: if repeating a course of action is predictably worsening a situation, pause and reassess before committing further resources. It is closely related to recognizing escalation of commitment and distinguishing sunk costs from future consequences.",
   "limitations": [
-    "Some short-term costs are necessary for long-term recovery; assess the actual mechanism."
+    "Some short-term costs are necessary for long-term recovery; assess the actual mechanism.",
+    "Stopping immediately may be unsafe or costly when a process needs orderly shutdown or when temporary deterioration is expected.",
+    "A lack of immediate results is not sufficient proof of harm; judge evidence, alternatives, reversibility and future costs."
   ],
   "origin": {
     "year": null,
@@ -48,5 +50,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Past investment can create pressure to justify an existing decision even when new evidence contradicts it.",
+    "The action may feed the very problem it is intended to resolve, creating a reinforcing loop."
+  ],
+  "examples": [
+    {
+      "title": "Failed migration",
+      "description": "Repeated attempts at a rushed data migration produce more inconsistent records. The team stops, restores a known state and investigates the underlying mismatch before retrying."
+    },
+    {
+      "title": "Ineffective campaign",
+      "description": "A team increases spending on an initiative whose pilot produced no relevant engagement. They pause, review audience fit and test a different approach before committing another budget."
+    }
+  ],
+  "applications": [
+    "Define stop conditions before a project begins and schedule independent reassessment when they are triggered."
+  ],
+  "questions": [
+    "What evidence would convince us to change course rather than spend more defending the original decision?"
+  ],
+  "visualizationId": "management-first-law-of-holes"
 }

@@ -12,7 +12,7 @@
     "management"
   ],
   "themes": [],
-  "statement": "Small wobbles in consumer demand swell into ever-larger swings in orders as they travel up a supply chain.",
+  "statement": "Variability in orders can become amplified upstream in supply chains relative to end-customer demand.",
   "origin": {
     "year": 1997,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bullwhip-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The bullwhip effect describes amplification of order variability as demand information travels upstream through a supply chain. Relatively small changes in consumer purchases can induce larger changes in retailer, distributor and manufacturer orders as each stage reacts to incomplete information and its inventory policy.",
+  "mechanism": [
+    "Forecast updating, order batching, price fluctuations and shortage-related ordering can amplify upstream reactions.",
+    "Long replenishment lead times and limited visibility may cause each stage to adjust both replenishment and desired inventory in response to perceived demand shifts."
+  ],
+  "examples": [
+    {
+      "title": "Replenishment",
+      "description": "Customer demand rises from 100 to 110 units. A retailer orders 120 to rebuild its expected coverage; the distributor responds to the order increase rather than actual consumption and orders 140 in a simplified illustration."
+    },
+    {
+      "title": "Bulk promotion",
+      "description": "A temporary discount encourages retailers to purchase stock earlier than they otherwise would. Suppliers interpret the spike as increased underlying consumption and later face an order trough."
+    }
+  ],
+  "limitations": [
+    "Amplification is not inevitable; shared demand visibility, shorter lead times and smoother ordering policies can reduce it.",
+    "The precise size or variance ratio depends on demand, lead times, order rules and stage interactions; a toy one-period example is not an empirical measurement of variance."
+  ],
+  "applications": [
+    "Share actual consumption and inventory information, investigate forecast and batch policies, and compare the variance of upstream orders to end-customer demand over a suitable window."
+  ],
+  "questions": [
+    "Are upstream teams responding to genuine consumption or to the ordering adjustments of downstream teams?"
+  ],
+  "formula": {
+    "notation": "Bullwhip ratio = Var(upstream orders) / Var(end-customer demand)",
+    "description": "For comparable time intervals, units and a nonzero demand variance. A ratio above 1 indicates amplification for the chosen stage and series; a one-period change is not a variance ratio."
+  },
+  "visualizationId": "management-the-bullwhip-effect"
 }

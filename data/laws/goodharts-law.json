@@ -60,8 +60,31 @@
     "status": "draft",
     "language": "en"
   },
-  "summary": "Performance metrics can lose their informative value if agents optimize the metric rather than the underlying objective.",
+  "summary": "Goodhart's law warns that a measure can lose its usefulness as a proxy for a goal when decision-makers optimize the measure itself. The original observation concerned monetary policy; later formulations generalize the problem of targets and measurement across organizations.",
   "limitations": [
-    "A well-designed measure can remain useful when combined with other evidence and reviewed regularly."
-  ]
+    "A well-designed measure can remain useful when combined with other evidence and reviewed regularly.",
+    "A metric can remain informative if the relationship to the goal is robust and monitored; targeting does not always invalidate it.",
+    "Goodhart effects include more than deliberate gaming, such as selecting extreme proxy values where measurement noise is large."
+  ],
+  "mechanism": [
+    "Selection for high proxy values can select unusual cases where the proxy and the real goal diverge.",
+    "People can adapt their behavior to exploit measurement definitions rather than improve the intended outcome."
+  ],
+  "examples": [
+    {
+      "title": "Software output",
+      "description": "A team is evaluated by number of completed tickets, so it splits modest work into many small tickets. Ticket counts rise while the amount of delivered value remains similar."
+    },
+    {
+      "title": "Support response",
+      "description": "A department rewards first-response speed. Agents send immediate generic acknowledgments, reducing measured response time without necessarily resolving questions sooner."
+    }
+  ],
+  "applications": [
+    "Use multiple outcome measures, monitor the proxy-goal relationship and investigate surprising metric improvements."
+  ],
+  "questions": [
+    "If we maximize this metric, under what conditions could the actual goal get worse?"
+  ],
+  "visualizationId": "management-goodharts-law"
 }

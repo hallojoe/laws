@@ -15,9 +15,11 @@
     "risk"
   ],
   "statement": "Foregoing planning can make successful execution less likely.",
-  "summary": "Planning exposes dependencies, risks, responsibilities and resource constraints.",
+  "summary": "Lakein's law is a planning maxim emphasizing that failing to consider goals, dependencies, risks and resource needs can make successful execution less likely. Planning is useful when it prepares action and exposes uncertainty, not when it attempts to predict every detail.",
   "limitations": [
-    "Overplanning can delay feedback; the appropriate amount depends on uncertainty and reversibility."
+    "Overplanning can delay feedback; the appropriate amount depends on uncertainty and reversibility.",
+    "Plans are hypotheses, not guarantees; detailed advance plans may become obsolete when uncertainty is high.",
+    "Excessive planning can postpone learning and execution, while exploratory work may benefit from short planning cycles."
   ],
   "origin": {
     "year": null,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Thinking through dependencies reveals decisions and resources needed before execution.",
+    "Explicit priorities and contingencies reduce avoidable surprises and help teams adapt when assumptions change."
+  ],
+  "examples": [
+    {
+      "title": "Conference setup",
+      "description": "Organizers map venue access, speaker availability and audiovisual dependencies before the event; a backup equipment arrangement prevents a predictable disruption."
+    },
+    {
+      "title": "Software migration",
+      "description": "A project team identifies backups, validation criteria and rollback responsibilities in advance, making it easier to respond if the migration fails."
+    }
+  ],
+  "applications": [
+    "Create a lightweight plan with milestones, owners, assumptions and decision points; update it as evidence arrives."
+  ],
+  "questions": [
+    "What foreseeable obstacle would be much harder to resolve if we discovered it only during execution?"
+  ],
+  "visualizationId": "management-lakeins-law"
 }

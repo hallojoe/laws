@@ -14,9 +14,11 @@
     "productivity"
   ],
   "statement": "Accepting a task entails taking responsibility for finding an effective way to accomplish it.",
-  "summary": "The emphasis is on initiative rather than waiting for exhaustive instructions.",
+  "summary": "Gilbert's law is an informal responsibility heuristic: accepting a task involves actively working out how to achieve its intended outcome rather than waiting for exhaustive instructions. It encourages constructive initiative, clarification and timely escalation within one's actual authority.",
   "limitations": [
-    "Responsibility must be paired with authority, resources and clear constraints."
+    "Responsibility must be paired with authority, resources and clear constraints.",
+    "The saying is informally attributed and should not be treated as a verified scientific law.",
+    "Personal responsibility does not replace clear assignments, safe conditions, realistic resources or management accountability."
   ],
   "origin": {
     "year": null,
@@ -38,5 +40,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Ownership encourages identification of missing information, dependencies and next steps.",
+    "Early communication helps managers resolve obstacles that the individual cannot remove independently."
+  ],
+  "examples": [
+    {
+      "title": "Blocked report",
+      "description": "An employee discovers the necessary data is unavailable. Instead of silently missing the deadline, they identify the data owner, ask for access and agree on a revised delivery plan."
+    },
+    {
+      "title": "Unclear customer request",
+      "description": "A support specialist clarifies the desired outcome, documents assumptions and proposes a testable solution instead of mechanically following an ambiguous instruction."
+    }
+  ],
+  "applications": [
+    "Agree on the outcome and decision rights, then identify the next action and escalate blockers promptly."
+  ],
+  "questions": [
+    "What can I do within my authority, and which dependency requires assistance or a decision?"
+  ],
+  "visualizationId": "management-gilberts-law"
 }
