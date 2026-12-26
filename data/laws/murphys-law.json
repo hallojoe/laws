@@ -33,7 +33,8 @@
   "sourceIds": [
     "src-ea32292404506296",
     "src-a4030ec4d9010512",
-    "src-91b70b7fdc99381d"
+    "src-91b70b7fdc99381d",
+    "src-cc8db8e0d2a0a3e3"
   ],
   "externalLinks": [
     {
@@ -57,6 +58,34 @@
     "language": "en"
   },
   "limitations": [
-    "Recognize failure modes rather than treating bad outcomes as inevitable."
-  ]
+    "Recognize failure modes rather than treating bad outcomes as inevitable.",
+    "The aphorism is not a mathematical theorem or a quantified probability of failure; many possible failures never occur.",
+    "Preparation has costs, and excessive pessimism can waste resources. Prioritize plausible, consequential failure modes using evidence rather than attempting to prevent every imaginable problem."
+  ],
+  "summary": "Murphy's law is a humorous reminder that feasible failure modes deserve attention instead of assuming everything will follow the preferred path. It is associated with engineering and reliability culture, with variants and contested origin stories. Its value lies in prompting explicit checks, safeguards and recovery plans, not in claiming that every possible failure is certain.",
+  "mechanism": [
+    "Complex systems contain dependencies and interactions that can fail in ways a happy-path plan does not represent.",
+    "Small overlooked assumptions can become consequential when several tasks rely on them and no alternative exists."
+  ],
+  "examples": [
+    {
+      "title": "Presentation backup",
+      "description": "A presenter tests the room's adapter, stores a local copy of the slides and confirms a fallback way to present them. An unreliable connection no longer makes the entire session depend on one assumption."
+    },
+    {
+      "title": "Event registration",
+      "description": "Organizers rehearse the check-in workflow, verify attendee lists and keep a documented fallback for brief service outages. A failure is treated as a recoverable condition rather than proof of inevitability."
+    }
+  ],
+  "applications": [
+    "Use a proportionate failure-mode review, independent checks for critical assumptions and a rehearsed recovery plan."
+  ],
+  "questions": [
+    "Which plausible failure would most disrupt the intended outcome, and how would we know that recovery is ready?"
+  ],
+  "formula": {
+    "notation": "P(at least one failure) = 1 − (1 − p)ⁿ",
+    "description": "Illustrative probability calculation only, assuming n independent steps each with the same failure probability p. This is not Murphy's Law as a mathematical theorem."
+  },
+  "visualizationId": "planning-murphys-law"
 }

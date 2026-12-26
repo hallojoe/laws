@@ -13,10 +13,12 @@
     "decision-making",
     "uncertainty"
   ],
-  "statement": "Avoid making a decision before it is necessary.",
-  "summary": "Deferring a reversible decision can preserve options while gathering relevant information.",
+  "statement": "Defer irreversible choices when useful information is forthcoming and waiting preserves viable options, unless delay imposes greater costs.",
+  "summary": "Falkland's law is an informal decision-making maxim encouraging people to avoid prematurely fixing a choice while useful information remains forthcoming. Its core distinction is between planned deferral that preserves alternatives and passive delay that consumes time or makes options unavailable. The right moment depends on the decision's deadline, reversibility and information value.",
   "limitations": [
-    "Waiting can create real costs or foreclose opportunities; some decisions are time-sensitive."
+    "Waiting can create real costs or foreclose opportunities; some decisions are time-sensitive.",
+    "The historical attribution behind the maxim is uncertain; it should be read as a planning heuristic rather than an established law.",
+    "Waiting is not inherently better; safety obligations, expiring options, long lead times and the need for coordinated work can justify earlier action."
   ],
   "origin": {
     "year": null,
@@ -38,5 +40,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Irreversible commitments can narrow options before key uncertainties are resolved.",
+    "Waiting may permit learning, but it can also reduce available alternatives or create costs, so the value of waiting must be compared with the cost of delay."
+  ],
+  "examples": [
+    {
+      "title": "Procurement selection",
+      "description": "A team expects a vendor compatibility test one week before the latest safe purchasing date. It defers selecting a vendor until results are available while keeping viable alternatives open."
+    },
+    {
+      "title": "Room reservation",
+      "description": "A venue must be booked several months before an event because spaces are limited. Although the exact program is undecided, reserving a cancellable room early preserves options more effectively than simply waiting."
+    }
+  ],
+  "applications": [
+    "Identify the latest responsible decision date, information to obtain before it and the reversibility of each choice."
+  ],
+  "questions": [
+    "Will waiting actually produce useful information or merely remove time and options?"
+  ],
+  "visualizationId": "planning-falklands-law"
 }

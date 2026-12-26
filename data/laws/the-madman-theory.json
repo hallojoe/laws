@@ -12,7 +12,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "Seem unhinged enough to do the unthinkable, and adversaries may back down from threats a rational leader could never make credible.",
+  "statement": "Contested historical hypothesis that perceptions of unpredictability may affect political expectations, with risks of misunderstanding and escalation.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-c677f996c4eb4e10",
-    "src-e5685a32f0028c50"
+    "src-e5685a32f0028c50",
+    "src-7455d48c0c9fac83"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-madman-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The madman theory is a controversial historical hypothesis in political science concerning whether perceptions of a leader's unpredictability influence other actors' expectations. It is associated with scholarly interpretations of Cold War diplomacy. Historical evidence and experimental research differ in their assessment of its effects; the concept is not an endorsed method of persuasion or leadership.",
+  "mechanism": [
+    "A decision-maker's beliefs about another actor's intentions may differ from the actor's stated or actual intentions.",
+    "Perceived unpredictability may also weaken trust, increase misinterpretation, create political costs and make peaceful communication harder."
+  ],
+  "examples": [
+    {
+      "title": "Archival inquiry",
+      "description": "A scholar examines historical diplomatic correspondence and public statements to evaluate if perceptions of unpredictability played a role in an outcome, while comparing competing explanations and preserving uncertainty."
+    },
+    {
+      "title": "Research interpretation",
+      "description": "A methods course evaluates published survey experiments on perceptions of unpredictability, distinguishing responses in a hypothetical scenario from evidence of actual international outcomes and assessing limits to generalization."
+    }
+  ],
+  "limitations": [
+    "Claims about effectiveness are debated and depend on evidence, definitions and context; reported intent is not proof of causal impact.",
+    "Miscalculation, escalation and loss of trust are significant risks. The concept is descriptive historical scholarship, not advice to simulate irrationality or make threats."
+  ],
+  "applications": [
+    "Study the historical record and research design critically, paying attention to trust, de-escalation and peaceful communication."
+  ],
+  "questions": [
+    "Can a study separate observed perceptions and their consequences from assumptions about a leader's motives?"
+  ],
+  "visualizationId": "planning-the-madman-theory"
 }

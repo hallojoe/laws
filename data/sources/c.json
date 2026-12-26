@@ -763,6 +763,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-cc8db8e0d2a0a3e3",
+    "citation": "NASA Aviation Safety Reporting System. CALLBACK No. 381 (October 2011). Murphy’s Law in a safety-reporting context.",
+    "url": "https://asrs.arc.nasa.gov/publications/callback/cb_381.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ccb1efbb185b8a55",
     "citation": "Two-hit hypothesis, Wikipedia. — Knudson’s 1971 origin, the inherited-versus-sporadic mechanism, the 1998 Lasker Award, and related concepts.",
     "url": "https://en.wikipedia.org/wiki/Two-hit_hypothesis",
@@ -915,6 +922,13 @@
     "url": "https://en.wikipedia.org/wiki/Egon_Pearson",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cf566c3d1f3d51f3",
+    "citation": "Scobell, A. (2022). Review of Steve Chan, Thucydides’s Trap? Political Science Quarterly, 137(2), 405–406. Discusses an alternative interpretation of the metaphor.",
+    "url": "https://www.psqonline.org/article.cfm?IDArticle=20313",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cf7ee81d8e8fda2b",

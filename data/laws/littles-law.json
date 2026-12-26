@@ -9,7 +9,7 @@
     "planning"
   ],
   "themes": [],
-  "statement": "How crowded a system is equals how fast things arrive times how long they stay.",
+  "statement": "For a consistent, stable long-run system, the average number in the system equals the average flow rate times the average time in the system.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/littles-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Little's law is a relationship between average work in a system, average flow rate and average time spent within its boundary. In consistent, stable long-run conditions, average number in the system L equals the arrival or departure rate λ multiplied by average time W. The relationship is broad and does not require a particular arrival-time or service-time distribution under the relevant long-run assumptions.",
+  "mechanism": [
+    "Every item contributes to occupancy for the duration it remains inside the defined boundary.",
+    "Summing those durations across items and dividing by total observation time yields average occupancy; counting the same completed flow and its average duration produces the same result under consistent long-run conditions."
+  ],
+  "examples": [
+    {
+      "title": "Service desk",
+      "description": "A stable support process completes 20 requests per working day, and requests spend an average of three working days in its defined boundary. The average number of open requests inside that boundary is 60."
+    },
+    {
+      "title": "Software delivery",
+      "description": "A team finishes an average of five work items per week, and an item spends two weeks between starting and finishing. Average in-progress inventory is ten items if the observed process is stable and all quantities use the same boundary."
+    }
+  ],
+  "limitations": [
+    "The formula relates long-run averages, not arbitrary snapshots; a growing backlog or inconsistent cohorts can make naive short-window estimates misleading.",
+    "It does not specify the distribution of waiting times, prove that limiting work in progress always improves flow, or identify causal effects by itself."
+  ],
+  "applications": [
+    "Choose consistent units, start and finish boundaries, and a representative observation window; use the identity to check flow measurements and investigate bottlenecks."
+  ],
+  "questions": [
+    "Do throughput, work in progress and lead time all refer to the same population and system boundary?"
+  ],
+  "formula": {
+    "notation": "L = λW",
+    "description": "L is the long-run mean number of items within the system, λ the mean flow rate (items per unit time), and W the mean residence time including waiting (in the corresponding unit). Consistent boundaries and well-defined finite long-run averages are required."
+  },
+  "visualizationId": "planning-littles-law"
 }
