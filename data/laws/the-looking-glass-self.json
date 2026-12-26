@@ -11,7 +11,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "We come to see ourselves as we imagine others see us, forming our self-image in their reflected gaze.",
+  "statement": "Cooley proposed that self-concept is partly shaped by how people imagine others perceive and evaluate them.",
   "origin": {
     "year": 1902,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-looking-glass-self/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The looking-glass self describes a relational process involving imagined appearance to others, imagined judgment and associated self-feeling. Crucially, imagined judgments may differ from others' actual judgments; self-understanding also depends on personal experience, social position and multiple relationships.",
+  "mechanism": [
+    "Individuals interpret social cues and infer how they may be evaluated by others.",
+    "Those interpretations can contribute to self-concept and affect future interaction, even when they are inaccurate."
+  ],
+  "examples": [
+    {
+      "title": "New team member",
+      "description": "After receiving ambiguous feedback, an employee imagines that colleagues see them as inexperienced, despite later discovering that colleagues valued their questions."
+    },
+    {
+      "title": "Class participation",
+      "description": "A student interprets supportive responses to their contributions as evidence that they can take part meaningfully in discussions."
+    }
+  ],
+  "limitations": [
+    "People do not passively absorb others' views; actual feedback, agency and context matter.",
+    "The theory is descriptive and should not be used to infer someone's private beliefs or diagnose self-esteem."
+  ],
+  "applications": [
+    "Offer specific, respectful feedback and distinguish observed reactions from assumed judgments."
+  ],
+  "questions": [
+    "How could actual observer feedback differ from the judgment the person imagines?"
+  ],
+  "visualizationId": "sociology-the-looking-glass-self"
 }

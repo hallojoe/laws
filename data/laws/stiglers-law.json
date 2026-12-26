@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "No scientific discovery is named after its original discoverer.",
+  "statement": "Stigler's law is an ironic observation that scientific concepts are often named after someone other than their earliest discoverer.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/stiglers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Named by Stephen Stigler, who credited earlier observations by Robert Merton, the law illustrates the difference between discovery, independent rediscovery, publication, naming and later popularization. Attribution depends on historical evidence and conventions rather than a universal rule that every named discovery is misattributed.",
+  "mechanism": [
+    "Recognition depends on dissemination, disciplinary networks, influential publications and naming conventions.",
+    "Several researchers may independently develop similar results, making a single priority claim difficult to establish."
+  ],
+  "examples": [
+    {
+      "title": "Terminology audit",
+      "description": "A researcher traces when a named mathematical relation was first documented, when its current label appeared and how later publications popularized it."
+    },
+    {
+      "title": "Collaborative science",
+      "description": "A concept becomes associated with a widely cited synthesis even though earlier work by multiple researchers contributed to the final formulation."
+    }
+  ],
+  "limitations": [
+    "No literal universal claim follows; many discoveries are appropriately named and priority records may be incomplete.",
+    "Priority is sometimes dependent on what counts as equivalent discovery, proof or application; names are not evidence of wrongdoing."
+  ],
+  "applications": [
+    "Maintain distinct metadata for origin, naming, contributors, published evidence and uncertainty."
+  ],
+  "questions": [
+    "How would you record a concept whose earliest documented proof and best-known name refer to different people?"
+  ],
+  "visualizationId": "sociology-stiglers-law"
 }

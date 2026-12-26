@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "As societies industrialize, they shift from high birth and death rates to low birth and death rates, passing through a stage of rapid population growth in between.",
+  "statement": "The demographic transition describes a broad historical shift from high mortality and fertility toward lower mortality and fertility, with varied timing and population-growth trajectories.",
   "origin": {
     "year": 1929,
     "yearPrecision": "reported",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-cb9a3abc0be02a7e",
-    "src-c2dbba54b9f2b716"
+    "src-c2dbba54b9f2b716",
+    "src-0e4ea30d2b6cd996"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-demographic-transition/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Demographic transition theory summarizes changes observed across many societies as mortality declines and fertility later changes. It is a descriptive comparative framework, not a universal schedule. Improvements in health conditions, education, economic arrangements and reproductive autonomy interact with age structure, migration and historical circumstances.",
+  "mechanism": [
+    "When mortality declines while births remain relatively numerous, natural population increase can rise.",
+    "Later fertility changes and age-structure dynamics can alter growth, even if current birth and death rates move closer together."
+  ],
+  "examples": [
+    {
+      "title": "Historical comparison",
+      "description": "Researchers inspect long-run vital statistics for two countries and compare when birth and death rates declined rather than assume they changed at identical times."
+    },
+    {
+      "title": "Municipal planning",
+      "description": "A local planner distinguishes natural increase from migration when comparing population growth with housing and service requirements."
+    }
+  ],
+  "limitations": [
+    "Birth and death rates depend on population age structure, and migration can substantially change total growth.",
+    "The stages are a simplified retrospective framework; fertility reversals, mortality shocks and heterogeneous transitions complicate fixed-stage models."
+  ],
+  "applications": [
+    "Use documented demographic rates, age structure and migration data rather than infer a society's trajectory from a stage label."
+  ],
+  "questions": [
+    "Why might population continue growing after fertility declines, and what additional data would explain the trend?"
+  ],
+  "formula": {
+    "notation": "Natural increase per 1,000 = crude birth rate − crude death rate",
+    "description": "Net change excluding migration over the matching observation period, not a complete population forecast."
+  },
+  "visualizationId": "sociology-the-demographic-transition"
 }

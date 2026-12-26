@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Modern life traps us in a rationalized order of rules and efficiency that is hard to escape.",
+  "statement": "Weber's iron-cage metaphor describes how rationalized institutions can constrain action through formal rules, calculation and administrative organization.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-iron-cage/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Weber's analysis of rationalization and bureaucracy examines the benefits and constraints of increasingly calculable, rule-governed institutions. The term is associated with a well-known English rendering of his imagery; it is a metaphor about social organization and meaning, not a literal or deterministic law of modern life.",
+  "mechanism": [
+    "Standardized rules and specialization can make complex coordination more predictable and impersonal.",
+    "When formal measures dominate discretionary judgment, people may experience constraints or conflicts between substantive goals and procedural demands."
+  ],
+  "examples": [
+    {
+      "title": "Service process",
+      "description": "A staff member can process ordinary requests consistently but encounters a case requiring a legitimate exception that existing categories do not easily represent."
+    },
+    {
+      "title": "Research administration",
+      "description": "A university measures easily recorded outputs while researchers debate whether the measures adequately represent the more complex purposes of their work."
+    }
+  ],
+  "limitations": [
+    "Rules can protect rights, reduce arbitrariness and enable predictable cooperation; discretion can introduce its own inequities.",
+    "Rationalization and its consequences vary across domains and institutions; the metaphor is not a testable universal mechanism as stated."
+  ],
+  "applications": [
+    "Review how rules support legitimate purposes and where transparent, accountable discretion is warranted."
+  ],
+  "questions": [
+    "How can an institution preserve consistency and fairness while responding to cases that do not fit standard categories?"
+  ],
+  "visualizationId": "sociology-the-iron-cage"
 }

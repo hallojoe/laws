@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Submerged in a crowd and stripped of identity, people do things they never would alone.",
+  "statement": "Reduced personal identifiability or heightened group immersion can change behavior, but the direction depends on relevant social norms and context.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-9e416486413f00f8",
-    "src-d7775efb36c3fb79"
+    "src-d7775efb36c3fb79",
+    "src-60c42ce98db8c3a2"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/deindividuation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Classic deindividuation accounts emphasized anonymity, reduced self-awareness and disinhibition. Later social identity models and meta-analytic findings challenge a simple anonymity-to-antisocial-behavior explanation: a group identity can instead increase responsiveness to locally salient norms, including constructive ones.",
+  "mechanism": [
+    "Anonymity or group immersion may change the relative salience of personal versus shared identity.",
+    "Norms, accountability, perceived legitimacy and situational expectations influence what behavior becomes more likely."
+  ],
+  "examples": [
+    {
+      "title": "Anonymous feedback",
+      "description": "A community's confidential survey produces candid constructive suggestions when clear respectful expectations and safeguards are in place."
+    },
+    {
+      "title": "Coordinated volunteering",
+      "description": "Participants in a shared community cleanup identify with the group and follow its cooperative norms despite limited personal familiarity."
+    }
+  ],
+  "limitations": [
+    "Anonymity alone does not establish disinhibition or antisocial action; studies vary substantially in manipulation and context.",
+    "Identification with a group does not eliminate personal agency or explain all crowd behavior."
+  ],
+  "applications": [
+    "Set clear, fair community standards and investigate specific conditions rather than assume anonymous participation creates misconduct."
+  ],
+  "questions": [
+    "How would behavior differ if the same anonymous context had different shared norms?"
+  ],
+  "visualizationId": "sociology-deindividuation"
 }

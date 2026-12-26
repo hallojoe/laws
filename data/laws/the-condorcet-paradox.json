@@ -11,7 +11,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Majority preferences can cycle even when every voter is perfectly rational.",
+  "statement": "Pairwise majority preferences over three or more alternatives can form a cycle even when each individual has a transitive ranking.",
   "origin": {
     "year": 1785,
     "yearPrecision": "reported",
@@ -30,7 +30,8 @@
   },
   "sourceIds": [
     "src-91a475970ea7975d",
-    "src-8c41c72bc725cecd"
+    "src-8c41c72bc725cecd",
+    "src-ae327fe4e69dfc3e"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-condorcet-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Condorcet's paradox is a mathematical possibility in collective choice. Three voter groups can each rank alternatives consistently while a majority prefers A over B, B over C and C over A. The cycle concerns the aggregation rule, not individual irrationality, and different procedures may resolve cycles through different tie-breaking or ranking conventions.",
+  "mechanism": [
+    "Individual ordinal rankings determine which option each voter prefers in each pairwise comparison.",
+    "Different overlapping majorities can support each pairwise outcome, producing a nontransitive collective relation."
+  ],
+  "examples": [
+    {
+      "title": "Committee choice",
+      "description": "Three equally sized groups rank A>B>C, B>C>A and C>A>B. Each of A over B, B over C and C over A wins two-thirds of pairwise votes."
+    },
+    {
+      "title": "Project prioritization",
+      "description": "A committee independently records rankings for three fictional projects and discovers that pairwise votes cannot identify one option beating both alternatives."
+    }
+  ],
+  "limitations": [
+    "Cycles do not occur in every preference profile; for example, certain single-peaked domains rule them out.",
+    "Pairwise ties, incomplete preferences and different voting procedures require further treatment."
+  ],
+  "applications": [
+    "Calculate the complete pairwise comparison matrix before relying on an aggregate ranking; identify the rule used to resolve cycles."
+  ],
+  "questions": [
+    "How does changing the size of one preference group change the majority relation?"
+  ],
+  "visualizationId": "sociology-the-condorcet-paradox"
 }

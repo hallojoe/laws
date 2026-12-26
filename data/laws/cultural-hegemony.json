@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "The ruling class stays on top not just by force but by making its worldview feel like plain common sense.",
+  "statement": "Cultural hegemony describes how dominant arrangements can be sustained through accepted meanings, institutions and consent as well as through coercion.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cultural-hegemony/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gramsci developed hegemony as a framework for understanding political and cultural leadership in civil society. Everyday assumptions, institutions and practices can make particular arrangements seem natural or inevitable, while alternative interpretations remain possible. It is an interpretive theory, not a single quantitatively established mechanism.",
+  "mechanism": [
+    "Education, media, professional practices and other institutions can reproduce particular ways of understanding social arrangements.",
+    "Consent and cultural leadership interact with institutional and material power; meanings can be challenged and renegotiated."
+  ],
+  "examples": [
+    {
+      "title": "Workplace convention",
+      "description": "An organization treats its existing definition of success as self-evident until members compare its origin and alternative values."
+    },
+    {
+      "title": "Public discourse",
+      "description": "Researchers trace how different accounts of an institution's purpose become common in schools, media and professional discussion over time."
+    }
+  ],
+  "limitations": [
+    "Dominant meanings are heterogeneous and can coexist with disagreement and countervailing institutions.",
+    "A widely shared belief is not evidence that it is imposed, false or intentionally coordinated; conclusions require specific historical evidence."
+  ],
+  "applications": [
+    "Investigate the origins of taken-for-granted assumptions and compare whose experiences different interpretations represent."
+  ],
+  "questions": [
+    "How might you distinguish a genuinely shared conclusion from an institutional pattern that marginalizes alternatives?"
+  ],
+  "visualizationId": "sociology-cultural-hegemony"
 }

@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "When shared norms weaken or break down, people lose their moral bearings and society drifts toward disorder.",
+  "statement": "Anomie describes a weakening or mismatch of social regulation, shared expectations and meaningful orientation during certain social conditions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-95294afefc2f5458",
-    "src-8fd92c58011de68a"
+    "src-8fd92c58011de68a",
+    "src-0e568d133c0100cd"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/anomie/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Durkheim associated anomie with insufficient regulation, particularly during rapid social and economic change. Merton later developed a related strain theory involving conflicts between culturally endorsed goals and institutionally accessible means. These are distinct theoretical accounts, not a diagnosis of individuals or a universal prediction of disorder.",
+  "mechanism": [
+    "Rapid changes can make formerly dependable expectations and obligations ambiguous.",
+    "A mismatch between widely valued goals and available legitimate opportunities can generate strain in Merton's formulation."
+  ],
+  "examples": [
+    {
+      "title": "Organizational transition",
+      "description": "A company reorganizes without clarifying authority, standards or career pathways, leaving staff unsure which expectations govern their work."
+    },
+    {
+      "title": "Changing community",
+      "description": "Long-standing community institutions change quickly, while new structures for coordination and participation have not yet become established."
+    }
+  ],
+  "limitations": [
+    "Different norms can coexist, and departures from established norms can support beneficial change.",
+    "Measures of social regulation and strain vary; anomie should not be inferred simply from undesirable outcomes."
+  ],
+  "applications": [
+    "Examine whether expectations and opportunities are understandable, consistent and fairly accessible in a changing institution."
+  ],
+  "questions": [
+    "How would you distinguish weak regulation from conflicting but clearly established norms?"
+  ],
+  "visualizationId": "sociology-anomie"
 }

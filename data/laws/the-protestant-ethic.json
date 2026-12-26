@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Weber argued that a religious ethic of disciplined work and thrift helped give rise to modern capitalism.",
+  "statement": "Weber argued that historically specific forms of religious ethics and disciplined conduct contributed to the development of the spirit of modern capitalism.",
   "origin": {
     "year": 1905,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-protestant-ethic/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Protestant Ethic and the Spirit of Capitalism links particular strands of ascetic Protestantism with meanings attached to work, calling, disciplined conduct and reinvestment. It is a historically contingent interpretation of cultural and institutional relationships, not a claim that one religion created capitalism or is inherently more industrious.",
+  "mechanism": [
+    "Religious and cultural interpretations can help legitimize particular forms of conduct and economic organization.",
+    "Institutions, markets and material conditions interact with cultural meanings; causal direction and historical sequencing require evidence."
+  ],
+  "examples": [
+    {
+      "title": "Historical seminar",
+      "description": "Students compare Weber's account with evidence of commercial activity predating the religious changes he examined and consider alternative explanations."
+    },
+    {
+      "title": "Institutional comparison",
+      "description": "Researchers examine how multiple local traditions, legal structures and economic opportunities contributed to historical patterns of enterprise."
+    }
+  ],
+  "limitations": [
+    "The thesis has extensive historical and empirical criticisms, including questions about chronology, causal identification and omitted factors.",
+    "It does not establish traits or economic outcomes of contemporary adherents of any religious tradition."
+  ],
+  "applications": [
+    "Compare cultural explanations with material conditions, chronological evidence and alternative hypotheses without stereotyping groups."
+  ],
+  "questions": [
+    "What evidence would distinguish a cultural contribution to economic change from an interpretation that arose after that change?"
+  ],
+  "visualizationId": "sociology-the-protestant-ethic"
 }

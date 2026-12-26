@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "In a vast, mostly clustered social network, any two people are linked by a surprisingly short chain of acquaintances.",
+  "statement": "Some networks combine substantial local clustering with relatively short paths between distant nodes, but the result depends on network structure.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-7d9c2258e83c0622",
-    "src-3438030842f5b5fe"
+    "src-3438030842f5b5fe",
+    "src-361d4ed9ae0b17f4"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-small-world-phenomenon/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Small-world research examines how local connections and relatively scarce long-range links can coexist with short paths. Watts and Strogatz formalized networks intermediate between ordered lattices and random graphs; empirical social networks need not have an exact six-step path length or even be fully connected.",
+  "mechanism": [
+    "Local links can create clusters in which neighbors are also connected to one another.",
+    "A few connections spanning distant parts of a graph may greatly shorten shortest paths relative to a comparable locally connected network."
+  ],
+  "examples": [
+    {
+      "title": "Social graph",
+      "description": "Two densely connected groups with a shared acquaintance can have short chains between members who have never met directly."
+    },
+    {
+      "title": "Technical collaboration",
+      "description": "A network with nearby team connections and a few cross-team links may have shorter routes for questions than an equally sized chain of isolated local contacts."
+    }
+  ],
+  "limitations": [
+    "Short paths describe structural possibilities, not guaranteed communication, influence, trust or access.",
+    "Measures depend on graph definition, connectivity, size and comparison baseline; disconnected components have undefined ordinary pairwise distances."
+  ],
+  "applications": [
+    "Compare clustering and path length against relevant network baselines, with explicit handling of disconnected pairs."
+  ],
+  "questions": [
+    "What happens to mean shortest-path length and clustering when selected long-range edges are added to the same local network?"
+  ],
+  "formula": {
+    "notation": "L=Σᵢ<ⱼ dist(i,j) / C(n,2)",
+    "description": "Mean unordered-pair shortest-path length for a connected undirected graph of n nodes."
+  },
+  "visualizationId": "sociology-the-small-world-phenomenon"
 }

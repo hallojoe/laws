@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Ways of acting and thinking that exist outside us and constrain us are the true subject matter of sociology.",
+  "statement": "Durkheim called shared social practices, norms and institutions social facts when they exist beyond any one individual and exert constraints on action.",
   "origin": {
     "year": 1895,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/social-facts/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Social facts are a foundational methodological concept in Durkheim's sociology. Patterns such as language, rules, conventions and institutional arrangements can persist across changes in individual membership and be studied as social phenomena, without assuming that people have no agency or all experience constraints in the same way.",
+  "mechanism": [
+    "Collective practices are reproduced through institutions, repeated interaction and shared expectations.",
+    "Formal rules and informal sanctions can shape the choices, opportunities and meanings available to individuals."
+  ],
+  "examples": [
+    {
+      "title": "Language convention",
+      "description": "A new participant learns the established meanings and grammar of a language that existed before their participation and continues afterward."
+    },
+    {
+      "title": "Organizational timetable",
+      "description": "An employee encounters established meeting and reporting conventions that structure work independently of their personal preferences."
+    }
+  ],
+  "limitations": [
+    "Externality and constraint vary in form and degree; conventions can also enable action and be collectively changed.",
+    "An aggregate regularity is not automatically evidence of a coercive social fact; the relevant mechanisms require investigation."
+  ],
+  "applications": [
+    "Distinguish individual preferences from enduring institutional rules and identify how those rules are reproduced or challenged."
+  ],
+  "questions": [
+    "What evidence would indicate that a practice persists beyond its current participants?"
+  ],
+  "visualizationId": "sociology-social-facts"
 }

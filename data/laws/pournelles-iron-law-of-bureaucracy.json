@@ -11,7 +11,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "In any bureaucracy, those devoted to the organization itself end up controlling it, not those devoted to its goals.",
+  "statement": "Pournelle's aphorism warns that internal organizational survival and control may sometimes displace attention to the organization's substantive purpose.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/pournelles-iron-law-of-bureaucracy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The iron law of bureaucracy contrasts commitment to a mission with commitment to maintaining an institution. It is an informal organizational critique, not an empirically established universal law. Professional administration, compliance and continuity may support a mission, so the distinction concerns whether means become ends rather than whether administration exists.",
+  "mechanism": [
+    "Internal incentives may reward budget, status or process adherence separately from mission outcomes.",
+    "Where accountability emphasizes internal measures, scarce attention and resources may shift away from beneficiary needs."
+  ],
+  "examples": [
+    {
+      "title": "Nonprofit review",
+      "description": "A foundation notices that staff reporting metrics reward completed forms but do not capture whether funded services actually reach intended participants."
+    },
+    {
+      "title": "Product organization",
+      "description": "A team assesses whether its approval process reduces documented errors or persists primarily because its own completion is counted as success."
+    }
+  ],
+  "limitations": [
+    "Mission support and organizational maintenance frequently overlap; not all administrative work is wasteful.",
+    "The aphorism does not establish a motive or outcome for a particular organization without evidence."
+  ],
+  "applications": [
+    "Evaluate administrative activities against mission-linked outcomes, due safeguards and the costs of removing them."
+  ],
+  "questions": [
+    "Which processes provide genuine mission value, and which are retained without a clear contribution?"
+  ],
+  "visualizationId": "sociology-pournelles-iron-law-of-bureaucracy"
 }
