@@ -56,11 +56,11 @@ export async function buildWebsite(out=join(ROOT,"site-dist")) {
   if(root!==resolve(ROOT,"site-dist"))throw Error("Website output must be site-dist inside the repository");
   const {data,report}=await verify(); const {index,details}=createSiteData(data);
   await rm(root,{recursive:true,force:true}); await mkdir(join(root,"assets","data","concepts"),{recursive:true});
-  for(const name of ["styles.css","app.mjs","search.mjs","favicon.svg"])await copyFile(join(ROOT,"web",name),join(root,"assets",name));
+  for(const name of ["styles.css","app.mjs","search.mjs","contribute.mjs","favicon.svg"])await copyFile(join(ROOT,"web",name),join(root,"assets",name));
   await write(join(root,".nojekyll"),"");
   await write(join(root,"assets","data","index.json"),compact(index));
   await write(join(root,"assets","data","catalog.json"),compact({...data}));
-  const routes=[["","The Laws of Things",TAGLINE],["library","Library","Explore and search every named concept."],["connections","Connections","Follow the links between laws and principles."],["collections","Collections","Curated paths through the world of ideas."],["discover","Discover","Find something surprising among the laws."],["saved","Saved laws","Your personal collection of ideas."],["about","About",TAGLINE]];
+  const routes=[["","The Laws of Things",TAGLINE],["library","Library","Explore and search every named concept."],["connections","Connections","Follow the links between laws and principles."],["collections","Collections","Curated paths through the world of ideas."],["discover","Discover","Find something surprising among the laws."],["saved","Saved laws","Your personal collection of ideas."],["about","About",TAGLINE],["contribute","Contribute","Propose new ideas and improvements for editorial review."]];
   for(const [path,title,description] of routes){
     await write(join(root,path,"index.html"),htmlPage({title,description,root:path?"../":"./"}));
   }
@@ -71,7 +71,7 @@ export async function buildWebsite(out=join(ROOT,"site-dist")) {
   }
   for(const c of data.collections)await write(join(root,"collections",c.id,"index.html"),htmlPage({title:c.name,description:c.description,root:"../../"}));
   await write(join(root,"404.html"),htmlPage({title:"Page not found",root:"./",fallback:'<section class="shell loading"><h1>Page not found</h1><p>Return to the <a href="./">home page</a> to explore the library.</p></section>'}));
-  console.log(`Built ${data.laws.length} concept pages, ${data.collections.length} collections, and 7 main routes into site-dist.`);
+  console.log(`Built ${data.laws.length} concept pages, ${data.collections.length} collections, and 8 main routes into site-dist.`);
   return report;
 }
 if(import.meta.url===new URL("file://"+process.argv[1]).href)await buildWebsite();

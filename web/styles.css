@@ -320,3 +320,40 @@ h1+p,h2+p,h3+p{margin-top:12px}
   .footer-inner{flex-direction:column;gap:15px}.site-footer{padding-block:22px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* V1.1: editorial contributions */
+.contribution-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,1fr);gap:30px;align-items:start;padding-bottom:72px}
+.contribution-card{padding:clamp(20px,3vw,34px);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}
+.contribution-card h2{font-size:clamp(25px,3vw,34px)}
+.contribution-card>p{margin-top:8px}
+#contribution-form{margin-top:25px}
+#contribution-form .field{margin-bottom:20px;gap:6px;min-width:0}
+#contribution-form label{font-size:14px;font-weight:650}
+#contribution-form input,#contribution-form select,#contribution-form textarea{font:inherit;font-size:15px;min-height:44px;width:100%;padding:11px 12px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+#contribution-form textarea{resize:vertical;min-height:88px;line-height:1.55}
+#contribution-form textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+#contribution-form [aria-invalid=true]{border-color:#b95846}
+.contribution-error{color:#a84937;font-weight:600;font-size:12px}
+:root[data-theme=dark] .contribution-error{color:#ffb4a2}
+.contribution-submit{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:6px}
+.contribution-submit>small{font-size:12px;color:var(--muted)}
+.contribution-aside{display:grid;gap:16px;min-width:0}
+.contribution-steps{list-style:none;padding:0;counter-reset:step;margin:20px 0}
+.contribution-steps li{counter-increment:step;position:relative;padding-left:44px;margin:0 0 23px}
+.contribution-steps li:last-child{margin-bottom:0}
+.contribution-steps li::before{content:counter(step);position:absolute;left:0;top:0;width:29px;height:29px;border:1px solid var(--line);border-radius:50%;background:var(--surface-2);color:var(--green);font-weight:700;font-size:12px;display:grid;place-items:center}
+.contribution-steps li:not(:last-child)::after{content:"";position:absolute;left:14px;top:34px;bottom:-17px;border-left:1px solid var(--line)}
+.contribution-steps strong{color:var(--ink)}
+.contribution-steps p{color:var(--muted);font-size:13px;line-height:1.55;margin-top:3px}
+.contribution-guidelines{padding-left:19px;color:var(--text);font-size:13px;margin:14px 0 18px;line-height:1.65}
+.contribution-guidelines li+li{margin-top:6px}
+.contribution-preview{margin-top:22px;scroll-margin-top:96px}
+.contribution-preview[hidden]{display:none}
+.issue-preview{border:1px solid var(--line);background:var(--bg);padding:19px 16px;border-radius:10px;margin:20px 0;overflow-wrap:anywhere}
+.issue-preview h3{font-size:20px}
+.issue-preview pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 var(--sans);margin-bottom:0;color:var(--text)}
+.contribution-public{margin-top:12px!important}
+.contribution-preview .notice{margin:0 0 16px}
+.contribution-entry-links{display:grid;gap:9px;margin-top:14px}
+@media(max-width:850px){.contribution-layout{grid-template-columns:1fr;gap:18px;padding-bottom:42px}}
+@media(max-width:500px){.contribution-submit .button,.contribution-preview .actions .button{width:100%;justify-content:center}.contribution-card{padding:18px}.contribution-preview .issue-preview{padding:13px}}

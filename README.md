@@ -4,7 +4,7 @@
 
 A structured, extensible catalog of named laws, principles, effects, paradoxes, observations, and mental models. The purpose is to support exploration, cross-disciplinary relationships, and practical explanations, not to suggest every saying is scientifically established.
 
-## Website v1
+## Website v1.1
 
 The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, and two illustrative experiments (Brooks's Law and Amdahl's Law).
 
@@ -16,6 +16,12 @@ npm run serve:site
 ```
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Contribute to the collection
+
+Use the [contribution page](https://hallojoe.github.io/laws/contribute/) to propose new concepts, corrections, explanations, examples, relationships, sources, limitations, experiments, or collections. Existing law pages include context-aware contribution links, so the proposed issue identifies the correct concept. The website validates required fields, prepares a Markdown issue, and lets the contributor review or copy it before opening GitHub.
+
+GitHub sign-in is required to actually submit an issue. Submissions are public and **do not** change the knowledge base automatically. Editors review the issue, prepare a canonical data change as a pull request, and run the existing validation/build process. See [CONTRIBUTING.md](CONTRIBUTING.md) for editorial review and technical details. Contributors can also open a [manual contribution issue](https://github.com/hallojoe/laws/issues/new?template=contribution.md).
 
 ### Publishing
 
