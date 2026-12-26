@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "With enough chances, even the wildly unlikely is bound to happen.",
+  "statement": "Across very many opportunities, a specified rare event can become likely, and some apparently remarkable coincidence is often less surprising than it appears.",
   "origin": {
     "year": 1989,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-truly-large-numbers/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of truly large numbers is a statistical heuristic associated with the study of coincidences. Many opportunities for an event, or many possible interesting events, increase the potential for rare observations. It emphasizes the difference between specifying a surprise in advance and searching retrospectively for something surprising.",
+  "mechanism": [
+    "With a fixed positive probability in independent trials, the probability of no occurrences decreases exponentially in trial count.",
+    "When the analyst examines many outcomes or patterns after observing data, the relevant family of possible discoveries is larger than the one ultimately reported."
+  ],
+  "examples": [
+    {
+      "title": "Random matches",
+      "description": "An invented identifier collision event has probability 1/100,000 per independent comparison. Across 100,000 such comparisons the chance of at least one is about 63.2%, not one in 100,000."
+    },
+    {
+      "title": "Exploratory searches",
+      "description": "A researcher examines many random time series and reports one striking-looking alignment. Its surprise must account for the many patterns and windows considered, not just the probability of a preselected alignment."
+    }
+  ],
+  "limitations": [
+    "Rare observations are not literally guaranteed in finite samples. The event probability, number of opportunities and dependence structure must be justified.",
+    "The heuristic does not imply that unusual evidence should be dismissed or that an independently replicated result is meaningless."
+  ],
+  "applications": [
+    "Quantify multiple opportunities, predefine noteworthy events where possible and validate exploratory observations on fresh data."
+  ],
+  "questions": [
+    "How many opportunities and possible patterns were searched before this one attracted attention?"
+  ],
+  "formula": {
+    "notation": "P(one or more)=1−(1−p)^n",
+    "description": "Independent, identically probable opportunities; when p is small and np moderate, approximately 1−exp(−np)."
+  },
+  "visualizationId": "statistics-the-law-of-truly-large-numbers"
 }

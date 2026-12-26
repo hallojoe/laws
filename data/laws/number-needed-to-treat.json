@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "How many patients must be treated for one of them to benefit measures a therapy's real worth.",
+  "statement": "The number needed to treat for an additional beneficial outcome is the reciprocal of a positive absolute risk difference over a specified follow-up, compared with a specified alternative.",
   "origin": {
     "year": 1988,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-086279badace7ad0",
-    "src-f88b2bbf3260dac5"
+    "src-f88b2bbf3260dac5",
+    "src-e2ac218fdd9edc25"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/number-needed-to-treat/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Number needed to treat (NNT) expresses a difference in outcome risk in units of people receiving one intervention rather than a comparator. It is an expectation across comparable groups for a defined outcome and time, not a promise that every nth person benefits. It depends on baseline risk and the size and uncertainty of the treatment effect.",
+  "mechanism": [
+    "Subtract the intervention event probability from the comparator probability for an undesirable event; the reciprocal of a positive difference expresses the expected number for one additional event avoided.",
+    "The same relative risk reduction can give very different absolute risk differences depending on the comparison population's baseline risk."
+  ],
+  "examples": [
+    {
+      "title": "Hypothetical study",
+      "description": "An invented study reports an unwanted outcome rate of 20% in a comparator and 15% in an intervention group over one year. The five-percentage-point difference gives NNT 20 for an additional event avoided over that year."
+    },
+    {
+      "title": "Equal relative effects",
+      "description": "In two invented populations, risks fall from 20% to 10% and from 2% to 1%. Both have a 50% relative reduction, but NNTs are 10 and 100 respectively for the same defined follow-up."
+    }
+  ],
+  "limitations": [
+    "NNT is outcome-, population-, comparator- and time-specific; uncertainty intervals can span no difference or change direction.",
+    "NNT alone cannot establish clinical worth because benefits must be weighed against harms, costs, preferences, study quality and applicability. These fictional examples are not medical guidance."
+  ],
+  "applications": [
+    "When reading research, check absolute risks, outcome, duration, comparator and uncertainty alongside harms rather than interpreting an isolated NNT."
+  ],
+  "questions": [
+    "For whom, compared with what, for which outcome and over what time was the estimate calculated?"
+  ],
+  "formula": {
+    "notation": "NNT for benefit = 1/(risk_comparator − risk_intervention)",
+    "description": "For a positive risk reduction on an undesirable outcome, risks expressed as proportions. At zero difference the reciprocal has no finite value; negative difference represents direction toward harm."
+  },
+  "visualizationId": "statistics-number-needed-to-treat"
 }

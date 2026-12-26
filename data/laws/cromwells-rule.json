@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Never assign a probability of exactly 0 or 1 to anything that is not logically certain.",
+  "statement": "As a Bayesian modeling heuristic, avoid assigning dogmatic prior probabilities of exactly zero or one to contingent hypotheses that evidence could reasonably revise.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cromwells-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cromwell's rule warns about treating uncertain hypotheses as impossible or certain before observing evidence. Under ordinary Bayesian updating, a zero prior remains zero whenever the update is defined. The heuristic encourages an open model of plausible alternatives, rather than demanding arbitrary doubt about logical truths.",
+  "mechanism": [
+    "Bayes' theorem multiplies prior probability by likelihood; multiplying an exact zero by any finite likelihood cannot recover a positive posterior.",
+    "Similarly, assigning probability one to an event gives its complement zero probability; the model cannot subsequently learn that the excluded alternative occurred."
+  ],
+  "examples": [
+    {
+      "title": "Equipment diagnosis",
+      "description": "A technician who assigns a sensor fault zero probability can never recover that explanation within the specified Bayesian model, even if a future inspection strongly favors it."
+    },
+    {
+      "title": "Forecast revision",
+      "description": "A weather model assigns a very small but nonzero probability to an unusual pattern. Sufficiently informative observations can change that probability without the model needing to be completely replaced."
+    }
+  ],
+  "limitations": [
+    "Probability zero is legitimate for logical impossibilities and may be mathematically appropriate for individual outcomes in continuous models.",
+    "This heuristic cannot specify the correct nonzero prior, and probabilities for an exhaustive model must still sum to one. A badly specified model may need structural revision."
+  ],
+  "applications": [
+    "Document excluded hypotheses and examine whether exclusion reflects logical constraints or overconfidence."
+  ],
+  "questions": [
+    "Which plausible observation would cause me to change my mind, and does my model permit that update?"
+  ],
+  "formula": {
+    "notation": "Posterior odds = prior odds × likelihood ratio",
+    "description": "For defined odds and positive marginal evidence probability, illustrating why finite evidence cannot reverse dogmatic zero prior odds."
+  },
+  "visualizationId": "statistics-cromwells-rule"
 }

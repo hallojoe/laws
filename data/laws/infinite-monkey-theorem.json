@@ -11,7 +11,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A monkey typing at random for infinite time will almost surely type all of Shakespeare.",
+  "statement": "An infinite sequence of independent uniform draws from a finite alphabet almost surely contains every given finite string.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/infinite-monkey-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The infinite monkey theorem concerns probability over idealized infinite random sequences, not the capabilities of actual animals. For any specified finite string, independent blocks have a fixed positive chance of matching it. With indefinitely many blocks, the chance of never seeing a match tends to zero, even though finite waiting times can be unimaginably long.",
+  "mechanism": [
+    "For a target of length L and an alphabet of size a, a particular independent block matches with probability a raised to negative L.",
+    "The event that no match appears in M disjoint blocks has probability (1−p) to the power M, tending to zero as M tends to infinity for p>0."
+  ],
+  "examples": [
+    {
+      "title": "Two-letter search",
+      "description": "In a binary sequence, the string ABA has probability 1/8 per independent three-symbol block. Ten disjoint blocks give about a 73.7% chance of at least one match."
+    },
+    {
+      "title": "Random identifiers",
+      "description": "If a toy generator samples uniformly from 26 letters, any prescribed six-letter string has very small chance per independent block. Generating a sequence for a short demonstration is fundamentally different from an infinite-time guarantee."
+    }
+  ],
+  "limitations": [
+    "Almost sure is a measure-theoretic probability-one claim, not logical certainty for every possible sequence.",
+    "The proof relies on independence and positive probability of each symbol. Overlapping matches can be dependent; disjoint-block calculations do not count every possible starting position."
+  ],
+  "applications": [
+    "Distinguish asymptotic results from feasible finite searches, and state which blocks or opportunities are independent."
+  ],
+  "questions": [
+    "Does the argument require an infinite number of attempts, and what changes when the number is finite?"
+  ],
+  "formula": {
+    "notation": "P(at least one disjoint-block match)=1−(1−a^(−L))^M",
+    "description": "Uniform independent symbols, alphabet a≥2, target length L≥1, M disjoint blocks."
+  },
+  "visualizationId": "statistics-infinite-monkey-theorem"
 }

@@ -11,7 +11,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "More pigeons than holes means at least two must share a hole.",
+  "statement": "If n items are allocated among m categories, at least one category contains at least the ceiling of n/m items, for m≥1 and n≥1.",
   "origin": {
     "year": 1834,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pigeonhole-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The pigeonhole principle is a deterministic counting theorem. It guarantees that there cannot be more objects than containers without some container holding multiple objects. The generalized version gives a lower bound for the maximum occupancy even when the distribution is uneven; it requires no randomness.",
+  "mechanism": [
+    "If every category contained fewer than the ceiling of n/m items, their total capacity would be less than n, contradicting the number allocated.",
+    "The guarantee is a minimum possible maximum: a nearly balanced allocation can attain it, but a real allocation may be much more concentrated."
+  ],
+  "examples": [
+    {
+      "title": "Workshop groups",
+      "description": "Thirteen attendees are assigned one of twelve available month labels. At least two share a label even without any assumption about birth-month frequencies."
+    },
+    {
+      "title": "Storage bins",
+      "description": "Fifty-three documents are assigned to eight folders. At least one folder contains seven documents because six documents in every folder would accommodate only 48."
+    }
+  ],
+  "limitations": [
+    "The theorem only guarantees existence, not which category is crowded or how likely a given category is to contain a collision.",
+    "Objects and containers must be well defined and each object counted once; more detailed allocation properties require additional assumptions."
+  ],
+  "applications": [
+    "Use the principle for simple feasibility bounds before assigning or sampling labels."
+  ],
+  "questions": [
+    "What is the largest occupancy that must exist regardless of how the items are distributed?"
+  ],
+  "formula": {
+    "notation": "max occupancy ≥ ⌈n/m⌉",
+    "description": "For n≥1 objects allocated exactly once among m≥1 categories."
+  },
+  "visualizationId": "statistics-the-pigeonhole-principle"
 }

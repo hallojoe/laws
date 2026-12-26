@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A man with a watch knows what time it is. A man with two watches is never sure.",
+  "statement": "Multiple inconsistent measurements can create uncertainty unless their precision, calibration and reliability are understood.",
   "origin": {
     "year": 1930,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/segals-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Segal's law is a humorous aphorism about agreeing instruments and the uncertainty revealed by disagreement. A single instrument may appear authoritative simply because nothing contradicts it. Additional measurements give opportunities to detect error, but disagreement requires a way to interpret evidence rather than automatic trust in either source.",
+  "mechanism": [
+    "Measurement devices combine underlying signal, calibration offsets, random errors and resolution limits.",
+    "Independent reliable measurements can reduce uncertainty through appropriate aggregation, whereas correlated errors and shared biases survive naive averaging."
+  ],
+  "examples": [
+    {
+      "title": "Clocks",
+      "description": "Two clocks report 10:02 and 10:08. A trusted reference or calibration record helps identify the discrepancy; averaging the two is merely a choice without a validated measurement model."
+    },
+    {
+      "title": "Sensor fusion",
+      "description": "Three well-calibrated independent temperature sensors can improve precision when combined using justified weights. Three sensors with the same systematic offset can agree and still be inaccurate."
+    }
+  ],
+  "limitations": [
+    "Disagreement is not inherently bad; redundant instruments often improve reliability and allow error detection.",
+    "The aphorism is not a probability theorem, and agreement alone does not establish accuracy when tools share a reference or bias."
+  ],
+  "applications": [
+    "Use independent calibration, uncertainty intervals and an explicit procedure for resolving measurement conflicts."
+  ],
+  "questions": [
+    "What independent reference or uncertainty model can explain why these readings disagree?"
+  ],
+  "visualizationId": "statistics-segals-law"
 }

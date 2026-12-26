@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "If the probabilities of a sequence of events sum to a finite value, then almost surely only finitely many of the events occur.",
+  "statement": "If event probabilities have a finite sum, only finitely many of the events occur almost surely; if events are independent and the sum diverges, infinitely many occur almost surely.",
   "origin": {
     "year": 1909,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-227abe862243e44c",
-    "src-c725df4c62e09832"
+    "src-c725df4c62e09832",
+    "src-9597ba85d591f9c7"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-borel-cantelli-lemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Borel–Cantelli lemmas connect occurrence infinitely often in a sequence to the summability of its event probabilities. The first direction needs no independence and gives a powerful way to rule out infinitely repeated events. The converse in its standard form requires independence and a divergent sum.",
+  "mechanism": [
+    "For the first lemma, the probability of any event beyond index N is bounded by the sum of its remaining probabilities, which goes to zero when the series converges.",
+    "For independent events in the divergent case, products of their nonoccurrence probabilities force the probability of eventually no further events to zero."
+  ],
+  "examples": [
+    {
+      "title": "Summable event sequence",
+      "description": "If independent or dependent events have probabilities 1/n², their sum is finite. Borel–Cantelli implies that with probability one only finitely many of those events occur."
+    },
+    {
+      "title": "Divergent event sequence",
+      "description": "Independent events with probabilities 1/(n+1) have a divergent sum. The second lemma implies infinitely many occurrences almost surely despite individual probabilities tending to zero."
+    }
+  ],
+  "limitations": [
+    "Divergence without independence does not generally imply infinitely many occurrences; nested events give possible counterexamples.",
+    "The lemmas concern an infinite sequence and do not tell us the timing or count of events in a finite observation window."
+  ],
+  "applications": [
+    "Distinguish a convergent probability series from a divergent one, then check dependence before drawing an almost-sure conclusion."
+  ],
+  "questions": [
+    "Does the sum of event probabilities converge, and can I justify the independence needed for the converse?"
+  ],
+  "formula": {
+    "notation": "Σ P(Aₙ)<∞ ⇒ P(Aₙ infinitely often)=0; independent Aₙ and divergent sum ⇒ probability 1",
+    "description": "Two directions with different assumptions; infinitely often means membership in infinitely many events."
+  },
+  "visualizationId": "statistics-the-borel-cantelli-lemma"
 }

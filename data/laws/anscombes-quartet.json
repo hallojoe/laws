@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Four datasets can share nearly identical mean, variance, correlation, and regression line, yet look completely different when graphed.",
+  "statement": "Datasets with almost identical conventional summary statistics can have very different distributions and relationships.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-6e7743fd0b67f97b",
-    "src-1e92d99b6545e0c5"
+    "src-1e92d99b6545e0c5",
+    "src-6a33b3cdc854d5bf"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/anscombes-quartet/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Anscombe's Quartet is a constructed demonstration that numerical summaries are lossy. Four small datasets have nearly the same means, variances, Pearson correlation and fitted straight line, but show a linear cloud, a curve, an influential outlier and a nearly vertical cluster with an influential point. The quartet illustrates why exploratory graphics belong alongside numerical analysis.",
+  "mechanism": [
+    "Means and variances summarize locations and spread, whereas correlation summarizes linear association, leaving the shape of the joint distribution largely unspecified.",
+    "Least-squares fits can depend strongly on unusual observations, and a fitted line can conceal curvature or leverage."
+  ],
+  "examples": [
+    {
+      "title": "Product performance",
+      "description": "Two fictional product metrics have equally strong correlations with usage. One scatterplot reveals a steady relationship and the other a bend; a straight-line forecast might work in the first case but conceal the pattern in the second."
+    },
+    {
+      "title": "Sensor investigation",
+      "description": "A team finds a correlation between two readings. Examining individual points reveals that a single exceptional reading dominates the slope; the team investigates that observation instead of trusting the coefficient alone."
+    }
+  ],
+  "limitations": [
+    "Plots can themselves be misleading through truncation, scaling, overplotting or selection, so inspect relevant axes and the data-generation process.",
+    "The quartet is intentionally designed; identical summaries do not imply that unusual structure will always appear, nor does an outlier automatically warrant removal."
+  ],
+  "applications": [
+    "Compare scatterplots, residual plots and robust summaries before interpreting any fitted model or correlation."
+  ],
+  "questions": [
+    "What important feature of the data could change without noticeably changing my chosen statistic?"
+  ],
+  "formula": {
+    "notation": "r = Cov(X,Y) / (σX σY)",
+    "description": "Pearson correlation describes linear association for variables with nonzero finite variance; it does not identify the shape of their joint distribution."
+  },
+  "visualizationId": "statistics-anscombes-quartet"
 }

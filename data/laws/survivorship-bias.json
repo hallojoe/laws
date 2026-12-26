@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Studying only the winners misleads you, because the losers vanished from view.",
+  "statement": "Studying only cases that survived a selection process can distort conclusions about the original population and the causes of success.",
   "origin": {
     "year": 1943,
     "yearPrecision": "reported",
@@ -44,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/survivorship-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Survivorship bias is a form of selection bias caused by the disappearance or exclusion of unsuccessful, discontinued or otherwise unobservable cases. Characteristics of visible survivors may appear helpful because the comparison omits similar cases that failed. The relevant denominator is the original set at risk, not merely the survivors.",
+  "mechanism": [
+    "The probability of being observed can depend both on a characteristic and on the outcome, changing their association within the observed sample.",
+    "A comparison of survivors alone cannot establish the success rate of a characteristic without the missing or excluded cases and their selection process."
+  ],
+  "examples": [
+    {
+      "title": "Product launches",
+      "description": "A fictional portfolio has 20 active products from an initial 100. Studying only the active products' design choices may hide many discontinued products that made those same choices."
+    },
+    {
+      "title": "Archived books",
+      "description": "A reader observes that many surviving old books are excellent. Unremembered books from the same periods may be missing, so comparing today's complete output with only historical survivors is misleading."
+    }
+  ],
+  "limitations": [
+    "The missing cases may be difficult or impossible to recover; inverse-probability adjustment needs defensible selection probabilities.",
+    "Not every study of survivors is biased for its own conditional research question; the error is generalizing to the wrong population or inferring causes."
+  ],
+  "applications": [
+    "Define the original population and track inclusion, attrition and missing outcomes at each stage of the analysis."
+  ],
+  "questions": [
+    "Which cases must have existed for these survivors to be visible, and do I have data about them?"
+  ],
+  "formula": {
+    "notation": "P(success given feature) = successful cases with feature / all original cases with feature",
+    "description": "Descriptive proportion in the original cohort, not among successes alone."
+  },
+  "visualizationId": "statistics-survivorship-bias"
 }

@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "When the host reveals a goat, switching doors doubles your chance of the car.",
+  "statement": "With a uniformly hidden prize, an informed host who always reveals an unchosen losing door and always offers a switch, switching wins with probability two thirds.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-monty-hall-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Monty Hall problem illustrates how an informed information-revealing action changes a conditional sample space. The contestant initially has a one-third chance of picking the prize; the other two doors together have two thirds. When the informed host deliberately reveals a losing door, switching to the remaining unchosen door succeeds precisely when the original choice was wrong.",
+  "mechanism": [
+    "An uninformed initial selection is right with probability 1/3 and wrong with probability 2/3.",
+    "Under the stipulated host rule, switching loses in the first case and wins in the second, regardless of which losing door the host opens when both are available."
+  ],
+  "examples": [
+    {
+      "title": "Three boxes",
+      "description": "A prize is uniformly hidden in one of three boxes. Choose one; an informed facilitator reveals a different empty box and offers the remaining box. Staying wins in one of the three possible prize locations."
+    },
+    {
+      "title": "Ten-box variation",
+      "description": "If an informed facilitator always opens eight empty, unchosen boxes and offers the sole remaining alternative, switching wins whenever the initial choice was wrong, with probability 9/10."
+    }
+  ],
+  "limitations": [
+    "If the host sometimes opens the prize, chooses when to offer a switch, or selects doors according to a different informative protocol, conditional probabilities may change.",
+    "The result applies to the specific rules and unbiased initial placement; it is not advice about games with unspecified selection mechanisms."
+  ],
+  "applications": [
+    "List the hidden states, the host's knowledge and the host's rule before calculating posterior probabilities."
+  ],
+  "questions": [
+    "What must the host do in every possible case, and what would change if that rule were different?"
+  ],
+  "formula": {
+    "notation": "P(stay)=1/n; P(switch)=1−1/n",
+    "description": "For n≥3 equally likely doors and an informed host always revealing n−2 unchosen losing doors and offering the switch."
+  },
+  "visualizationId": "statistics-the-monty-hall-problem"
 }

@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Markov’s inequality states that for a non-negative random variable X and a > 0, P(X ≥ a) ≤ E[X]/a.",
+  "statement": "For a nonnegative random variable X and positive threshold a, P(X≥a)≤E[X]/a.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-f58373524795dd7c",
-    "src-77f86a88455b03fe"
+    "src-77f86a88455b03fe",
+    "src-a45f544f0eb5249f"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/markovs-inequality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Markov's inequality bounds the upper tail of any nonnegative random variable using only its expectation. It can provide useful conservative limits when the full distribution is unknown. The reasoning is simple: every observation that reaches the threshold contributes at least that threshold to the mean.",
+  "mechanism": [
+    "The variable X is at least a on the threshold event and nonnegative elsewhere, so its expectation is at least a multiplied by the event probability.",
+    "Dividing by a gives an upper bound; the bound is capped at one because a probability cannot exceed one."
+  ],
+  "examples": [
+    {
+      "title": "Late arrivals",
+      "description": "A fictional nonnegative delay has mean 4 minutes. The probability of a delay of at least 20 minutes is at most 4/20, or 20%, without assuming any specific distribution."
+    },
+    {
+      "title": "Waste volume",
+      "description": "If the average daily discarded material is 2 kilograms, at most 10% of days can reach 20 kilograms under that population mean and nonnegativity."
+    }
+  ],
+  "limitations": [
+    "The bound may be very loose, especially when the threshold is near or below the mean.",
+    "It requires nonnegativity; a variable with negative values can have a small mean despite a large upper tail. Sample estimates do not carry the same unconditional guarantee."
+  ],
+  "applications": [
+    "Use Markov for a conservative tail bound given a justified nonnegative mean, and distinguish this from a forecast."
+  ],
+  "questions": [
+    "Do I know the true expectation, and is the variable never negative?"
+  ],
+  "formula": {
+    "notation": "P(X ≥ a) ≤ min(1,E[X]/a)",
+    "description": "For X≥0, a>0, finite expectation. The bound is exact as an inequality, not a probability estimate."
+  },
+  "visualizationId": "statistics-markovs-inequality"
 }

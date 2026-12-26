@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Update your belief in a hypothesis by weighing how well it predicts the evidence.",
+  "statement": "The posterior probability of an event equals its prior probability multiplied by the likelihood of evidence given that event and divided by the marginal probability of the evidence.",
   "origin": {
     "year": 1763,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-d49e3e189582e752",
-    "src-8b6516dd5096c4fb"
+    "src-8b6516dd5096c4fb",
+    "src-8bcaedcb01e64dcb"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bayes-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bayes' theorem is a probability identity that expresses how conditional probabilities reverse direction. Knowing how often an event produces an observation is not the same as knowing how likely the event is after that observation. The base rate and competing explanations determine the updated probability.",
+  "mechanism": [
+    "The joint probability of hypothesis H and evidence E can be factored as P(H)P(E given H) or P(E)P(H given E).",
+    "The denominator averages the probability of the observation over all relevant hypotheses; evidence favors one hypothesis over another when it is relatively more likely under it."
+  ],
+  "examples": [
+    {
+      "title": "Factory quality check",
+      "description": "Among 10,000 parts, suppose 100 are defective, a detector flags 90% of these, and it falsely flags 5% of the 9,900 sound parts. Of 585 flags, 90 are genuinely defective: approximately 15.4%."
+    },
+    {
+      "title": "Email classification",
+      "description": "A fictional classifier weighs how common unwanted messages are and how often a certain word occurs in unwanted versus ordinary messages. A word that appears in both categories may offer little evidence even if it is common in unwanted mail."
+    }
+  ],
+  "limitations": [
+    "The identity is exact, but prior probabilities and likelihoods must be credible and conditional on the relevant information.",
+    "Repeated evidence may be dependent; multiplying likelihoods as though they are independent can produce severe overconfidence. A posterior is not a guarantee of an outcome."
+  ],
+  "applications": [
+    "Build a probability tree with base rates, sensitivity and false-positive likelihoods before interpreting a positive signal."
+  ],
+  "questions": [
+    "What other explanations can produce the same evidence, and how likely were they before observing it?"
+  ],
+  "formula": {
+    "notation": "P(H given E) = P(E given H) P(H) / P(E)",
+    "description": "For P(E)>0. With two complementary hypotheses, P(E)=P(E given H)P(H)+P(E given not H)P(not H)."
+  },
+  "visualizationId": "statistics-bayes-theorem"
 }

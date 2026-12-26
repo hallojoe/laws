@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "The Weibull distribution flexibly models time-to-failure, its shape parameter capturing decreasing, constant, or increasing failure rates over time.",
+  "statement": "The Weibull distribution is a continuous nonnegative lifetime model whose shape parameter permits decreasing, constant or increasing hazard rates.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -48,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-weibull-distribution/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Weibull distribution is widely used as a flexible model for duration and failure-time data. Its scale sets characteristic lifetime and its shape controls the time evolution of instantaneous failure rate conditional on survival. Shape less than one gives decreasing hazard; one gives the exponential model; above one gives increasing hazard.",
+  "mechanism": [
+    "Its survival function is exp(−(t/scale)",
+    "shape); differentiating cumulative hazard yields a time-dependent instantaneous hazard.",
+    "The shape parameter changes the concentration and hazard behavior, while scale changes time units. At the scale time, the survival probability is exp(−1) regardless of shape."
+  ],
+  "examples": [
+    {
+      "title": "Component testing",
+      "description": "A fictional set of nonrepairable components may show declining hazard after early manufacturing defects have been filtered out; an estimated shape below one can represent that trend."
+    },
+    {
+      "title": "Wear-out model",
+      "description": "An invented component fleet has an increasing failure hazard with age. A Weibull model with shape greater than one can represent this behavior, subject to fit and censored observations."
+    }
+  ],
+  "limitations": [
+    "A single two-parameter Weibull model cannot represent every hazard shape, such as a complete bathtub curve. Competing risks and repair processes require careful models.",
+    "Fitting requires appropriate treatment of censoring, exposure and heterogeneity; extrapolating beyond observed durations may be unreliable."
+  ],
+  "applications": [
+    "Fit and compare lifetime models using appropriate survival methods and express predictions with uncertainty rather than relying solely on a shape label."
+  ],
+  "questions": [
+    "Does the observed hazard actually change monotonically, and are right-censored lifetimes handled correctly?"
+  ],
+  "formula": {
+    "notation": "S(t)=exp(−(t/η)^β); h(t)=(β/η)(t/η)^(β−1)",
+    "description": "t>0, scale η>0, shape β>0; two-parameter Weibull."
+  },
+  "visualizationId": "statistics-the-weibull-distribution"
 }

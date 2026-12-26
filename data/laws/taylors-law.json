@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Across sampled populations, the variance in a species' abundance grows as a power of its mean abundance.",
+  "statement": "In many ecological datasets, variance of abundance across comparable samples scales approximately as a power of mean abundance.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/taylors-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Taylor's law is an empirical mean–variance scaling relationship observed across populations, species, time periods or spatial sampling units. It is commonly represented by a straight line in log mean versus log variance coordinates. The exponent reflects the specific sampling design and mechanisms and is not universally constant.",
+  "mechanism": [
+    "A power-law model describes how variability changes as mean abundance changes; taking logarithms turns the positive relation into a linear model.",
+    "Clustering, environmental variation, growth processes and sampling design can generate different variance–mean relationships, including ordinary Poisson variation."
+  ],
+  "examples": [
+    {
+      "title": "Insect counts",
+      "description": "Researchers compute means and variances from comparable plots for several fictional populations. If variance rises faster than the mean, the relationship could indicate extra variability relative to a simple Poisson count model."
+    },
+    {
+      "title": "Sampling design",
+      "description": "A monitoring project aggregates counts across larger versus smaller quadrats. The resulting mean and variance relationship may differ because the unit and heterogeneity changed, not because the species changed biology."
+    }
+  ],
+  "limitations": [
+    "Observed slopes depend on what was aggregated, sampling scale, measurement error and fitting procedure; means and variances are themselves estimated.",
+    "Zero means or variances cannot be logged directly. A fitted line is not a proof of mechanism, and extrapolation beyond the observed mean range may fail."
+  ],
+  "applications": [
+    "For ecological or count-data comparisons, report sampling units, log-scale fitting, uncertainty and competing distributional models."
+  ],
+  "questions": [
+    "Were means and variances calculated from comparable sampling units, and which other processes could explain the exponent?"
+  ],
+  "formula": {
+    "notation": "Var(X)=a [E(X)]^b, a>0",
+    "description": "Empirical model for positive means and variances over a specified range; log variance = log a + b log mean."
+  },
+  "visualizationId": "statistics-taylors-law"
 }

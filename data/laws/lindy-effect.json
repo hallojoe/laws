@@ -11,7 +11,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "For non-perishable things, the longer something has already lasted, the longer it is likely to last.",
+  "statement": "For some classes of nonperishable things with decreasing hazard, survival so far may be associated with longer expected or typical remaining life.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lindy-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Lindy effect is a conditional-survival heuristic used for ideas, texts, traditions and technologies. Survival to a given age can convey information about durability when the underlying population has heterogeneous lifetimes or declining failure hazard. It is not a general rule that older things must outlast newer things.",
+  "mechanism": [
+    "When fragile members disappear early, surviving members may disproportionately represent more durable cases; conditioning on survival changes the population.",
+    "In a Pareto lifetime model the remaining survival quantiles scale with current age, creating a particular mathematical version of the effect."
+  ],
+  "examples": [
+    {
+      "title": "Books in circulation",
+      "description": "Among books still read decades after publication, persistent cultural or institutional demand may distinguish durable works from the many discarded titles; this does not ensure a specific book will remain relevant."
+    },
+    {
+      "title": "File formats",
+      "description": "An established text format has endured multiple platform changes. Its survival offers evidence of durability, but new security requirements or software changes could still lead to sudden obsolescence."
+    }
+  ],
+  "limitations": [
+    "The effect depends on the reference class, survival mechanism and chosen statistic. Memoryless lifetimes have no age effect, and wear-out lifetimes can become less durable.",
+    "Survivorship and selection bias are substantial when examining only existing items; popularity, value and future longevity are distinct."
+  ],
+  "applications": [
+    "Treat prior survival as one piece of evidence and compare the underlying lifetime model, changing context and excluded cases."
+  ],
+  "questions": [
+    "Is the hazard genuinely decreasing, or am I seeing only the survivors?"
+  ],
+  "formula": {
+    "notation": "P(T>t+s given T>t)=S(t+s)/S(t)",
+    "description": "Conditional survival for lifetime T and survival function S, where S(t)>0. The remaining-life relationship depends on S."
+  },
+  "visualizationId": "statistics-lindy-effect"
 }

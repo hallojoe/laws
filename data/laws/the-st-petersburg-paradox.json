@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A gamble worth infinite expected money is one a sensible person will barely pay for.",
+  "statement": "A theoretical doubling-reward lottery can have infinite expected payout even when a typical finite outcome is modest, revealing a distinction between expected value and decision value.",
   "origin": {
     "year": 1738,
     "yearPrecision": "reported",
@@ -43,7 +43,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-st-petersburg-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The St. Petersburg paradox is a thought experiment about the expected value of a hypothetical reward sequence. Flip an independent fair coin until the first head at trial n; award 2^n theoretical points. Each possible stopping time contributes one point to the expectation, making the unbounded sum diverge even though the game ends almost surely.",
+  "mechanism": [
+    "The probability of first head at n is 2 raised to negative n, so probability multiplied by reward equals one for every n.",
+    "The expectation of point values sums infinitely many equal positive contributions; the median is only two points. Utility, constraints and tail assumptions can change the decision problem."
+  ],
+  "examples": [
+    {
+      "title": "Truncated toy experiment",
+      "description": "Cap the experiment after ten flips and give zero points if no head appears. Each of the ten possible first-head times contributes one point to expected reward, so expected value is ten points, with overwhelmingly lower typical rewards."
+    },
+    {
+      "title": "Compare summaries",
+      "description": "In a fictional classroom demonstration, most trials finish after very few flips but rare outcomes contribute large rewards. Reporting the median alongside the mean highlights the influence of tail outcomes."
+    }
+  ],
+  "limitations": [
+    "The infinite expectation relies on unbounded rewards and no practical limit; finite resources, caps and alternate reward schedules change it.",
+    "Expected monetary or point value is not the same as expected utility or a recommendation about an actual wager. No real gambling or investment conclusion follows."
+  ],
+  "applications": [
+    "When an expectation is dominated by extreme outcomes, examine distribution quantiles, truncation assumptions and the objective."
+  ],
+  "questions": [
+    "Does the assumed upper tail describe anything physically or institutionally feasible?"
+  ],
+  "formula": {
+    "notation": "E[R]=Σ_{n=1}^∞ 2^(−n)2^n=∞",
+    "description": "Ideal unlimited independent fair flips and reward 2^n; truncated at K with zero reward on no head has expected value K points."
+  },
+  "visualizationId": "statistics-the-st-petersburg-paradox"
 }

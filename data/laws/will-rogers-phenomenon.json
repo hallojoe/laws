@@ -11,7 +11,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Move one item between two groups and the average of both groups can rise, though nothing changed.",
+  "statement": "Moving an observation from a higher-mean group to a lower-mean group can increase the means of both groups without changing any individual value or the overall mean.",
   "origin": {
     "year": 1985,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/will-rogers-phenomenon/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Will Rogers phenomenon results from a change in group assignment rather than improvement in the underlying values. Moving an observation below the mean of the higher group but above the mean of the lower group raises the two group means at once. The grand mean stays fixed because all individual values are unchanged. This distinction matters whenever classifications change over time.",
+  "mechanism": [
+    "The mean of the source group rises when an observation below its current mean is removed, provided the group stays nonempty.",
+    "The mean of the destination group rises when the moved value exceeds its current mean. The total weighted mean remains unchanged if no values change."
+  ],
+  "examples": [
+    {
+      "title": "Toy groups",
+      "description": "Group A contains 1 and 3, mean 2; group B contains 4 and 8, mean 6. Move 4 from B to A: A rises to 8/3, B rises to 8, and the overall mean remains 4."
+    },
+    {
+      "title": "Reclassification",
+      "description": "A fictional study redefines two severity categories. Cases moved from a higher-outcome group to a lower-outcome group may increase both reported means despite no individual outcome changing; actual clinical outcome evaluation requires more evidence."
+    }
+  ],
+  "limitations": [
+    "The direction of transfer relative to both group means matters; arbitrary reclassification will not always raise both means.",
+    "Group sizes and definitions change, which can make comparisons across time misleading. This accounting effect is distinct from genuine individual improvement."
+  ],
+  "applications": [
+    "Show group sizes, thresholds and the overall aggregate when comparing averages before and after a classification change."
+  ],
+  "questions": [
+    "Did individuals improve, or did the boundary defining the groups change?"
+  ],
+  "formula": {
+    "notation": "If μA < x < μB, moving x from B to A raises both means",
+    "description": "Assuming B has at least two observations, A is nonempty and all individual values remain unchanged."
+  },
+  "visualizationId": "statistics-will-rogers-phenomenon"
 }

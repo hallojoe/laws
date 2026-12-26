@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Bessel’s correction uses n-1 rather than n as the divisor in sample variance, removing the bias from estimating the mean from the same sample.",
+  "statement": "For independent identically distributed observations with finite variance, dividing the squared deviations from their sample mean by n−1 gives an unbiased estimator of population variance.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bessels-correction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bessel's correction compensates for estimating the mean from the very observations used to estimate variance. Residuals around their fitted mean sum to zero, leaving only n−1 independent residual dimensions. The corrected sample variance is unbiased across repeated independent samples; its square root is not generally unbiased for population standard deviation.",
+  "mechanism": [
+    "Estimating the sample mean absorbs part of the variability that would be visible around the true population mean.",
+    "The expected sum of squared deviations from the sample mean is (n−1) times population variance under independent identical sampling."
+  ],
+  "examples": [
+    {
+      "title": "Two readings",
+      "description": "Measurements 0 and 2 have mean 1 and squared deviations totaling 2. Dividing by 2 gives variance 1; dividing by 1 gives corrected variance 2. Neither necessarily equals the true population variance for this one sample."
+    },
+    {
+      "title": "Process variation",
+      "description": "A lab measuring an unknown process average and variance from repeated independent readings uses the corrected variance as an estimate rather than assuming deviations from the sample mean capture all variation."
+    }
+  ],
+  "limitations": [
+    "Unbiasedness is an expectation over repetitions, not a guarantee of accuracy in a particular small sample; n must exceed 1.",
+    "Dependent, differently distributed or weighted measurements require appropriate alternative variance estimators. Other fitting procedures can have different degrees of freedom."
+  ],
+  "applications": [
+    "When reporting a sample variance, state the denominator and whether the mean was estimated from the same data."
+  ],
+  "questions": [
+    "Am I describing all observed values or estimating the variance of a wider population?"
+  ],
+  "formula": {
+    "notation": "s² = Σ(xᵢ − x̄)² / (n−1)",
+    "description": "For n≥2 independent identically distributed values with finite population variance; E[s²]=σ²."
+  },
+  "visualizationId": "statistics-bessels-correction"
 }

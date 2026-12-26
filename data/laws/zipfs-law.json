@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A word's frequency is inversely proportional to its rank: the second-commonest word appears about half as often as the first.",
+  "statement": "In many ranked datasets, especially word frequencies, frequency at rank r is approximately proportional to r raised to a negative exponent near one.",
   "origin": {
     "year": 1935,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/zipfs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Zipf's law describes an empirical rank-frequency pattern: a few items are extremely frequent, while many items occur rarely. Word frequencies in substantial text corpora often show approximate inverse-rank scaling over some range, though the exponent and fit vary. The observation does not determine a unique explanation for language or other systems.",
+  "mechanism": [
+    "Ranking items by decreasing frequency exposes concentration across common and rare items; an inverse-rank curve gives the second item about half the weight of the first.",
+    "For a finite vocabulary, rank weights can be normalized by their sum. Exponents, corpus size and tokenization affect the resulting distribution."
+  ],
+  "examples": [
+    {
+      "title": "Language corpus",
+      "description": "In an idealized text with the top word occurring 1,000 times and exponent one, the model predicts about 500 occurrences for rank two and 100 at rank ten. Real word counts deviate from this simple pattern."
+    },
+    {
+      "title": "Search terms",
+      "description": "A fictional log contains a handful of very common terms and many rare ones. A fitted rank-frequency relationship can summarize concentration but does not explain user intentions."
+    }
+  ],
+  "limitations": [
+    "A pure inverse-rank distribution over infinitely many ranks cannot be normalized; finite support or a steeper exponent or alternative tail is required.",
+    "Language, genre, tokenization, data size and rank range affect fit; a straight log-log graph does not establish a specific causal model."
+  ],
+  "applications": [
+    "Inspect rank-frequency curves with explicit tokenization and fit ranges, and compare alternatives before claiming exact Zipf behavior."
+  ],
+  "questions": [
+    "Does the pattern hold through the tail, and what does the fitted exponent actually tell me?"
+  ],
+  "formula": {
+    "notation": "p(r)=r^(−s)/Σ_{j=1}^N j^(−s)",
+    "description": "Finite vocabulary size N, positive exponent s; the classic Zipf case has s≈1."
+  },
+  "visualizationId": "statistics-zipfs-law"
 }

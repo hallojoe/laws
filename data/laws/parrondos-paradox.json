@@ -11,7 +11,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Two games that each lose on their own can, played in the right sequence, win.",
+  "statement": "In some state-dependent stochastic systems, alternating or mixing two individually unfavorable dynamics can create a favorable long-run drift.",
   "origin": {
     "year": 1996,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/parrondos-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Parrondo's paradox exhibits how changing between two dynamics can overturn their individual long-run tendencies. Its classical construction involves rules whose probabilities depend on the current state; combining them changes how frequently that state is visited. It is not a claim that arbitrary losing processes become winning when combined.",
+  "mechanism": [
+    "Long-run outcomes depend on both state-conditioned transitions and the stationary occupancy of those states.",
+    "Changing the transition dynamics can alter the state distribution enough that the combined process's average drift has a different sign from the two individual stationary drifts."
+  ],
+  "examples": [
+    {
+      "title": "Abstract token model",
+      "description": "Imagine a Markov process whose expected token increment depends on its state. A second process changes how often favorable states occur; the combined transition matrix must be analyzed, not merely the two individual averages."
+    },
+    {
+      "title": "Physical analogy",
+      "description": "In stochastic transport, an asymmetric potential switched between regimes can produce directional motion under appropriate conditions. This illustrates the interaction of noise, state and changing dynamics, not a general recipe."
+    }
+  ],
+  "limitations": [
+    "Independent processes with fixed negative expected increments cannot produce a positive expected increment simply by mixing them.",
+    "Classical examples require a specific state-dependent construction and long-run conditions. They do not imply profitable real games or provide a recommendation to gamble."
+  ],
+  "applications": [
+    "For a regime-switching system, calculate transition matrices and invariant distributions before inferring the combined drift."
+  ],
+  "questions": [
+    "Does switching change which states the system visits, or am I merely mixing two fixed expectations?"
+  ],
+  "formula": {
+    "notation": "g = Σ πᵢ E[ΔX given state i]",
+    "description": "Stationary mean drift uses the stationary state probabilities π of the actual combined transition process, when a stationary long-run description applies."
+  },
+  "visualizationId": "statistics-parrondos-paradox"
 }

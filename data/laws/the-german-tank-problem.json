@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "From a handful of captured serial numbers you can estimate how many tanks the enemy built, and do it startlingly well.",
+  "statement": "The maximum of a uniform sample drawn without replacement from consecutively numbered items can be adjusted to estimate the total number of items.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-german-tank-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This historical estimation problem is a classic example of inferring an unknown upper endpoint from a simple random sample of distinct serial numbers. It illustrates how a sample maximum contains information and why it systematically underestimates an unknown population maximum. The examples below use benign inventory records rather than historical operational applications.",
+  "mechanism": [
+    "For a uniform size-k sample without replacement from labels 1 through N, the expected maximum m is k(N+1)/(k+1).",
+    "Solving the expectation relationship gives the unbiased estimator m+(m/k)−1 under that sampling model; it adjusts for the expected unseen gap above the observed maximum."
+  ],
+  "examples": [
+    {
+      "title": "Library inventory",
+      "description": "A fictional archive numbers its items consecutively from one, and four uniformly chosen distinct labels have maximum 80. The endpoint estimator equals 80+20−1=99; this is an estimate, not assured total stock."
+    },
+    {
+      "title": "Collection exercise",
+      "description": "Repeated uniform samples of known artificial labels produce different maxima and estimates. Averaging the corrected estimates over repeated samples helps distinguish unbiasedness from precision in a particular observation."
+    }
+  ],
+  "limitations": [
+    "The assumptions are restrictive: consecutive labels starting at one, sampling without replacement, equal selection probability and no missing or reused numbering blocks.",
+    "A small sample can give a widely uncertain endpoint estimate; an unbiased estimator is not necessarily accurate for a single sample. Historical context does not validate unrelated numbering systems."
+  ],
+  "applications": [
+    "For benign inventory sampling, verify the numbering and sampling process and report uncertainty rather than relying on a point estimate alone."
+  ],
+  "questions": [
+    "Are the observed labels random distinct draws from one complete consecutive numbering scheme?"
+  ],
+  "formula": {
+    "notation": "N̂ = m(1+1/k)−1",
+    "description": "For a uniform size-k sample without replacement of consecutive integer labels 1,…,N, where m is the sampled maximum."
+  },
+  "visualizationId": "statistics-the-german-tank-problem"
 }

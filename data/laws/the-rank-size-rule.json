@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A country's nth-largest city tends to be about one-nth the size of its largest.",
+  "statement": "An approximate rank-size rule models the size of the rth-ranked entity as a constant times rank raised to a negative exponent; Zipf's special case has exponent near one.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rank-size-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rank-size rule describes how ranked city populations or other magnitudes sometimes decline with their rank. In the familiar Zipf-like case the second is about half the largest and the third about one third. This is an empirical model whose fit depends strongly on geographical definitions, inclusion criteria, and the rank range.",
+  "mechanism": [
+    "Sorting positive magnitudes converts the dataset into a size-versus-rank curve, independent of the order of original records.",
+    "A power rank-size relationship appears linear on logarithmic axes, with slope equal to the negative rank exponent; deviations can reveal unusually large or small entities."
+  ],
+  "examples": [
+    {
+      "title": "Fictional urban system",
+      "description": "An idealized largest city of one million and exponent one predict a second of 500,000 and a fourth of 250,000. Actual city size need not follow these ratios."
+    },
+    {
+      "title": "Organizational scale",
+      "description": "A researcher ranks local branches by membership and compares their sizes with a fitted rank-size curve. Variation around the curve may reflect local demand and the way branches are defined."
+    }
+  ],
+  "limitations": [
+    "Municipal boundaries, metropolitan definitions, population thresholds and historical conditions can dramatically change rank-size results.",
+    "An estimated exponent need not equal one; straight log-log plots are not sufficient evidence for a power-law generative mechanism or future predictions."
+  ],
+  "applications": [
+    "Specify the population definition and rank range, compare fitted alternatives, and display deviations rather than forcing the largest size to predict all others."
+  ],
+  "questions": [
+    "How sensitive is the rank-size curve to boundary definitions and the inclusion of small entities?"
+  ],
+  "formula": {
+    "notation": "S(r)=C r^(−q), r≥1, C>0, q>0",
+    "description": "Empirical rank-size model; q=1 is the classic Zipf-like ratio."
+  },
+  "visualizationId": "statistics-the-rank-size-rule"
 }
