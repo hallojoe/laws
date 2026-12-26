@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The more people adopt something, the more others adopt it, just because others have.",
+  "statement": "Observed popularity can increase further adoption because social information, conformity or perceived legitimacy affects choices.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bandwagon-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The bandwagon effect is a social-influence pattern. Individuals may use previous adopters as evidence of quality, value belonging to a group, or face coordination advantages. Unlike an intrinsic network effect, popularity itself can affect preferences or beliefs even when functionality is unchanged.",
+  "mechanism": [
+    "Visible adoption can provide an informational cue in uncertain situations.",
+    "Conformity and social rewards can change demand as others' choices become salient, generating reinforcing feedback."
+  ],
+  "examples": [
+    {
+      "title": "Book selection",
+      "description": "A fictional recommendation site shows a bestseller badge; more readers try the book partly because others have chosen it."
+    },
+    {
+      "title": "Shared practice",
+      "description": "A workplace adopts a document convention as colleagues visibly use it, although the convention itself has not changed."
+    }
+  ],
+  "limitations": [
+    "Popularity may reflect genuine quality or network utility, not necessarily imitation; identifying causality requires controls.",
+    "Negative popularity effects, independent preferences and changing contexts can limit or reverse reinforcement."
+  ],
+  "applications": [
+    "Distinguish adoption caused by social visibility from underlying quality and added functionality."
+  ],
+  "questions": [
+    "Would demand change if popularity information were hidden while the product stayed identical?"
+  ],
+  "visualizationId": "economics-the-bandwagon-effect"
 }

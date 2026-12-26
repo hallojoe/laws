@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "We value the things we build ourselves more than they are objectively worth.",
+  "statement": "People sometimes value objects more highly after successfully contributing their own labor to creating them.",
   "origin": {
     "year": 2012,
     "yearPrecision": "reported",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ikea-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The IKEA effect is a proposed behavioral pattern connecting self-production to subjective valuation. Effort, ownership, achievement and psychological investment can alter willingness to pay or reluctance to give up an object. It does not mean handmade goods are objectively worth more.",
+  "mechanism": [
+    "Successful completion can increase feelings of competence and attachment.",
+    "Labor investment and ownership may influence valuation, although their effects are difficult to separate."
+  ],
+  "examples": [
+    {
+      "title": "DIY bookshelf",
+      "description": "A person values a self-assembled fictional shelf more than an otherwise equivalent assembled shelf because of pride in completion."
+    },
+    {
+      "title": "Product research",
+      "description": "A study compares valuation after successful customization with valuation of identical items received without customization."
+    }
+  ],
+  "limitations": [
+    "Unsuccessful assembly, frustration, quality differences and time costs may eliminate or reverse the effect.",
+    "Individual and cultural variation is substantial, and subjective value is not an objective market price."
+  ],
+  "applications": [
+    "Control quality, ownership and effort when investigating whether participation changes preferences."
+  ],
+  "questions": [
+    "Does the observed preference reflect self-production or a genuine difference in the finished item?"
+  ],
+  "visualizationId": "economics-the-ikea-effect"
 }

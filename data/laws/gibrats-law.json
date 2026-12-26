@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A firm's growth rate does not depend on how big it already is.",
+  "statement": "Gibrat's law hypothesizes that the distribution of proportional growth is independent of an entity's current size.",
   "origin": {
     "year": 1931,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gibrats-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of proportionate effect models growth as multiplicative changes whose proportional distribution does not depend on size. Repeated random multiplicative growth can yield a broad size distribution; this is a statistical hypothesis, not a guarantee of growth.",
+  "mechanism": [
+    "A size evolves by multiplying the previous size by a growth factor.",
+    "Logarithms turn multiplicative changes into sums; independence and distributional assumptions determine resulting size patterns."
+  ],
+  "examples": [
+    {
+      "title": "Businesses",
+      "description": "A fictional 10-person firm and 100-person firm both grow 10%; absolute additions are one and ten people despite identical proportional growth."
+    },
+    {
+      "title": "Population comparison",
+      "description": "A study bins towns by initial size and compares distributions of subsequent percentage growth, rather than comparing absolute additions."
+    }
+  ],
+  "limitations": [
+    "Entry, exit, age, financing, regulation and sector differences often produce size-dependent growth.",
+    "The hypothesis does not specify mean growth, survival, or a universally lognormal distribution; sample selection matters."
+  ],
+  "applications": [
+    "Compare conditional growth rates across size classes, including firms or places that disappear."
+  ],
+  "questions": [
+    "Does size predict proportional growth once age, sector and survival are considered?"
+  ],
+  "formula": {
+    "notation": "Sₜ₊₁=Sₜ(1+gₜ)",
+    "description": "Proportionate growth hypothesis: distribution of gₜ conditionally independent of Sₜ."
+  },
+  "visualizationId": "economics-gibrats-law"
 }

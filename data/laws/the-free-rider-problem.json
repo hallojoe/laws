@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "When you benefit whether or not you pay, you are tempted to let others foot the bill.",
+  "statement": "When a benefit is available regardless of individual contribution, people may have an incentive to contribute less than is collectively desirable.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-free-rider-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Free riding concerns goods or services where beneficiaries cannot readily be excluded. Individual contribution decisions can underprovide a shared good even when collective provision is worthwhile. It differs from a congestible common resource problem, though both involve collective action.",
+  "mechanism": [
+    "A person's contribution has a private cost but part of its benefit accrues to others.",
+    "If access does not depend on contributing, own-payoff incentives can favor undercontribution while group welfare favors provision."
+  ],
+  "examples": [
+    {
+      "title": "Shared documentation",
+      "description": "Everyone on a fictional team benefits from updated instructions, but each person can wait for colleagues to do the editing."
+    },
+    {
+      "title": "Community garden",
+      "description": "People benefit from a publicly accessible amenity; voluntary contributions might not cover maintenance even though users value it."
+    }
+  ],
+  "limitations": [
+    "Many people contribute from norms, reciprocity or intrinsic preferences, and exclusion may be partly possible.",
+    "Public provision, associations and institutions have different benefits and costs; underprovision is not inevitable."
+  ],
+  "applications": [
+    "Assess who benefits, who contributes and what cooperative governance is feasible."
+  ],
+  "questions": [
+    "Are private costs borne by contributors while benefits extend to noncontributors?"
+  ],
+  "visualizationId": "economics-the-free-rider-problem"
 }

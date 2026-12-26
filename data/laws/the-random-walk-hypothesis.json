@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Stock prices wander unpredictably; the past path does not forecast the next step.",
+  "statement": "A random walk model describes a price or other series as the previous value plus an unpredictable innovation, with optional drift under specified assumptions.",
   "origin": {
     "year": 1900,
     "yearPrecision": "reported",
@@ -44,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-random-walk-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The random-walk hypothesis in financial economics concerns the predictability of price changes rather than the unpredictability of price levels alone. In a simple additive walk, independent increments accumulate over time; a martingale or geometric model differs in important ways. It is a statistical model, not a claim that all asset returns are independent.",
+  "mechanism": [
+    "Independent or conditionally mean-zero innovations give limited predictability from past increments under the model.",
+    "For iid additive increments with finite variance, cumulative variance grows in proportion to horizon."
+  ],
+  "examples": [
+    {
+      "title": "Toy signal",
+      "description": "A laboratory token index changes by +1 or −1 independently at each round. The expected change is zero, but variance of total change is the number of rounds."
+    },
+    {
+      "title": "Research comparison",
+      "description": "A study compares forecast errors for a random-walk benchmark against alternative time-series models using held-out data."
+    }
+  ],
+  "limitations": [
+    "Actual prices can display drift, volatility clustering, jumps, predictability and changing parameters; efficient-market hypotheses and random walks are not identical.",
+    "Predictive performance does not imply a feasible profitable strategy after risks and costs; this is not investment guidance."
+  ],
+  "applications": [
+    "Use the random walk as an explicit forecast benchmark and compare out-of-sample predictive performance."
+  ],
+  "questions": [
+    "Are levels or increments modeled, and which independence assumptions are supported?"
+  ],
+  "formula": {
+    "notation": "X_t=X_{t−1}+ε_t; Var(X_n−X₀)=nσ²",
+    "description": "For iid additive innovations of variance σ², fixed initial state."
+  },
+  "visualizationId": "economics-the-random-walk-hypothesis"
 }

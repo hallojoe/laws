@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "People who take a sure million over a gamble will still gamble when both options become uncertain, defying expected utility.",
+  "statement": "Certain paired choices involving known probabilities violate the independence axiom of expected utility when people prefer the common-outcome changes inconsistently.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-allais-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Allais's paradox compares two pairs of lotteries differing by removal of a common consequence. Under expected utility, a shared outcome component should not reverse preference between the remaining outcomes. Experimental choices often illustrate a certainty effect or related departures from the axiom.",
+  "mechanism": [
+    "Subtracting the common probability-weighted utility term preserves expected-utility preference order.",
+    "A preference for certainty in the first pair and a reversed preference in the second cannot both be represented by that same expected-utility model."
+  ],
+  "examples": [
+    {
+      "title": "Point experiment",
+      "description": "A participant chooses between a guaranteed reward and a mixture with a high probability of that reward plus a small chance of a higher or zero reward. Removing the shared guaranteed component creates the second comparison."
+    },
+    {
+      "title": "Model assessment",
+      "description": "A researcher records both choices for the same participant; one pair alone cannot establish a violation of the independence axiom."
+    }
+  ],
+  "limitations": [
+    "The paradox concerns consistency across the specified choice pairs, not all preferences under risk.",
+    "Choices may reflect framing, comprehension or noise; alternative models require independent evidence."
+  ],
+  "applications": [
+    "Compare paired lotteries with shared outcomes and identify exactly which axiom the pattern challenges."
+  ],
+  "questions": [
+    "Does changing a common consequence reverse the choice between the remaining consequences?"
+  ],
+  "formula": {
+    "notation": "EU(A)−EU(B)=Σ[p_A(x)−p_B(x)]u(x)",
+    "description": "In an expected-utility model a common outcome with equal probability cancels."
+  },
+  "visualizationId": "economics-the-allais-paradox"
 }

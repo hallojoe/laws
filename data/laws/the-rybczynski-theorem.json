@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "At constant goods prices, an increase in one factor's endowment expands the output of the sector using it intensively and absolutely shrinks the other sector's output.",
+  "statement": "In the standard two-good, two-factor model at fixed goods prices with both goods produced, increasing one factor endowment expands its intensive sector and contracts the other.",
   "origin": {
     "year": 1955,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rybczynski-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rybczynski's theorem describes output composition when relative goods prices and technologies are fixed. With both sectors active, factor prices and input coefficients remain fixed in the standard model, so full use of the newly abundant factor requires reallocation across sectors.",
+  "mechanism": [
+    "Both industries need inputs in different fixed proportions at the given goods prices.",
+    "An increase in one endowment must be absorbed by raising output of its intensive good and reducing output of the other to free complementary inputs."
+  ],
+  "examples": [
+    {
+      "title": "Toy production",
+      "description": "One sector uses two labor units and one capital per unit, another one labor and two capital. With fixed capital, additional labor raises the first sector's output and reduces the second within the feasible interior."
+    },
+    {
+      "title": "Limiting case",
+      "description": "If the expanding sector becomes specialized and the second shuts down, the two-active-sector assumptions no longer apply."
+    }
+  ],
+  "limitations": [
+    "Fixed goods prices, both sectors active, full employment, fixed techniques and no intensity reversal are essential.",
+    "Factor-price or technology changes and multiple sectors can change the result; not a universal industrial prediction."
+  ],
+  "applications": [
+    "Solve resource constraints at the specified prices and check whether both outputs remain feasible."
+  ],
+  "questions": [
+    "Do goods prices and factor input coefficients stay fixed while the factor supply changes?"
+  ],
+  "formula": {
+    "notation": "L=2X+Y; K=X+2Y",
+    "description": "Illustrative fixed coefficients; X=(2L−K)/3, Y=(2K−L)/3, while both nonnegative."
+  },
+  "visualizationId": "economics-the-rybczynski-theorem"
 }

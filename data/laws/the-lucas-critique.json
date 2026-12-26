@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "You cannot predict a policy's effects from past patterns, because people change their behaviour when policy changes.",
+  "statement": "A statistical relationship estimated under one policy regime may not remain stable under another because people's expectations and decisions respond to changed rules.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lucas-critique/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lucas's critique asks whether reduced-form macroeconomic relationships can support counterfactual policy analysis. Estimated correlations embed the incentives and expectations of the original regime. Changing the policy process can change behavior and therefore the apparent coefficients.",
+  "mechanism": [
+    "People form expectations and choose actions given policy rules and institutions.",
+    "A new rule changes their constraint or anticipated consequences, so past response patterns need not be invariant."
+  ],
+  "examples": [
+    {
+      "title": "Toy tax rule",
+      "description": "Under a temporary tax adjustment, fictional consumers respond modestly; if the same change becomes a credible permanent rule, expectations may produce a different response."
+    },
+    {
+      "title": "Transport policy",
+      "description": "A historical association between traffic and a one-time toll may change after a permanently announced pricing regime alters vehicle and location choices."
+    }
+  ],
+  "limitations": [
+    "The critique does not make all empirical analysis impossible; stable mechanisms, experimental designs and structural models can aid inference.",
+    "Structural parameters are also uncertain and may change with institutions or technology."
+  ],
+  "applications": [
+    "Test regime sensitivity and identify which behavioral assumptions justify policy counterfactuals."
+  ],
+  "questions": [
+    "Why should an estimated historical coefficient remain valid after agents learn the new rule?"
+  ],
+  "visualizationId": "economics-the-lucas-critique"
 }

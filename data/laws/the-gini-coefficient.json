@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The Gini coefficient measures income or wealth inequality within a population on a scale from 0 (perfect equality) to 1 (perfect inequality).",
+  "statement": "The Gini coefficient summarizes relative inequality as the normalized mean pairwise absolute difference, or equivalently the area between the Lorenz curve and equality line.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-901b9a9d766e0dd3",
-    "src-62a0c757f924bfc1"
+    "src-62a0c757f924bfc1",
+    "src-aba15a6b77cfe87d"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gini-coefficient/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For nonnegative incomes or other amounts with positive mean, Gini measures how unequal their distribution is. Zero means all observations are equal; concentration in one member approaches one as population size increases. It is a scalar summary that cannot reveal all distributional structure.",
+  "mechanism": [
+    "Rank amounts and compute cumulative population and amount shares to form a Lorenz curve.",
+    "Normalize the area between that curve and the equality diagonal; the pairwise-difference formula gives the same statistic."
+  ],
+  "examples": [
+    {
+      "title": "Toy distribution",
+      "description": "Four people with amounts 10,10,10,10 have Gini zero. Changing to 0,0,20,20 while keeping the total fixed raises Gini to 0.5."
+    },
+    {
+      "title": "Policy comparison",
+      "description": "Two populations can have identical Gini coefficients but different poverty rates, middle-income shares and top concentrations."
+    }
+  ],
+  "limitations": [
+    "Definitions of income, tax treatment, household size and survey coverage change results.",
+    "Negative values or zero mean require special handling; Gini is relative inequality, not total income or welfare."
+  ],
+  "applications": [
+    "Display a Lorenz curve and relevant distributional levels alongside Gini, with consistent definitions."
+  ],
+  "questions": [
+    "What distributional information is lost when I reduce all observations to one number?"
+  ],
+  "formula": {
+    "notation": "G=Σ_iΣ_j abs(x_i−x_j)/(2nΣ_i x_i)",
+    "description": "Nonnegative amounts, n observations, positive total; this is the uncorrected finite-population coefficient."
+  },
+  "visualizationId": "economics-the-gini-coefficient"
 }

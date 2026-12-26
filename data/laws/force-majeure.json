@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "An extraordinary event beyond anyone's control can excuse a party from performing a contract.",
+  "statement": "An extraordinary event may excuse or suspend contractual performance when the relevant contract and applicable law provide for that consequence.",
   "origin": {
     "year": 1804,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/force-majeure/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Force majeure describes contract risk allocation for certain exceptional events beyond the affected party's control. It does not automatically erase obligations whenever performance becomes difficult; causation, clause wording, notice and jurisdiction matter.",
+  "mechanism": [
+    "A clause can identify events and the performance obligations affected by them.",
+    "Parties may need to show that the event actually prevented or delayed performance and satisfy procedural requirements."
+  ],
+  "examples": [
+    {
+      "title": "Event venue",
+      "description": "A fictional venue becomes inaccessible due to an exceptional closure. The parties review the contract's cancellation and notice provisions before assessing obligations."
+    },
+    {
+      "title": "Delivery contract",
+      "description": "Unexpected input-cost increases make performance more expensive but do not by themselves establish that a force-majeure clause applies."
+    }
+  ],
+  "limitations": [
+    "Coverage, mitigation, notice, remedies and interpretation differ across contracts and jurisdictions.",
+    "This explanation is educational, not a conclusion about a particular agreement; obtain qualified local legal advice for disputes."
+  ],
+  "applications": [
+    "Identify the clause, relevant event, affected obligation and evidence of impact before seeking legal interpretation."
+  ],
+  "questions": [
+    "Does the contract actually cover the event and the resulting inability to perform?"
+  ],
+  "visualizationId": "economics-force-majeure"
 }

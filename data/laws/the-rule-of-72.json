@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "To find how many years money takes to double, divide 72 by the annual percentage rate.",
+  "statement": "For a constant positive compounded annual rate expressed as a percentage, doubling time is approximately 72 divided by that rate.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rule-of-72/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rule of 72 is a convenient arithmetic approximation to exponential doubling. The exact solution for periodic compounding uses logarithms. Approximation error depends on the rate and compounding frequency; a fluctuating rate cannot be summarized by simply inserting an arithmetic average.",
+  "mechanism": [
+    "Compounding multiplies a quantity by 1+r each period, so doubling occurs when that growth factor raised to time t equals two.",
+    "Taking logarithms yields t=ln(2)/ln(1+r); 72 is a rounded practical approximation over modest annual rates."
+  ],
+  "examples": [
+    {
+      "title": "Toy growth",
+      "description": "At a constant 6% annual rate, the shortcut gives 12 years, while the exact logarithmic result is about 11.90 years."
+    },
+    {
+      "title": "Population illustration",
+      "description": "If a hypothetical population grows at 3% per year without changing constraints, the rule estimates 24 years to double, close to the exact 23.45 years."
+    }
+  ],
+  "limitations": [
+    "Zero growth has no finite doubling time; decline is not described by a positive-rate doubling shortcut.",
+    "Rates can change and discrete compounding requires rounding to full periods for actual threshold crossing; this is not a return forecast."
+  ],
+  "applications": [
+    "Use the shortcut for rough checks and compare with exact matched-frequency compound-growth arithmetic."
+  ],
+  "questions": [
+    "Is the growth rate actually constant, positive and expressed per year?"
+  ],
+  "formula": {
+    "notation": "t=ln(2)/ln(1+r) ≈ 72/(100r)",
+    "description": "r is positive decimal annual growth rate; real-valued doubling-time benchmark."
+  },
+  "visualizationId": "economics-the-rule-of-72"
 }

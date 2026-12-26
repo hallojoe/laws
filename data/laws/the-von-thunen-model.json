@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Around an isolated market, farmers grow whichever crop yields the highest land rent after subtracting transport cost, forming concentric rings.",
+  "statement": "In a stylized isolated market with uniform land and transport costs, land-use patterns can arise from crops' different net rents as distance from market increases.",
   "origin": {
     "year": 1826,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-von-thunen-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Von Thünen's agricultural location model compares the surplus per land unit after production and transport costs. A crop with high transport cost may outbid others near the market but lose advantage farther away. Concentric land-use zones arise only under idealized uniform conditions.",
+  "mechanism": [
+    "Per-unit-distance transport costs reduce net revenue as distance increases.",
+    "At each location, a land use with the highest feasible bid rent can prevail in a competitive model."
+  ],
+  "examples": [
+    {
+      "title": "Toy land use",
+      "description": "Crop A has a net return of 80 per land unit at the market and loses 5 per kilometer; B starts at 50 and loses 2. They tie at 10 km."
+    },
+    {
+      "title": "Actual landscape",
+      "description": "A river, refrigerated transport or differing soil quality changes travel costs and productivity, so land-use boundaries need not be circles."
+    }
+  ],
+  "limitations": [
+    "Uniform land, one market, constant transport costs and competitive rents are simplifying assumptions.",
+    "Land regulation, environmental constraints, technology, multiple markets and different crops complicate observed patterns."
+  ],
+  "applications": [
+    "Map actual production returns and transport networks and compare location-specific net rents."
+  ],
+  "questions": [
+    "Which crop has higher rent at a given distance, and what real geographic factors change that?"
+  ],
+  "formula": {
+    "notation": "R_j(d)=a_j−b_j d",
+    "description": "Illustrative linear bid rent per land unit with market return a and distance cost b."
+  },
+  "visualizationId": "economics-the-von-thunen-model"
 }

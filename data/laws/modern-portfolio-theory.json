@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Combining imperfectly correlated assets can lower a portfolio’s risk for a given expected return, tracing out an efficient frontier of optimal portfolios.",
+  "statement": "In a mean–variance model, combining imperfectly correlated uncertain returns can reduce portfolio variance relative to particular concentrated combinations.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-4c19969d385c8f97",
-    "src-9fc691254fa1c82b"
+    "src-9fc691254fa1c82b",
+    "src-c85171f018c02abc"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/modern-portfolio-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Markowitz's portfolio theory describes the set of feasible expected returns and variances under specified inputs. The efficient frontier contains combinations with no alternative offering higher expected return at the same variance or lower variance at the same return. It is a statistical optimization framework, not an investment recommendation.",
+  "mechanism": [
+    "Expected return is a weighted average, while variance depends on covariance between components.",
+    "Imperfect correlation can reduce combined fluctuations, creating a trade-off among expected return and risk in the model."
+  ],
+  "examples": [
+    {
+      "title": "Fictional series",
+      "description": "Two invented return variables each have standard deviation 10%, with correlation zero. Equal weighting gives approximately 7.07% standard deviation, assuming the variance estimates hold."
+    },
+    {
+      "title": "Research comparison",
+      "description": "Two hypothetical sets of expected returns and covariances yield different frontiers, illustrating the dependence of an optimizer on estimated inputs."
+    }
+  ],
+  "limitations": [
+    "Expected returns and correlations are uncertain and can change, especially in stress; variance omits tail risk and liquidity constraints.",
+    "Mean–variance efficiency is conditional on the model, available assets and objective and does not determine suitability for any person."
+  ],
+  "applications": [
+    "Use the framework to understand covariance and model uncertainty, not to infer recommended allocations from hypothetical inputs."
+  ],
+  "questions": [
+    "How much of measured volatility comes from co-movement, and how uncertain are the estimates?"
+  ],
+  "formula": {
+    "notation": "Var(wA+(1−w)B)=w²σA²+(1−w)²σB²+2w(1−w)ρσAσB",
+    "description": "Two-variable variance identity with fixed weights and finite second moments."
+  },
+  "visualizationId": "economics-modern-portfolio-theory"
 }

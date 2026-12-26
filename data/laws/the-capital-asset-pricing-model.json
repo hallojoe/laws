@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "An asset’s expected return equals the risk-free rate plus its beta multiplied by the market’s expected excess return over that risk-free rate.",
+  "statement": "In the idealized CAPM equilibrium, an asset's expected excess return is proportional to its beta with respect to the market portfolio.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -43,7 +43,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-capital-asset-pricing-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "CAPM links expected return to systematic risk, distinguishing market co-movement from idiosyncratic variance. It is an equilibrium benchmark derived from restrictive assumptions about preferences, information and markets. The relation is not a guarantee of any realized asset return.",
+  "mechanism": [
+    "Beta measures covariance with market returns relative to the market variance.",
+    "Under the model, diversifiable risk is not separately rewarded; the market risk premium scales with beta."
+  ],
+  "examples": [
+    {
+      "title": "Fictitious return variables",
+      "description": "If the risk-free rate is 2% and the modeled expected market excess return 4%, a beta of 1.5 implies model expected return of 8%."
+    },
+    {
+      "title": "Research test",
+      "description": "Analysts compare realized average returns across estimated beta groups, accounting for estimation error and alternative risk factors."
+    }
+  ],
+  "limitations": [
+    "The model relies on idealized market and preference assumptions and inputs that are hard to observe.",
+    "Empirical return patterns can depart from the prediction; model expected return is not promised or advice to buy an asset."
+  ],
+  "applications": [
+    "Interpret beta and model expected return as conditional quantities and compare alternative explanations."
+  ],
+  "questions": [
+    "How was beta estimated, and what market portfolio and expected premium are assumed?"
+  ],
+  "formula": {
+    "notation": "E[R_i]=R_f+β_i(E[R_m]−R_f), β_i=Cov(R_i,R_m)/Var(R_m)",
+    "description": "CAPM benchmark with positive market variance and specified risk-free rate and market premium."
+  },
+  "visualizationId": "economics-the-capital-asset-pricing-model"
 }

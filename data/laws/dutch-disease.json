@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A resource boom can hollow out a country's factories and farms by driving up its currency.",
+  "statement": "A large income or foreign-currency inflow can appreciate the real exchange rate and shift labor and capital away from other tradable industries.",
   "origin": {
     "year": 1977,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-174825925547c1c8",
-    "src-5a2c440cb34f5e96"
+    "src-5a2c440cb34f5e96",
+    "src-7e852d57725eb46a"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/dutch-disease/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Dutch disease distinguishes the benefits of a booming sector from its potential effects on competitiveness elsewhere. Resource exports or other inflows may raise domestic spending, domestic prices and wages, making non-booming tradable production relatively more costly.",
+  "mechanism": [
+    "Spending effects can raise prices of locally supplied nontradables relative to traded goods.",
+    "Resource movement may draw labor and capital toward the booming sector and services as relative profitability changes."
+  ],
+  "examples": [
+    {
+      "title": "Resource economy",
+      "description": "In a fictional exporting country, a commodity boom raises demand for construction and local services; manufacturers may face higher wage costs."
+    },
+    {
+      "title": "Tourism inflow",
+      "description": "A large tourism boom can expand employment and income while raising local costs for other exporters; sectoral effects depend on the response of supply and prices."
+    }
+  ],
+  "limitations": [
+    "Real appreciation can occur through nominal exchange rates or domestic price changes; it is not inevitable after every boom.",
+    "Institutions, saving behavior, investment, workforce mobility and productivity influence outcomes; diversification has costs and benefits."
+  ],
+  "applications": [
+    "Analyze real exchange rates and sectoral output separately from aggregate income and welfare."
+  ],
+  "questions": [
+    "Are non-booming tradable sectors losing competitiveness, and through which mechanism?"
+  ],
+  "visualizationId": "economics-dutch-disease"
 }

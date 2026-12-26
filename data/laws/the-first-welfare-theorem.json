@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "In a competitive economy with complete markets, no externalities, and locally non-satiated agents, every market equilibrium is Pareto efficient.",
+  "statement": "Under specified competitive-market and preference assumptions, a competitive equilibrium allocation is Pareto efficient.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-first-welfare-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The first welfare theorem links competitive equilibrium to Pareto efficiency: no feasible reallocation can make someone better off without making another worse off. It is a conditional efficiency result, not a claim that markets are always fair, desirable or efficient under real conditions.",
+  "mechanism": [
+    "At competitive prices, households choose preferred affordable bundles and firms choose feasible profitable production.",
+    "Under suitable conditions, a feasible Pareto improvement would conflict with equilibrium budget and resource constraints."
+  ],
+  "examples": [
+    {
+      "title": "Toy exchange",
+      "description": "Two individuals exchange two goods at mutually acceptable prices until no further feasible trade improves one without worsening the other, under the model's assumptions."
+    },
+    {
+      "title": "Externality",
+      "description": "A fictional production activity affects others through unpriced noise. Ordinary competitive prices omit that effect, so the benchmark may not apply."
+    }
+  ],
+  "limitations": [
+    "Externalities, market power, asymmetric information and incomplete markets can undermine the result.",
+    "Pareto efficiency says nothing about distributive justice or adequacy; very unequal outcomes may be Pareto efficient."
+  ],
+  "applications": [
+    "Identify missing prices, markets and affected parties before treating equilibrium as socially efficient."
+  ],
+  "questions": [
+    "Is there a feasible improvement, and does the model include every relevant effect?"
+  ],
+  "visualizationId": "economics-the-first-welfare-theorem"
 }

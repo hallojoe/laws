@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The optimal fraction of capital to bet on a favorable wager is the edge divided by the odds, maximizing long-run geometric growth of wealth.",
+  "statement": "The Kelly criterion characterizes a fraction maximizing expected logarithmic wealth growth in specified repeated-outcome mathematical models.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kelly-criterion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kelly's result is a theoretical log-growth optimization, not a recommendation to stake money. It assumes well-defined probabilities, payoff ratios, repeated opportunities and an objective of maximizing long-run expected log growth. Logarithmic utility penalizes outcomes approaching zero sharply.",
+  "mechanism": [
+    "For a binary model, expected log growth weights logarithms of the two wealth multipliers by their probabilities.",
+    "Differentiating a concave expected-log objective yields an interior optimum when it exists; incorrect inputs can change the result dramatically."
+  ],
+  "examples": [
+    {
+      "title": "Abstract model",
+      "description": "In a mathematics exercise, a positive state and negative state multiply notional units by specified factors; vary the fraction symbolically to see the concavity of expected log growth."
+    },
+    {
+      "title": "Estimation uncertainty",
+      "description": "Two fictional probability inputs produce different maxima of the objective; the change illustrates sensitivity, not a suggested stake."
+    }
+  ],
+  "limitations": [
+    "Repeated independence, correctly known probabilities, payoff feasibility and the log-growth objective are restrictive assumptions.",
+    "Large fluctuations, drawdowns, constraints and estimation error make the criterion unsuitable as standalone gambling or investment guidance."
+  ],
+  "applications": [
+    "Use the mathematical result to understand objective functions and sensitivity, without treating its theoretical optimizer as a real allocation recommendation."
+  ],
+  "questions": [
+    "How does uncertainty about the payoff distribution change the expected-log objective?"
+  ],
+  "formula": {
+    "notation": "g(f)=p ln(1+bf)+(1−p)ln(1−f)",
+    "description": "Abstract binary-outcome model, b>0 and 0≤f<1; expected-log objective under fixed probabilities. No prescribed real stake."
+  },
+  "visualizationId": "economics-the-kelly-criterion"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Offered an unfair split, people reject it and take nothing, punishing the offer out of spite.",
+  "statement": "In the ultimatum game, a proposed division is implemented only if the recipient accepts; rejected offers yield neither party the proposed reward.",
   "origin": {
     "year": 1982,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ultimatum-game/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The ultimatum game studies bargaining, fairness and strategic expectations. A proposer chooses a split and the responder can accept or reject. Narrow own-payoff maximization predicts acceptance of any strictly positive amount in a simple one-shot game, but experimental behavior often departs from that benchmark.",
+  "mechanism": [
+    "The responder's rejection option makes the proposal strategically consequential.",
+    "Social preferences, fairness norms and beliefs about acceptance can change proposals and responses."
+  ],
+  "examples": [
+    {
+      "title": "Toy allocation",
+      "description": "A proposer offers 3 of 10 fictional points. Acceptance produces (7,3); rejection produces (0,0), illustrating the responder's role."
+    },
+    {
+      "title": "Experimental variation",
+      "description": "Researchers compare splits when stakes, anonymity or instructions differ rather than interpreting every rejection as spite."
+    }
+  ],
+  "limitations": [
+    "The benchmark depends on own-payoff preferences, discrete amounts, information and a one-shot setting.",
+    "Motives vary; rejection can express fairness, signaling or misunderstanding and cannot identify one emotion from behavior."
+  ],
+  "applications": [
+    "Specify both parties' feasible actions, payoffs and information, and distinguish predictions from observations."
+  ],
+  "questions": [
+    "How would expectations about acceptance and fairness alter proposed divisions?"
+  ],
+  "formula": {
+    "notation": "Accepted payoffs=(E−g,g); rejected=(0,0)",
+    "description": "Fixed endowment E and proposed amount g to responder."
+  },
+  "visualizationId": "economics-the-ultimatum-game"
 }

@@ -16,7 +16,7 @@
     "risk",
     "failure"
   ],
-  "statement": "We keep going because of what we've already spent, which we can never get back.",
+  "statement": "Past costs that cannot be recovered should not by themselves determine a forward-looking choice among alternatives.",
   "origin": {
     "year": 1985,
     "yearPrecision": "reported",
@@ -53,5 +53,35 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The sunk-cost fallacy describes persisting with an option because of resources already spent rather than its future benefits and costs. Irrecoverable expenditures are common to current choices and cancel in a marginal comparison. Past information, commitments or salvage value may still matter if they affect the future.",
+  "mechanism": [
+    "A genuinely sunk expenditure is unaffected by whether one proceeds or stops.",
+    "The relevant incremental comparison includes prospective outcomes, avoidable costs and opportunity costs, not the desire to justify history."
+  ],
+  "examples": [
+    {
+      "title": "Project review",
+      "description": "A fictional project has spent 80 units irrecoverably. Finishing costs 40 more and creates 30 units of value; the incremental comparison is 30−40 regardless of the previous 80."
+    },
+    {
+      "title": "Activity choice",
+      "description": "A prepaid, nonrefundable ticket has already been paid for. Attending still has time and travel costs and enjoyment benefits; compare those forward-looking consequences."
+    }
+  ],
+  "limitations": [
+    "Not every prior cost is sunk: refundable payments, recoverable assets and legal obligations change the choice.",
+    "Past experience may provide evidence about future value, and nonmonetary commitments matter; the heuristic is not a command to abandon a project."
+  ],
+  "applications": [
+    "Separate irrecoverable costs from prospective benefits, avoidable expenses and strategic obligations."
+  ],
+  "questions": [
+    "If the irreversible cost had never been incurred, would the remaining choice differ?"
+  ],
+  "formula": {
+    "notation": "Incremental net value = future benefit − avoidable future cost",
+    "description": "Simple comparable-unit illustration excluding the same sunk amount in both choices."
+  },
+  "visualizationId": "economics-the-sunk-cost-fallacy"
 }

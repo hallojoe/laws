@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "One player's gain is exactly the other's loss, so the pie is fixed.",
+  "statement": "A zero-sum game has payoffs that sum to zero for every outcome; one participant's payoff equals the negative of the other participant's payoff in a two-player version.",
   "origin": {
     "year": 1928,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/zero-sum-game/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Zero-sum models describe strictly opposed payoff objectives, with a fixed total after normalization. They are useful for certain competitive games, but not every disagreement or scarce-resource interaction has no possibilities for mutual gain. Constant-sum games can be transformed into zero-sum games by shifting payoffs.",
+  "mechanism": [
+    "The payoff accounting for every outcome fixes total utility in the game.",
+    "For two players, maximizing one payoff is equivalent to minimizing the other; minimax applies to finite zero-sum games."
+  ],
+  "examples": [
+    {
+      "title": "Toy points",
+      "description": "A game transfers five points from one participant to another, producing (+5,−5). The total is zero whatever transfer occurs."
+    },
+    {
+      "title": "Cooperative contrast",
+      "description": "Two teams improve a process by sharing information, creating new value for both; this is not zero-sum even if they later negotiate its division."
+    }
+  ],
+  "limitations": [
+    "Real utilities need not be transferable or measurable on a common scale, and external participants can be affected.",
+    "A conflict over distribution does not establish a fixed total of potential benefits; modeling assumptions must be explicit."
+  ],
+  "applications": [
+    "Inspect the complete payoff table and whether joint value can be created or destroyed."
+  ],
+  "questions": [
+    "Does the sum of relevant payoffs remain constant in every feasible outcome?"
+  ],
+  "formula": {
+    "notation": "u_A(s)+u_B(s)=0 for every s",
+    "description": "Two-player zero-sum representation; constant-sum games may be normalized under appropriate utility transformations."
+  },
+  "visualizationId": "economics-zero-sum-game"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Consumer prices tend to be systematically higher in more productive, developed countries because productivity gaps in tradable goods push up wages and prices in non-tradable services.",
+  "statement": "Higher tradable-sector productivity can raise wages and relative nontradable prices, contributing to differences in national price levels.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-balassa-samuelson-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Balassa–Samuelson mechanism explains why economies with comparatively productive tradable sectors may have more expensive local services. Under labor mobility and internationally linked tradable prices, higher productivity supports higher wages, while less productive local services need higher prices to cover those wages.",
+  "mechanism": [
+    "Tradable producers compete at linked international prices, so productivity differences influence feasible wages.",
+    "If wages move across domestic sectors and service productivity lags, local-service unit labor cost increases."
+  ],
+  "examples": [
+    {
+      "title": "Toy comparison",
+      "description": "Country A produces twice as many tradable units per hour as B at a shared traded price, but local-service productivity is identical; higher A wages imply more costly services."
+    },
+    {
+      "title": "Price basket",
+      "description": "A traveler observes locally provided services costing more in a higher-productivity region than traded goods; taxes and demand may also contribute."
+    }
+  ],
+  "limitations": [
+    "Assumptions include wage mobility and comparable traded prices, neither automatic in practice.",
+    "Nontradable productivity, exchange rates, market power and consumption baskets vary; the effect is not the sole determinant of price levels."
+  ],
+  "applications": [
+    "Compare sectoral productivity, wages and relative prices rather than attributing all price differences to development."
+  ],
+  "questions": [
+    "Are wages rising because tradable productivity changed, and are local services keeping pace?"
+  ],
+  "formula": {
+    "notation": "P_N/P_T ≈ productivity_T/productivity_N",
+    "description": "Stylized competitive unit-labor model with common wages and consistent output units."
+  },
+  "visualizationId": "economics-the-balassa-samuelson-effect"
 }

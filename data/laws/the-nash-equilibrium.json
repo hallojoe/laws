@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A stable outcome where no player can do better by changing strategy alone.",
+  "statement": "A strategy profile is a Nash equilibrium if no player can increase their expected payoff by deviating unilaterally while the other strategies are held fixed.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nash-equilibrium/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Nash equilibrium is a mutual-best-response condition in a game with defined players, strategies and preferences. It can involve pure or mixed strategies, and every finite game has at least one mixed-strategy equilibrium. Equilibrium need not maximize total welfare or predict actual behavior.",
+  "mechanism": [
+    "Each player's strategy is a best response to the others' equilibrium strategies.",
+    "A profile failing any unilateral best-response test is not a Nash equilibrium."
+  ],
+  "examples": [
+    {
+      "title": "Toy coordination",
+      "description": "Two teams choosing a shared file format may both prefer matching, creating two equilibria: both choose A or both choose B."
+    },
+    {
+      "title": "Congestion example",
+      "description": "A fictional coordination game can settle at an inefficient stable outcome because no person benefits from changing alone, even though joint change helps."
+    }
+  ],
+  "limitations": [
+    "Equilibria may be multiple, unstable under learning or difficult to identify; the theory assumes specified payoffs.",
+    "The condition does not identify fairness, social optimality, or how the players arrive at an equilibrium."
+  ],
+  "applications": [
+    "List each unilateral deviation and compare payoff under fixed other strategies rather than labeling any stable-looking outcome equilibrium."
+  ],
+  "questions": [
+    "Can any player improve their payoff by changing alone at the proposed profile?"
+  ],
+  "formula": {
+    "notation": "u_i(s_i*,s_−i*)≥u_i(s_i,s_−i*) for all i,s_i",
+    "description": "Mutual best-response inequality; expected utility for mixed strategies."
+  },
+  "visualizationId": "economics-the-nash-equilibrium"
 }

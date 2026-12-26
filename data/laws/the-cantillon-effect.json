@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "New money helps whoever spends it first, before prices rise, and hurts those who get it last.",
+  "statement": "Changes in money or credit can affect relative prices and incomes unevenly as the new purchasing power enters different markets at different times.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cantillon-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cantillon's insight is that monetary changes have distributional channels, not necessarily an instantaneous proportional change in all prices. Recipients, assets, spending patterns and contractual adjustments influence the sequence of effects.",
+  "mechanism": [
+    "New money or credit reaches particular recipients through specific transactions and institutions.",
+    "Demand changes in those markets can alter relative prices and real purchasing power before other prices and incomes adjust."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "A fictional grant first raises demand for construction services; construction prices and wages may respond differently from other sectors."
+    },
+    {
+      "title": "Credit channels",
+      "description": "An expansion in lending concentrated in one industry can change its financing conditions before unrelated households experience any effects."
+    }
+  ],
+  "limitations": [
+    "There is no general rule that first recipients always benefit or last recipients always lose; expectations, asset positions and policy responses matter.",
+    "Money, credit, fiscal transfers and asset purchases have distinct channels; measuring distributional effects requires evidence."
+  ],
+  "applications": [
+    "Trace monetary and credit changes by recipients, affected prices, contracts and timing."
+  ],
+  "questions": [
+    "Which prices and incomes adjust first, and who holds the affected assets or obligations?"
+  ],
+  "visualizationId": "economics-the-cantillon-effect"
 }

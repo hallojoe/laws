@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A country whose currency serves as the world's reserve currency faces a conflict between its short-term domestic goals and its long-term international responsibilities.",
+  "statement": "An international reserve-currency issuer can face tension between supplying liquid international assets and maintaining confidence in their value and domestic policy objectives.",
   "origin": {
     "year": 1960,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-triffin-dilemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Triffin's original dilemma arose in the Bretton Woods dollar-gold system: international demand for dollar reserves conflicted with confidence in gold convertibility as dollar liabilities grew. Modern reserve-currency debates concern related but not identical tensions involving safe assets, financial flows and domestic goals.",
+  "mechanism": [
+    "International trade and reserves create demand for liquid liabilities in a reserve currency.",
+    "Expanding such liabilities may create trade-offs with confidence, balance-sheet risks or domestic monetary conditions, depending on institutions."
+  ],
+  "examples": [
+    {
+      "title": "Historical model",
+      "description": "Under a stylized fixed gold-conversion system, increasing foreign dollar claims with limited gold reserves could weaken confidence in convertibility."
+    },
+    {
+      "title": "Modern comparison",
+      "description": "A reserve issuer supplies internationally demanded safe assets while domestic monetary policy pursues local inflation and employment goals; the constraints differ from gold convertibility."
+    }
+  ],
+  "limitations": [
+    "The original dilemma was specific to historical institutional arrangements; modern fiat systems differ.",
+    "International liquidity can be supplied through multiple channels, and deficits or crises are not mechanically inevitable."
+  ],
+  "applications": [
+    "Identify the reserve system, liability type, confidence mechanism and domestic policy goals when invoking the analogy."
+  ],
+  "questions": [
+    "Which historical or current commitment makes supplying international liquidity costly or constrained?"
+  ],
+  "visualizationId": "economics-the-triffin-dilemma"
 }

@@ -13,7 +13,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "There is no fixed amount of work to share out, so one group working more need not leave less for others.",
+  "statement": "The amount of work available is not necessarily fixed, so employment changes cannot generally be inferred by dividing a fixed stock of jobs.",
   "origin": {
     "year": 1891,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lump-of-labour-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The lump-of-labour fallacy refers to assuming a constant total quantity of labor demand regardless of wages, output, productivity and spending. More work by one group may change income, demand and production, creating or displacing tasks. Short-run constraints can still make substitution real in specific markets.",
+  "mechanism": [
+    "Labor demand is derived from demand for output and the costs and productivity of labor.",
+    "Changes in participation, wages, skills and demand can alter total hours and employment rather than only reallocating a fixed number."
+  ],
+  "examples": [
+    {
+      "title": "Toy workplace",
+      "description": "A new shift initially redistributes tasks, but expanded operating hours may increase customer demand and total work over time."
+    },
+    {
+      "title": "Economic transition",
+      "description": "New technology replaces certain tasks and creates others; the net employment effect depends on adoption, demand and adjustment, not a fixed job count."
+    }
+  ],
+  "limitations": [
+    "Short-run job openings and local capacity can be limited, with genuine displacement and distributional effects.",
+    "Rejecting a fixed amount of work does not guarantee employment growth or justify ignoring transitional costs."
+  ],
+  "applications": [
+    "Model demand, substitution, complementarity and adjustment over a stated time horizon."
+  ],
+  "questions": [
+    "Am I assuming total work is fixed, or is there evidence that output and demand cannot change?"
+  ],
+  "visualizationId": "economics-the-lump-of-labour-fallacy"
 }

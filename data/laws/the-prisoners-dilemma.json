@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Two rational players, each better off betraying, both betray and end up worse than if they had cooperated.",
+  "statement": "In a two-player game with the prisoner's dilemma payoff ordering, each player's dominant action is defection even though mutual cooperation gives both a higher payoff than mutual defection.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-prisoners-dilemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The prisoner's dilemma demonstrates tension between individually attractive actions and collective outcomes. It requires a particular ordering of temptation, reward, punishment and sucker payoffs. It illustrates how a one-shot Nash equilibrium can be Pareto dominated without implying that real people always act selfishly.",
+  "mechanism": [
+    "For each player, defection has a higher payoff whether the other cooperates or defects.",
+    "When both choose their dominant action, both receive less than in mutual cooperation."
+  ],
+  "examples": [
+    {
+      "title": "Shared project",
+      "description": "Two fictional colleagues can contribute or not; private effort is costly, but shared completion rewards create higher joint benefit when both contribute."
+    },
+    {
+      "title": "Toy points",
+      "description": "Payoffs (3,3) for mutual contribution, (0,5)/(5,0) for asymmetric choices and (1,1) for mutual noncontribution create the classic ordering."
+    }
+  ],
+  "limitations": [
+    "The conclusion depends on the specified payoffs, one-shot setup and own-payoff preferences.",
+    "Repeated interaction, trust, institutions and social preferences can change incentives and feasible equilibria."
+  ],
+  "applications": [
+    "Compare every unilateral deviation and joint payoff, then examine whether the empirical interaction has the same structure."
+  ],
+  "questions": [
+    "Is defection actually dominant for both, or is this a different coordination game?"
+  ],
+  "formula": {
+    "notation": "T>R>P>S",
+    "description": "Standard symmetric ordinal ordering of temptation, cooperation reward, mutual defection punishment and sucker payoff."
+  },
+  "visualizationId": "economics-the-prisoners-dilemma"
 }

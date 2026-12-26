@@ -980,6 +980,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-aba15a6b77cfe87d",
+    "citation": "World Bank, DataBank Metadata Glossary, Gini index (SI.POV.GINI). Definition, Lorenz curve and limitations.",
+    "url": "https://databank.worldbank.org/metadataglossary/gender-statistics/series/SI.POV.GINI",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-abb03815a50ad8df",
     "citation": "Molyneux's Problem, Stanford Encyclopedia of Philosophy. — the problem's formulation in Locke's Essay, Locke's and Molyneux's reasoning, and its philosophical stakes.",
     "url": "https://plato.stanford.edu/entries/molyneux-problem/",
@@ -1076,6 +1083,13 @@
     "url": "https://www.britannica.com/science/Tyndall-effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-acc5bdda4f669287",
+    "citation": "Ahn, H. J. and Rudd, J. B. (2025 revision). (Re-)Connecting Inflation and the Labor Market: A Tale of Two Curves. Federal Reserve Board, FEDS 2024-050r1.",
+    "url": "https://doi.org/10.17016/FEDS.2024.050r1",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-acda917a9e6d4e88",

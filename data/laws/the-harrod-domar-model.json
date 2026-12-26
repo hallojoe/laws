@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "An economy’s growth rate is set by its savings rate divided by its capital-output ratio, with no automatic tendency toward balanced growth.",
+  "statement": "A simplified fixed capital-output model relates potential growth to investment financed by saving and required capital per unit of output.",
   "origin": {
     "year": 1939,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harrod-domar-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Harrod–Domar models emphasize investment as a source of demand and productive capacity with tightly specified production relationships. The warranted growth benchmark depends on saving and the capital-output coefficient; Harrod's instability issue and Domar's formulation are related but not identical models.",
+  "mechanism": [
+    "With proportional output capacity and capital, additional investment adds capacity according to a fixed capital-output ratio.",
+    "If saving finances investment at a fixed rate, a simplified warranted growth rate follows; depreciation lowers net growth."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "With saving equal to 20% of output and capital-output ratio four, the simplified gross capacity growth benchmark is 5%."
+    },
+    {
+      "title": "Capacity adjustment",
+      "description": "If available capital is used less intensively than expected, actual output growth can differ from capacity growth despite identical saving."
+    }
+  ],
+  "limitations": [
+    "The fixed-coefficient model ignores substitution, changing technology, utilization and financial constraints.",
+    "The formula does not guarantee growth, balanced demand or investment effectiveness; Harrod and Domar use distinct details."
+  ],
+  "applications": [
+    "Use the framework as a transparent capacity benchmark, then examine endogenous productivity and demand."
+  ],
+  "questions": [
+    "Is capital actually the binding constraint, and is the capital-output coefficient stable?"
+  ],
+  "formula": {
+    "notation": "g≈s/v−δ",
+    "description": "Simple fixed capital-output coefficient v>0, saving rate s and depreciation rate δ under full utilization and matched financing."
+  },
+  "visualizationId": "economics-the-harrod-domar-model"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Population grows exponentially while food supply grows only linearly, so any gain in resources is eventually erased by population growth back to subsistence.",
+  "statement": "A historical Malthusian model links population pressure on limited resources to a tendency for long-run living standards to return toward subsistence absent sustained productivity growth or changed demographics.",
   "origin": {
     "year": 1798,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-malthusian-trap/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Malthusian models describe preindustrial conditions where population growth could absorb gains in output per person when land and technology were constrained. The popular exponential-versus-linear comparison is not a universal description of food or population. Technological innovation and demographic transition can break the mechanism.",
+  "mechanism": [
+    "Higher output per person can support a larger population under a specified demographic response.",
+    "With fixed resources and diminishing returns, population expansion can reduce output per person in the stylized model."
+  ],
+  "examples": [
+    {
+      "title": "Toy land model",
+      "description": "A fictional economy with fixed arable land gains a harvest improvement, then population grows while technology stays unchanged; output per person may decline toward its former level."
+    },
+    {
+      "title": "Historical contrast",
+      "description": "Innovation, falling fertility and new institutions permit some societies to sustain higher output per person without proportional population growth."
+    }
+  ],
+  "limitations": [
+    "The model omits modern productivity, trade, distribution, health and demographic changes; no inevitable subsistence prediction follows.",
+    "Resource scarcity is shaped by institutions and access, not population alone; avoid treating human welfare as a simple mechanical outcome."
+  ],
+  "applications": [
+    "Compare historical productivity and demographic evidence rather than extrapolating fixed growth rates."
+  ],
+  "questions": [
+    "Which resources are fixed, and how do fertility and productivity actually respond?"
+  ],
+  "visualizationId": "economics-the-malthusian-trap"
 }

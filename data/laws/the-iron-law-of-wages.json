@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Real wages are dragged back toward bare subsistence, because higher pay only breeds more workers to compete it away.",
+  "statement": "The iron law of wages is a historical, largely superseded doctrine predicting that real wages tend toward a subsistence level through demographic adjustment.",
   "origin": {
     "year": 1862,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-iron-law-of-wages/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Classical and nineteenth-century debates connected wages to population growth and labor supply. Higher real wages were hypothesized to induce population expansion that pushed wages downward. Modern evidence and economic theory recognize productivity, institutions, bargaining and demographic transition as major determinants.",
+  "mechanism": [
+    "The historical model posits a positive population response to higher living standards.",
+    "A growing labor supply relative to fixed resources was expected to reduce real wages in the long run."
+  ],
+  "examples": [
+    {
+      "title": "Historical hypothesis",
+      "description": "A stylized agricultural economy with fixed land and demographic response gives a possible mechanism for subsistence pressures."
+    },
+    {
+      "title": "Modern contrast",
+      "description": "Sustained productivity improvements and declining fertility can coexist with rising real wages, violating the historical mechanism."
+    }
+  ],
+  "limitations": [
+    "The doctrine is not a valid universal prediction of present-day wages and omits demographic transitions and institutions.",
+    "Subsistence is context-dependent; historical correlation does not establish a necessary wage mechanism."
+  ],
+  "applications": [
+    "Study the proposition in its historical context and compare competing explanations of wage dynamics."
+  ],
+  "questions": [
+    "Which conditions of fixed resources and demographic behavior are assumed?"
+  ],
+  "visualizationId": "economics-the-iron-law-of-wages"
 }

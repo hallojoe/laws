@@ -13,7 +13,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A country can have any two of a fixed exchange rate, free capital flows, and its own monetary policy, but never all three.",
+  "statement": "With unrestricted capital mobility and a credible fixed exchange rate, an economy cannot independently set its monetary policy as if the exchange rate were freely floating.",
   "origin": {
     "year": 1963,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-impossible-trinity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The monetary trilemma describes a constraint among exchange-rate stability, cross-border capital mobility and independent monetary policy. Pegging a currency while allowing free capital flows limits interest-rate autonomy under standard international-finance assumptions. Intermediate arrangements exist.",
+  "mechanism": [
+    "Capital flows respond to interest-rate differentials and exchange-rate expectations.",
+    "Defending a peg with open capital markets constrains domestic monetary conditions; autonomy requires exchange-rate flexibility or limits on capital mobility."
+  ],
+  "examples": [
+    {
+      "title": "Fixed peg",
+      "description": "A fictional economy maintains a credible peg and free capital movement; domestic interest rates cannot persistently diverge from the anchor without pressures on the peg."
+    },
+    {
+      "title": "Flexible regime",
+      "description": "An economy allows exchange-rate movements while maintaining capital mobility, leaving greater scope for independent rates under the model."
+    }
+  ],
+  "limitations": [
+    "Real regimes are not binary; capital controls, reserve buffers, risk premia, sterilization and credibility alter the degree of constraint.",
+    "The framework does not specify the optimal regime or guarantee policy independence in a floating system."
+  ],
+  "applications": [
+    "Classify actual exchange, capital-flow and monetary arrangements by degree and examine trade-offs."
+  ],
+  "questions": [
+    "Which policy objective is constrained by the other two, and how tightly?"
+  ],
+  "visualizationId": "economics-the-impossible-trinity"
 }

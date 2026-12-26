@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The Beveridge curve shows an inverse relationship between the unemployment rate and the job vacancy rate across the business cycle.",
+  "statement": "The Beveridge curve describes the empirical relationship between job vacancy and unemployment rates, often downward-sloping over business-cycle movements.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-9fa28ac7d9fa4c51",
-    "src-f66a034c80aad93e"
+    "src-f66a034c80aad93e",
+    "src-acc5bdda4f669287"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-beveridge-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "During expansions, more vacancies may coexist with lower unemployment; downturns often show the reverse. Shifts in the curve can reflect labor-market matching efficiency, separations, participation and sectoral reallocation. It is an empirical relationship, not a policy-invariant equation.",
+  "mechanism": [
+    "Hiring depends on how unemployed workers and vacancies match by skill, location and timing.",
+    "Changes in aggregate demand move vacancies and unemployment, while matching and separation changes can shift their relationship."
+  ],
+  "examples": [
+    {
+      "title": "Toy labor market",
+      "description": "A fictional expansion raises job vacancies while unemployment falls along a downward curve."
+    },
+    {
+      "title": "Mismatch",
+      "description": "Vacancies and unemployment remain relatively high at the same time when job openings require different locations or skills from available workers."
+    }
+  ],
+  "limitations": [
+    "The curve can shift or loop during adjustment; vacancy statistics and labor-force definitions matter.",
+    "Observed associations cannot determine matching efficiency or causal shocks without more analysis."
+  ],
+  "applications": [
+    "Plot comparable vacancy and unemployment rates and distinguish movement along the curve from shifts."
+  ],
+  "questions": [
+    "Do changing vacancies indicate a cycle, reallocation, altered matching or a mixture?"
+  ],
+  "formula": {
+    "notation": "v = c/u",
+    "description": "Illustrative decreasing hyperbola for positive unemployment u and c; not an estimated Beveridge equation."
+  },
+  "visualizationId": "economics-the-beveridge-curve"
 }

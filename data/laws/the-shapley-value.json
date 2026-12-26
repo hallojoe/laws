@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Give each member of a coalition their average contribution across every order of joining.",
+  "statement": "The Shapley value allocates a cooperative game's worth according to each player's average marginal contribution across all joining orders.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-shapley-value/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Shapley's formula defines an allocation from a characteristic function assigning value to every coalition. It is characterized by efficiency, symmetry, dummy-player and additivity axioms in the classic transferable-utility framework. Its output depends on the chosen coalition value model.",
+  "mechanism": [
+    "A player's marginal contribution is the difference when they join an existing coalition.",
+    "Averaging over all equally likely orders allocates total value above the empty coalition baseline and reflects interactions."
+  ],
+  "examples": [
+    {
+      "title": "Toy partnership",
+      "description": "A creates 20 points alone, B 30 and both together 80. A's marginal contributions across the two orders are 20 and 50; B's 30 and 60. The Shapley shares are 35 and 45."
+    },
+    {
+      "title": "Model explanation",
+      "description": "An attribution method uses Shapley-style feature coalitions; interpretations depend on how missing features and correlated variables are modeled."
+    }
+  ],
+  "limitations": [
+    "Fairness is conditional on the axioms and characteristic function; legal entitlement and causal contribution are different concepts.",
+    "Coalition values can be difficult to estimate and exact computation grows rapidly with player count."
+  ],
+  "applications": [
+    "Specify coalition values and what a marginal contribution means before interpreting an allocation."
+  ],
+  "questions": [
+    "Would alternative coalition values or assumptions about interactions materially change the shares?"
+  ],
+  "formula": {
+    "notation": "φ_i=Σ_{S⊆N excluding i} [size(S)! (n−size(S)−1)!/n!]×[v(S∪{i})−v(S)]",
+    "description": "Average marginal contribution over joining orders, classic transferable utility."
+  },
+  "visualizationId": "economics-the-shapley-value"
 }

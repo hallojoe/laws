@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The auction winner is the one who most overestimated the prize, and so overpaid.",
+  "statement": "In common-value auctions with uncertain estimates, winning can be informative that a bidder's estimate was relatively high, creating a risk of overvaluation if this information is ignored.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -24,7 +24,8 @@
   "sourceIds": [
     "src-fc25663266279898",
     "src-0ff3a4010d8aa7c3",
-    "src-a911b458ae150cee"
+    "src-a911b458ae150cee",
+    "src-2e4ec7e3ce81b9b9"
   ],
   "externalLinks": [
     {
@@ -44,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-winners-curse/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The winner's curse refers to conditional selection in auctions where bidders share an underlying uncertain value but observe different signals. The highest estimate is likely to be selected by the winning rule, so its errors may be biased upward conditional on winning. Rational auction models incorporate that information; overpayment is not inevitable.",
+  "mechanism": [
+    "Independent or imperfectly correlated noisy estimates vary around a common unknown value.",
+    "Selecting the maximum changes the conditional distribution of estimate errors, even if all signals are unbiased unconditionally."
+  ],
+  "examples": [
+    {
+      "title": "Toy estimates",
+      "description": "Several fictional evaluators estimate an item worth 100 units with noisy unbiased signals. Selecting the largest estimate often produces a figure above 100."
+    },
+    {
+      "title": "Auction research",
+      "description": "Compare a common-value setting with a private-value setting where each bidder's actual subjective value differs; the same inference about a common target may not apply."
+    }
+  ],
+  "limitations": [
+    "Common value and incomplete information are central assumptions; auctions may mix common and private values.",
+    "Experienced participants can account for selection, and actual value can exceed the winning estimate; no claim that winners necessarily lose."
+  ],
+  "applications": [
+    "Distinguish common-value estimation from private preferences and evaluate estimates conditional on selection."
+  ],
+  "questions": [
+    "What new information does being the highest estimate convey about the likely estimation error?"
+  ],
+  "formula": {
+    "notation": "E[max(X₁,…,X_n)]≥E[X_i]",
+    "description": "For identically distributed integrable signals; selection of a maximum, not a complete auction-equilibrium result."
+  },
+  "visualizationId": "economics-the-winners-curse"
 }

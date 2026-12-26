@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "In an idealized market, how a firm is financed does not change what it is worth.",
+  "statement": "In a frictionless idealized capital market with specified assumptions, a firm's total value is independent of its debt-equity mix.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-modigliani-miller-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Modigliani and Miller's original irrelevance result uses no-arbitrage reasoning under no taxes, transaction and bankruptcy costs, with common information and equivalent borrowing conditions. Financing redistributes claims on the same underlying cash flows without creating value in that benchmark.",
+  "mechanism": [
+    "Debt and equity divide the firm's underlying cash flows into different claims.",
+    "Under the assumptions, investors can replicate leverage privately, so identical underlying cash flows cannot sustain different aggregate values solely due to financing."
+  ],
+  "examples": [
+    {
+      "title": "Toy project",
+      "description": "A project worth 100 units is financed either entirely by equity or by 40 units of debt and 60 of equity; total claims remain 100 in the benchmark."
+    },
+    {
+      "title": "Real-world contrast",
+      "description": "Taxes, financial-distress costs or access to funding may affect total value, breaking the simplified irrelevance result."
+    }
+  ],
+  "limitations": [
+    "The theorem's ideal conditions are deliberately strong; extensions include taxes and distress trade-offs.",
+    "It does not imply real firms should take on debt or that equity and debt have the same risk."
+  ],
+  "applications": [
+    "Separate the value of underlying operating cash flows from financing effects and specify which frictions are present."
+  ],
+  "questions": [
+    "If total value changes with financing, which benchmark assumption or cash flow changed?"
+  ],
+  "formula": {
+    "notation": "V_L=V_U",
+    "description": "Proposition I under the no-tax, frictionless benchmark; for common underlying investment opportunities."
+  },
+  "visualizationId": "economics-the-modigliani-miller-theorem"
 }

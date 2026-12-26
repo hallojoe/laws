@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "In a game repeated forever, almost any outcome can be held in place if players are patient enough.",
+  "statement": "In sufficiently patient repeated games, many feasible individually rational payoffs can be supported by equilibrium strategies under specified conditions.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-folk-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Repeated-game folk theorems characterize how future interaction can change feasible equilibrium outcomes. A player may be willing to forgo a short-run gain because the consequences of changing behavior affect later payoffs. There are several versions with different monitoring and equilibrium assumptions.",
+  "mechanism": [
+    "Repeated interactions link current actions to future continuation payoffs.",
+    "When future payoffs have high enough weight, some outcomes that are not equilibria of the one-shot game can be sustained in equilibrium."
+  ],
+  "examples": [
+    {
+      "title": "Team exchange",
+      "description": "Two fictional collaborators can share resources over an indefinite sequence of tasks. Their long-run coordination incentives differ from an isolated interaction."
+    },
+    {
+      "title": "Classroom model",
+      "description": "Compare a one-time point game with its indefinitely repeated counterpart under a specified discount factor and monitoring structure."
+    }
+  ],
+  "limitations": [
+    "Feasible individually rational payoffs and equilibrium refinements depend on the exact theorem; not literally any outcome is sustainable.",
+    "Finite horizons, imperfect monitoring, changing players and uncertainty can alter the conclusion."
+  ],
+  "applications": [
+    "Specify the stage game, horizon, monitoring and discounting before applying a repeated-game theorem."
+  ],
+  "questions": [
+    "How much do players value future interactions, and how reliably are actions observed?"
+  ],
+  "visualizationId": "economics-the-folk-theorem"
 }

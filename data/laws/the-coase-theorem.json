@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "With clear property rights and costless bargaining, people reach an efficient outcome no matter who starts with the rights.",
+  "statement": "When rights are clear and bargaining is costless with suitable assumptions, parties may negotiate an efficient allocation regardless of the initial assignment of rights, though distribution differs.",
   "origin": {
     "year": 1960,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coase-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Coase's benchmark separates efficiency from the distribution of bargaining gains. With no transaction barriers, affected parties can internalize an externality through agreement. The real lesson is also the importance of actual transaction costs, institutions and rights.",
+  "mechanism": [
+    "A mutually beneficial agreement can compensate a party for an action that improves combined surplus.",
+    "Initial rights determine the outside option and distribution of gains, even if the efficient activity is invariant in simplified transferable-utility models."
+  ],
+  "examples": [
+    {
+      "title": "Shared workspace",
+      "description": "A noisy device benefits a team by 30 points but causes 50 points of disruption. A move costing less than the avoided harm could create a potential bargaining surplus."
+    },
+    {
+      "title": "Shared garden",
+      "description": "Two fictional neighbors compare benefit and cost of a fence; assigning maintenance duties affects who pays, even if the same efficient fence is chosen."
+    }
+  ],
+  "limitations": [
+    "Many affected parties, bargaining costs, uncertainty, wealth effects and unequal bargaining power can change outcomes.",
+    "The theorem neither eliminates the need for institutions nor determines the fair assignment of legal rights."
+  ],
+  "applications": [
+    "Compare feasible aggregate gains, transaction costs, rights, enforceability and distribution."
+  ],
+  "questions": [
+    "Is bargaining feasible, and whose rights and welfare are being counted?"
+  ],
+  "visualizationId": "economics-the-coase-theorem"
 }

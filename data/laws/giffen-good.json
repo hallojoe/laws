@@ -14,7 +14,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A staple so central to the poor that they buy more of it as its price rises.",
+  "statement": "A Giffen good is an inferior good for which an uncompensated price increase raises quantity demanded over some range because the income effect outweighs the substitution effect.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -53,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/giffen-good/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Giffen case is an exception to ordinary downward-sloping demand. A price increase reduces real purchasing power; if a household responds strongly by consuming more of an inferior staple, that income effect can outweigh substitution away from the newly expensive good.",
+  "mechanism": [
+    "The substitution effect of a price increase favors other goods relative to the changed good.",
+    "For a sufficiently inferior good, reduced purchasing power may increase demand strongly enough to reverse the overall uncompensated response."
+  ],
+  "examples": [
+    {
+      "title": "Stylized budget",
+      "description": "In an invented two-good textbook model, a household substitutes toward a basic good when its purchasing power falls, even though its price rose; the model isolates income and substitution effects."
+    },
+    {
+      "title": "Market evidence",
+      "description": "A researcher compares quantity responses to an externally induced change in staple prices while controlling other income and price changes, rather than inferring Giffen behavior from a price trend alone."
+    }
+  ],
+  "limitations": [
+    "Giffen behavior needs particular preferences and budget conditions and is not typical of inferior goods.",
+    "Price and quantity can rise together because demand shifts; that alone is not evidence of an upward-sloping demand curve."
+  ],
+  "applications": [
+    "Separate compensated substitution from income effects and test demand holding other determinants fixed."
+  ],
+  "questions": [
+    "Is the income effect large enough to outweigh substitution, or has demand itself shifted?"
+  ],
+  "visualizationId": "economics-giffen-good"
 }

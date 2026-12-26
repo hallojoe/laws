@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Given money to split with a powerless stranger, people give away more than pure self-interest predicts.",
+  "statement": "The dictator game measures how people divide an endowment when the recipient cannot reject the allocation; choices often reveal motives beyond narrow own-payoff maximization.",
   "origin": {
     "year": 1994,
     "yearPrecision": "reported",
@@ -45,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-dictator-game/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In a dictator game, one participant unilaterally allocates a fixed amount between themselves and another person. The recipient has no strategic action. Researchers use the allocation to study generosity, fairness norms and sensitivity to social context, not to assign a person's moral worth.",
+  "mechanism": [
+    "Under own-money maximization and no other incentives, retaining the whole endowment maximizes that payoff.",
+    "Positive allocations may reflect social preferences, expectations, framing or reputation concerns depending on experimental design."
+  ],
+  "examples": [
+    {
+      "title": "Toy allocation",
+      "description": "A participant divides 20 invented points between two roles; giving seven leaves thirteen to the allocator and seven to the recipient."
+    },
+    {
+      "title": "Anonymity comparison",
+      "description": "A researcher changes whether decisions are visible, keeping payoffs fixed, and compares allocation distributions rather than assuming a single motive."
+    }
+  ],
+  "limitations": [
+    "Results vary with stakes, culture, recruitment, instructions and anonymity.",
+    "A one-shot allocation cannot identify a unique motive or predict generosity in everyday contexts."
+  ],
+  "applications": [
+    "Define roles, feasible allocations and information conditions when interpreting experimental results."
+  ],
+  "questions": [
+    "Does the observed split reveal the participant's utility or also the experimental setting?"
+  ],
+  "formula": {
+    "notation": "Allocator payoff = E−g; recipient payoff = g",
+    "description": "Fixed endowment E and allocation 0≤g≤E."
+  },
+  "visualizationId": "economics-the-dictator-game"
 }

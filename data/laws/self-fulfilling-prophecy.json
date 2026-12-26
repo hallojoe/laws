@@ -15,10 +15,12 @@
     "feedback",
     "human-behavior"
   ],
-  "statement": "A belief can prompt actions that make the initially expected outcome more likely.",
-  "summary": "Expectations alter behavior and thereby influence the social conditions they predict.",
+  "statement": "A belief or expectation can induce behavior that makes its predicted outcome more likely, even if it was initially mistaken.",
+  "summary": "Merton's concept describes feedback from expectations to behavior and outcomes. Expectations can alter effort, trust, treatment or coordination, creating apparent confirmation that masks the original causal pathway. It is not a claim that beliefs alone determine reality.",
   "limitations": [
-    "Expectations cannot override all external facts; self-defeating predictions are also possible."
+    "Expectations cannot override all external facts; self-defeating predictions are also possible.",
+    "Expectations can be accurate, inaccurate or self-defeating; outcomes also depend on resources and independent constraints.",
+    "Evidence is needed to distinguish expectation-driven causal feedback from merely correct forecasting."
   ],
   "origin": {
     "year": 1948,
@@ -46,5 +48,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "People interpret an expectation and change choices or how they treat others.",
+    "The resulting interactions can change the outcome, which in turn reinforces the initial belief."
+  ],
+  "examples": [
+    {
+      "title": "Classroom",
+      "description": "A fictional teacher expects a student to struggle and offers fewer challenging tasks. Reduced opportunities may contribute to weaker performance, rather than independently proving the original belief."
+    },
+    {
+      "title": "Service adoption",
+      "description": "A team expects a shared tool to be widely used, invests in compatible workflows and encourages adoption, increasing its actual usefulness."
+    }
+  ],
+  "applications": [
+    "Look for the behavioral pathway that links the belief to the later observation."
+  ],
+  "questions": [
+    "What actions caused by the belief might have helped bring the outcome about?"
+  ],
+  "visualizationId": "economics-self-fulfilling-prophecy"
 }

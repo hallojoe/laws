@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Anything a clever mechanism can achieve, a simple honest one can achieve too, where telling the truth is the best strategy.",
+  "statement": "For a mechanism outcome implementable in a specified equilibrium, an equivalent direct mechanism can implement that outcome with truthful reporting under the corresponding incentive notion.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-5a92a1c1e0b7d7f3",
-    "src-64d51650faf76b6a"
+    "src-64d51650faf76b6a",
+    "src-2e4ec7e3ce81b9b9"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-revelation-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The revelation principle simplifies mechanism design by replacing indirect strategic messages with reports of private types while preserving implementable outcomes. A direct mechanism simulates the equilibrium messages of the original mechanism. It characterizes theoretical feasibility, not the practicality or honesty of every mechanism.",
+  "mechanism": [
+    "Map each private type to its equilibrium action in the original mechanism.",
+    "A direct mechanism applies the outcome rule to those equilibrium actions; misreporting a type corresponds to an available deviation in the original mechanism."
+  ],
+  "examples": [
+    {
+      "title": "Allocation puzzle",
+      "description": "A fictional assignment mechanism uses complex messages. If a specified equilibrium implements desired assignments, a direct version can ask for types and simulate the equilibrium mapping."
+    },
+    {
+      "title": "Design comparison",
+      "description": "Researchers use incentive-compatibility constraints to test whether truthful reporting is possible for a proposed rule, before examining administrative feasibility."
+    }
+  ],
+  "limitations": [
+    "Dominant-strategy and Bayesian versions have different assumptions; equivalence is relative to the specified equilibrium and information structure.",
+    "Direct mechanisms may require impractical information, computation, privacy safeguards or enforcement."
+  ],
+  "applications": [
+    "Specify private information, allocation rule and equilibrium concept before invoking truthfulness."
+  ],
+  "questions": [
+    "Can a direct report reproduce the original equilibrium outcome without creating a beneficial deviation?"
+  ],
+  "visualizationId": "economics-the-revelation-principle"
 }

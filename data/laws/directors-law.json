@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Public expenditures chiefly benefit the middle class, while the taxes financing them fall disproportionately on the rich and the poor.",
+  "statement": "Director's law is a contested public-finance hypothesis that middle-income groups can receive disproportionate public expenditure benefits relative to other groups.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/directors-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated with Aaron Director and George Stigler, the hypothesis examines political coalitions and the incidence of taxation and spending. It is an empirical claim about distribution, not a law that fixes which class benefits from every government program.",
+  "mechanism": [
+    "Coalitions with electoral influence may shape spending priorities and eligibility rules.",
+    "Identifying beneficiaries requires comparing taxes, transfers, in-kind goods and indirect effects across defined income groups."
+  ],
+  "examples": [
+    {
+      "title": "Subsidy incidence",
+      "description": "A fictional grant benefits some middle-income households more than others because eligibility depends on a specific service they use; a full distributional analysis must also count financing."
+    },
+    {
+      "title": "Public education",
+      "description": "Comparing spending across households without accounting for take-up, taxes and future benefits can misstate who ultimately gains."
+    }
+  ],
+  "limitations": [
+    "Political institutions, welfare systems and tax incidence differ across jurisdictions and time.",
+    "Income brackets and valuation of public goods can change apparent distribution; the hypothesis must be tested rather than assumed."
+  ],
+  "applications": [
+    "Use a transparent distributional incidence analysis with consistent income definitions and explicit assumptions."
+  ],
+  "questions": [
+    "Who pays, who benefits directly and indirectly, and how is each measured?"
+  ],
+  "visualizationId": "economics-directors-law"
 }

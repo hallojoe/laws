@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Innovation renews an economy by continually destroying the old to make room for the new.",
+  "statement": "Innovation can displace established products, firms and methods while creating new productive activities.",
   "origin": {
     "year": 1942,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/creative-destruction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Schumpeter's creative destruction describes structural change through innovation, entry and competition. New combinations can improve productivity and create new opportunities, yet displacement and adjustment can impose serious costs on workers, businesses and regions.",
+  "mechanism": [
+    "New techniques change what is possible or profitable, drawing demand and resources away from older activities.",
+    "Entry, learning and investment can create replacement industries, but transition timing and benefits differ."
+  ],
+  "examples": [
+    {
+      "title": "Photography",
+      "description": "Digital photography changed film processing demand and opened new activities in digital imaging and software; displaced skills were not automatically transferable."
+    },
+    {
+      "title": "Business software",
+      "description": "A fictional automated workflow replaces repetitive data entry while increasing demand for integration and quality assurance expertise."
+    }
+  ],
+  "limitations": [
+    "Innovation is not always socially beneficial; market power, environmental harm and loss of valuable capabilities matter.",
+    "New jobs do not necessarily appear in the same places or for the same people as displaced jobs."
+  ],
+  "applications": [
+    "Evaluate productivity, quality, transition costs and who bears them when considering structural change."
+  ],
+  "questions": [
+    "What is created, what is displaced, and who needs support during the transition?"
+  ],
+  "visualizationId": "economics-creative-destruction"
 }

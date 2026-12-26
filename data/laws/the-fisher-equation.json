@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The nominal interest rate is roughly the real interest rate plus expected inflation.",
+  "statement": "For a period, the realized gross real return equals the gross nominal return divided by the gross inflation factor; the additive relation is an approximation.",
   "origin": {
     "year": 1896,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fisher-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Fisher equation connects nominal money-denominated returns with their purchasing-power equivalent. Exact compounding introduces a product term. In an ex-ante model expected inflation can be used as an approximation, but uncertainty introduces distinctions between expected ratios and ratios of expected values.",
+  "mechanism": [
+    "A nominal balance grows by 1+i while the price level grows by 1+π, so purchasing power changes by their ratio.",
+    "For small rates the cross-product is small, making nominal rate approximately real rate plus inflation."
+  ],
+  "examples": [
+    {
+      "title": "Toy accounting",
+      "description": "A balance grows 5% while the price level rises 3%. Its real purchasing-power growth is 1.05/1.03−1, about 1.94%, not exactly 2%."
+    },
+    {
+      "title": "Negative inflation",
+      "description": "If nominal units are unchanged and prices fall 2%, real purchasing power rises by about 2.04% in that price basket."
+    }
+  ],
+  "limitations": [
+    "Rates must cover the same period and inflation measure, and price-level changes must exceed −100%.",
+    "Ex-ante expected real rates require careful treatment of inflation uncertainty, risk premia and expectations; no investment conclusion follows."
+  ],
+  "applications": [
+    "Convert matched-period nominal and price-level changes before interpreting purchasing power."
+  ],
+  "questions": [
+    "Are these realized rates or expectations, and have they been compounded consistently?"
+  ],
+  "formula": {
+    "notation": "1+r=(1+i)/(1+π)",
+    "description": "Exact realized return for matched periods; i nominal, π inflation, r real, in decimal form."
+  },
+  "visualizationId": "economics-the-fisher-equation"
 }

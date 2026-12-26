@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A network grows more valuable to each user as more people join it.",
+  "statement": "A network effect occurs when the value of using a product or platform changes with the participation of others.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-network-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Direct network effects arise when more available communication partners or compatible users add utility; indirect effects occur through complementary products or participants on another side of a platform. They may shape adoption dynamics without guaranteeing monopoly or increasing value forever.",
+  "mechanism": [
+    "Additional compatible users can expand interaction opportunities or complementary supply.",
+    "Feedback between utility and adoption can reinforce growth; congestion or incompatibility can reduce net value."
+  ],
+  "examples": [
+    {
+      "title": "Messaging tool",
+      "description": "A fictional messaging system becomes more useful when more relevant contacts use the same compatible system."
+    },
+    {
+      "title": "Marketplace",
+      "description": "More vendors may increase choice for buyers and more buyers may attract vendors, but congestion and low-quality listings can reduce utility."
+    }
+  ],
+  "limitations": [
+    "Participant count is not equivalent to value; relevance, quality, congestion and interoperability matter.",
+    "Scale economies reduce costs rather than necessarily increasing users' utility, and empirical identification may confound quality and popularity."
+  ],
+  "applications": [
+    "Identify whose participation changes whose value, measure quality and congestion, and distinguish direct from indirect effects."
+  ],
+  "questions": [
+    "Which connection or complement becomes useful because someone else participates?"
+  ],
+  "formula": {
+    "notation": "Potential unordered pairs = n(n−1)/2",
+    "description": "Count of potential distinct pairs in a fully connected network, not an asserted value law."
+  },
+  "visualizationId": "economics-the-network-effect"
 }

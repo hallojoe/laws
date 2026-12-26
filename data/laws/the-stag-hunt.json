@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Both can win big by cooperating, or play safe alone, but only if each trusts the other.",
+  "statement": "A stag-hunt game models coordination in which mutual cooperation yields a high payoff, while a safer individual action protects against failed coordination.",
   "origin": {
     "year": 1755,
     "yearPrecision": "reported",
@@ -45,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stag-hunt/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The stag hunt is a game-theoretic illustration of strategic complementarity. Both coordinating and choosing the safer action can be Nash equilibria when cooperation is attractive only if the other cooperates. Unlike a prisoner's dilemma, the cooperative action need not be dominated.",
+  "mechanism": [
+    "The cooperative payoff depends on the other player's willingness to coordinate.",
+    "A safer fallback may have a lower upside but a better payoff if coordination fails, producing multiple equilibria."
+  ],
+  "examples": [
+    {
+      "title": "Shared project",
+      "description": "Two teams can adopt a joint platform with high mutual benefit, but adopting alone creates extra work. Staying with separate tools is a safer fallback."
+    },
+    {
+      "title": "Toy points",
+      "description": "Cooperate together for (5,5), cooperate alone for 0 while the safe chooser receives 2; both safe yields (2,2). Both mutual choices are equilibria."
+    }
+  ],
+  "limitations": [
+    "Payoffs, beliefs, repeated interaction and communication affect equilibrium selection.",
+    "The model does not imply cooperation always occurs or that people should take large unilateral risks."
+  ],
+  "applications": [
+    "Clarify commitments and compatibility so participants can coordinate without assuming others' actions."
+  ],
+  "questions": [
+    "Does each person's best response depend on whether the other cooperates?"
+  ],
+  "formula": {
+    "notation": "E[cooperate]=pR+(1−p)S; E[safe]=H",
+    "description": "Illustrative safe payoff constant H and cooperative payoffs R when matched, S otherwise."
+  },
+  "visualizationId": "economics-the-stag-hunt"
 }

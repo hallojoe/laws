@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "As a nation grows richer, government grows as a share of the economy.",
+  "statement": "Wagner's law hypothesizes that public expenditure grows more than proportionately with income over development, raising its share under some specifications.",
   "origin": {
     "year": 1883,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wagners-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wagner connected economic development with expanding demand for public administration, infrastructure and social services. The hypothesis is tested using different expenditure and income measures and varies across periods and institutions. It does not imply government size must always rise.",
+  "mechanism": [
+    "Development may increase demand for services with income elasticity above one.",
+    "Urbanization, institutions, demographics and relative service costs also influence spending as a share of output."
+  ],
+  "examples": [
+    {
+      "title": "Toy ratio",
+      "description": "A fictional economy's output rises from 100 to 120 while public spending rises from 20 to 26; expenditure share increases from 20% to about 21.7%."
+    },
+    {
+      "title": "Composition change",
+      "description": "A country with stable real public service quantities faces rising relative service costs, potentially raising nominal spending share without the same output change."
+    }
+  ],
+  "limitations": [
+    "Public spending may fall or rise for wars, cycles, policy reform or demographic change unrelated to the hypothesized mechanism.",
+    "Definitions of government and nominal or real expenditures affect results; a fitted elasticity is not a universal policy implication."
+  ],
+  "applications": [
+    "Compare expenditure definitions and estimate income elasticity across time with relevant institutional controls."
+  ],
+  "questions": [
+    "Are spending and income measured consistently, and is the share change caused by demand or relative prices?"
+  ],
+  "formula": {
+    "notation": "G=aY^ε; G/Y=aY^(ε−1)",
+    "description": "Illustrative elasticity model for positive Y and a; ε>1 raises share with Y."
+  },
+  "visualizationId": "economics-wagners-law"
 }

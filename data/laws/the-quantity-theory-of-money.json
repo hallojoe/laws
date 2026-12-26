@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Print more money and, other things equal, prices rise in proportion.",
+  "statement": "The quantity equation relates money, velocity, price level and real output; proportional inflation from money growth requires additional assumptions about velocity and output.",
   "origin": {
     "year": 1911,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-quantity-theory-of-money/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "MV=PY is an accounting relationship with consistently defined money and velocity. Quantity-theory propositions use behavioral assumptions to infer how money growth affects nominal expenditure or prices. Velocity, real output and financial structures can change, especially across time horizons.",
+  "mechanism": [
+    "Money velocity is nominal expenditure divided by the specified money stock.",
+    "If velocity and real output are fixed, changing money proportionately changes the implied price level; otherwise the relationship differs."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "With money stock 100, velocity two and real output 100, the implied price index is two. A 10% rise in money at fixed other inputs raises it to 2.2."
+    },
+    {
+      "title": "Velocity change",
+      "description": "If the same fictional money stock rises while velocity falls sufficiently, implied nominal spending may stay unchanged."
+    }
+  ],
+  "limitations": [
+    "The equation is an identity when velocity is defined residually; it alone does not establish a causal monetary mechanism.",
+    "Money definitions, velocity, output and lags vary; one-period arithmetic is not an inflation forecast."
+  ],
+  "applications": [
+    "Specify the monetary aggregate, time horizon and assumptions about velocity and real output."
+  ],
+  "questions": [
+    "Which variables are assumed to remain constant when the money stock changes?"
+  ],
+  "formula": {
+    "notation": "MV=PY; P=MV/Y",
+    "description": "Consistent definitions and positive real output Y; quantity-theory conclusions require behavioral assumptions."
+  },
+  "visualizationId": "economics-the-quantity-theory-of-money"
 }

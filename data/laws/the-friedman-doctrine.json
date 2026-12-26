@@ -13,7 +13,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A company's one social responsibility is to increase its profits for its owners, so long as it stays within the rules of the game: open and free competition, without deception or fraud.",
+  "statement": "Friedman's shareholder-oriented doctrine argues that corporate managers should pursue owners' objectives within legal and ethical constraints; it is a contested normative position.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-friedman-doctrine/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The doctrine frames managers as agents entrusted with owners' resources and questions discretionary social spending by managers. It belongs to debates about corporate purpose, not a positive economic law or universal legal duty. Stakeholder obligations, externalities and governance design are central competing considerations.",
+  "mechanism": [
+    "Shareholders delegate decision-making, creating questions about accountability and use of corporate resources.",
+    "A profit objective can guide decisions, but prices and legal rules may omit effects on workers, communities or the environment."
+  ],
+  "examples": [
+    {
+      "title": "Business objective",
+      "description": "A fictional board evaluates a project against expected profitability and applicable obligations, while examining whether owners explicitly support other objectives."
+    },
+    {
+      "title": "Stakeholder debate",
+      "description": "A company considers a beneficial emissions reduction that has uncertain private returns; shareholder and stakeholder frameworks can weigh it differently."
+    }
+  ],
+  "limitations": [
+    "Friedman's claim is normative and historical; corporate law and governance vary by jurisdiction.",
+    "Long-term value, delegated commitments, externalities and affected stakeholders cannot be resolved by a slogan."
+  ],
+  "applications": [
+    "State the corporate objective, governance authority and constraints, and compare alternative frameworks."
+  ],
+  "questions": [
+    "Whose objectives and obligations are explicitly included in the decision?"
+  ],
+  "visualizationId": "economics-the-friedman-doctrine"
 }

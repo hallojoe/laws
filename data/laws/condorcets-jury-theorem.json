@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "If each voter is more likely right than wrong, a larger majority is almost certain to reach the correct verdict.",
+  "statement": "An independent majority of equally competent voters choosing between two alternatives becomes increasingly likely to select the correct answer when each has probability greater than one half of being correct.",
   "origin": {
     "year": 1785,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/condorcets-jury-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Condorcet's jury theorem is a probability result about aggregating independent judgments on an objectively correct binary question. It illustrates how a majority can pool dispersed information, but shared errors and preference votes need different models.",
+  "mechanism": [
+    "With identical independent correctness probability p, the number of correct votes is binomial.",
+    "An odd-sized majority is correct when more than half of votes are correct; for p greater than one half the probability approaches one."
+  ],
+  "examples": [
+    {
+      "title": "Independent classification",
+      "description": "Five independent reviewers each classify a toy image correctly with probability 0.6. Under the model a majority is more reliable than an individual."
+    },
+    {
+      "title": "Shared misconception",
+      "description": "A group of reviewers all uses the same erroneous reference, so additional reviewers may repeat the mistake rather than provide independent evidence."
+    }
+  ],
+  "limitations": [
+    "The classical version assumes independent votes, identical p and an objective correct answer; dependence or p below half can reverse the implication.",
+    "Political or ethical preferences may have no objectively correct answer and need different social-choice criteria."
+  ],
+  "applications": [
+    "Assess independent expertise and shared information sources before interpreting majority reliability."
+  ],
+  "questions": [
+    "Are the judgments independent and better than random on the question being asked?"
+  ],
+  "formula": {
+    "notation": "P(majority correct)=Σ_{k>n/2} C(n,k)p^k(1−p)^(n−k)",
+    "description": "For odd n independent equally competent binary judgments."
+  },
+  "visualizationId": "economics-condorcets-jury-theorem"
 }

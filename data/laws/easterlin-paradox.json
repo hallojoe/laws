@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Within a country the rich are happier, yet growing richer over decades leaves a nation no happier.",
+  "statement": "The Easterlin paradox describes a debated difference between cross-sectional income–happiness relationships and long-run changes in average reported well-being.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/easterlin-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Income often correlates positively with life satisfaction across people at a moment in time. Easterlin questioned whether rising national income necessarily raises average happiness over long periods, emphasizing adaptation and relative comparisons. Subsequent studies have reached differing conclusions.",
+  "mechanism": [
+    "Relative income and expectations may change alongside average income, altering comparisons even when absolute living standards improve.",
+    "Survey scales, sustained growth, inequality and non-income circumstances affect observed aggregate well-being."
+  ],
+  "examples": [
+    {
+      "title": "Cross-section",
+      "description": "In an invented survey, higher-income respondents report higher satisfaction than lower-income respondents at the same time; this does not establish a causal income effect."
+    },
+    {
+      "title": "Time series",
+      "description": "An economy's real output per person rises while an average survey score remains stable over one period; changes in health, expectations and sample composition also deserve examination."
+    }
+  ],
+  "limitations": [
+    "Evidence varies by country, period, well-being measure and econometric method; it is contested, not a settled universal paradox.",
+    "Aggregate patterns cannot tell whether extra income would improve a particular person's well-being."
+  ],
+  "applications": [
+    "Compare comparable surveys over time and across people, with uncertainty and non-income factors visible."
+  ],
+  "questions": [
+    "Am I comparing people at one time, or changes in average well-being over time?"
+  ],
+  "visualizationId": "economics-easterlin-paradox"
 }

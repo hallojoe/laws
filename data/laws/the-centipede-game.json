@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Two players can keep passing a growing pot, but backward reasoning says grab it all on the very first move.",
+  "statement": "In a finite perfect-information centipede game with specified self-interested payoffs, backward induction predicts ending play immediately, although experiments often show continued cooperation.",
   "origin": {
     "year": 1981,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-centipede-game/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The centipede game alternates opportunities to stop and receive a payoff or continue a sequence with growing potential joint value. The textbook equilibrium and experimental behavior illustrate how beliefs, reciprocity and social preferences can differ from narrow model assumptions.",
+  "mechanism": [
+    "At the last decision, the player selects the action giving their larger specified payoff.",
+    "Backward induction propagates that comparison to earlier decisions under common knowledge of rationality and payoff preferences."
+  ],
+  "examples": [
+    {
+      "title": "Token puzzle",
+      "description": "Two fictional participants alternate stopping or passing a growing point allocation. At each terminal branch compare the current player's points to the predicted next branch."
+    },
+    {
+      "title": "Experimental observation",
+      "description": "A study finds some participants continue beyond the first node, prompting questions about beliefs, fairness and how participants value the stated points."
+    }
+  ],
+  "limitations": [
+    "The predicted result depends on the exact payoff sequence, finite horizon and perfect information.",
+    "Actual choices may reflect social preferences, confusion, repeated interactions or beliefs about others rather than a failure of reasoning."
+  ],
+  "applications": [
+    "Draw the decision tree and compare its assumed utilities with plausible participant objectives."
+  ],
+  "questions": [
+    "Does a proposed equilibrium still follow if preferences or beliefs differ from the textbook payoffs?"
+  ],
+  "visualizationId": "economics-the-centipede-game"
 }

@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Wages rise in jobs that never get more efficient, so their cost keeps climbing.",
+  "statement": "Labor-intensive activities with slow productivity growth may become relatively more expensive when wages rise across the economy.",
   "origin": {
     "year": 1966,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/baumols-cost-disease/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Baumol's cost disease explains why services that still require substantial human time can face rising relative unit costs even when their quality and methods are unchanged. More productive sectors compete for the same workers and raise prevailing wages.",
+  "mechanism": [
+    "Productivity growth lets wages rise without proportional increases in unit costs in productive sectors.",
+    "A slower-productivity sector must often match competing wages while requiring similar labor time per service."
+  ],
+  "examples": [
+    {
+      "title": "Music education",
+      "description": "A lesson still needs an hour of personal instruction even after manufacturing output per hour doubles. Higher teacher wages raise its labor cost per lesson."
+    },
+    {
+      "title": "Repair service",
+      "description": "A fictional workshop needs two technician-hours per repair. If wages rise from 20 to 30 units per hour with time unchanged, labor cost rises from 40 to 60."
+    }
+  ],
+  "limitations": [
+    "Wages need not move identically across sectors, and some services achieve substantial productivity improvements.",
+    "Relative costs are not the same as affordability, quality or waste; public funding and demand also matter."
+  ],
+  "applications": [
+    "Separate labor hours per service from wage and quality changes when comparing sector costs."
+  ],
+  "questions": [
+    "Which part of higher cost is wage competition rather than more inputs per service?"
+  ],
+  "formula": {
+    "notation": "Unit labor cost = wage per hour / output per hour",
+    "description": "For consistent units; compares labor cost only, not total production costs."
+  },
+  "visualizationId": "economics-baumols-cost-disease"
 }

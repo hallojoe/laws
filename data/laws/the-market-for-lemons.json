@@ -14,7 +14,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "When buyers can't tell good from bad, the bad drives out the good.",
+  "statement": "When sellers know quality better than buyers, a pooled price based on expected quality can discourage higher-quality sellers and worsen average quality offered.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -54,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-market-for-lemons/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Akerlof's lemons model explains adverse selection before exchange. Buyers unable to distinguish quality offer prices reflecting the expected mix; suppliers of high quality may withdraw if those prices are too low. This can reduce market quality and volume, although signaling and verification can mitigate it.",
+  "mechanism": [
+    "Hidden quality creates a gap between a seller's reservation value and a buyer's estimate of average value.",
+    "As high-quality sellers withdraw, the expected quality and willingness to pay can decline, reinforcing selection."
+  ],
+  "examples": [
+    {
+      "title": "Used goods",
+      "description": "In a fictional market half of items are worth 100 units to buyers and half 40. An unverified pooled valuation of 70 may be unacceptable to some high-quality sellers."
+    },
+    {
+      "title": "Service contracts",
+      "description": "A provider offers credible independent certification or warranty, helping buyers distinguish quality and reduce pooling."
+    }
+  ],
+  "limitations": [
+    "Not every market with asymmetric information collapses; reputation, inspections, guarantees and sorting can sustain trade.",
+    "Quality may be multidimensional and costs and preferences heterogeneous; a simple average-price model is only a benchmark."
+  ],
+  "applications": [
+    "Identify what quality information is hidden and how credible verification changes expected exchange value."
+  ],
+  "questions": [
+    "Would a pooled price induce higher-quality suppliers to stay or exit under the assumed reservation values?"
+  ],
+  "formula": {
+    "notation": "Pooled value = qV_H+(1−q)V_L",
+    "description": "Toy buyer valuation with high-quality share q and known conditional values; not a full market-equilibrium solution."
+  },
+  "visualizationId": "economics-the-market-for-lemons"
 }

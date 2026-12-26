@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "When interest rates hit zero, printing more money just gets hoarded and monetary policy stops working.",
+  "statement": "A liquidity trap describes conditions in which conventional nominal-rate reductions or exchanges of money for similar safe assets have weak effects on spending.",
   "origin": {
     "year": 1936,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-liquidity-trap/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The concept is associated with very low nominal interest rates and strong demand for liquid safe assets. When money and short-term safe securities are close substitutes, expanding the monetary base may have limited marginal effects through conventional channels. Other monetary and fiscal channels can still operate.",
+  "mechanism": [
+    "Low nominal rates and expectations about future rates can make holding liquid balances attractive.",
+    "Weak spending demand, balance-sheet conditions and an effective lower bound can limit conventional policy transmission."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "At a very low short-term rate, a fictional asset swap changes the composition of liquid holdings without materially changing households' spending plans."
+    },
+    {
+      "title": "Alternative channel",
+      "description": "Longer-term yields or expectations may still respond to policy communications or asset operations, even when short rates have little room to fall."
+    }
+  ],
+  "limitations": [
+    "The exact effective lower bound varies, and negative nominal rates have occurred; zero is not a universal cutoff.",
+    "Policy effects depend on expectations, financial intermediation, fiscal policy and institutions; monetary policy is not necessarily powerless."
+  ],
+  "applications": [
+    "Distinguish conventional short-rate transmission from other channels and examine why liquid balances are held."
+  ],
+  "questions": [
+    "Which marginal transmission mechanism is weak, and what other channels remain?"
+  ],
+  "visualizationId": "economics-the-liquidity-trap"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Long-run growth in output per worker comes only from technological progress, since capital accumulation alone runs into diminishing returns.",
+  "statement": "In the standard Solow–Swan model, diminishing returns to capital imply a steady state of capital per effective worker, while sustained per-worker growth depends on technological progress.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-solow-swan-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model describes growth through capital accumulation, labor and exogenous technological improvement. Saving raises steady-state output levels in the standard model, but diminishing marginal returns and depreciation prevent capital accumulation alone from sustaining per-worker growth indefinitely at a fixed technology level.",
+  "mechanism": [
+    "Investment adds capital; depreciation, labor growth and technology growth dilute capital per effective worker.",
+    "A steady state occurs when investment equals required break-even investment; productivity growth shifts output per worker over time."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "With production per worker √k, saving rate 0.2 and depreciation 0.1, no labor or technology growth, steady-state capital is 4 and output is 2."
+    },
+    {
+      "title": "Saving comparison",
+      "description": "Increasing saving in the illustrative model raises the steady-state capital level and transitional growth, not the long-run growth rate of output per worker at fixed technology."
+    }
+  ],
+  "limitations": [
+    "Technology and saving are exogenous in the basic model; institutions, human capital and structural change require extensions.",
+    "Convergence predictions depend on parameters and assumptions; the model is not a forecast of any country's growth."
+  ],
+  "applications": [
+    "Separate level effects, transition dynamics and long-run growth under explicit assumptions."
+  ],
+  "questions": [
+    "Is the observed growth coming from more capital per worker or a persistent productivity change?"
+  ],
+  "formula": {
+    "notation": "Δk=s f(k)−(δ+n+g)k",
+    "description": "Continuous-time per-effective-worker Solow equation; s saving, δ depreciation, n population growth, g technical progress."
+  },
+  "visualizationId": "economics-the-solow-swan-model"
 }
