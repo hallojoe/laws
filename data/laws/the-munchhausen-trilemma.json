@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Every attempt to justify a claim ends in infinite regress, circularity, or an unjustified stopping point.",
+  "statement": "The Münchhausen trilemma presents a challenge to justification: a demand for further reasons appears to end in regress, circularity or a stopping point.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-munchhausen-trilemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Also associated with Agrippa's modes and Albert's modern formulation, the trilemma asks how justification can avoid indefinitely demanding additional premises, using mutual support or accepting some grounds as basic. Philosophers dispute whether the options are exhaustive or inherently defective.",
+  "mechanism": [
+    "If each reason requires a further inferential reason, a chain may continue without a final member.",
+    "Coherentist, foundationalist and infinitist accounts respond differently to the alleged problems of circles, foundations and regress."
+  ],
+  "examples": [
+    {
+      "title": "Evidence chain",
+      "description": "A student asks what supports a claim, then what supports its reason, revealing assumptions about when justification may reasonably stop."
+    },
+    {
+      "title": "Framework comparison",
+      "description": "A learner maps a foundational account beside a network of mutually supporting beliefs and an indefinitely extendable chain of reasons."
+    }
+  ],
+  "limitations": [
+    "The trilemma does not establish that no knowledge exists unless each proposed response is shown inadequate.",
+    "Basic grounds need not be arbitrary, coherence need not be simplistic circularity and regress need not be vicious under every theory."
+  ],
+  "applications": [
+    "Clarify the kind of justification being requested and whether the demand for further reasons is itself warranted."
+  ],
+  "questions": [
+    "What would make a noninferential stopping point justified rather than arbitrary?"
+  ],
+  "visualizationId": "philosophy-the-munchhausen-trilemma"
 }

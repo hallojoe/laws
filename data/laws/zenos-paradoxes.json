@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "To cross a room you must first cross half, then half again, so motion seems impossible.",
+  "statement": "Zeno's motion paradoxes challenge assumptions about divisibility, infinity, motion and the structure of time and space.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-dedca987ea595819",
-    "src-e7f27ab6571cab18"
+    "src-e7f27ab6571cab18",
+    "src-b30442a3f729cea6"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/zenos-paradoxes/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The dichotomy, Achilles and the arrow are distinct historical arguments. Modern mathematical accounts show how infinitely many positive distances can sum to a finite total and model continuous motion, but philosophical debates about continuity, supertasks and the metaphysical structure of motion continue.",
+  "mechanism": [
+    "In the dichotomy, a journey can be represented as an infinite sequence of progressively smaller subdivisions.",
+    "A convergent geometric series has finite limit even though no finite partial sum equals that limit."
+  ],
+  "examples": [
+    {
+      "title": "Unit path",
+      "description": "Successive lengths of one half, one quarter and one eighth approach a total path length of one unit."
+    },
+    {
+      "title": "Constant-speed model",
+      "description": "A learner maps each geometrical subdivision to a proportional elapsed time and compares partial sums with their finite limit."
+    }
+  ],
+  "limitations": [
+    "Convergence addresses a mathematical component of some paradoxes, not every ancient or metaphysical concern.",
+    "The representation of an infinite sequence is not an instruction to complete physically distinct tasks one after another."
+  ],
+  "applications": [
+    "Distinguish finite sums, limits and philosophical assumptions about continuous motion."
+  ],
+  "questions": [
+    "Why does having infinitely many terms not imply that their sum is infinite?"
+  ],
+  "formula": {
+    "notation": "Σ from k=1 to ∞ of 2⁻ᵏ = 1",
+    "description": "Convergent geometric series illustrating the dichotomy; after n terms the partial sum is 1−2⁻ⁿ."
+  },
+  "visualizationId": "philosophy-zenos-paradoxes"
 }

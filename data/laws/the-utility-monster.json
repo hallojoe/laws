@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If one being gained far more happiness from each resource than anyone else, strict utilitarianism would tell everyone to feed it everything.",
+  "statement": "Nozick's utility monster challenges simple sum-maximizing ethical theories with a stipulated being that receives disproportionately large benefits from resources.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-utility-monster/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The thought experiment imagines unequal utility-producing capacities, such that transfers to one hypothetical beneficiary always increase summed utility more than transfers to others. It probes aggregation, fairness, rights and interpersonal utility comparison, without making claims about any actual person's worth or entitlement.",
+  "mechanism": [
+    "A sum-maximizing rule can concentrate resources if one recipient has a much larger stipulated marginal utility.",
+    "Different distributional rules may give independent importance to equality, sufficiency or rights."
+  ],
+  "examples": [
+    {
+      "title": "Toy resource points",
+      "description": "Two abstract recipients have invented per-unit utility yields; students compare sum maximization with a balanced allocation under a fixed resource total."
+    },
+    {
+      "title": "Normative comparison",
+      "description": "A class examines whether benefits to one hypothetical recipient can compensate for deprivation elsewhere under different moral principles."
+    }
+  ],
+  "limitations": [
+    "Interpersonal utility comparisons and unbounded constant returns are disputed assumptions of the simplified example.",
+    "Abstract utility indices are not real people's value or justification for deprivation, and utilitarian theories differ in formulation."
+  ],
+  "applications": [
+    "Identify aggregation and distributional assumptions and consider what safeguards or rights a normative theory recognizes."
+  ],
+  "questions": [
+    "What happens to the ranking of allocations when a separate minimum or fairness criterion is introduced?"
+  ],
+  "visualizationId": "philosophy-the-utility-monster"
 }

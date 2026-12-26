@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Mental states are about things: a belief is about the world, a fear is of something, a thought points beyond itself.",
+  "statement": "Intentionality is the directedness or aboutness of mental states, distinct from deliberate intention in the everyday sense.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/intentionality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A belief, hope or perception may be about an object, situation or possible state of affairs even when the object does not exist. Philosophers debate how intentional content is constituted and related to representation, reference and conscious experience.",
+  "mechanism": [
+    "Mental states can represent or concern something beyond their occurrence in the person or system.",
+    "Representational content may depend on concepts, causal history, environment or functional organization under different theories."
+  ],
+  "examples": [
+    {
+      "title": "Fictional object",
+      "description": "A reader hopes that a fictional character succeeds, illustrating directed thought without requiring a corresponding actual person."
+    },
+    {
+      "title": "Mistaken belief",
+      "description": "A traveler believes a station is open when it is closed; the belief has content even though the represented condition is false."
+    }
+  ],
+  "limitations": [
+    "Not all mental phenomena are agreed to be intentional, and aboutness is not identical to agency.",
+    "The nature of content and how it relates to the world remain contested."
+  ],
+  "applications": [
+    "Distinguish a state occurring from what it represents, and distinguish reference from truth."
+  ],
+  "questions": [
+    "How can a mental state be about something nonexistent or incorrectly represented?"
+  ],
+  "visualizationId": "philosophy-intentionality"
 }

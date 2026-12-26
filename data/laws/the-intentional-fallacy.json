@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Judging a work by what the author intended is a mistake: the meaning is in the text, not the mind.",
+  "statement": "Wimsatt and Beardsley's intentional-fallacy argument challenges treating an author's private intention as the decisive standard for interpreting or evaluating a work.",
   "origin": {
     "year": 1946,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-intentional-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated with New Criticism, the argument emphasizes public evidence in the work and relevant linguistic conventions over biography as the sole standard of meaning. Intentionalist and contextualist critics disagree about the evidential relevance of authorial purposes.",
+  "mechanism": [
+    "The public work can support interpretations independently of private intention.",
+    "An author's stated purpose may be incomplete, mistaken or one relevant consideration among others."
+  ],
+  "examples": [
+    {
+      "title": "Poem analysis",
+      "description": "Students compare interpretations supported by wording and structure with a later comment from the poet, distinguishing the two kinds of evidence."
+    },
+    {
+      "title": "Exhibition label",
+      "description": "A curator considers a creator's statement alongside the publicly available work and its historical conventions rather than assuming the statement settles every question."
+    }
+  ],
+  "limitations": [
+    "The thesis itself is contested, and intentions can be important to some genres, utterances and aesthetic questions.",
+    "Disregarding private intention does not require ignoring all historical or contextual evidence."
+  ],
+  "applications": [
+    "Clarify whether a claim concerns a work's meaning, artistic purpose, reception or value before choosing interpretive evidence."
+  ],
+  "questions": [
+    "Could a creator's stated intention conflict with features that are publicly discernible in the work?"
+  ],
+  "visualizationId": "philosophy-the-intentional-fallacy"
 }

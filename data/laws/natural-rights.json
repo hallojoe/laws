@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Some rights belong to people by their very nature, universal and inalienable, prior to any government.",
+  "statement": "Natural rights theories hold that people have certain moral rights independently of their enactment by particular governments or institutions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/natural-rights/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Natural rights are associated with diverse accounts of human nature, reason, moral status and political legitimacy. They differ about the source, scope and conflict of rights and should be distinguished from legally enforceable rights in a particular jurisdiction.",
+  "mechanism": [
+    "Theories ground normative claims in features or status attributed to persons rather than only positive law.",
+    "Political institutions may be evaluated against rights they are argued to have an obligation to recognize."
+  ],
+  "examples": [
+    {
+      "title": "Political philosophy",
+      "description": "Students compare the claim that a right is morally justified independently of whether a historical legal system acknowledged it."
+    },
+    {
+      "title": "Design of institutions",
+      "description": "A deliberative group considers whether basic protections should constrain decisions made by majorities or by officials."
+    }
+  ],
+  "limitations": [
+    "Natural-rights theorists disagree about foundations, specific rights and exceptions.",
+    "A philosophical rights claim does not establish current legal entitlements or enforceability."
+  ],
+  "applications": [
+    "Distinguish moral justification from existing law and compare arguments about rights and corresponding duties."
+  ],
+  "questions": [
+    "Can a person possess a moral right that a given legal system fails to recognize?"
+  ],
+  "visualizationId": "philosophy-natural-rights"
 }

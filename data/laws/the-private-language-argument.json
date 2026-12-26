@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A language only you could understand is impossible: meaning needs a public standard of correctness.",
+  "statement": "Wittgenstein's private-language discussion challenges the possibility of a language whose meanings and correctness standards are in principle accessible to only one speaker.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-private-language-argument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The argument in Philosophical Investigations examines whether merely remembering an inward association could establish a rule distinguishing correct from seemingly correct applications. It concerns a purportedly logically private language, not ordinary private diaries, shorthand or the existence of sensations.",
+  "mechanism": [
+    "A meaningful rule requires some distinction between following it correctly and merely believing it is followed correctly.",
+    "Private ostension alone is questioned as a sufficient basis for an independently checkable standard of use."
+  ],
+  "examples": [
+    {
+      "title": "Diary example",
+      "description": "A person writes a symbol for an imagined sensation but asks what would establish that a later application is correct rather than simply feeling correct."
+    },
+    {
+      "title": "Public practice",
+      "description": "Students contrast personal shorthand based on stable shared conventions with a purported sign whose rule has no possible standard beyond current impression."
+    }
+  ],
+  "limitations": [
+    "Interpretations of Wittgenstein differ about rule-following and publicity; a simple verificationist reading is contested.",
+    "The argument does not imply that inner experiences are unreal or that private writing is impossible."
+  ],
+  "applications": [
+    "Distinguish an expression used privately from a rule claimed to be intrinsically inaccessible to any public standard."
+  ],
+  "questions": [
+    "What could distinguish an incorrect use of a sign from one that merely seems correct if no criterion is available?"
+  ],
+  "visualizationId": "philosophy-the-private-language-argument"
 }

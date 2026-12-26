@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If everyone had a box no one else could look into, the word for what is inside could not get its meaning from the thing itself.",
+  "statement": "Wittgenstein's beetle analogy questions whether a wholly private object could by itself fix the public meaning of a word.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-beetle-in-a-box/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In Philosophical Investigations, each person is imagined to possess a box whose contents other people cannot inspect. The comparison suggests that the role of a word in public linguistic practice need not be determined by private contents; it does not deny the existence of sensations.",
+  "mechanism": [
+    "A shared meaning must support a distinction between correct and incorrect use in relevant practices.",
+    "An object inaccessible to all shared criteria cannot alone supply those criteria for a public word."
+  ],
+  "examples": [
+    {
+      "title": "Label exercise",
+      "description": "Several learners use the same label according to shared rules while privately imagining different shapes, raising a question about how the label is taught and corrected."
+    },
+    {
+      "title": "Conversation",
+      "description": "People learn how sensation words are used in ordinary situations without directly inspecting another person's subjective experience."
+    }
+  ],
+  "limitations": [
+    "Interpretations of the private language passages vary substantially.",
+    "The analogy does not establish that sensations are unreal or that all meaning depends entirely on observable behavior."
+  ],
+  "applications": [
+    "Examine how expressions acquire standards of use rather than assume that one private image fixes meaning."
+  ],
+  "questions": [
+    "Could a public language continue functioning if the box contents differed among speakers?"
+  ],
+  "visualizationId": "philosophy-the-beetle-in-a-box"
 }

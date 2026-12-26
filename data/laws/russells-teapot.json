@@ -9,7 +9,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The burden of proof for an unfalsifiable claim lies with whoever asserts it.",
+  "statement": "Russell's teapot illustrates why inability to disprove an unsupported claim does not itself justify accepting it.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/russells-teapot/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The analogy imagines a tiny object beyond available observation. Its purpose is to challenge shifting the burden of evidence onto skeptics: consistency or lack of refutation is not the same as positive support, especially when an assertion is introduced without independent grounds.",
+  "mechanism": [
+    "An assertion can be compatible with existing evidence without being confirmed by it.",
+    "A proponent's evidential responsibility is distinct from a critic's ability to conclusively demonstrate falsity."
+  ],
+  "examples": [
+    {
+      "title": "Unverified claim",
+      "description": "Someone proposes an undetectable feature in a software system but provides neither records nor testable predictions; absence of disproof is not confirmation."
+    },
+    {
+      "title": "Historical possibility",
+      "description": "A suggested undocumented event is consistent with known records, but a historian distinguishes that compatibility from affirmative evidence."
+    }
+  ],
+  "limitations": [
+    "Lack of current evidence is not deductive proof of falsity; some claims become testable as methods improve.",
+    "Burden of proof depends on context and background knowledge; the analogy does not settle every religious or metaphysical claim."
+  ],
+  "applications": [
+    "Ask what positive evidence supports a proposed explanation and whether meaningful tests are available."
+  ],
+  "questions": [
+    "How does a claim's compatibility with observations differ from observations making the claim more plausible?"
+  ],
+  "visualizationId": "philosophy-russells-teapot"
 }

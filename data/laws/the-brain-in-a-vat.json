@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If a disembodied brain in a vat were fed the same signals as yours, it could not tell that its whole world was a fake.",
+  "statement": "The brain-in-a-vat scenario asks whether internally indistinguishable experiences could undermine ordinary claims to knowledge of the external world.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-brain-in-a-vat/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The skeptical thought experiment stipulates a radically different situation producing the same apparent sensory evidence. Putnam notably developed a semantic-externalist response concerning reference, while other philosophers debate whether knowledge requires excluding such alternatives.",
+  "mechanism": [
+    "A skeptical hypothesis can be designed to match the subject's apparent experiences while differing in external facts.",
+    "The force of the argument depends on knowledge standards, relevant alternatives and theories of reference."
+  ],
+  "examples": [
+    {
+      "title": "Virtual-world analogy",
+      "description": "A fictional display produces a convincing sequence of observations; students ask which external facts would remain uncertain from those images alone."
+    },
+    {
+      "title": "Evidence reasoning",
+      "description": "A class distinguishes what a hypothesis is compatible with from positive evidence that the hypothesis is actually true."
+    }
+  ],
+  "limitations": [
+    "The scenario is a philosophical stipulation, not evidence that anyone lives in a simulation or that ordinary experience is false.",
+    "Indistinguishability by stipulated experience does not establish equal probability, and proposed responses remain debated."
+  ],
+  "applications": [
+    "Distinguish hypothetical underdetermination from justified beliefs about actual circumstances."
+  ],
+  "questions": [
+    "Does knowledge require eliminating every logical possibility that is consistent with one's experience?"
+  ],
+  "visualizationId": "philosophy-the-brain-in-a-vat"
 }

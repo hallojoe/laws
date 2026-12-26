@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Inequalities are just only if they work to the greatest benefit of the least advantaged members of society.",
+  "statement": "Rawls's difference principle permits social and economic inequalities only when they are to the greatest benefit of the least advantaged, within his broader principles of justice.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-3a5a911a6d3e3a84",
-    "src-80cff0f80fd99842"
+    "src-80cff0f80fd99842",
+    "src-5c5daf393a0d0cda"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-difference-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In justice as fairness, equal basic liberties have priority, and fair equality of opportunity precedes the difference principle. The principle evaluates basic institutional arrangements and expectations of representative groups, rather than any individual income transfer or pure maximization of the minimum in every decision.",
+  "mechanism": [
+    "Compare feasible basic institutional schemes by their implications for the least advantaged under the specified primary-goods metric.",
+    "Other principles constrain the permissible comparison; aggregate totals alone do not settle the choice."
+  ],
+  "examples": [
+    {
+      "title": "Toy allocations",
+      "description": "Students compare fictional distributions of an abstract resource while stipulating equal liberties and opportunity, examining the minimum under each distribution."
+    },
+    {
+      "title": "Institutional debate",
+      "description": "A seminar distinguishes assessing an economic arrangement's effects on the least advantaged from simply maximizing total output or requiring exact equality."
+    }
+  ],
+  "limitations": [
+    "Measuring advantage, defining the relevant groups and establishing feasible alternatives are contested.",
+    "The simplified numerical illustration omits opportunity and liberty constraints and cannot establish actual policy justice."
+  ],
+  "applications": [
+    "Make distributional criteria explicit and examine their relationship to rights and opportunities in the relevant institutional context."
+  ],
+  "questions": [
+    "Would unequal outcomes be allowed if the least advantaged had better prospects than in every other permissible arrangement?"
+  ],
+  "visualizationId": "philosophy-the-difference-principle"
 }

@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Only the present exists; the past is gone and the future not yet real.",
+  "statement": "Presentism holds that only present entities or events exist in the relevant ontological sense.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/presentism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Unlike eternalism, presentism treats the past and future as not existing alongside the present. The view faces questions about the truth of past-tense statements, persistence through change and how to reconcile a privileged present with relativistic spacetime descriptions.",
+  "mechanism": [
+    "Current reality is distinguished from what formerly existed or will exist.",
+    "Truth about earlier events and claims about future possibilities require an account compatible with the proposed ontology."
+  ],
+  "examples": [
+    {
+      "title": "Calendar example",
+      "description": "A diagram marks a present date and earlier and later dates as represented information, prompting discussion of whether the represented events presently exist."
+    },
+    {
+      "title": "Historical fact",
+      "description": "A presentist can affirm that a past event occurred while debating what currently grounds the truth of that past-tense statement."
+    }
+  ],
+  "limitations": [
+    "Relativity raises issues about objective simultaneity but does not reduce the debate to a simple empirical test.",
+    "Presentism is not the claim that past events never occurred or that memories are necessarily false."
+  ],
+  "applications": [
+    "Distinguish what exists according to an ontology from what can be truly said about other times."
+  ],
+  "questions": [
+    "How could a proposition about a past event be true if that event does not exist now?"
+  ],
+  "visualizationId": "philosophy-presentism"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Right and wrong are not absolute but relative to a culture, society, or individual's standpoint.",
+  "statement": "Moral relativism holds in some form that moral truth or justification depends on a standpoint, framework or form of life.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-relativism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Relativism is a family of contested metaethical views and must be distinguished from descriptive variation in practices and from skepticism. Different forms relate moral assessment to cultural, individual or conceptual frameworks; none follows simply from observing disagreement.",
+  "mechanism": [
+    "Frameworks can differ regarding moral categories, values and standards of evaluation.",
+    "A relativist account explains whether and how truth or justification is indexed to such a framework."
+  ],
+  "examples": [
+    {
+      "title": "Norm comparison",
+      "description": "A class examines differing conventions of hospitality and distinguishes descriptive variation from the claim that moral truth is framework-relative."
+    },
+    {
+      "title": "Ethics dialogue",
+      "description": "Participants identify the standards assumed by each argument rather than conclude that disagreement proves there is no better interpretation."
+    }
+  ],
+  "limitations": [
+    "Cultural variation does not logically entail relativism, and relativism does not necessarily imply tolerance or approval of all practices.",
+    "Critics examine cross-framework criticism, moral disagreement and the definition of relevant standpoints."
+  ],
+  "applications": [
+    "Clarify whether a discussion concerns actual social differences, moral justification or the truth of moral propositions."
+  ],
+  "questions": [
+    "What further premise would be required to infer moral relativism from evidence of cultural disagreement?"
+  ],
+  "visualizationId": "philosophy-moral-relativism"
 }

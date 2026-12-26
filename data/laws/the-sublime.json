@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The overwhelming greatness that stirs awe and even terror, exceeding the merely beautiful.",
+  "statement": "The sublime is an aesthetic concept concerning experiences of vastness, power or magnitude that stretch ordinary appreciation or representation.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sublime/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Burke and Kant developed different accounts of the sublime, involving astonishment, fear under appropriate conditions, magnitude and the relation between imagination and reason. Sublimity is not merely intense beauty, and experiences need not be uniformly pleasant or overwhelming.",
+  "mechanism": [
+    "Magnitude or power can exceed the ease with which a person apprehends an object or event.",
+    "Reflection and perceived context can transform an experience of awe or overwhelm into an aesthetic judgment."
+  ],
+  "examples": [
+    {
+      "title": "Night sky",
+      "description": "A viewer reflects on the apparent vastness of the sky and the limits of ordinary spatial imagination from a comfortable setting."
+    },
+    {
+      "title": "Landscape artwork",
+      "description": "An immense depicted landscape invites a comparison between visual beauty and the feeling of scale it evokes."
+    }
+  ],
+  "limitations": [
+    "Theories differ in whether sublimity concerns objects, mental capacities, emotions or cultural judgments.",
+    "Not everyone experiences the same response, and no danger or induced distress is needed to examine the concept."
+  ],
+  "applications": [
+    "Compare the qualities of experiences of beauty and vastness without assuming that intensity is inherently valuable."
+  ],
+  "questions": [
+    "How does an experience of magnitude differ from ordinary appreciation of balanced form?"
+  ],
+  "visualizationId": "philosophy-the-sublime"
 }

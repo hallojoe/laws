@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Past, present, and future all equally exist; the flow of time is a perspective, not a fact.",
+  "statement": "Eternalism is the metaphysical view that past, present and future entities or events are equally real in the relevant ontological sense.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/eternalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Eternalism is commonly associated with a four-dimensional block-universe picture. It addresses which times exist rather than how people experience temporal passage, and it is not equivalent to determinism or to the claim that all events happen simultaneously.",
+  "mechanism": [
+    "Temporal locations may be understood analogously to distinct spatial locations that coexist in a larger structure.",
+    "The indexical term now can denote a temporal perspective without making that time uniquely real."
+  ],
+  "examples": [
+    {
+      "title": "Timeline example",
+      "description": "A historian marks an event, a present observation and a future dated event at different positions on a representational time axis."
+    },
+    {
+      "title": "Theory comparison",
+      "description": "Students distinguish a complete spacetime representation from the separate question of whether earlier physical conditions determine later ones."
+    }
+  ],
+  "limitations": [
+    "Relativity motivates some eternalist arguments but does not settle every metaphysical question about time.",
+    "Temporal representation is not proof of existence, and experience of passage requires separate explanation."
+  ],
+  "applications": [
+    "Distinguish ontology of time, causal determinism and the psychological experience of passage."
+  ],
+  "questions": [
+    "Does the existence of future events in a block representation imply that they follow deterministically from the past?"
+  ],
+  "visualizationId": "philosophy-eternalism"
 }

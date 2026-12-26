@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Free will and determinism can both be true: you can act freely even if your choice was caused.",
+  "statement": "Compatibilists argue that free will or responsibility can be compatible with determinism under a suitable account of freedom.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/compatibilism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Compatibilism rejects the inference that causal determination by itself excludes freedom. Different accounts emphasize voluntary action, reasons-responsiveness, ownership of motives or the absence of coercion rather than an unrestricted ability to act differently with the exact past and laws held fixed.",
+  "mechanism": [
+    "A choice can issue from an agent's own deliberation and responsive capacities even if those capacities have causal histories.",
+    "Constraints such as coercion or compulsion can matter independently of whether a world is deterministic."
+  ],
+  "examples": [
+    {
+      "title": "Ordinary decision",
+      "description": "A person chooses a route after considering preferences, cost and new evidence, with their deliberation itself understood as causally situated."
+    },
+    {
+      "title": "Constrained decision",
+      "description": "A person following a requirement under coercive pressure differs from someone voluntarily endorsing the same action, even under the same general causal laws."
+    }
+  ],
+  "limitations": [
+    "Compatibilist accounts disagree about manipulation, alternate possibilities and responsibility.",
+    "The position is philosophical, not a scientific finding that every voluntary-looking action is free."
+  ],
+  "applications": [
+    "Clarify the proposed meaning of freedom before debating compatibility with determinism."
+  ],
+  "questions": [
+    "Why might an absence of coercion be relevant even if every event has a cause?"
+  ],
+  "visualizationId": "philosophy-compatibilism"
 }

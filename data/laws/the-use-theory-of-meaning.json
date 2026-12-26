@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Don't ask what a word stands for; ask how it is used in the life of the language.",
+  "statement": "The use-oriented view of language associated with later Wittgenstein emphasizes how expressions function in shared practices.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-use-theory-of-meaning/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wittgenstein's discussion of language games challenges the search for a uniform referential mechanism underlying all meaningful expressions. Meaning is investigated by examining ordinary roles, rules and circumstances of use, while interpretations differ on whether he endorses one systematic theory.",
+  "mechanism": [
+    "Words have diverse roles in requesting, describing, naming, joking, questioning and coordinating activity.",
+    "Learning a practice can provide standards for appropriate use without requiring a single mental image or referent for each expression."
+  ],
+  "examples": [
+    {
+      "title": "Tool request",
+      "description": "The word hammer functions differently when used as a label on a diagram, a request for a tool or part of an instruction."
+    },
+    {
+      "title": "Game language",
+      "description": "A learner grasps a scoring term by observing when it is appropriately used in an agreed activity, not solely from a dictionary definition."
+    }
+  ],
+  "limitations": [
+    "Meaning-as-use is not simply frequency of occurrence, and conventions, truth and reference remain relevant.",
+    "Wittgenstein's later work resists reduction to one simplistic necessary-and-sufficient condition."
+  ],
+  "applications": [
+    "Examine what people do with an expression in its particular context and ask how correct use is learned."
+  ],
+  "questions": [
+    "Can two uses of the same word serve different purposes while remaining related in a linguistic practice?"
+  ],
+  "visualizationId": "philosophy-the-use-theory-of-meaning"
 }

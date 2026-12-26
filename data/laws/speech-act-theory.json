@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "In saying something we do something: language performs actions, not just descriptions.",
+  "statement": "Speech-act theory studies utterances as contextually situated actions, not merely propositions with truth values.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/speech-act-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Austin distinguished locutionary acts, illocutionary acts and perlocutionary effects, with Searle and later theorists developing related classifications. Asking, promising, asserting and apologizing involve actions whose force depends on language, context and relevant conventions.",
+  "mechanism": [
+    "An utterance has linguistic content and may perform an act with a particular communicative force.",
+    "Effects on listeners depend on interpretation and circumstances and need not match the act intended."
+  ],
+  "examples": [
+    {
+      "title": "Request",
+      "description": "Someone asks whether a window can be opened; the grammatical question can function as a request in a shared context."
+    },
+    {
+      "title": "Apology",
+      "description": "A colleague acknowledges an error and apologizes, a communicative act distinct from whether the listener accepts it or changes their judgment."
+    }
+  ],
+  "limitations": [
+    "Words, illocutionary force and effects do not always correspond one-to-one.",
+    "Authority, consent and conventions matter; speech acts do not automatically establish legal effects."
+  ],
+  "applications": [
+    "Clarify whether a communication states information, requests an action or makes a commitment, especially where ambiguity matters."
+  ],
+  "questions": [
+    "Can the same literal sentence perform different illocutionary acts in different settings?"
+  ],
+  "visualizationId": "philosophy-speech-act-theory"
 }

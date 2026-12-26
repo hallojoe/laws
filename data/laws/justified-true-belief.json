@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "To know something is to have a belief that is both true and justified: the classical analysis of knowledge.",
+  "statement": "The traditional analysis of propositional knowledge requires belief, truth and justification, but these conditions do not appear sufficient in all cases.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-23530d3223e6fe04",
-    "src-cbb10878e0ccd362"
+    "src-cbb10878e0ccd362",
+    "src-f18bac417cf4002e"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/justified-true-belief/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The justified-true-belief account separates accepting a proposition, its actual truth and epistemic support for it. Gettier cases famously challenge the sufficiency of this combination when a justified belief is true through an accidental connection between evidence and reality.",
+  "mechanism": [
+    "A person can believe a true proposition without having adequate reason for it.",
+    "A belief that is justified and true may still be true through epistemically problematic luck."
+  ],
+  "examples": [
+    {
+      "title": "Clock example",
+      "description": "A traveler checks a normally reliable clock that stopped exactly at the current time, obtaining a true belief for a defective reason."
+    },
+    {
+      "title": "Verified record",
+      "description": "A reader consults an independently corroborated, current record and accurately learns the date of an event through relevant evidence."
+    }
+  ],
+  "limitations": [
+    "The historical attribution of a simple three-condition analysis is more complicated than a single ancient doctrine.",
+    "Gettier cases and alternative theories challenge the sufficiency of JTB, not necessarily every condition in every form."
+  ],
+  "applications": [
+    "Distinguish truth, evidence and the way the evidence connects with reality when assessing a knowledge claim."
+  ],
+  "questions": [
+    "What is missing from a justified true belief whose truth is merely coincidental?"
+  ],
+  "visualizationId": "philosophy-justified-true-belief"
 }

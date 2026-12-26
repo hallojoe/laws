@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If a ring made you invisible and unpunishable, would you still act justly, or would anyone in your place turn to injustice?",
+  "statement": "Plato's ring of Gyges thought experiment asks whether commitment to justice depends only on accountability or has independent value.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ring-of-gyges/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Republic, Glaucon uses a fictional ring granting invisibility to challenge Socrates to explain why being just is valuable apart from social rewards or exposure. The story is a normative challenge, not evidence that people inevitably act unjustly when unobserved.",
+  "mechanism": [
+    "The hypothetical removes external observation or punishment to isolate possible internal reasons for justice.",
+    "Accounts of character, rational flourishing, duties and relationships offer different responses to the challenge."
+  ],
+  "examples": [
+    {
+      "title": "Anonymous contribution",
+      "description": "A person accurately attributes another contributor's work even when no one could independently check the attribution."
+    },
+    {
+      "title": "Classical seminar",
+      "description": "Readers compare reasons to follow a fair rule when publicly monitored with reasons offered when no recognition or external sanction is expected."
+    }
+  ],
+  "limitations": [
+    "The story's assumptions deliberately simplify institutions, identity and social relationships.",
+    "It does not prove what everyone would do or endorse evasion of accountability or unethical action."
+  ],
+  "applications": [
+    "Distinguish reasons grounded in integrity or justice from those grounded solely in external reward or sanction."
+  ],
+  "questions": [
+    "Can justice provide a reason for action even if nobody else would learn about the choice?"
+  ],
+  "visualizationId": "philosophy-the-ring-of-gyges"
 }

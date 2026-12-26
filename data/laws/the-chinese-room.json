@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Following rules to manipulate symbols can pass for understanding without any understanding at all.",
+  "statement": "Searle's Chinese room asks whether executing formal symbol-manipulation rules is sufficient for understanding a language.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-chinese-room/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The thought experiment distinguishes syntax from semantics by imagining rule-following without the rule-follower understanding the symbols. Responses include the systems reply and arguments about embodiment, function and intentionality. It is not a test of speakers or proof about every possible artificial system.",
+  "mechanism": [
+    "A procedure can produce outputs judged appropriate by applying formal transformations.",
+    "Whether understanding belongs to the rule-follower, overall system or another level is a substantive philosophical dispute."
+  ],
+  "examples": [
+    {
+      "title": "Symbol puzzle",
+      "description": "A student applies a mapping between unfamiliar geometric tokens according to explicit rules, showing correct mapping without claiming to know their interpretation."
+    },
+    {
+      "title": "AI discussion",
+      "description": "Researchers distinguish success at producing suitable text from the further philosophical question of what counts as understanding."
+    }
+  ],
+  "limitations": [
+    "Searle's conclusion is contested and depends on premises about syntax, semantics and the relevant subject of understanding.",
+    "A simplified rule system is not a representation of all computational or cognitive processes."
+  ],
+  "applications": [
+    "Distinguish behavioral performance, mechanisms and criteria for understanding when discussing intelligence."
+  ],
+  "questions": [
+    "Does the fact that one part of a system lacks understanding establish that the whole system lacks it?"
+  ],
+  "visualizationId": "philosophy-the-chinese-room"
 }

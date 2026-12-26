@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The language you speak shapes the way you think.",
+  "statement": "Linguistic relativity concerns whether and how features of language influence cognition; strong linguistic determinism is not established.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sapir-whorf-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated with Sapir and Whorf, the family of hypotheses distinguishes weaker effects on habitual attention, categorization or memory from strong claims that language determines what can be thought. Modern research examines specific languages, tasks and contexts rather than one universal law.",
+  "mechanism": [
+    "Language provides labels, distinctions and habitual patterns that may guide attention and memory.",
+    "Task demands, cultural experience and nonlinguistic cognition can interact with language effects."
+  ],
+  "examples": [
+    {
+      "title": "Color categories",
+      "description": "Researchers compare discrimination or memory across language contexts while controlling stimulus differences and task requirements."
+    },
+    {
+      "title": "Spatial description",
+      "description": "Students compare ways of describing direction using distinct coordinate conventions and examine whether habitual usage influences task strategies."
+    }
+  ],
+  "limitations": [
+    "Language, culture and environment can be confounded; findings vary by domain and method.",
+    "Differences in language do not establish limits on a speaker's intelligence, capacity or worldview."
+  ],
+  "applications": [
+    "Distinguish measured task-specific effects from broad deterministic claims about speakers or cultures."
+  ],
+  "questions": [
+    "What controls would help isolate a language effect from differences in environment or prior experience?"
+  ],
+  "visualizationId": "philosophy-the-sapir-whorf-hypothesis"
 }

@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The only justification for using power over someone against their will is to prevent harm to others.",
+  "statement": "Mill's harm principle proposes that preventing harm to others can justify coercive restrictions on a person's liberty, rather than disapproval alone.",
   "origin": {
     "year": 1859,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harm-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In On Liberty, Mill argues against paternalistic or moralistic coercion in relevant circumstances involving mature agents. Interpretations and applications differ over harm, risks, omissions, obligations, vulnerable persons and collective action; it is a political-philosophical principle, not a complete account of contemporary law.",
+  "mechanism": [
+    "The principle distinguishes self-regarding choices from conduct affecting others' legitimate interests.",
+    "Potential restrictions require justification beyond mere offense, dislike or disagreement under this view."
+  ],
+  "examples": [
+    {
+      "title": "Shared workspace",
+      "description": "A group debates a restriction on loud equipment based on interference with others' use, rather than personal tastes about the equipment."
+    },
+    {
+      "title": "Civic discussion",
+      "description": "Students compare a rule addressing a demonstrable external burden with a proposed rule justified solely by disapproval of private preferences."
+    }
+  ],
+  "limitations": [
+    "Defining harm, consent, risk and public interests is difficult and contested.",
+    "The principle does not establish what is legally permitted in a particular jurisdiction or settle all ethical duties."
+  ],
+  "applications": [
+    "Ask what independently documented effects on others justify a proposed restriction and what less restrictive alternatives exist."
+  ],
+  "questions": [
+    "How would one distinguish a demonstrable harm to others from mere dislike of someone else's conduct?"
+  ],
+  "visualizationId": "philosophy-the-harm-principle"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The universe we observe must be one that permits observers, so we should not be surprised it allows life.",
+  "statement": "Anthropic reasoning notes that observations are conditioned by the circumstances compatible with the existence of observers.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-anthropic-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The weak anthropic principle highlights a selection effect: observers should not treat their observational location as an unrestricted sample of all possible environments. Stronger formulations differ substantially and require independent cosmological or metaphysical premises; selection alone does not explain why a universe has particular laws.",
+  "mechanism": [
+    "Observation requires conditions in which observers or observation processes can occur.",
+    "Conditional probabilities may differ from unconditional ones when samples are selected by observability."
+  ],
+  "examples": [
+    {
+      "title": "Toy world",
+      "description": "A hypothetical collection contains environments with different observer-compatible conditions; the subset from which an observer can report differs from the full set."
+    },
+    {
+      "title": "Astronomy reasoning",
+      "description": "Researchers account for selection effects in observed objects when interpreting distributions, distinguishing detection conditions from underlying prevalence."
+    }
+  ],
+  "limitations": [
+    "Assigning probabilities to possible universes requires a justified measure that may not be available.",
+    "Observer selection does not prove a specific cosmology, purpose or multiverse."
+  ],
+  "applications": [
+    "State the reference class and selection mechanism when making claims conditioned on observation."
+  ],
+  "questions": [
+    "Why is a frequency in the observed subset not necessarily the frequency in the entire population?"
+  ],
+  "visualizationId": "philosophy-the-anthropic-principle"
 }

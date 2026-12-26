@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The redness of red, the sting of pain, the taste of coffee: the raw felt qualities of experience.",
+  "statement": "Qualia are the subjective experiential qualities associated with what it is like to undergo particular experiences.",
   "origin": {
     "year": 1929,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/qualia/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophers use qualia in different senses, ranging from the felt character of experience to more demanding ideas about intrinsic, private or ineffable phenomenal properties. Discussions ask whether those features are adequately explained by physical, functional or representational accounts.",
+  "mechanism": [
+    "A perceptual description and the character of undergoing the perception are distinguishable aspects of inquiry.",
+    "Different metaphysical theories explain or challenge the supposed features of qualia in different ways."
+  ],
+  "examples": [
+    {
+      "title": "Color experience",
+      "description": "Someone compares describing a pictured color in words with the subjective character of seeing it, without assuming the description and experience are wholly independent."
+    },
+    {
+      "title": "Taste description",
+      "description": "A person who has never tasted a particular fruit can learn facts about its flavor but may lack experiential acquaintance with it."
+    }
+  ],
+  "limitations": [
+    "The term has disputed definitions and need not imply nonphysical properties.",
+    "Subjective reports are evidence about experience but do not alone decide metaphysical theories or establish another person's precise qualia."
+  ],
+  "applications": [
+    "Clarify whether a discussion concerns experience itself, reports, representational content or a proposed metaphysical property."
+  ],
+  "questions": [
+    "Would a complete functional description explain the aspect of experience meant by the particular definition of qualia?"
+  ],
+  "visualizationId": "philosophy-qualia"
 }

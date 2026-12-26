@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If you are a random human in the sequence of all who will ever live, humanity is unlikely to last vastly longer.",
+  "statement": "The doomsday argument uses contested self-sampling assumptions about one's position among all observers to update beliefs about total population size.",
   "origin": {
     "year": 1983,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doomsday-argument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated with Carter, Leslie and subsequent discussion, the argument treats an observed birth rank as evidence under particular hypotheses about the number of people who ever exist. Alternative assumptions about reference classes, observer weighting and prior probabilities can change or reverse conclusions; it is not a forecast of civilization's future.",
+  "mechanism": [
+    "A likelihood model can assign different probabilities to an observed rank under different hypothesized totals.",
+    "Bayesian conclusions require prior weights and a justified assumption about how observers are sampled."
+  ],
+  "examples": [
+    {
+      "title": "Numbered cards",
+      "description": "An abstract observer draws a card uniformly from either a 100-card or 1,000-card collection and learns that it has a low number."
+    },
+    {
+      "title": "Philosophy seminar",
+      "description": "Students repeat the calculation under different priors or reference classes and distinguish stipulated sampling from evidence about real populations."
+    }
+  ],
+  "limitations": [
+    "Actual observers are not known to be randomly sampled from a well-defined set of all future persons.",
+    "Priors, observer distributions and alternative selection assumptions are disputed; no actual end date follows."
+  ],
+  "applications": [
+    "Use the argument to examine reference-class and observer-selection assumptions rather than as a population prediction."
+  ],
+  "questions": [
+    "Why does a rank observation provide different evidence under uniform sampling from different-sized collections?"
+  ],
+  "formula": {
+    "notation": "P(rank=r given N)=1/N for 1≤r≤N",
+    "description": "Exact in a stipulated uniformly sampled finite rank model only."
+  },
+  "visualizationId": "philosophy-the-doomsday-argument"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The fundamental things that exist in their own right and bear properties, rather than being had by anything.",
+  "statement": "In metaphysics, substance denotes a proposed fundamental kind of entity that persists or bears properties in a distinctive way.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/substance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Accounts of substance vary from Aristotle's individual substances to modern theories of substrata, bundles and dependence. The concept raises questions about what persists when properties change, which entities are fundamental and whether things exist independently in the required sense.",
+  "mechanism": [
+    "An account may distinguish a bearer of properties from the properties it has.",
+    "Theories specify conditions under which an entity persists through alteration or depends on other entities."
+  ],
+  "examples": [
+    {
+      "title": "Changing object",
+      "description": "A particular wooden table is repainted and repaired; philosophers consider what persists while some of its properties change."
+    },
+    {
+      "title": "Property discussion",
+      "description": "Students compare an account positing a bearer of properties with a bundle account identifying an object through organized properties."
+    }
+  ],
+  "limitations": [
+    "Substance has different meanings in metaphysics and chemistry, and historical systems cannot be treated as interchangeable.",
+    "The existence of changing properties does not alone establish an underlying independent substratum."
+  ],
+  "applications": [
+    "Specify the theory of persistence and property-bearing when using substance terminology."
+  ],
+  "questions": [
+    "Could an object be accounted for entirely by a bundle of properties, or is a further bearer needed?"
+  ],
+  "visualizationId": "philosophy-substance"
 }

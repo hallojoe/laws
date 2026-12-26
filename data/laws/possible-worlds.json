@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A complete way things could have been; necessity is truth in all of them, possibility in some.",
+  "statement": "Possible-world semantics models possibility and necessity by evaluating propositions across alternative ways things could be.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/possible-worlds/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In modal logic, a proposition is possible at a world if it holds in at least one relevant accessible world, and necessary if it holds in every accessible world. Philosophical interpretations differ on whether worlds are abstract representations, concrete entities or another semantic device.",
+  "mechanism": [
+    "Accessibility specifies which alternatives count for a given modal evaluation.",
+    "Truth across the relevant alternatives defines the modal operators under the chosen semantics."
+  ],
+  "examples": [
+    {
+      "title": "Schedule example",
+      "description": "A toy set of feasible schedules includes some with a morning meeting and others without; the proposition is possible but not necessary in that set."
+    },
+    {
+      "title": "Formal semantics",
+      "description": "A student evaluates a proposition against three explicitly accessible models, distinguishing truth at the actual model from necessity across models."
+    }
+  ],
+  "limitations": [
+    "Modal logic systems vary in their accessibility assumptions, and finite examples do not describe all metaphysical possibilities.",
+    "Semantic usefulness does not settle the ontology of possible worlds."
+  ],
+  "applications": [
+    "Specify the intended modality and accessible alternatives rather than conflate logical, physical and practical possibility."
+  ],
+  "questions": [
+    "What happens to necessity if an accessible alternative is added in which the proposition is false?"
+  ],
+  "formula": {
+    "notation": "◇P iff ∃ accessible world with P; □P iff ∀ accessible worlds P",
+    "description": "Kripke-style semantics relative to a specified accessibility relation."
+  },
+  "visualizationId": "philosophy-possible-worlds"
 }

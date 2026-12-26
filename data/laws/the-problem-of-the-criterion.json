@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "To know what we know we need a method, but to trust the method we must already know things.",
+  "statement": "The problem of the criterion concerns the apparent interdependence of knowing which beliefs are knowledge and knowing the criteria for knowledge.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-the-criterion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Chisholm's formulation distinguishes particularism, methodism and skepticism as contrasting responses. Particularism begins with proposed cases of knowledge, methodism with proposed criteria, and skepticism challenges whether either can be independently established; subsequent theories develop other approaches.",
+  "mechanism": [
+    "Judging a particular belief may presuppose a general standard of epistemic justification.",
+    "Evaluating a standard may appeal to particular cases regarded as instances of knowledge."
+  ],
+  "examples": [
+    {
+      "title": "Measurement analogy",
+      "description": "A class considers how a trusted instrument might establish examples while representative verified examples also help calibrate instruments."
+    },
+    {
+      "title": "Theory comparison",
+      "description": "Students compare beginning with a proposed knowledge criterion against beginning with purported clear cases and refining the criterion accordingly."
+    }
+  ],
+  "limitations": [
+    "Neither the apparent circle nor one starting strategy by itself settles epistemology.",
+    "The analogy to instrument calibration is limited because criteria of knowledge involve philosophical and not merely empirical questions."
+  ],
+  "applications": [
+    "Make starting commitments explicit and test their coherence against difficult cases and independent arguments."
+  ],
+  "questions": [
+    "Should an epistemic theory begin with principles or particular cases, and how would each be revised?"
+  ],
+  "visualizationId": "philosophy-the-problem-of-the-criterion"
 }

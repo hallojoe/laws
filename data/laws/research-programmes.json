@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Judge science not by single theories but by whether a whole programme keeps predicting new facts.",
+  "statement": "Lakatos proposed evaluating scientific research programmes by their development across theories, problems and predictions over time.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/research-programmes/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A research programme includes a relatively stable hard core, a protective belt of auxiliary hypotheses and heuristics for developing the programme. A progressive problem shift generates additional empirical content and some corroborated novel predictions; degenerating shifts primarily accommodate known problems without comparable progress.",
+  "mechanism": [
+    "The programme's core is retained while peripheral assumptions can be revised to address anomalies.",
+    "Longitudinal evaluation compares theoretical novelty and empirical corroboration rather than one apparent failure in isolation."
+  ],
+  "examples": [
+    {
+      "title": "Historical science",
+      "description": "Students trace a sequence of related physical theories and examine whether modifications led to independently tested predictions or merely fitted existing observations."
+    },
+    {
+      "title": "Research design",
+      "description": "A group records which auxiliary hypotheses were changed, which new observations were predicted and whether subsequent independent tests supported them."
+    }
+  ],
+  "limitations": [
+    "The distinction between novel prediction and accommodation can depend on historical context and timing.",
+    "Lakatos's framework is not a mechanical rule for when a research programme must be abandoned."
+  ],
+  "applications": [
+    "Track prediction history and auxiliary changes explicitly rather than use successful post-hoc fit as the only criterion."
+  ],
+  "questions": [
+    "What evidence would distinguish a progressive modification from an ad hoc accommodation?"
+  ],
+  "visualizationId": "philosophy-research-programmes"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Our everyday talk of beliefs and desires may be a false theory that neuroscience will discard, not confirm.",
+  "statement": "Eliminative materialism proposes that some ordinary psychological categories may fail to correspond to scientifically adequate categories.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/eliminative-materialism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rather than simply identifying beliefs and desires with neural states, eliminativist arguments treat aspects of folk psychology as a potentially mistaken explanatory framework. Future science might revise or discard some categories, although the scope and coherence of the proposal remain debated.",
+  "mechanism": [
+    "A theoretical category can be eliminated if a better explanatory framework shows that it does not track the supposed entity.",
+    "Elimination differs from reducing or refining a concept that remains useful in an improved theory."
+  ],
+  "examples": [
+    {
+      "title": "Historical analogy",
+      "description": "Students compare a discarded scientific category with a retained category reinterpreted in a later theory, then ask which analogy fits ordinary mental language."
+    },
+    {
+      "title": "Research vocabulary",
+      "description": "A team finds a particular informal label combines multiple distinct cognitive processes and considers whether better terms replace it or merely refine it."
+    }
+  ],
+  "limitations": [
+    "Neuroscientific progress does not establish that all ordinary mental categories are false.",
+    "Critics question whether reasoning and assertions can coherently dispense with beliefs or related concepts."
+  ],
+  "applications": [
+    "Distinguish a category's explanatory limitations from a proof that it lacks any referent."
+  ],
+  "questions": [
+    "What evidence would favor replacement over a revised scientific account of an ordinary mental category?"
+  ],
+  "visualizationId": "philosophy-eliminative-materialism"
 }

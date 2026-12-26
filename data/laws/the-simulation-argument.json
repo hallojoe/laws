@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "At least one holds: civilizations die before maturity, mature ones shun ancestor-simulations, or we are almost certainly simulated.",
+  "statement": "Bostrom's simulation argument derives a contested trilemma about advanced civilizations, ancestor simulations and the probability of being a simulated observer.",
   "origin": {
     "year": 2003,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-simulation-argument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The argument proposes that at least one of several claims holds under assumptions about civilizations reaching technological maturity, their use of ancestor simulations and typicality among relevant observers. It is not evidence that the actual world is simulated; the reference class and feasibility assumptions are disputed.",
+  "mechanism": [
+    "If simulated observer-like experiences vastly outnumber nonsimulated ones in a relevant reference class, a stipulated sampling model assigns more weight to them.",
+    "Whether that ratio is meaningful depends on assumptions about simulation capabilities, consciousness, incentives and observer selection."
+  ],
+  "examples": [
+    {
+      "title": "Abstract population model",
+      "description": "A classroom compares counts of two fictional categories under an explicitly uniform sampling assumption, without identifying either category with real people."
+    },
+    {
+      "title": "Argument analysis",
+      "description": "Students remove one premise about the feasibility of simulating observers and ask whether the trilemma still follows."
+    }
+  ],
+  "limitations": [
+    "No verified empirical counts or agreed observer-sampling rule establish the actual probability of being simulated.",
+    "The scenario does not establish that one's experience is unreal or justify disregarding ordinary evidence."
+  ],
+  "applications": [
+    "Keep the conditional logic distinct from claims about the present world and identify speculative assumptions."
+  ],
+  "questions": [
+    "What would change if simulated systems did not instantiate the kind of observer assumed in the reference class?"
+  ],
+  "visualizationId": "philosophy-the-simulation-argument"
 }

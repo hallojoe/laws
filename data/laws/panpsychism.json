@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Consciousness, in some basic form, may be a fundamental and pervasive feature of all matter.",
+  "statement": "Panpsychism proposes that mentality or experience is a fundamental and pervasive aspect of reality in some form.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/panpsychism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Contemporary panpsychist positions differ: some posit basic experiential properties, others appeal to proto-mental features or fundamental wholes. Their motivation often concerns the emergence of consciousness, not the attribution of humanlike thoughts or agency to every ordinary object.",
+  "mechanism": [
+    "If experiential properties are fundamental, complex experience need not arise from entirely nonexperiential ingredients in the same way.",
+    "A major question is how basic experiential aspects relate to unified experiences of complex subjects."
+  ],
+  "examples": [
+    {
+      "title": "Mind seminar",
+      "description": "Students compare a theory of fundamental experiential properties with a physicalist emergence account, discussing the explanatory burden of each."
+    },
+    {
+      "title": "Composite object discussion",
+      "description": "A philosopher distinguishes a claim about fundamental constituents from a claim that a table itself has a unified conscious perspective."
+    }
+  ],
+  "limitations": [
+    "Panpsychism faces combination, individuation and empirical assessment problems.",
+    "No evidence about an object's consciousness follows merely from its being composed of matter."
+  ],
+  "applications": [
+    "Compare the explanatory commitments and combination problems of specific panpsychist theories."
+  ],
+  "questions": [
+    "Would fundamental experiential aspects of constituents imply that every collection is itself a conscious subject?"
+  ],
+  "visualizationId": "philosophy-panpsychism"
 }

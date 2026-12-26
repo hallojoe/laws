@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "I know my own mind directly, but can only observe others' behavior: how do I know they have minds at all?",
+  "statement": "The problem of other minds asks how knowledge of others' mental states can be justified given differences in access to one's own and others' experience.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-other-minds/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophical responses appeal to analogy, inference to the best explanation, behavior, interpersonal understanding and shared practices. The problem concerns epistemic justification, not permission to doubt the worth or personhood of other individuals or to treat private states as directly observable.",
+  "mechanism": [
+    "One's own experiences are ordinarily available in a different way from others' experiences.",
+    "Behavior, testimony and context can support justified understanding without providing direct access to every subjective detail."
+  ],
+  "examples": [
+    {
+      "title": "Conversation",
+      "description": "A friend reports enjoying a book; their testimony and context provide evidence while the listener cannot directly experience their enjoyment."
+    },
+    {
+      "title": "Research analogy",
+      "description": "Scientists distinguish a participant's own report from observational measures and interpret both within an ethical methodology."
+    }
+  ],
+  "limitations": [
+    "Different theories dispute the motivations of skeptical arguments and what counts as direct or indirect knowledge.",
+    "The problem does not make sincere testimony irrelevant or imply that particular people lack minds."
+  ],
+  "applications": [
+    "Respect self-reports while distinguishing observation, inference and what remains uncertain about another's experience."
+  ],
+  "questions": [
+    "What kinds of evidence support ordinary knowledge of another person's state without direct access to their experience?"
+  ],
+  "visualizationId": "philosophy-the-problem-of-other-minds"
 }

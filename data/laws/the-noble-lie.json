@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Plato imagined rulers spreading a useful myth to bind citizens together and reconcile them to their place.",
+  "statement": "Plato's noble lie is a controversial philosophical proposal about a civic myth purportedly serving political unity and social organization.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-noble-lie/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Republic, a foundational story about citizens' origins and roles is presented in a discussion of political education. The proposal raises questions about deception, consent, legitimacy and paternalism; historical interpretation does not endorse misleading the public or treating people as fixed social types.",
+  "mechanism": [
+    "A shared story can be presented as a justification for a social arrangement.",
+    "The ethical issue concerns whether asserted collective benefits could ever justify institutional deception or unequal treatment."
+  ],
+  "examples": [
+    {
+      "title": "History seminar",
+      "description": "Students analyze the myth's place in Plato's ideal city and compare readings of its relationship to hierarchy and political education."
+    },
+    {
+      "title": "Institutional ethics",
+      "description": "A class contrasts transparent explanations of shared rules with fictional justifications and considers their effects on informed consent and trust."
+    }
+  ],
+  "limitations": [
+    "The idea is contested and does not establish that myths are necessary for social order.",
+    "Purported public benefit does not establish the truth or legitimacy of deceptive communication; do not treat it as a persuasion strategy."
+  ],
+  "applications": [
+    "Study the tension between claims of common good and truthful, accountable governance."
+  ],
+  "questions": [
+    "Could an arrangement genuinely respect citizens' agency while relying on deception about its justification?"
+  ],
+  "visualizationId": "philosophy-the-noble-lie"
 }

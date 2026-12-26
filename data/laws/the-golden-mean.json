@@ -13,7 +13,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Virtue lies in the middle: each is a mean between too much and too little of a thing.",
+  "statement": "Aristotle's doctrine of the mean locates many virtues between relative excess and deficiency, as determined by practical wisdom.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-golden-mean/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Nicomachean Ethics, the mean is relative to the agent and circumstances, not a numerical midpoint between any two actions. Virtues concern dispositions, feelings and conduct appropriate to a situation; Aristotle also identifies acts that do not admit a virtuous mean.",
+  "mechanism": [
+    "Virtuous judgment considers what is appropriate in context rather than mechanically choosing a middle quantity.",
+    "Practice and practical wisdom help distinguish excess, deficiency and fitting action."
+  ],
+  "examples": [
+    {
+      "title": "Generosity",
+      "description": "A person evaluates appropriate sharing within their commitments and capacity rather than equating generosity with a fixed percentage of resources."
+    },
+    {
+      "title": "Conversation",
+      "description": "A participant seeks a balance between monopolizing a discussion and failing to contribute relevant information, adapting to the audience and situation."
+    }
+  ],
+  "limitations": [
+    "The doctrine does not imply compromise is always morally right or that all actions have a virtuous midpoint.",
+    "Appropriateness depends on substantive ethical judgment rather than measurable ratios."
+  ],
+  "applications": [
+    "Consider context, motives and competing values when reflecting on a disposition."
+  ],
+  "questions": [
+    "Why might the fitting response in one situation look excessive or deficient in another?"
+  ],
+  "visualizationId": "philosophy-the-golden-mean"
 }

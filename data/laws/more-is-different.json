@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Assemble enough parts and entirely new laws emerge that knowing the pieces alone would never let you predict.",
+  "statement": "Anderson's phrase emphasizes that new collective regularities can become important at larger scales despite lower-level physical laws.",
   "origin": {
     "year": 1972,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/more-is-different/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In his 1972 essay, Anderson criticized the assumption that understanding constituent laws is sufficient to explain every organized level. Scale, symmetry breaking and collective organization can produce distinctive explanatory patterns without automatically disproving physical reduction or implying fundamentally new forces.",
+  "mechanism": [
+    "Many interacting components can organize into phases or collective structures with useful higher-level descriptions.",
+    "Symmetry breaking and scale-dependent behavior can make new explanatory concepts necessary or valuable."
+  ],
+  "examples": [
+    {
+      "title": "Material example",
+      "description": "A model of interacting units exhibits collective alignment even though an individual unit has no bulk magnetization."
+    },
+    {
+      "title": "Grid illustration",
+      "description": "A simple collection of abstract cells shows how neighbor interactions influence an aggregate order parameter, rather than assuming independent components."
+    }
+  ],
+  "limitations": [
+    "Higher-level regularities can be compatible with derivation from physical laws.",
+    "A toy model demonstrates interactions, not that any particular property is strongly irreducible."
+  ],
+  "applications": [
+    "Choose the scale and variables appropriate to the collective phenomenon while recognizing underlying assumptions."
+  ],
+  "questions": [
+    "What difference is there between needing a new descriptive variable and proposing a new fundamental law?"
+  ],
+  "visualizationId": "philosophy-more-is-different"
 }

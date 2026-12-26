@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "It can be permissible to cause a harm as a foreseen side effect that would be wrong to cause as a means.",
+  "statement": "The doctrine of double effect distinguishes intended effects from foreseen but unintended side effects in some accounts of morally permissible action.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doctrine-of-double-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated with a tradition of moral reasoning, double-effect accounts typically examine the act's permissibility, intention, whether a negative effect is used as a means, proportionality and the availability of alternatives. Formulations differ, and the doctrine does not excuse a foreseeable harmful outcome merely because it was not desired.",
+  "mechanism": [
+    "A consequence intended as a means differs from a consequence anticipated as a side effect under the theory.",
+    "Proportionality and viable alternatives matter in addition to the stated intention."
+  ],
+  "examples": [
+    {
+      "title": "Maintenance example",
+      "description": "A necessary repair temporarily interrupts a noncritical service; a committee distinguishes that interruption from making inconvenience itself the means of achieving the repair."
+    },
+    {
+      "title": "Scheduling example",
+      "description": "A revised shared schedule has an anticipated drawback for some participants, prompting review of alternatives, fairness and whether the drawback is instrumentally necessary."
+    }
+  ],
+  "limitations": [
+    "Intention can be ambiguous and morally relevant constraints and risks require separate assessment.",
+    "Critics question whether intention and foresight distinguish all cases; the doctrine supplies no blanket permission to cause harm."
+  ],
+  "applications": [
+    "Distinguish intended means, foreseeable side effects, rights, alternatives and actual consequences when analyzing a moral argument."
+  ],
+  "questions": [
+    "Would an adverse effect be a means to the goal, or would the goal be achieved even if the adverse effect did not occur?"
+  ],
+  "visualizationId": "philosophy-the-doctrine-of-double-effect"
 }

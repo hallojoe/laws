@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "To find just principles, imagine choosing them without knowing who in society you will turn out to be.",
+  "statement": "Rawls's original position is a hypothetical choice situation for selecting fair principles of justice under impartial informational constraints.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-original-position/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The original position models persons choosing principles for a society's basic structure behind a veil of ignorance. Parties know general features of human life and social organization but lack certain particular facts about their own position; the construction represents fairness rather than a historical contract.",
+  "mechanism": [
+    "Restricting information about one's own social position prevents tailoring principles to known personal advantages.",
+    "Parties reason about acceptable institutional principles with general knowledge and stipulated interests."
+  ],
+  "examples": [
+    {
+      "title": "Classroom exercise",
+      "description": "Students compare fictional resource rules before learning which position they would occupy, while retaining information needed to understand the rules."
+    },
+    {
+      "title": "Political discussion",
+      "description": "A seminar separates evaluating a fair choice procedure from determining whether particular actual institutions satisfy the resulting principles."
+    }
+  ],
+  "limitations": [
+    "The assumptions about information, rationality, primary goods and risk are contested.",
+    "The procedure is not a literal poll or automatic proof that all impartial persons select Rawls's principles."
+  ],
+  "applications": [
+    "Consider how decision rules appear from different social positions while distinguishing a thought experiment from policy appraisal."
+  ],
+  "questions": [
+    "Which kinds of information does the original position exclude, and which does it retain?"
+  ],
+  "visualizationId": "philosophy-the-original-position"
 }

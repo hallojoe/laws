@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Art as the imitation or representation of nature, life, and human action.",
+  "statement": "Mimesis is an influential historical aesthetic concept concerning imitation, representation or re-creation of aspects of reality.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mimesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Plato and Aristotle developed different accounts of mimetic art, including questions about appearance, action, knowledge and education. Representation may select, organize or transform its subject rather than copy it mechanically, and art need not be representational under modern accounts.",
+  "mechanism": [
+    "Artistic representation selects and organizes features of people, events or environments.",
+    "The relation between representation and its subject may support understanding, pleasure, criticism or imaginative interpretation."
+  ],
+  "examples": [
+    {
+      "title": "Landscape painting",
+      "description": "An artist changes scale and color while representing a location, showing that resemblance and interpretation can coexist."
+    },
+    {
+      "title": "Dramatic fiction",
+      "description": "A playwright represents human actions through a constructed sequence rather than transcribing an actual event exactly as it occurred."
+    }
+  ],
+  "limitations": [
+    "Not all art imitates recognizable objects or actions, and imitation alone does not establish artistic value.",
+    "Historical theories differ in their assessment of mimesis and its relation to truth."
+  ],
+  "applications": [
+    "Compare what a work represents with how it transforms or organizes its subject matter."
+  ],
+  "questions": [
+    "How does representation differ from a literal reproduction of every feature of its subject?"
+  ],
+  "visualizationId": "philosophy-mimesis"
 }

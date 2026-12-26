@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Since believing in God risks little but may win infinite reward, a rational gambler should bet on God.",
+  "statement": "Pascal's wager is a prudential argument about religious commitment under uncertainty, not a demonstration that God exists.",
   "origin": {
     "year": 1670,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/pascals-wager/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Pascal's historical argument considers possible outcomes of religious commitment and noncommitment, with an infinite or very large benefit in one possibility. Philosophers debate utility, probabilities, multiple religious possibilities, the feasibility of choosing belief and ethical implications.",
+  "mechanism": [
+    "A decision-theoretic argument compares possible consequences conditional on alternative states of the world.",
+    "Infinite utilities and uncertain probabilities can make expected-value comparisons diverge or become undefined."
+  ],
+  "examples": [
+    {
+      "title": "Philosophy seminar",
+      "description": "Students map a simplified two-by-two matrix of hypothetical commitments and possible states, then identify assumptions excluded by the representation."
+    },
+    {
+      "title": "Comparison of arguments",
+      "description": "A reader distinguishes a prudential reason offered for a practice from evidential reasons for the truth of a theological proposition."
+    }
+  ],
+  "limitations": [
+    "The two-state matrix oversimplifies competing theological possibilities and does not settle probabilities or values.",
+    "Belief may not be voluntarily chosen in the way an ordinary action is, and infinite arithmetic has special problems."
+  ],
+  "applications": [
+    "Separate arguments about expected practical consequences from arguments about truth and sincere belief."
+  ],
+  "questions": [
+    "What assumptions are required for an infinite proposed reward to dominate the decision calculation?"
+  ],
+  "visualizationId": "philosophy-pascals-wager"
 }

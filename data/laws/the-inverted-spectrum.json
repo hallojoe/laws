@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Two people might see colours swapped, your red being their green, and neither could ever tell from behaviour or words.",
+  "statement": "The inverted-spectrum thought experiment asks whether two subjects could differ in subjective color experience despite matching relevant descriptions or behavior.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-inverted-spectrum/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Versions imagine different phenomenal color qualities associated with the same discriminations and labels. The challenge concerns the relationship between experience, behavioral dispositions and functional organization rather than an empirical claim that particular people have swapped colors.",
+  "mechanism": [
+    "Matching public vocabulary and discrimination could, by stipulation, coexist with different subjective character in some versions.",
+    "Functionalist responses ask whether all relevant functional relationships could remain identical under a purported inversion."
+  ],
+  "examples": [
+    {
+      "title": "Label comparison",
+      "description": "Two fictional observers correctly sort and name the same colors; the thought experiment asks what their matching responses establish about experience."
+    },
+    {
+      "title": "Conceptual map",
+      "description": "Students distinguish exchanging two labels in a diagram from demonstrating a genuine inversion of subjective experience."
+    }
+  ],
+  "limitations": [
+    "Conceivability and functional consistency of inversion are contested.",
+    "The scenario does not test color vision or establish how any actual person experiences colors."
+  ],
+  "applications": [
+    "Separate observable matching, representational structure and subjective experience in philosophical discussion."
+  ],
+  "questions": [
+    "Would swapping two color labels alone establish that the subjective experiences were swapped?"
+  ],
+  "visualizationId": "philosophy-the-inverted-spectrum"
 }

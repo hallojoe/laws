@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "We praise and blame people for things partly beyond their control, which seems to violate a basic principle.",
+  "statement": "Moral luck concerns tension between evaluating agents only for what they control and ordinary judgments influenced by factors outside their control.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -25,7 +25,8 @@
   },
   "sourceIds": [
     "src-102a4742859094e0",
-    "src-169e87434f45edf9"
+    "src-169e87434f45edf9",
+    "src-216bee26998f0cbf"
   ],
   "externalLinks": [
     {
@@ -45,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-luck/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Nagel and Williams drew attention to resultant, circumstantial, constitutive and causal luck. Philosophers disagree about whether actual outcomes, available circumstances or character histories should change moral assessment when relevant elements are not under an agent's control.",
+  "mechanism": [
+    "Two agents can make comparable choices yet encounter different consequences due to chance.",
+    "Actual assessments of responsibility may involve outcomes, opportunity, foreknowledge and control in different ways."
+  ],
+  "examples": [
+    {
+      "title": "Project example",
+      "description": "Two equally careful teams follow the same review process, but an unpredictable external dependency causes delay for only one team."
+    },
+    {
+      "title": "Accidental mistake",
+      "description": "Two people make the same minor bookkeeping error; one is detected before use, while the other requires later correction because of timing."
+    }
+  ],
+  "limitations": [
+    "Different moral theories distinguish blame, responsibility, obligations to repair and evaluation of consequences.",
+    "The concept does not eliminate accountability or establish that identical choices must receive identical judgments."
+  ],
+  "applications": [
+    "Separate what was reasonably controllable from outcome differences, including obligations to address actual consequences."
+  ],
+  "questions": [
+    "Should a difference in outcome change blame, the need for repair, both or neither under the chosen account?"
+  ],
+  "visualizationId": "philosophy-moral-luck"
 }

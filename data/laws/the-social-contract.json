@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Governments are legitimate only by the consent of the governed, as if founded on an agreement among them.",
+  "statement": "Social-contract theories justify or explain political authority and obligations by appeal to agreement, consent or hypothetical rational acceptability.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-social-contract/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hobbes, Locke, Rousseau and later contract theorists propose importantly different accounts of the parties, circumstances and purpose of the agreement. Some are explicitly hypothetical; the framework is not universally a claim that citizens historically signed a contract.",
+  "mechanism": [
+    "Political arrangements can be evaluated through reasons persons have to accept rules and reciprocal obligations.",
+    "A theory must specify who participates, the background conditions and whether actual consent or hypothetical agreement does the justificatory work."
+  ],
+  "examples": [
+    {
+      "title": "Civic philosophy",
+      "description": "A class compares a fictional compact protecting shared security with another emphasizing individual rights, identifying their different arguments."
+    },
+    {
+      "title": "Association rules",
+      "description": "Members openly agree to a governance procedure, illustrating actual agreement while distinguishing it from hypothetical theories of state legitimacy."
+    }
+  ],
+  "limitations": [
+    "Critics question exclusion, coercion, opportunity to refuse and whether hypothetical consent creates actual obligations.",
+    "The framework does not establish current legal obligations in a jurisdiction or imply that silence always counts as consent."
+  ],
+  "applications": [
+    "Specify the account of consent and examine participation, rights and accountability when evaluating legitimacy arguments."
+  ],
+  "questions": [
+    "What is the difference between an actual agreement and a principle that people hypothetically would accept?"
+  ],
+  "visualizationId": "philosophy-the-social-contract"
 }

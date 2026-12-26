@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Science advances not by steady accumulation but by revolutions that overturn one worldview for another.",
+  "statement": "Kuhn's paradigm-shift concept describes major changes in the frameworks that organize scientific problems, methods and explanations.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/paradigm-shift/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kuhn distinguished normal science within established disciplinary commitments from episodes of crisis and scientific revolution. The historical account does not say all scientific change is revolutionary or that accumulating evidence is irrelevant; the transition can alter standards and classifications as well as predictions.",
+  "mechanism": [
+    "Successful frameworks organize exemplary problems, instrumentation and acceptable solutions.",
+    "Persistent anomalies and alternative frameworks can sometimes alter how a community understands and investigates its domain."
+  ],
+  "examples": [
+    {
+      "title": "Historical physics",
+      "description": "Students compare two models' treatment of observations and trace how scientific practices and explanations changed during a transition."
+    },
+    {
+      "title": "Disciplinary method",
+      "description": "A research community adopts a new measurement framework that changes which phenomena are routinely investigated, without assuming every procedural update is a revolution."
+    }
+  ],
+  "limitations": [
+    "Scientific change can be gradual or preserve important parts of earlier theories.",
+    "The concept is contested in scope; calling a change a paradigm shift does not establish its importance or truth."
+  ],
+  "applications": [
+    "Specify what changed in concepts, evidence, methods and problem-solving practices rather than use the term as a synonym for novelty."
+  ],
+  "questions": [
+    "Which features would distinguish a change within a paradigm from a change of broader framework?"
+  ],
+  "visualizationId": "philosophy-paradigm-shift"
 }

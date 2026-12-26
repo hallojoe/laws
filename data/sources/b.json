@@ -168,6 +168,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b30442a3f729cea6",
+    "citation": "Stanford Encyclopedia of Philosophy. Zeno’s Paradoxes. Historical arguments and modern mathematical responses.",
+    "url": "https://plato.stanford.edu/archives/spr2018/entries/paradox-zeno/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b323c4c63427d550",
     "citation": "Wikipedia's \"Naïve realism (psychology)\" article — supports the definition, the three tenets from Ross and Ward, the 1990s development, and links to the hostile media and bias blind spot findings.",
     "url": "https://en.wikipedia.org/wiki/Na%C3%AFve_realism_(psychology)",
@@ -348,6 +355,13 @@
     "url": "https://en.wikipedia.org/wiki/Hygiene_hypothesis",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b5eb7cdd4b5b87db",
+    "citation": "Stanford Encyclopedia of Philosophy. Logical Constructions. Russell’s analysis of definite descriptions.",
+    "url": "https://plato.stanford.edu/entries/logical-construction/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b5ed5a058cabe63f",

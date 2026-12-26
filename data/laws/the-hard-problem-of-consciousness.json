@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Why is any of the brain's physical activity accompanied by subjective experience at all?",
+  "statement": "The hard problem asks why and how physical processing is accompanied by subjective experience at all.",
   "origin": {
     "year": 1995,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hard-problem-of-consciousness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Chalmers distinguished the hard problem from explanatory questions about functions such as discrimination, attention, behavior and report. Those function questions are not necessarily easy in practice. Philosophers dispute whether the hard problem is distinct, solvable by physical explanations or based on misleading intuitions.",
+  "mechanism": [
+    "A mechanism can account for information processing or behavioral capacities at an explanatory level.",
+    "The further question is whether and why there is something it is like for a subject to undergo the processing."
+  ],
+  "examples": [
+    {
+      "title": "Perception example",
+      "description": "A model identifies and classifies a visual stimulus, yet the question of whether such processing explains experience remains separate."
+    },
+    {
+      "title": "Neural research",
+      "description": "Students distinguish identifying neural correlates of reported consciousness from a metaphysical account of the nature of experience."
+    }
+  ],
+  "limitations": [
+    "The hard/easy distinction is contested and neither empirical correlations nor thought experiments alone settle consciousness metaphysics.",
+    "No inference about a particular machine or person's experience is warranted solely from this framework."
+  ],
+  "applications": [
+    "State which aspect of consciousness an explanation addresses and avoid conflating performance with phenomenal claims."
+  ],
+  "questions": [
+    "Could explaining every report and discrimination also explain subjective experience, or would something remain?"
+  ],
+  "visualizationId": "philosophy-the-hard-problem-of-consciousness"
 }

@@ -13,7 +13,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "What your words and thoughts mean depends partly on your environment, not just what is in your head.",
+  "statement": "Semantic externalism holds that the content or reference of some words and thoughts depends partly on factors outside an individual.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/semantic-externalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Putnam, Burge and others argued that meaning may depend on natural kinds, a linguistic community or the history of reference, rather than only on a speaker's internal state. Different forms concern social or physical environment and do not deny the importance of psychological processes.",
+  "mechanism": [
+    "Shared linguistic practices can connect a speaker's use with distinctions they do not individually know.",
+    "Environmental and historical relations can influence reference even when internal descriptions are similar."
+  ],
+  "examples": [
+    {
+      "title": "Technical term",
+      "description": "A learner uses a scientific term by relying on expert community practice before understanding all its defining physical properties."
+    },
+    {
+      "title": "Fictional worlds",
+      "description": "Two internally similar speakers use a liquid term in different stipulated chemical environments, prompting a comparison of reference."
+    }
+  ],
+  "limitations": [
+    "Externalism does not entail that all aspects of meaning are externally determined.",
+    "The thought experiments and their implications for concepts, knowledge and narrow content remain disputed."
+  ],
+  "applications": [
+    "Distinguish a person's internal interpretation from the public, historical and environmental factors that help determine reference."
+  ],
+  "questions": [
+    "Can two people share the same internal descriptions but refer to different kinds under different histories?"
+  ],
+  "visualizationId": "philosophy-semantic-externalism"
 }

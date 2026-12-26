@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A belief is justified when it is produced by a reliable, truth-conducive process.",
+  "statement": "Reliabilist epistemologies connect justification or knowledge with belief-forming processes that tend to produce true beliefs in relevant circumstances.",
   "origin": {
     "year": 1979,
     "yearPrecision": "reported",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/reliabilism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Process reliabilism evaluates sources such as perception, memory or inference by their truth-conduciveness, not merely by the believer's ability to articulate reasons for trusting them. Different accounts address what process type and environment define reliability and which further conditions knowledge requires.",
+  "mechanism": [
+    "A process can produce a true belief on one occasion through luck even if its overall performance is poor.",
+    "Relevant reliability depends on classifying the process and environment and comparing outputs with truth."
+  ],
+  "examples": [
+    {
+      "title": "Instrument calibration",
+      "description": "An inspector compares a measurement device's readings with independently verified values under a specified range of operating conditions."
+    },
+    {
+      "title": "Document source",
+      "description": "A reader distinguishes a repeatedly checked reference from an unreliable source that happens to report one accurate detail."
+    }
+  ],
+  "limitations": [
+    "Reliability alone may not resolve Gettier-like luck, demon-world objections or which process type to evaluate.",
+    "A hypothetical accuracy rate does not establish epistemic justification or knowledge for a particular person."
+  ],
+  "applications": [
+    "Assess the evidence-producing process, its domain and potential errors instead of relying on one lucky result."
+  ],
+  "questions": [
+    "How would changing the relevant operating environment change the reliability of the same process?"
+  ],
+  "visualizationId": "philosophy-reliabilism"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The right action is the one that produces the greatest happiness for the greatest number.",
+  "statement": "Utilitarian theories evaluate actions or rules by their consequences for overall welfare, with different accounts of welfare and aggregation.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/utilitarianism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Classical utilitarianism, associated with Bentham and Mill, evaluates arrangements by their consequences for happiness or well-being. Modern variants differ about the metric, distribution, decision procedure and whether evaluation concerns actions or rules; impartiality and aggregation are central but disputed.",
+  "mechanism": [
+    "A stipulated welfare comparison considers benefits and burdens to all affected parties rather than only the agent.",
+    "Aggregating values requires assumptions about interpersonal comparability, uncertainty and whether other criteria constrain choices."
+  ],
+  "examples": [
+    {
+      "title": "Toy allocation",
+      "description": "A group compares hypothetical allocations of abstract welfare points, distinguishing total welfare from how benefits are distributed."
+    },
+    {
+      "title": "Ethics discussion",
+      "description": "Students compare a sum-based evaluation of public service options with alternatives emphasizing rights, fair opportunity or priority to worse-off participants."
+    }
+  ],
+  "limitations": [
+    "Utility is not a universal measurable scale of real people's worth; interpersonal comparison and quantification are difficult.",
+    "Critics question demandingness, rights and distributive justice; different utilitarian theories respond differently."
+  ],
+  "applications": [
+    "Make the proposed welfare metric and comparison rules explicit, and examine relevant rights, harms and alternative ethical views."
+  ],
+  "questions": [
+    "Can two allocations have identical total welfare and differ greatly in distribution?"
+  ],
+  "visualizationId": "philosophy-utilitarianism"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "What makes something a work of art, and whether art can be defined at all.",
+  "statement": "The definition of art asks what makes something a work of art and whether a single informative definition can capture diverse cases.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -41,7 +41,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-definition-of-art/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Definitions have appealed to imitation, expression, form, aesthetic function, art-historical intention or institutional practice. Anti-essentialist views question whether necessary and sufficient conditions exist, while pluralist or historical accounts propose alternatives.",
+  "mechanism": [
+    "Candidate definitions classify cases according to different properties and relations.",
+    "Counterexamples test whether definitions are too inclusive, too exclusive or circular."
+  ],
+  "examples": [
+    {
+      "title": "Found object",
+      "description": "Two ordinary manufactured objects are physically identical, but one is exhibited in an artistic context, raising questions about artistic status."
+    },
+    {
+      "title": "Performance example",
+      "description": "A temporary and nonrepresentational artistic event tests definitions that require a permanent material object or imitation of nature."
+    }
+  ],
+  "limitations": [
+    "No single definition is accepted across aesthetics, and artistic status differs from artistic merit.",
+    "Counterexamples depend on the target concept and should not be taken as final verdicts about particular traditions."
+  ],
+  "applications": [
+    "Distinguish criteria of artistic status, value, interpretation and institutional recognition."
+  ],
+  "questions": [
+    "Which borderline work would challenge a definition requiring that every artwork be beautiful?"
+  ],
+  "visualizationId": "philosophy-the-definition-of-art"
 }

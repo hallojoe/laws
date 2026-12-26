@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A belief is justified by cohering with a web of other beliefs, not by resting on foundations.",
+  "statement": "Coherentism holds that epistemic justification arises from the relations among beliefs within a system rather than solely from privileged foundational beliefs.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/coherentism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Coherence theories appeal to consistency, explanatory integration and mutual support within an interconnected web of beliefs. They differ over whether coherence suffices for justification and how perceptual input constrains the system; mere internal agreement need not secure truth.",
+  "mechanism": [
+    "Beliefs can support one another through inference and explanatory relationships.",
+    "New observations can require revision of multiple connected beliefs rather than only one isolated proposition."
+  ],
+  "examples": [
+    {
+      "title": "Detective reasoning",
+      "description": "An investigator compares several independently sourced clues and checks whether the proposed account integrates them without contradictions."
+    },
+    {
+      "title": "Scientific account",
+      "description": "A researcher revises a hypothesis when its predictions conflict with reliable observations and related theoretical commitments."
+    }
+  ],
+  "limitations": [
+    "An internally coherent fiction can still be false; external evidence and alternative coherent systems pose challenges.",
+    "Coherence is more demanding than simple logical consistency and has competing formulations."
+  ],
+  "applications": [
+    "Map relationships among claims and examine both coherence and contact with independent evidence."
+  ],
+  "questions": [
+    "Could two incompatible systems be equally coherent, and what else would help distinguish them?"
+  ],
+  "visualizationId": "philosophy-coherentism"
 }

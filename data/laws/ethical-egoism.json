@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "One morally ought always to act in one's own self-interest; the right act maximizes one's own good.",
+  "statement": "Ethical egoism is the normative theory that a person's moral obligations ultimately depend on their own interests.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/ethical-egoism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ethical egoism differs from psychological egoism, the descriptive claim that people always act from self-interest, and from ordinary prudence. Versions differ about long-term flourishing, obligations and whether the theory gives guidance to individuals or a universal principle for everyone.",
+  "mechanism": [
+    "An action is evaluated according to its contribution to the agent's own good under the relevant account.",
+    "Cooperation can be favored when it advances long-term interests, without necessarily recognizing others' welfare as independent moral grounds."
+  ],
+  "examples": [
+    {
+      "title": "Shared resource",
+      "description": "Two people consider a cooperative agreement that serves both interests; ethical egoism asks whether the agreement benefits each agent on their own terms."
+    },
+    {
+      "title": "Choice comparison",
+      "description": "A philosopher contrasts a personally beneficial option with one that assists someone else at a personal cost, examining what each normative theory recognizes."
+    }
+  ],
+  "limitations": [
+    "The theory is challenged by conflicts of interest, impartiality and independent reasons to respect others.",
+    "Self-interest is not universally measurable and descriptive motivation does not establish normative obligation."
+  ],
+  "applications": [
+    "Distinguish prudent self-regard from a claim that self-interest exhausts all moral reasons."
+  ],
+  "questions": [
+    "Can a theory recognize another person's welfare as a reason independent of benefits to oneself?"
+  ],
+  "visualizationId": "philosophy-ethical-egoism"
 }

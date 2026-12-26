@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Beliefs rest on a bedrock of basic beliefs that need no support from other beliefs.",
+  "statement": "Foundationalism holds that some beliefs have noninferential justification and can support further beliefs through inferential relations.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/foundationalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Foundationalist theories address the regress problem by distinguishing basic justification from derived justification. Modest versions allow basic beliefs to be fallible and revisable; they need not claim that foundations are absolutely certain or unsupported in every sense.",
+  "mechanism": [
+    "Basic beliefs may be justified by experience or other noninferential grounds under a given theory.",
+    "Inference can transmit justification from basic beliefs to further beliefs when the inferential relation is adequate."
+  ],
+  "examples": [
+    {
+      "title": "Observation",
+      "description": "A researcher treats an appropriately obtained perceptual observation as a defeasible starting point for an inference about a measured process."
+    },
+    {
+      "title": "Arithmetic proof",
+      "description": "Students distinguish the axioms of a formal system from conclusions demonstrated within that system, noting the limits of the analogy to epistemic foundations."
+    }
+  ],
+  "limitations": [
+    "Identifying genuinely basic beliefs and understanding their justification are contested.",
+    "Formal axioms are not automatically epistemically self-justifying, and basic beliefs need not be infallible."
+  ],
+  "applications": [
+    "Distinguish inferential support from the grounds offered for a belief that serves as a starting point."
+  ],
+  "questions": [
+    "What could justify a belief without requiring a further justified belief as its premise?"
+  ],
+  "visualizationId": "philosophy-foundationalism"
 }

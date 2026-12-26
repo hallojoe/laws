@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Knowledge is true belief that manifests intellectual virtue, so evaluate the knower, not just the belief.",
+  "statement": "Virtue epistemology evaluates knowledge and epistemic justification in relation to intellectual capacities, excellences or responsible inquiry.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/virtue-epistemology/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Reliabilist virtue theories emphasize successful cognitive competences, while responsibilist accounts emphasize dispositions such as intellectual humility, open-mindedness and conscientiousness. The approaches disagree over how virtue relates to truth, epistemic credit and knowledge.",
+  "mechanism": [
+    "A belief can be evaluated partly by whether it manifests a truth-conducive competence.",
+    "Responsible inquiry may involve seeking appropriate evidence, acknowledging uncertainty and being open to correction."
+  ],
+  "examples": [
+    {
+      "title": "Research practice",
+      "description": "A scientist evaluates an unexpected result carefully and reports uncertainties rather than selectively retaining favorable observations."
+    },
+    {
+      "title": "Historical inquiry",
+      "description": "A student demonstrates intellectual responsibility by corroborating sources and revising an interpretation when contradictory records are found."
+    }
+  ],
+  "limitations": [
+    "Virtuous efforts can yield false conclusions, and a true belief need not always involve exceptional intellectual character.",
+    "Accounts differ about the role of epistemic luck, environment and credit."
+  ],
+  "applications": [
+    "Assess both the evidential basis of a belief and the capacities or inquiry practices that produced it."
+  ],
+  "questions": [
+    "What distinguishes arriving at truth through intellectual competence from arriving at truth accidentally?"
+  ],
+  "visualizationId": "philosophy-virtue-epistemology"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Art is the expression of emotion: the artist's feeling made manifest and communicated.",
+  "statement": "Expression theories consider how art embodies, articulates or communicates emotion and experience, rather than merely copying external objects.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -41,7 +41,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-expression-theory-of-art/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Different theories associated with thinkers such as Tolstoy and Collingwood emphasize emotional communication, expression or clarification. The artist's personal emotional state, the work's expressive qualities and the audience's response need not be identical.",
+  "mechanism": [
+    "Artistic features may organize or articulate expressive content through representation, form and convention.",
+    "Audience understanding can involve recognizing expressive qualities without sharing the creator's precise experience."
+  ],
+  "examples": [
+    {
+      "title": "Painting discussion",
+      "description": "A viewer describes tension in an abstract composition without assuming the artist personally felt exactly that emotion while making it."
+    },
+    {
+      "title": "Poetry reading",
+      "description": "A reader distinguishes a poem's expressive voice from biographical claims about the author and from their own response."
+    }
+  ],
+  "limitations": [
+    "Some works do not primarily express emotion, and apparent expression does not verify the creator's mental state.",
+    "Theories differ about whether expression is necessary for art or one important function among others."
+  ],
+  "applications": [
+    "Separate claims about a work's expressed qualities, creator intention and audience experience."
+  ],
+  "questions": [
+    "Could a work express sadness even if its maker was not sad while composing it?"
+  ],
+  "visualizationId": "philosophy-the-expression-theory-of-art"
 }

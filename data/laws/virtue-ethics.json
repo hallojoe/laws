@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Ethics begins not with rules or outcomes but with character: what kind of person should I be?",
+  "statement": "Virtue ethics centers normative inquiry on character, dispositions, practical wisdom and flourishing rather than exclusively on rules or aggregate consequences.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/virtue-ethics/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Aristotelian and other virtue-ethical theories ask what excellences enable appropriate action and a worthwhile life. They differ in accounts of flourishing, virtue and the right-action criterion, and can incorporate consequences, duties, relationships and social conditions.",
+  "mechanism": [
+    "Repeated practice and practical judgment can help shape dispositions toward ethical action.",
+    "A virtuous response depends on perception of relevant circumstances, motives and competing values."
+  ],
+  "examples": [
+    {
+      "title": "Collaborative work",
+      "description": "A colleague demonstrates honesty by accurately acknowledging uncertainty and generosity by sharing credit while respecting commitments."
+    },
+    {
+      "title": "Community discussion",
+      "description": "Participants compare what courage, justice and practical wisdom require in a disagreement, rather than assume one fixed response fits every situation."
+    }
+  ],
+  "limitations": [
+    "Virtues can conflict and cultures and theories differ about flourishing and exemplary dispositions.",
+    "Character evaluation must not ignore circumstances or equate isolated actions with settled character traits."
+  ],
+  "applications": [
+    "Reflect on relevant dispositions and circumstances while also examining rights and consequences."
+  ],
+  "questions": [
+    "How might practical wisdom reconcile competing virtues in a particular situation?"
+  ],
+  "visualizationId": "philosophy-virtue-ethics"
 }

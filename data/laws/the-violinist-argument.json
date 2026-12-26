@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Even if you woke up plugged into a stranger whose life depended on your body, you would not be obligated to stay attached.",
+  "statement": "Thomson's violinist analogy challenges the inference from a right to life to an unrestricted entitlement to another person's bodily support.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-violinist-argument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In A Defense of Abortion, Thomson stipulates certain premises about moral status for the sake of argument and considers a hypothetical involuntary dependency. The thought experiment distinguishes rights to life from rights to use another's body, while objections examine responsibility, consent and relevant differences between cases.",
+  "mechanism": [
+    "A right not to be unjustly harmed is analytically distinct from a positive entitlement to another person's resources or bodily support.",
+    "The moral relevance of consent, dependency, special obligations and available alternatives remains a subject of argument."
+  ],
+  "examples": [
+    {
+      "title": "Philosophy seminar",
+      "description": "Students distinguish the argument's stipulated moral-status premise from the separate question of what obligations that premise entails."
+    },
+    {
+      "title": "Ethical comparison",
+      "description": "A class considers how voluntary versus involuntary assumptions might affect an abstract duty-of-assistance argument without equating dissimilar real cases."
+    }
+  ],
+  "limitations": [
+    "The analogy is contested and different situations can involve further rights, obligations and factual circumstances.",
+    "It is not a medical, legal or personal recommendation and does not settle every question about abortion or bodily autonomy."
+  ],
+  "applications": [
+    "Separate claims about moral status, consent, rights and duties when evaluating the scope of the analogy."
+  ],
+  "questions": [
+    "What additional premise would connect a right to life with an entitlement to another person's bodily support?"
+  ],
+  "visualizationId": "philosophy-the-violinist-argument"
 }

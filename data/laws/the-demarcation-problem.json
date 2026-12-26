@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Where is the line between genuine science and pseudoscience, and what criterion marks it?",
+  "statement": "The demarcation problem asks which criteria distinguish science from non-science or pseudoscience without oversimplifying scientific practice.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-demarcation-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophers have proposed falsifiability, testability, empirical progress, methods and institutional practices, among other criteria. Boundaries are difficult because scientific fields use diverse methods and theories interact with auxiliary assumptions; non-scientific inquiry can also be meaningful and rigorous.",
+  "mechanism": [
+    "Scientific claims can be assessed through evidence, transparent methods, criticism and opportunities for revision.",
+    "Different criteria may address individual claims, research programmes or institutional practices rather than a single boundary."
+  ],
+  "examples": [
+    {
+      "title": "Model comparison",
+      "description": "A researcher specifies expected observations and explains how the model could be revised when tests conflict with its predictions."
+    },
+    {
+      "title": "Historical discipline",
+      "description": "Students compare observational and experimental fields and examine how each tests claims without assuming every science uses one identical method."
+    }
+  ],
+  "limitations": [
+    "No widely accepted single criterion captures every case, and falsifiability alone can be insufficient.",
+    "Demarcation is distinct from truth, usefulness, ethics and the value of humanities or mathematics."
+  ],
+  "applications": [
+    "Evaluate evidence and openness to revision using domain-appropriate standards rather than rely solely on labels."
+  ],
+  "questions": [
+    "How could a claim be testable yet poorly supported, and what does that imply for demarcation?"
+  ],
+  "visualizationId": "philosophy-the-demarcation-problem"
 }

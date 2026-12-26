@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If a billion people each played the part of one neuron, the whole nation would replicate a brain, yet surely feel nothing.",
+  "statement": "The China brain thought experiment asks whether replicating the functional organization of a brain through a very different system would be sufficient for experience.",
   "origin": {
     "year": 1978,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-china-brain/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Block's imagined large group implementing neuron-like roles challenges some versions of functionalism through the intuition that a distributed implementation might lack qualia. The scenario is an abstract claim about organization and consciousness, not a judgment about any population or culture.",
+  "mechanism": [
+    "Functionalism can treat causal organization as central to mental-state identity regardless of material realization.",
+    "The thought experiment isolates the question of whether an equivalent functional organization suffices for subjective experience."
+  ],
+  "examples": [
+    {
+      "title": "Distributed computation",
+      "description": "A classroom diagrams abstract processors sending simple messages and compares their collective functional organization to a compact implementation."
+    },
+    {
+      "title": "Philosophical comparison",
+      "description": "Students examine whether identical abstract input–output relations establish equivalent experience without making claims about the actual participants' mental states."
+    }
+  ],
+  "limitations": [
+    "The scenario is highly idealized, and the intuition that the system lacks experience is disputed.",
+    "Equivalence of a simplified model is not equivalence to all brain processes or evidence for consciousness."
+  ],
+  "applications": [
+    "Separate functional equivalence claims from premises about the phenomenal states of a whole system."
+  ],
+  "questions": [
+    "Is rejecting consciousness in a functionally equivalent hypothetical system an independent argument, or an expression of the disputed intuition?"
+  ],
+  "visualizationId": "philosophy-the-china-brain"
 }

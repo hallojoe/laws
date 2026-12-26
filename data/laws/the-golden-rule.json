@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Treat others as you would want them to treat you: the near-universal principle of reciprocity.",
+  "statement": "The golden rule is a family of ethical principles concerning reciprocity and considering treatment of others from their perspective.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-golden-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Variations include positive formulations about treating others as one wishes to be treated and negative formulations about avoiding treatment one would reject. It appears across moral and religious traditions, with important differences in justification and application; it does not license imposing one's preferences on others.",
+  "mechanism": [
+    "Perspective-taking can expose inconsistent standards applied to oneself and other people.",
+    "Respect for others' actual preferences and circumstances may require more than imaginatively exchanging roles."
+  ],
+  "examples": [
+    {
+      "title": "Feedback",
+      "description": "A reviewer asks for specific and respectful feedback when roles are reversed, then considers how the recipient prefers to receive it."
+    },
+    {
+      "title": "Shared facilities",
+      "description": "Participants compare what they would regard as fair access from each affected position rather than privileging their own convenience."
+    }
+  ],
+  "limitations": [
+    "People can reasonably prefer different treatment and consent remains essential.",
+    "Reciprocity is not the entirety of moral theory; power, rights, duties and harms can require separate consideration."
+  ],
+  "applications": [
+    "Use reciprocal scrutiny alongside consultation about others' actual needs and preferences."
+  ],
+  "questions": [
+    "How can the golden rule be interpreted without assuming another person shares your preferences?"
+  ],
+  "visualizationId": "philosophy-the-golden-rule"
 }

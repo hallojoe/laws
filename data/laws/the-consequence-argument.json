@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If our acts follow from the fixed past and laws, and those aren't up to us, neither are our acts.",
+  "statement": "The consequence argument challenges compatibility of determinism and free will by relating present actions to the fixed past and laws.",
   "origin": {
     "year": 1983,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-consequence-argument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Van Inwagen's argument appeals to the idea that agents have no power over the remote past or laws of nature, then examines whether that lack of power transfers to consequences entailed by them. Compatibilists contest the relevant principles of ability, necessity or transfer.",
+  "mechanism": [
+    "Under determinism the past and laws entail the future in the stipulated sense.",
+    "A transfer principle is needed to infer lack of control over an entailed outcome from lack of control over its premises."
+  ],
+  "examples": [
+    {
+      "title": "Formal analogy",
+      "description": "A class considers how a conclusion follows from fixed premises, then asks whether logical entailment also transfers a particular notion of powerlessness."
+    },
+    {
+      "title": "Agency discussion",
+      "description": "Two philosophers agree on determinism but differ about whether responding to reasons can count as control over an action."
+    }
+  ],
+  "limitations": [
+    "The argument is not simply a restatement of causal determinism; its modal and ability principles are disputed.",
+    "Formal validity under one interpretation does not settle the truth of the premises."
+  ],
+  "applications": [
+    "Separate the entailment claim from the proposed principle transferring absence of control."
+  ],
+  "questions": [
+    "Which additional premise is required to conclude lack of freedom from the inability to alter the past or laws?"
+  ],
+  "visualizationId": "philosophy-the-consequence-argument"
 }

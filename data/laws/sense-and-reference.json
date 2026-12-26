@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A term has both a referent it stands for and a sense, the way that referent is presented.",
+  "statement": "Frege distinguished a term's reference from its sense, the mode in which that reference is presented.",
   "origin": {
     "year": 1892,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sense-and-reference/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Two expressions may designate the same object while presenting it in different ways and thus differ in cognitive significance. Frege extended related ideas to propositions and truth values; subsequent theories debate how senses are constituted and how expressions without referents should be treated.",
+  "mechanism": [
+    "Coreferential expressions can convey distinct information about the way an object is identified.",
+    "An informative identity statement may link modes of presentation even when the referent is one and the same."
+  ],
+  "examples": [
+    {
+      "title": "Astronomical example",
+      "description": "The historical morning-star and evening-star expressions can both designate Venus while presenting it through distinct observed appearances."
+    },
+    {
+      "title": "Catalog labels",
+      "description": "Two different archive titles turn out to refer to the same record; finding their connection adds knowledge despite the single underlying record."
+    }
+  ],
+  "limitations": [
+    "Not every difference in cognitive significance is universally analyzed using Fregean senses.",
+    "The account faces challenges concerning proper names, empty names and context-dependent language."
+  ],
+  "applications": [
+    "Distinguish the object referred to from how someone identifies or understands it."
+  ],
+  "questions": [
+    "Why can an identity statement linking two expressions provide information even when both refer to the same object?"
+  ],
+  "visualizationId": "philosophy-sense-and-reference"
 }

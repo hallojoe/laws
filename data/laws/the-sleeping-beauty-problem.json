@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Woken with no way to know how many times, what should Beauty believe about a coin flip, one half or one third?",
+  "statement": "Sleeping Beauty's problem asks how a rational credence should change when new self-locating uncertainty arises without new ordinary outcome information.",
   "origin": {
     "year": 2000,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-20b28c6de025d507",
-    "src-bbeecab90c484483"
+    "src-bbeecab90c484483",
+    "src-33ed0e38a0407874"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sleeping-beauty-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The standard thought experiment stipulates a fair coin. Heads leads to one awakening and tails to two subjectively indistinguishable awakenings, with inaccessible memory of earlier awakenings. Halfers and thirders differ about the relevant sampling, updating rule and information; neither answer can simply be read off from the fair coin alone.",
+  "mechanism": [
+    "Sampling one trial gives equal weight to heads and tails, whereas weighting all awakening instances gives twice as many tail awakenings.",
+    "The philosophical disagreement concerns which information and probability space the subject's credence should reflect."
+  ],
+  "examples": [
+    {
+      "title": "Card analogy",
+      "description": "A box contains one marked record for one kind of trial and two for another; uniform sampling of trials and record instances yields different distributions."
+    },
+    {
+      "title": "Seminar discussion",
+      "description": "Students distinguish the pre-trial coin probability from the normalized weights of subjectively indistinguishable awakening instances."
+    }
+  ],
+  "limitations": [
+    "Counting awakenings does not by itself establish the uniquely correct epistemic updating rule.",
+    "The setup is a thought experiment only, not an experiment involving actual sleep manipulation or real participants."
+  ],
+  "applications": [
+    "State the sampling unit and conditioning assumptions before reporting a probability in a self-locating problem."
+  ],
+  "questions": [
+    "Why are the probability spaces of trials and awakening instances different even with a fair coin?"
+  ],
+  "visualizationId": "philosophy-the-sleeping-beauty-problem"
 }

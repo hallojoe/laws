@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "It seems rational to believe each ticket will lose, yet believing that of every ticket means believing no ticket wins.",
+  "statement": "The lottery paradox challenges accepting individually highly probable propositions together under ordinary closure principles for belief.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lottery-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In Kyburg's paradox, a fair lottery with a known unique winner makes each particular ticket overwhelmingly likely to lose, yet accepting that every ticket loses contradicts the stipulated existence of a winner. It shows a tension between probabilistic acceptance and closure under conjunction.",
+  "mechanism": [
+    "An individual losing proposition can have probability close to one when there are many equally possible outcomes.",
+    "The conjunction of all losing propositions has probability zero under the one-winner assumption."
+  ],
+  "examples": [
+    {
+      "title": "Numbered token model",
+      "description": "One of 100 distinct numbers is selected in a purely abstract experiment; every particular number has a 99% probability of not being selected."
+    },
+    {
+      "title": "Evidence seminar",
+      "description": "A student compares many individually plausible claims with their joint truth, noticing that a probability threshold need not preserve conjunction."
+    }
+  ],
+  "limitations": [
+    "The paradox assumes a specified acceptance rule and appropriate closure principle, both of which philosophers dispute.",
+    "This is a finite probability example, not gambling guidance or a simulated wager."
+  ],
+  "applications": [
+    "Separate confidence in each individual claim from confidence in their conjunction and from categorical belief."
+  ],
+  "questions": [
+    "Why does increasing the number of possibilities raise each individual losing probability but leave the probability that none are selected at zero?"
+  ],
+  "formula": {
+    "notation": "P(not i) = 1−1/N; P(no selection)=0",
+    "description": "For exactly one uniformly selected outcome among N possibilities."
+  },
+  "visualizationId": "philosophy-the-lottery-paradox"
 }

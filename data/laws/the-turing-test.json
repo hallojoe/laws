@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If a machine's typed conversation is indistinguishable from a human's, Turing proposed, it counts as thinking.",
+  "statement": "Turing's imitation game replaces a vague question about machine thought with an operational discussion of performance in a conversational task.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-turing-test/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Turing considered a text-based comparison in which an interrogator attempts to distinguish participants under specified conditions. Later interpretations call it the Turing test, but success at imitation does not by itself settle philosophical questions about understanding, consciousness or intelligence generally.",
+  "mechanism": [
+    "Observable conversational behavior provides a criterion for performance in the specified task.",
+    "The criterion depends on judges, test conditions, comparison participants and what capacities are being measured."
+  ],
+  "examples": [
+    {
+      "title": "Evaluation exercise",
+      "description": "Researchers compare anonymized responses on a defined set of questions and document error patterns and judge agreement."
+    },
+    {
+      "title": "Philosophy seminar",
+      "description": "Students distinguish a system's ability to produce suitable answers from claims about subjective experience or semantic understanding."
+    }
+  ],
+  "limitations": [
+    "The test is not a universally sufficient or necessary definition of intelligence or consciousness.",
+    "Language imitation can reflect evaluation conditions, memorization and other strategies; no claim about particular systems follows from the historical proposal."
+  ],
+  "applications": [
+    "Specify evaluation conditions and capacities rather than equate success on one benchmark with all aspects of intelligence."
+  ],
+  "questions": [
+    "What would conversational indistinguishability establish, and what further claims would require additional evidence?"
+  ],
+  "visualizationId": "philosophy-the-turing-test"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Persuasion depends not just on what is said but on saying it at the right, opportune moment.",
+  "statement": "Kairos concerns the significance of circumstances and timing in rhetoric and meaningful action, rather than a universal optimal moment.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kairos/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Greek rhetorical concept emphasizes the appropriateness of an utterance or action in relation to a particular audience, occasion and context. It complements rather than replaces evaluation of evidence, truth, consent and ethical communication.",
+  "mechanism": [
+    "A situation determines which information is relevant and what opportunity exists for informed participation.",
+    "Changing circumstances can alter whether an otherwise appropriate contribution is useful or understandable."
+  ],
+  "examples": [
+    {
+      "title": "Meeting discussion",
+      "description": "A team reserves a decision until relevant information is available and then allows participants adequate time to compare the options."
+    },
+    {
+      "title": "Public explanation",
+      "description": "An educator introduces a technical distinction after establishing the vocabulary required to understand it rather than rushing through the material."
+    }
+  ],
+  "limitations": [
+    "Appropriateness varies across people, cultures and situations; there is no universal timing formula.",
+    "Timely communication must not be confused with creating urgency or pressuring others."
+  ],
+  "applications": [
+    "Consider the audience's informational needs and available decision time when organizing communication."
+  ],
+  "questions": [
+    "Could an accurate statement be unhelpful at one point in a discussion and valuable at another?"
+  ],
+  "visualizationId": "philosophy-kairos"
 }

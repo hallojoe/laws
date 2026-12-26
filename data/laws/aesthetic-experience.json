@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The distinctive, valued experience we have in appreciating art or the beauty of nature.",
+  "statement": "An aesthetic experience involves attending to qualities of an object, activity or environment in ways that can be valued for their experienced character.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/aesthetic-experience/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Aesthetic experience is a contested concept in aesthetics. Accounts emphasize formal perception, emotion, imagination, understanding, attention or the distinctive value of encountering something, without reducing all such experiences to beauty or enjoyment.",
+  "mechanism": [
+    "Attention can bring patterns, textures, relationships and expressive qualities into prominence.",
+    "Context, cultural knowledge and personal experience can influence appreciation without fully determining it."
+  ],
+  "examples": [
+    {
+      "title": "Gallery visit",
+      "description": "A visitor attends to the tension between colors and shapes in a painting rather than merely identifying what it depicts."
+    },
+    {
+      "title": "Urban walk",
+      "description": "A person notices rhythms of building forms and changing light that had been overlooked during an ordinary commute."
+    }
+  ],
+  "limitations": [
+    "Not all aesthetic experiences are pleasurable, disinterested or confined to art.",
+    "The concept does not establish a universal standard of taste or measurable experience intensity."
+  ],
+  "applications": [
+    "Distinguish practical evaluation from the particular qualities a person appreciates in an encounter."
+  ],
+  "questions": [
+    "What changes when attention shifts from an object's usefulness to its experienced qualities?"
+  ],
+  "visualizationId": "philosophy-aesthetic-experience"
 }

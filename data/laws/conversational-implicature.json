@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "We mean more than we say: hearers infer the rest from the assumption that we are cooperating.",
+  "statement": "Listeners often infer intended information beyond a sentence's literal meaning by considering context and expectations of cooperative communication.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/conversational-implicature/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Grice's theory distinguishes what is said from what is pragmatically implicated. An inference can arise when a speaker is assumed to make a relevant, adequately informative contribution, yet be canceled or revised without contradiction when context changes.",
+  "mechanism": [
+    "Listeners compare the utterance with the conversational goal and available shared information.",
+    "A plausible inference about the speaker's contribution can exceed its literal truth conditions."
+  ],
+  "examples": [
+    {
+      "title": "Meeting question",
+      "description": "Asked whether all reports are ready, a colleague says some are ready, suggesting but not strictly entailing that others are incomplete."
+    },
+    {
+      "title": "Location question",
+      "description": "Asked where a colleague works, someone replies they are at the library, implying a relevant location for the moment rather than their permanent workplace."
+    }
+  ],
+  "limitations": [
+    "Implicatures vary by context, language and conversational norms and can be mistaken.",
+    "Conventional meaning, entailment, presupposition and implicature are distinct phenomena."
+  ],
+  "applications": [
+    "State important requirements explicitly rather than rely on an inference the listener may not share."
+  ],
+  "questions": [
+    "Which additional words could cancel the suggested inference without contradicting the original sentence?"
+  ],
+  "visualizationId": "philosophy-conversational-implicature"
 }

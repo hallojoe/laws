@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A special disinterested way of attending to things, contemplating them for their own sake.",
+  "statement": "The aesthetic-attitude concept proposes a distinctive way of attending to an object for its experienced qualities rather than solely its practical use.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -41,7 +41,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aesthetic-attitude/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Theories of aesthetic attention emphasize disinterest, contemplation or appreciation for its own sake. Critics dispute whether a special attitude is needed or whether aesthetic engagement can be explained through ordinary attention shaped by a person's goals and contexts.",
+  "mechanism": [
+    "A shift in attention may bring formal, expressive or sensory qualities to prominence.",
+    "Practical purposes need not exhaust the significance of an encounter with an object or environment."
+  ],
+  "examples": [
+    {
+      "title": "Ceramic object",
+      "description": "A visitor examines the shape and glaze of a vessel rather than focusing only on its capacity to hold water."
+    },
+    {
+      "title": "Architecture",
+      "description": "A commuter attends to proportions and textures of a building while separately recognizing its ordinary functional purpose."
+    }
+  ],
+  "limitations": [
+    "Disinterested appreciation can coexist with ethical, cultural and practical concerns.",
+    "Not all aesthetic theories accept a special attitude, and no universal experiential test follows."
+  ],
+  "applications": [
+    "Examine what the viewer is attending to rather than treating an aesthetic attitude as a requirement for appreciating every work."
+  ],
+  "questions": [
+    "Can someone appreciate an object's aesthetic qualities while also caring about its use or history?"
+  ],
+  "visualizationId": "philosophy-the-aesthetic-attitude"
 }

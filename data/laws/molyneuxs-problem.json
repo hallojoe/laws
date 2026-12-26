@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A person born blind who knows a cube and a sphere by touch, if suddenly given sight, could not at first tell which is which by looking.",
+  "statement": "Molyneux's problem asks whether someone familiar with shapes through touch could immediately recognize them visually upon gaining sight.",
   "origin": {
     "year": 1688,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/molyneuxs-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Molyneux's question, discussed by Locke, examines the relation between sensory modalities and learned perceptual associations. It is a historical philosophical problem that later studies of newly sighted participants have investigated under specific conditions rather than settling all questions about congenital blindness or perception.",
+  "mechanism": [
+    "Touch and vision may organize shape information using partly distinct representations.",
+    "Cross-modal recognition may require calibration or learning even if each modality supports shape discrimination."
+  ],
+  "examples": [
+    {
+      "title": "Geometric teaching",
+      "description": "A tactile model and a visual diagram represent the same simple shape; students distinguish recognizing a shape within one modality from matching across modalities."
+    },
+    {
+      "title": "Research history",
+      "description": "A class examines published cross-modal recognition studies after sight restoration and distinguishes immediate performance from learning over time."
+    }
+  ],
+  "limitations": [
+    "Individual histories, acuity, timing and task design affect cross-modal observations.",
+    "No conclusion about an individual's ability follows from the historical thought experiment; this is not a vision assessment."
+  ],
+  "applications": [
+    "Design multisensory educational materials that provide clear ways to relate corresponding features without assuming recognition transfers automatically."
+  ],
+  "questions": [
+    "What would distinguish failure to discriminate shapes visually from failure to match them to touch representations?"
+  ],
+  "visualizationId": "philosophy-molyneuxs-problem"
 }

@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Rival paradigms may share no common measure, so no neutral standard can rank them.",
+  "statement": "Incommensurability concerns difficulties comparing theories or paradigms whose concepts, standards or taxonomies differ substantially.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/incommensurability/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kuhn and Feyerabend developed influential but distinct accounts of incommensurability in philosophy of science. Translation, evidential relevance and problem choice can change across frameworks without necessarily making meaningful comparison or rational discussion impossible.",
+  "mechanism": [
+    "Competing frameworks may classify phenomena differently or apply different standards of explanation.",
+    "Shared observations can have different theoretical descriptions, requiring interpretive work before comparison."
+  ],
+  "examples": [
+    {
+      "title": "Historical astronomy",
+      "description": "Students compare how two historical models categorized celestial motions, distinguishing shared observations from model-specific interpretations."
+    },
+    {
+      "title": "Research terminology",
+      "description": "Two disciplines use the same word for distinct constructs and must clarify operational meanings before comparing results."
+    }
+  ],
+  "limitations": [
+    "Incommensurability is not literal inability to communicate or proof that all theories are equally valid.",
+    "Accounts vary, and shared predictive achievements, translation and criticism can still be possible."
+  ],
+  "applications": [
+    "Trace differences in meaning and standards before declaring a disagreement purely evidential."
+  ],
+  "questions": [
+    "How could two paradigms share observations while disagreeing about the categories used to explain them?"
+  ],
+  "visualizationId": "philosophy-incommensurability"
 }

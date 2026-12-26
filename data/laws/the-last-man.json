@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If the last person alive destroyed every living thing before dying, harming no one, our sense that it is still wrong suggests nature has value in itself.",
+  "statement": "The last-man thought experiment probes whether nature has value independently of benefits to human beings.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-last-man/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Routley's environmental ethics analogy imagines the final human with no future human interests to affect and asks how the intentional destruction of the natural environment would be evaluated. It challenges strongly human-centered accounts without proving any one specific nonanthropocentric theory.",
+  "mechanism": [
+    "The hypothetical removes future human beneficiaries to isolate a question about nonhuman value.",
+    "Moral intuitions concerning nature can motivate alternative accounts of intrinsic value or duties."
+  ],
+  "examples": [
+    {
+      "title": "Conservation comparison",
+      "description": "A seminar asks whether preserving a hypothetical ecosystem has value even if no human will directly experience it or benefit from it."
+    },
+    {
+      "title": "Ethics discussion",
+      "description": "Students compare human-centered and nonhuman-centered reasons for conserving biodiversity while recognizing actual ecological interdependence."
+    }
+  ],
+  "limitations": [
+    "The scenario is highly idealized, and moral judgments may also reflect character, respect or duties to living beings.",
+    "An intuition does not establish a complete environmental ethic or justify real-world harm."
+  ],
+  "applications": [
+    "Distinguish instrumental value for people from proposed intrinsic value and other moral reasons for conservation."
+  ],
+  "questions": [
+    "What could make an ecosystem valuable independently of anyone's future enjoyment or use of it?"
+  ],
+  "visualizationId": "philosophy-the-last-man"
 }

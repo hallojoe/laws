@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The same green emeralds that support all emeralds are green equally support that they are grue, which predicts blue.",
+  "statement": "Goodman's new riddle of induction asks why past observations favor some predicates and projections over equally observation-compatible alternatives.",
   "origin": {
     "year": 1955,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-grue-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Goodman's predicate grue is defined using a specified time: roughly, objects observed before that time are green under the predicate, while otherwise they are blue. Observations of green emeralds before the boundary can be compatible with both universal claims, yet the predicates project different expectations afterward.",
+  "mechanism": [
+    "Finite evidence can be logically compatible with different generalizations that agree on all observed cases.",
+    "Projectibility depends on what makes predicates and generalizations suitable for induction, a problem beyond simple fit to prior data."
+  ],
+  "examples": [
+    {
+      "title": "Toy color records",
+      "description": "All observed tiles before an arbitrary boundary are green; a constructed time-dependent predicate matches those same records but differs afterward."
+    },
+    {
+      "title": "Scientific modeling",
+      "description": "Two laws fit the same observations but make different future predictions, illustrating why fit alone cannot determine a justified projection."
+    }
+  ],
+  "limitations": [
+    "The exact construction of grue involves observation time and predicate definition; simplified timelines are analogies.",
+    "Goodman's riddle does not imply every alternative predicate is equally reasonable or probable."
+  ],
+  "applications": [
+    "Check out-of-sample predictions, predicate definitions and independent justification for a projected regularity."
+  ],
+  "questions": [
+    "Why do identical past truth values fail to establish identical expectations for new observations?"
+  ],
+  "visualizationId": "philosophy-the-grue-paradox"
 }

@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Most would divert a runaway trolley to kill one instead of five, but few would push a man to do the same.",
+  "statement": "The trolley problem is a family of ethical thought experiments contrasting trade-offs, intentions and constraints on action.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-trolley-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Foot and Thomson's influential variants explore whether differences between redirecting a threat and using someone as a means affect moral judgments, despite superficially similar aggregate outcomes. The scenarios are highly stylized; alternative accounts consider rights, duties, agency, uncertainty and context. This entry uses only nonharmful abstract analogies.",
+  "mechanism": [
+    "Consequentialist comparisons emphasize the relative outcomes under stipulated conditions.",
+    "Deontological and other accounts assess whether means, intentions and constraints alter the moral comparison."
+  ],
+  "examples": [
+    {
+      "title": "Resource analogy",
+      "description": "A committee compares abstract allocations of an expendable resource, distinguishing an incidental inconvenience from using a person's unconsented participation merely as a means."
+    },
+    {
+      "title": "Ethics seminar",
+      "description": "Students compare hypothetical outcome tables and then ask what the tables omit about rights, consent, action versus omission and uncertainty."
+    }
+  ],
+  "limitations": [
+    "Responses to stylized dilemmas vary with framing and culture, and intuitions are not direct proofs of normative principles.",
+    "Real situations involve uncertainty, rights, alternatives and safety considerations absent from simplified scenarios; no real-world action guidance follows."
+  ],
+  "applications": [
+    "Identify which morally relevant distinctions a thought experiment isolates and what other considerations it leaves out."
+  ],
+  "questions": [
+    "Could two alternatives have the same aggregate outcome yet differ morally because of their means or relationship to persons?"
+  ],
+  "visualizationId": "philosophy-the-trolley-problem"
 }

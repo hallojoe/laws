@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Dividing government into legislative, executive, and judicial branches keeps any one from holding all the power.",
+  "statement": "Separation of powers divides governmental functions and authority among institutions to limit excessive concentration of power.",
   "origin": {
     "year": 1748,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-separation-of-powers/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated with Montesquieu and constitutional theory, the principle concerns institutional design rather than a universal requirement of exactly three completely independent branches. Different constitutional systems combine separated functions, checks, shared authority and accountability in distinct ways.",
+  "mechanism": [
+    "Allocating authority to different bodies may reduce unchecked control by one actor or institution.",
+    "Oversight, review and transparent procedures can constrain decisions while creating coordination costs."
+  ],
+  "examples": [
+    {
+      "title": "Constitutional seminar",
+      "description": "Students compare fictional arrangements in which legislation, administration and adjudication are allocated differently, examining reciprocal accountability."
+    },
+    {
+      "title": "Governance analogy",
+      "description": "An association assigns proposal, expenditure review and dispute resolution to separate roles, with procedures for coordination and appeal."
+    }
+  ],
+  "limitations": [
+    "Institutional forms and legal powers vary across jurisdictions, and formal separation alone cannot guarantee accountable governance.",
+    "Overlapping powers, independence, enforcement and political incentives affect outcomes; no legal interpretation follows from this analogy."
+  ],
+  "applications": [
+    "Map decision rights and independent review mechanisms when evaluating a governance design."
+  ],
+  "questions": [
+    "Why might separation of roles require both independence and well-defined coordination mechanisms?"
+  ],
+  "visualizationId": "philosophy-the-separation-of-powers"
 }

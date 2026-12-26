@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The relation by which one thing brings about another, harder to analyze than it looks.",
+  "statement": "Causation concerns what makes a difference to, produces or explains an outcome; its exact nature remains philosophically disputed.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/causation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophical analyses include regularity, counterfactual dependence, intervention, mechanisms and causal powers. These approaches answer related but distinct questions about causes, and observations of association alone do not identify a causal relation without supporting assumptions.",
+  "mechanism": [
+    "Counterfactual theories compare outcomes under suitable alternative circumstances.",
+    "Intervention and mechanism accounts investigate changes and connecting processes rather than mere co-occurrence."
+  ],
+  "examples": [
+    {
+      "title": "Plant experiment",
+      "description": "Researchers vary light under controlled conditions and compare growth, while accounting for other influences such as water and temperature."
+    },
+    {
+      "title": "Technical incident",
+      "description": "A configuration change coincides with a failure; logs, reproducibility and checks of competing explanations support or weaken a causal inference."
+    }
+  ],
+  "limitations": [
+    "Preemption, overdetermination and uncertain counterfactuals complicate simple necessary-and-sufficient accounts.",
+    "Intervention estimates depend on study design and assumptions; metaphysical theories need not be equivalent."
+  ],
+  "applications": [
+    "Specify the causal question, alternative conditions and evidence before concluding that one event caused another."
+  ],
+  "questions": [
+    "Can something be a cause if another independently sufficient cause would have produced the same outcome?"
+  ],
+  "visualizationId": "philosophy-causation"
 }
