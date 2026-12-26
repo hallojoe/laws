@@ -138,7 +138,7 @@ with sync_playwright() as p:
    assert panel.locator(".tech-metric").count()>=1
    before=panel.locator(".tech-metrics").inner_text()
    first=controls.first
-   first.evaluate("(el) => { el.value = el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
    assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
    # Restore the default for the screenshot.
    first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
