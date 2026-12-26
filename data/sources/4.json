@@ -735,6 +735,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-49aa89385306e45e",
+    "citation": "MIT OpenCourseWare, Principles of Discrete Applied Mathematics (Spring 2024), Lecture 16: Data Compression and Shannon's Noiseless Coding Theorem.",
+    "url": "https://www.ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/18200-lecture-16-version-2_mp4/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-49ef0ef139b7424f",
     "citation": "Michael Aschbacher, The Status of the Classification of the Finite Simple Groups, Notices of the American Mathematical Society, August 2004. — an authoritative account of the classification, its structure, the sporadic groups, and the completion of the proof including the quasithin case.",
     "url": "https://www.ams.org/notices/200407/fea-aschbacher.pdf",
@@ -1230,6 +1237,13 @@
     "url": "https://en.wikipedia.org/wiki/Minimax_theorem",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-4fe392c4ec867942",
+    "citation": "Roser, Max (2023), Our World in Data. Learning curves: What does it mean for a technology to follow Wright's Law? Historical photovoltaic learning curves and explanation of experience-based price changes.",
+    "url": "https://ourworldindata.org/learning-curve",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-4fef1c75c4dc0c1b",

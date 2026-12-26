@@ -11,8 +11,12 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "A rocket's change in speed equals its exhaust speed times the logarithm of its mass ratio.",
+  "themes": [
+    "trade-offs",
+    "measurement",
+    "systems-thinking"
+  ],
+  "statement": "For an ideal variable-mass rocket with constant effective exhaust velocity and no external losses, velocity change equals exhaust velocity multiplied by the natural logarithm of initial-to-final mass.",
   "origin": {
     "year": 1903,
     "yearPrecision": "reported",
@@ -51,7 +55,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ideal-rocket-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The ideal rocket equation follows from momentum conservation as propellant leaves a vehicle. It describes the ideal velocity increment available from a mass ratio and effective exhaust velocity. Because the vehicle carries its remaining propellant, increasing the ideal velocity increment requires disproportionately greater mass ratio at fixed exhaust velocity. This relationship helps explain the mass constraint in spaceflight; it does not calculate the real trajectory or account for all losses.",
+  "mechanism": [
+    "Momentum balance links a small velocity increment to the fractional change in vehicle mass as mass is expelled.",
+    "Integrating with constant effective exhaust velocity leads to a natural logarithm of the mass ratio.",
+    "Velocity increment increases logarithmically with mass ratio, so equal increments require repeated multiplicative changes in ratio."
+  ],
+  "examples": [
+    {
+      "title": "Idealized ratio comparison",
+      "description": "For a fixed effective exhaust velocity, a mass ratio of 2 yields Δv = 0.693vₑ; a ratio of 4 yields 1.386vₑ. Doubling the ratio adds the same modeled increment rather than doubling it repeatedly."
+    },
+    {
+      "title": "Spaceflight concept",
+      "description": "A spacecraft's available ideal velocity increment and actual change in orbital state are different. Gravity, direction, thrust history and other losses need a separate mission model."
+    }
+  ],
+  "limitations": [
+    "Assumes constant effective exhaust velocity and ideal momentum balance; real propulsion and trajectory losses are omitted.",
+    "Initial and final masses must refer to the same modeled maneuver and include relevant dry mass and payload.",
+    "The equation gives ideal Δv, not speed relative to a particular external reference frame or achievable orbit."
+  ],
+  "formula": {
+    "notation": "Δv = vₑ ln(m₀/mf)",
+    "description": "vₑ is effective exhaust velocity, m₀ initial mass and mf final mass; mass ratio is dimensionless. Δv has the same speed units as vₑ."
+  },
+  "applications": [
+    "Use the relation to understand why mass ratio is a central trade-off in ideal spaceflight models."
+  ],
+  "questions": [
+    "Which effects lie outside the ideal equation and require separate modeling?"
+  ],
+  "visualizationId": "technology-the-ideal-rocket-equation"
 }

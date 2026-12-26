@@ -8,8 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "Disk storage density grows exponentially, once even faster than transistor counts.",
+  "themes": [
+    "measurement",
+    "scalability",
+    "uncertainty",
+    "planning"
+  ],
+  "statement": "Magnetic disk areal storage density historically increased rapidly and approximately exponentially over certain periods; the pace is not a fixed physical law.",
   "origin": {
     "year": 2005,
     "yearPrecision": "reported",
@@ -49,7 +54,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kryders-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kryder's Law refers to the amount of data that can be recorded per unit area of a magnetic disk. Innovations in recording media, heads, signal processing and manufacturing allowed substantial gains over time. Higher areal density can lower the media area needed for a given capacity. The historical rate varied and slowed as engineering constraints became harder, so neither the original trend nor a constant price decline should be assumed.",
+  "mechanism": [
+    "Smaller effective recorded regions and improved magnetic detection allow more bits in the same disk area.",
+    "Signal processing, media properties and manufacturing precision can sustain density improvements.",
+    "Thermal stability, noise, reliability, error correction and economic limits constrain the achievable rate."
+  ],
+  "examples": [
+    {
+      "title": "Hypothetical growth rate",
+      "description": "If areal density rises 20% each year for five years, the normalized density becomes 1.2⁵ ≈ 2.49 times the baseline. This is an illustrative compounding scenario, not historical disk data."
+    },
+    {
+      "title": "Storage planning",
+      "description": "A data center comparing future disks needs capacity, endurance, reliability, throughput, energy and total cost. A density trend alone does not determine the expected cost of an entire storage system."
+    }
+  ],
+  "limitations": [
+    "Areal density is distinct from cost per byte, total capacity and solid-state memory density.",
+    "Historical growth rates changed; no fixed doubling period applies indefinitely.",
+    "Additional components and performance demands can offset density savings."
+  ],
+  "formula": {
+    "notation": "D(t) = D₀(1+g)^t",
+    "description": "Illustrative constant-growth model for areal density D with annual fractional growth g; g must be estimated from the relevant period, not assumed universal."
+  },
+  "applications": [
+    "Model storage demand independently from hardware density trends and validate forecasts against actual product data."
+  ],
+  "questions": [
+    "Is your forecast about magnetic areal density, disk capacity, price or performance?"
+  ],
+  "visualizationId": "technology-kryders-law"
 }

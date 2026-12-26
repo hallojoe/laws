@@ -8,8 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "The computation you get per unit of energy has doubled about every year and a half.",
+  "themes": [
+    "measurement",
+    "productivity",
+    "scalability",
+    "trade-offs"
+  ],
+  "statement": "Historical research found that computations per unit of electrical energy doubled roughly every year and a half over a long period, though the rate varies across eras and systems.",
   "origin": {
     "year": 2011,
     "yearPrecision": "reported",
@@ -28,7 +33,8 @@
   },
   "sourceIds": [
     "src-6e71f49d3ef76737",
-    "src-1ba498aec85e805c"
+    "src-1ba498aec85e805c",
+    "src-f3ac899e5a6c03f0"
   ],
   "externalLinks": [
     {
@@ -48,7 +54,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/koomeys-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Koomey's Law describes energy efficiency of computation, not the number of transistors per chip or the speed of a particular computer. In the historical study, full-load computing efficiency improved at an approximate doubling interval of one and a half years. Better efficiency can enable mobile devices, more workloads within a power budget and lower energy per operation. It does not guarantee a fixed future doubling period or a reduction in total electricity use.",
+  "mechanism": [
+    "More efficient circuits and architectures can perform more specified operations for each joule.",
+    "At fixed work, an efficiency gain reduces energy required; at fixed energy, it enables more work.",
+    "New workload demand can consume the efficiency gains, so total energy may increase despite lower energy per operation."
+  ],
+  "examples": [
+    {
+      "title": "Historical-rate illustration",
+      "description": "At an assumed 1.5-year doubling interval, six years yields four doublings, or 16 times the starting computations per joule. This illustrates the historical model, not an actual prediction."
+    },
+    {
+      "title": "A battery-powered sensor",
+      "description": "If the same sensing workload can be processed using one-quarter of the prior energy, more battery energy can be allocated to communication or longer operation, assuming the rest of the system is unchanged."
+    }
+  ],
+  "limitations": [
+    "Historical full-load measures are not identical to idle efficiency, application-level performance or life-cycle energy use.",
+    "Rates have varied, and physics and architectural constraints limit indefinite exponential growth.",
+    "Efficiency gains can increase demand rather than reduce total electricity consumption."
+  ],
+  "formula": {
+    "notation": "η(t)/η₀ ≈ 2^(t/τ)",
+    "description": "Illustrative constant doubling interval τ ≈ 1.5 years from the historical trend; η denotes computations per unit energy for a defined benchmark."
+  },
+  "applications": [
+    "Measure joules per useful workload, including idle and supporting-system energy."
+  ],
+  "questions": [
+    "Are you comparing the same workload and measurement boundary?"
+  ],
+  "visualizationId": "technology-koomeys-law"
 }

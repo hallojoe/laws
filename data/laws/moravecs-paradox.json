@@ -10,8 +10,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "For machines, high-level reasoning is easy and a toddler's perception and movement are hard.",
+  "themes": [
+    "complexity",
+    "learning",
+    "problem-solving",
+    "uncertainty"
+  ],
+  "statement": "Tasks that feel effortless to humans, especially perception and physical interaction, have often been difficult for machines, while some formal reasoning tasks proved comparatively amenable to computation.",
   "origin": {
     "year": 1988,
     "yearPrecision": "reported",
@@ -30,7 +35,8 @@
   },
   "sourceIds": [
     "src-678c731455bfd842",
-    "src-c7690ab836df9f12"
+    "src-c7690ab836df9f12",
+    "src-65271b5249b97a3c"
   ],
   "externalLinks": [
     {
@@ -50,7 +56,35 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moravecs-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Moravec's Paradox highlights a mismatch between human intuitions about difficulty and the engineering difficulty of automating a task. Humans have extensive embodied perceptual and motor capacities that are largely automatic. Formal tasks may have clearly specified rules, objective scores and manageable representations, whereas understanding and acting in the physical world requires robust sensing, uncertainty handling, control and adaptation. Modern AI has changed many relative capabilities, so the paradox is a historical heuristic rather than a fixed ranking.",
+  "mechanism": [
+    "Human intuitive skills draw on rich prior experience and biological adaptation even when they feel effortless.",
+    "Formal games or calculation can expose explicit rules and objective feedback that algorithms can use.",
+    "Physical environments require dealing with continuous signals, occlusion, unpredictable variation and limited action precision."
+  ],
+  "examples": [
+    {
+      "title": "Rules versus a kitchen",
+      "description": "A program can search moves in a precisely defined game, while grasping an unfamiliar cup on a cluttered counter requires perception, pose estimation, force control and recovery from surprises."
+    },
+    {
+      "title": "Deployment checklist",
+      "description": "A laboratory robot succeeds in a controlled environment but fails when lighting, object shapes or surfaces change. A field test reveals challenges hidden by benchmark results."
+    }
+  ],
+  "limitations": [
+    "Machines are increasingly capable in perception and robotics, while many reasoning tasks remain hard; the comparison is relative and task-dependent.",
+    "Human effortlessness is not a direct measure of computational complexity.",
+    "A demonstration on a narrow benchmark does not establish general real-world competence."
+  ],
+  "applications": [
+    "Assess automation feasibility by environmental variation, task specification and recovery requirements rather than human intuition."
+  ],
+  "questions": [
+    "Which parts of the task rely on unstated perception, context or dexterity?"
+  ],
+  "visualizationId": "technology-moravecs-paradox"
 }

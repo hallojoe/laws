@@ -11,8 +11,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "A network is worth the net value it adds to all the transactions its users conduct through it.",
+  "themes": [
+    "measurement",
+    "incentives",
+    "trade-offs",
+    "scalability"
+  ],
+  "statement": "A network's value can be estimated by summing the net benefits of its users' transactions, after accounting for the costs of using the network.",
   "origin": {
     "year": 2009,
     "yearPrecision": "reported",
@@ -31,7 +36,8 @@
   },
   "sourceIds": [
     "src-eb1e079d5961fa7f",
-    "src-a1531cc1ab652f57"
+    "src-a1531cc1ab652f57",
+    "src-5de1db40259ec91a"
   ],
   "externalLinks": [
     {
@@ -51,7 +57,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/beckstroms-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Beckstrom's model starts at the user and transaction rather than at network size. It asks how much better or worse each transaction is because the network exists, relative to a relevant alternative, and aggregates the results across users. Future benefits and costs can be discounted to a common date. This is an economic valuation framework, not a claim that more members automatically create more value.",
+  "mechanism": [
+    "Estimate incremental benefits (time savings, improved access, reduced transaction costs) against a counterfactual.",
+    "Subtract incremental costs, including fees, time, disruptions or losses; then aggregate across transactions and users.",
+    "Use consistent boundaries and discount future benefits and costs when comparing multiple periods."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative marketplace",
+      "description": "Suppose 100 transactions each create $12 of incremental benefit and $4 of incremental cost. The estimated net value for that period is 100 × ($12 − $4) = $800, before considering omitted effects."
+    },
+    {
+      "title": "Low-quality growth",
+      "description": "A larger community adds transactions but also moderation effort and unreliable listings. If incremental costs exceed benefits for some users, those transactions contribute negative value in the model."
+    }
+  ],
+  "limitations": [
+    "Benefits, alternatives and nonmonetary costs are often hard to quantify.",
+    "Avoid double-counting transfers or the same benefit across participants; define whose welfare is measured.",
+    "The estimate depends on assumptions, chosen period and discount rate; it is not a forecast of market capitalization."
+  ],
+  "formula": {
+    "notation": "V = Σᵢ Σₖ (Bᵢₖ − Cᵢₖ)",
+    "description": "Simplified single-period model: sum net incremental benefit B minus incremental cost C across users i and transactions k. Discount future amounts to present value in a multi-period model."
+  },
+  "applications": [
+    "Compare designs by the value actually delivered to users rather than raw member counts."
+  ],
+  "questions": [
+    "What is the plausible alternative transaction, and who bears the costs?"
+  ],
+  "visualizationId": "technology-beckstroms-law"
 }

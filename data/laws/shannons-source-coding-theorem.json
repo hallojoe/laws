@@ -10,8 +10,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "You cannot losslessly compress data below its entropy.",
+  "themes": [
+    "measurement",
+    "communication",
+    "complexity",
+    "trade-offs"
+  ],
+  "statement": "For a specified memoryless source, entropy is the asymptotic lower bound on average bits per symbol for lossless coding; suitably long block codes can approach it.",
   "origin": {
     "year": 1948,
     "yearPrecision": "reported",
@@ -31,7 +36,8 @@
   "sourceIds": [
     "src-0d2a2bc1b6b6b6e3",
     "src-aa85978f4a29897d",
-    "src-75dff8231b02a3d1"
+    "src-75dff8231b02a3d1",
+    "src-49aa89385306e45e"
   ],
   "externalLinks": [
     {
@@ -51,7 +57,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/shannons-source-coding-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Source coding represents data efficiently without changing what the receiver recovers. Entropy measures the expected information in the source distribution: common symbols contribute less surprise than rare symbols. Shannon's noiseless coding result establishes a lower bound for average lossless code length under the model and shows that coding sufficiently long blocks can approach that bound. The bound concerns a source distribution and average rate, not every individual message.",
+  "mechanism": [
+    "Symbols with different probabilities have different information content, measured in bits as −log₂ p.",
+    "The probability-weighted average of information content is entropy.",
+    "Variable-length or block coding exploits statistical regularities; individual finite blocks still require a decodable representation."
+  ],
+  "examples": [
+    {
+      "title": "Biased binary source",
+      "description": "If a memoryless source emits 1 with probability 0.9 and 0 with probability 0.1, binary entropy is about 0.469 bits per symbol. Long-block coding can approach this average under the model, while single-symbol codes generally cannot."
+    },
+    {
+      "title": "Different types of files",
+      "description": "A repeating pattern may compress well because it is predictable. A genuinely random sequence under a uniform independent source model has high entropy, so average lossless compression has little room to improve."
+    }
+  ],
+  "limitations": [
+    "Finite-block overhead and integer code lengths prevent every message achieving the entropy bound exactly.",
+    "The entropy estimate depends on the source model, including dependencies between symbols; marginal entropy alone can overstate the entropy rate.",
+    "Lossy compression has a different rate-distortion trade-off; encryption and some compressed data may appear statistically unpredictable."
+  ],
+  "formula": {
+    "notation": "H(X) = −Σₓ p(x) log₂ p(x)",
+    "description": "Entropy in bits per symbol for a discrete source, with 0 log₂ 0 treated as zero. For an independent identically distributed source, achievable long-block average lossless rate approaches H."
+  },
+  "applications": [
+    "Estimate redundancy before choosing lossless coding; define which source model and decoding requirements apply."
+  ],
+  "questions": [
+    "Is the source highly predictable, and does your model account for correlations?"
+  ],
+  "visualizationId": "technology-shannons-source-coding-theorem"
 }

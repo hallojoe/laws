@@ -8,8 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "The number of transistors on a chip roughly doubles every two years.",
+  "themes": [
+    "scalability",
+    "measurement",
+    "planning",
+    "uncertainty"
+  ],
+  "statement": "Moore's Law is the historical observation that economically feasible integrated-circuit component counts tended to double on a roughly two-year timescale after the 1975 revision.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -49,7 +54,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moores-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gordon Moore's 1965 article observed rapid growth in the number of components on economical integrated circuits and projected approximately annual doubling. He revised the expected pace to about two years in 1975. The trend reflected coordinated progress in lithography, materials, design and manufacturing economics; it was an industry observation and planning guide, not a physical guarantee that performance or transistor counts will double forever.",
+  "mechanism": [
+    "Finer manufacturing processes and design improvements can fit more components into an integrated circuit.",
+    "Economics matters: yields, die area, process cost and packaging affect what is practical.",
+    "Increasing transistor counts creates design opportunities but does not by itself determine clock rate, application speed or energy efficiency."
+  ],
+  "examples": [
+    {
+      "title": "Stylized doubling curve",
+      "description": "Beginning with a normalized count of 1, a two-year doubling model gives 2 after two years, 4 after four and 16 after eight. These are modeled ratios, not measured historical chip counts."
+    },
+    {
+      "title": "Architecture choice",
+      "description": "A processor designer uses additional transistors for cache, specialized computation or more cores. Speed gains vary with the workload and power constraints, even if the device count increases."
+    }
+  ],
+  "limitations": [
+    "The growth rate varies by period, product, cost and meaning of integration; do not extrapolate indefinitely.",
+    "A transistor count increase does not imply the same increase in single-thread speed or energy efficiency.",
+    "Physical, manufacturing and economic constraints can change the trend."
+  ],
+  "formula": {
+    "notation": "N(t) ≈ N₀·2^(t/2)",
+    "description": "Illustration using a constant two-year doubling interval, with t in years and N representing a comparable integrated-circuit component count."
+  },
+  "applications": [
+    "Separate component count, chip cost, energy, memory bandwidth and application performance in technology forecasts."
+  ],
+  "questions": [
+    "Which metric is doubling in the claim being made?"
+  ],
+  "visualizationId": "technology-moores-law"
 }

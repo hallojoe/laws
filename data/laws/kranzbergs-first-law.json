@@ -8,7 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "risk",
+    "power",
+    "accountability",
+    "trade-offs"
+  ],
   "statement": "Technology is neither good nor bad; nor is it neutral.",
   "origin": {
     "year": 1986,
@@ -28,7 +34,8 @@
   },
   "sourceIds": [
     "src-62dd3ada0150c9e4",
-    "src-69d8323a28ce9e00"
+    "src-69d8323a28ce9e00",
+    "src-1849d71613b7a9e4"
   ],
   "externalLinks": [
     {
@@ -48,7 +55,35 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kranzbergs-first-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Historian Melvin Kranzberg emphasized that technology's effects depend on its social and institutional context. A device is not intrinsically good or bad in every situation, but neither are its design choices and consequences neutral. Technologies distribute power, opportunities, costs and risks differently across groups, and the same capability can have very different effects depending on how and by whom it is used.",
+  "mechanism": [
+    "Design decisions determine who can use a technology, what it makes easy and what it makes difficult.",
+    "Social institutions, incentives and governance shape how capabilities are deployed.",
+    "Benefits and burdens may fall on different people, making evaluation dependent on context and perspective."
+  ],
+  "examples": [
+    {
+      "title": "Location services",
+      "description": "Location sharing may help an emergency responder locate a person in distress, yet persistent collection without meaningful consent can expose that person's routines. The underlying capability is similar; governance and purpose differ."
+    },
+    {
+      "title": "Automated assessment",
+      "description": "An automated tool can reduce administrative work, but training data, thresholds and appeal mechanisms affect whose errors or needs are overlooked."
+    }
+  ],
+  "limitations": [
+    "The maxim does not mean all outcomes are morally equivalent or that deliberate harm is excused by context.",
+    "Technology can have material constraints and predictable risks even before deployment.",
+    "The principle guides historical and ethical analysis rather than producing a numerical prediction."
+  ],
+  "applications": [
+    "Assess intended users, affected nonusers, governance, foreseeable misuse and mechanisms for accountability."
+  ],
+  "questions": [
+    "Who benefits, who bears the risk, and who has control over the system?"
+  ],
+  "visualizationId": "technology-kranzbergs-first-law"
 }

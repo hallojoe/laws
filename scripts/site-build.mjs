@@ -15,7 +15,7 @@ export function createSiteData(data) {
     id:l.id,slug:l.slug,name:l.name,aliases:l.aliases,type:l.type,typeStatus:l.typeStatus,
     domains:l.domains,themes:l.themes,statement:l.statement,summary:l.summary ?? "",
     year:l.origin.year,people:l.origin.contributors.map(c=>people.get(c.personId)?.name).filter(Boolean),
-    evidence:l.evidence,editorial:l.editorial.status,simulationId:l.simulationId??null
+    evidence:l.evidence,editorial:l.editorial.status,simulationId:l.simulationId??null,visualizationId:l.visualizationId??null
   }));
   const edges=data.relationships.map(e=>({id:e.id,from:e.from,to:e.to,type:e.type,directed:!model.constants.SYMMETRIC.has(e.type),reviewStatus:e.reviewStatus,rationale:e.rationale??null,sourceCount:e.sourceIds.length}));
   const index={schemaVersion:data.schemaVersion,records,edges,domains:data.domains,themes:data.themes,collections:data.collections,provenance:data.provenance,counts:model.validate(data).counts};
@@ -56,7 +56,7 @@ export async function buildWebsite(out=join(ROOT,"site-dist")) {
   if(root!==resolve(ROOT,"site-dist"))throw Error("Website output must be site-dist inside the repository");
   const {data,report}=await verify(); const {index,details}=createSiteData(data);
   await rm(root,{recursive:true,force:true}); await mkdir(join(root,"assets","data","concepts"),{recursive:true});
-  for(const name of ["styles.css","app.mjs","search.mjs","contribute.mjs","favicon.svg"])await copyFile(join(ROOT,"web",name),join(root,"assets",name));
+  for(const name of ["styles.css","app.mjs","search.mjs","contribute.mjs","technology-visuals.mjs","favicon.svg"])await copyFile(join(ROOT,"web",name),join(root,"assets",name));
   await write(join(root,".nojekyll"),"");
   await write(join(root,"assets","data","index.json"),compact(index));
   await write(join(root,"assets","data","catalog.json"),compact({...data}));

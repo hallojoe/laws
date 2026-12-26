@@ -11,8 +11,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "A noisy channel of a given bandwidth can carry error-free information only up to a hard limit set by its signal-to-noise ratio.",
+  "themes": [
+    "communication",
+    "measurement",
+    "throughput",
+    "trade-offs"
+  ],
+  "statement": "For an ideal bandwidth-limited additive white Gaussian noise channel with average signal-power constraint, capacity is B log₂(1+S/N) bits per second.",
   "origin": {
     "year": 1948,
     "yearPrecision": "reported",
@@ -26,7 +31,8 @@
   },
   "sourceIds": [
     "src-974137b6c850342c",
-    "src-3d9cf65810de64f2"
+    "src-3d9cf65810de64f2",
+    "src-ebd8ee30c056d422"
   ],
   "externalLinks": [
     {
@@ -46,7 +52,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-shannon-hartley-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Shannon–Hartley formula relates the maximum theoretically achievable reliable information rate of an ideal Gaussian noise channel to its bandwidth and signal-to-noise ratio. Coding over sufficiently long blocks can make error probability arbitrarily small at rates below capacity under the assumptions. Above capacity, reliable transmission is not generally possible in that model. It is a limit, not a specification for a particular modem or radio.",
+  "mechanism": [
+    "Bandwidth determines the available degrees of freedom for conveying information.",
+    "Signal power relative to noise determines how reliably the receiver can distinguish alternatives.",
+    "The logarithmic dependence on signal-to-noise ratio produces diminishing capacity gains as the ratio rises at fixed bandwidth."
+  ],
+  "examples": [
+    {
+      "title": "Worked capacity bound",
+      "description": "A 1 MHz channel at a linear SNR of 15 (about 11.76 dB) has ideal capacity 1,000,000 × log₂(16) = 4 Mbit/s. A real link may achieve less."
+    },
+    {
+      "title": "Bandwidth versus power",
+      "description": "At the same bandwidth, moving from 10 dB to 20 dB increases linear SNR tenfold, but capacity rises only from log₂(11) to log₂(101) bits/s per hertz, not tenfold."
+    }
+  ],
+  "limitations": [
+    "Assumes an AWGN channel, defined bandwidth and average signal power; fading, interference, frequency-selectivity or other constraints require more specific models.",
+    "SNR is a linear power ratio inside the logarithm; convert from dB using 10^(dB/10).",
+    "Capacity is asymptotic; finite block length, overhead, coding, latency and implementation constraints limit practical throughput."
+  ],
+  "formula": {
+    "notation": "C = B log₂(1 + S/N)",
+    "description": "C is ideal capacity in bit/s, B bandwidth in Hz and S/N a dimensionless linear signal-to-noise power ratio measured over the channel bandwidth."
+  },
+  "applications": [
+    "Separate theoretical channel capacity from measured payload throughput and account for coding and protocol overhead."
+  ],
+  "questions": [
+    "How is SNR measured, and which channel assumptions apply to the link?"
+  ],
+  "visualizationId": "technology-the-shannon-hartley-theorem"
 }

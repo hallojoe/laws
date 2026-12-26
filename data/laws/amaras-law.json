@@ -8,8 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "We overestimate the effect of a technology in the short run and underestimate it in the long run.",
+  "themes": [
+    "expectations",
+    "planning",
+    "uncertainty",
+    "systems-thinking"
+  ],
+  "statement": "People often overestimate a technology's near-term impact and underestimate the changes it may enable over longer periods.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -49,7 +54,36 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/amaras-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This forecasting heuristic warns that attention and capability do not turn into adoption at the same speed. Early demonstrations are easy to extrapolate, but useful deployment needs infrastructure, complementary inventions, skills, regulation and changes in habits. Once those pieces accumulate, effects can extend well beyond the initially obvious application. The saying is commonly associated with Roy Amara; similar formulations circulated earlier, so the precise origin is uncertain.",
+  "mechanism": [
+    "Public excitement concentrates on visible breakthroughs rather than the slower work of integration and adoption.",
+    "Infrastructure, falling costs and learning can compound over time, enabling new uses rather than merely improving the first one.",
+    "Forecasts may miss second-order consequences because complementary technologies and institutions are still developing."
+  ],
+  "examples": [
+    {
+      "title": "A hypothetical new battery",
+      "description": "A laboratory cell promises an electric aircraft next year. Certification and manufacturing delay aviation use. Over a decade, the same chemistry might first enable affordable distributed storage and change grid operations."
+    },
+    {
+      "title": "A planning exercise",
+      "description": "A company evaluates a new collaboration tool. Instead of assuming immediate productivity gains or permanent irrelevance, it tests onboarding and workflows this year and revisits emerging use cases annually."
+    }
+  ],
+  "limitations": [
+    "Not every technology succeeds; some remain niche, become obsolete or deliver less value than forecast indefinitely.",
+    "There is no prescribed timescale, curve shape or guaranteed transition from hype to success.",
+    "The attribution is reported, not certain; this is a heuristic, not a measured universal law."
+  ],
+  "applications": [
+    "Use separate short-term adoption milestones and long-term scenarios.",
+    "Track complementary capabilities and actual use, not publicity alone."
+  ],
+  "questions": [
+    "Which missing capabilities would have to become commonplace before the long-term effects are possible?"
+  ],
+  "visualizationId": "technology-amaras-law"
 }

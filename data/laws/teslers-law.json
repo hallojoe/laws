@@ -11,8 +11,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "Every system has irreducible complexity; you can move it around but never remove it.",
+  "themes": [
+    "complexity",
+    "clarity",
+    "maintainability",
+    "trade-offs"
+  ],
+  "statement": "A design may redistribute unavoidable task complexity between users, designers and systems rather than eliminating all of it.",
   "origin": {
     "year": 1984,
     "yearPrecision": "reported",
@@ -51,7 +56,35 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/teslers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Larry Tesler's conservation-of-complexity principle is a human-computer interaction heuristic. Some complexity belongs to the underlying task: decisions, exceptions, different user needs and data constraints still have to be handled somewhere. A better interface can absorb or automate complexity that would otherwise burden users. It can also remove unnecessary complexity introduced by poor design, so the maxim is not a literal conservation equation.",
+  "mechanism": [
+    "Distinguish complexity inherent in the task from unnecessary complexity created by implementation or presentation.",
+    "Choose who or what handles unavoidable work: user, designer, software, service or another participant.",
+    "Shift routine tasks into reliable automation while preserving appropriate control and recovery for exceptions."
+  ],
+  "examples": [
+    {
+      "title": "Scheduling application",
+      "description": "A user chooses a meeting time. The software handles time-zone conversion and conflict detection, shifting complexity from attendees into the system instead of requiring them to calculate it manually."
+    },
+    {
+      "title": "Complexity that really disappears",
+      "description": "If a form asks for the same information three times, removing redundant fields eliminates unnecessary work rather than simply transferring it to another party."
+    }
+  ],
+  "limitations": [
+    "Complexity is not a conserved quantity with a universal mathematical unit.",
+    "Automation can add hidden failures, maintenance demands and dependence on defaults.",
+    "Necessary complexity depends on the user's context, and expert users may need more control than novices."
+  ],
+  "applications": [
+    "Audit each step of a workflow to distinguish necessary decisions, routine processing and unnecessary friction."
+  ],
+  "questions": [
+    "Is this complexity essential, or did our design create it? Who is best positioned to handle it?"
+  ],
+  "visualizationId": "technology-teslers-law"
 }

@@ -8,8 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "The value of a network grows with the square of the number of its users.",
+  "themes": [
+    "communication",
+    "scalability",
+    "measurement",
+    "systems-thinking"
+  ],
+  "statement": "Metcalfe's Law hypothesizes that a communications network's value grows roughly as the square of its number of users, motivated by the number of potential pairwise connections.",
   "origin": {
     "year": 1993,
     "yearPrecision": "reported",
@@ -49,7 +54,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/metcalfes-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A network of n members offers n(n−1)/2 distinct undirected pairs if every member can connect to every other. The count grows approximately quadratically, so adding a user creates more possible connections in a larger network. Metcalfe's Law uses this combinatorial intuition to suggest a growth pattern for network value. Counting possible links is exact under the complete-graph assumption; translating that count into value is a separate empirical hypothesis.",
+  "mechanism": [
+    "Each added member can form a potential connection with all existing members.",
+    "The number of possible unordered pairs grows as n(n−1)/2.",
+    "A quadratic valuation requires strong assumptions about relevance, activity and value per potential link."
+  ],
+  "examples": [
+    {
+      "title": "Messaging network",
+      "description": "Five members permit 10 potential pairs; ten permit 45. Doubling a small network therefore creates more than twice as many possible pairs, not necessarily more than twice the realized usefulness."
+    },
+    {
+      "title": "Specialist community",
+      "description": "A community with numerous inactive members may be less useful than a smaller one with relevant active participants. The number of possible connections alone cannot capture connection quality."
+    }
+  ],
+  "limitations": [
+    "Most users do not value every other user equally; networks may be sparse, segmented or congested.",
+    "Costs, moderation and negative externalities can reduce value as membership grows.",
+    "Alternative empirical models, including n log n, challenge a universal quadratic relationship."
+  ],
+  "formula": {
+    "notation": "P = n(n−1)/2; V ∝ n² (hypothesis)",
+    "description": "P counts unordered pairs in a complete network. The value hypothesis V approximately proportional to n² is not implied by combinatorics alone."
+  },
+  "applications": [
+    "Track active and useful connections as well as total membership when assessing a network."
+  ],
+  "questions": [
+    "How many potential connections actually create value, and for whom?"
+  ],
+  "visualizationId": "technology-metcalfes-law"
 }
