@@ -8,8 +8,12 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "The value of a broadcast network is proportional to its number of viewers.",
+  "themes": [
+    "communication",
+    "measurement",
+    "scalability"
+  ],
+  "statement": "Sarnoff's Law models broadcast-network value as approximately proportional to audience size when each additional recipient contributes similar incremental value.",
   "origin": {
     "year": 1999,
     "yearPrecision": "reported",
@@ -49,7 +53,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sarnoffs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The broadcast model emphasizes one-to-many distribution: one transmitter or publisher reaches a collection of recipients. With uniform incremental value per recipient, total reach or modeled value grows linearly with audience size. This contrasts with pairwise and group-forming network models, which count more possible interactions. Sarnoff's Law is a stylized model associated with broadcast media, not a universal pricing or audience valuation rule.",
+  "mechanism": [
+    "A broadcast distributes essentially the same content to multiple recipients.",
+    "If each added recipient contributes the same marginal value, the total increases proportionally to audience size.",
+    "Fixed production costs and differences in audience engagement may affect economics without changing the linear reach count."
+  ],
+  "examples": [
+    {
+      "title": "Simplified radio audience",
+      "description": "A program reaching 1,000 listeners has twice the reach of one reaching 500. Under an assumed identical value per listener, the modeled total value also doubles."
+    },
+    {
+      "title": "Internal announcement",
+      "description": "A company distributes one prerecorded briefing to more staff. Distribution reach grows with the number of recipients, unlike a mutually interacting discussion network."
+    }
+  ],
+  "limitations": [
+    "Audience engagement, attention, geography and recipient value are rarely uniform.",
+    "Broadcast reach is not automatically revenue, retention or welfare.",
+    "Feedback, social interaction and group formation alter the nature of the network."
+  ],
+  "formula": {
+    "notation": "V = k·n (model)",
+    "description": "n is audience size and k a constant incremental value per recipient. The model assumes equal marginal contributions."
+  },
+  "applications": [
+    "Choose a network model that reflects what participants actually do: receive, interact in pairs, or form groups."
+  ],
+  "questions": [
+    "Is the network primarily one-to-many or do users create value through interacting with each other?"
+  ],
+  "visualizationId": "technology-sarnoffs-law"
 }

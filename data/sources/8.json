@@ -252,6 +252,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-849f20bcf9bf5c1e",
+    "citation": "The Encyclopedia of Science Fiction. Clarke's Laws. Historical account of the publication and revision of the three prediction guidelines.",
+    "url": "https://sf-encyclopedia.com/entry/clarkes_laws",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-84a2eb9b737e7f89",
     "citation": "Law of reflection, Encyclopaedia Britannica. — the equal-angle and coplanarity conditions and the Hero and Fermat history.",
     "url": "https://www.britannica.com/science/law-of-reflection",
@@ -502,6 +509,13 @@
     "url": "https://en.wikipedia.org/wiki/Poe%27s_law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-88f61f10f475edea",
+    "citation": "Technical University of Denmark, Wind and Energy Systems. One Dimensional Momentum Theory and the Betz Limit for Maximum Power Production (2023). Lecture deriving the ideal actuator-disk limit.",
+    "url": "https://www.youtube.com/watch?v=HJooZQUXr6o",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8908853e03f43798",

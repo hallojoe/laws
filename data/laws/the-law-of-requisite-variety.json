@@ -11,8 +11,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "To control a system, a regulator must command at least as much variety as the disturbances it has to counter.",
+  "themes": [
+    "systems-thinking",
+    "feedback",
+    "complexity",
+    "risk"
+  ],
+  "statement": "Effective regulation requires enough discriminating response variety to reduce the relevant variety of disturbances, unless other mechanisms absorb those disturbances.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -31,7 +36,8 @@
   },
   "sourceIds": [
     "src-6b0867d411175cc6",
-    "src-50ce77acfa9037a2"
+    "src-50ce77acfa9037a2",
+    "src-b569c594ee646b72"
   ],
   "externalLinks": [
     {
@@ -51,7 +57,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-requisite-variety/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "W. Ross Ashby's cybernetic law connects the variety of disturbances, a regulator's possible responses and the range of outcomes it can keep acceptable. Variety may be expressed as a count of distinguishable possibilities or logarithmically in information units. A controller needs sufficient information and action alternatives for the distinctions that matter. The controller need not mirror every raw disturbance if they can be grouped, attenuated or handled elsewhere.",
+  "mechanism": [
+    "Disturbances can push a system into different outcome states.",
+    "A regulator observes relevant distinctions and chooses responses to counter their effects.",
+    "If distinct disturbances need different responses, inadequate response variety leaves residual outcome variety; buffering and delegation can reduce that burden."
+  ],
+  "examples": [
+    {
+      "title": "Toy fault controller",
+      "description": "Eight fault conditions each require a different corrective action. A controller with only four distinct actions can cover at most four conditions in this deliberately simplified one-to-one model."
+    },
+    {
+      "title": "Customer service triage",
+      "description": "A team uses several resolution paths for billing, accessibility and technical issues. The team may also prevent predictable problems through self-service or escalate rare ones to specialists."
+    }
+  ],
+  "limitations": [
+    "The number of possible actions alone is insufficient: timing, information accuracy, authority and effectiveness matter.",
+    "Several disturbances may share the same effective response; a simple one-to-one count is not the general theorem.",
+    "Uncontrolled disturbances can be attenuated, tolerated or handled by another subsystem."
+  ],
+  "formula": {
+    "notation": "V = log₂ N (one measure of variety)",
+    "description": "N counts distinguishable states in an illustrative discrete model. Logarithmic variety expresses that count in bits; Ashby's regulation result depends on how disturbances, responses and outcomes relate."
+  },
+  "applications": [
+    "Map relevant disturbance classes to available responses and identify where detection, authority or escalation are missing."
+  ],
+  "questions": [
+    "Which disturbances actually require distinct responses, and which can the environment absorb?"
+  ],
+  "visualizationId": "technology-the-law-of-requisite-variety"
 }

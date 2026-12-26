@@ -117,6 +117,41 @@ with sync_playwright() as p:
  assert page.locator("#contribution-preview pre").inner_text().count("界")==2000
  page.goto(base+"contribute/",wait_until="networkidle")
  shot("contribute")
+ # Technology collection: every visual renders, and interactive controls update their outputs.
+ technology=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "technology" in r["domains"] and r.get("visualizationId")]
+ assert len(technology)>=24
+ page.goto(base+"library/?domain=technology",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="technology"
+ page.locator("#result-count").wait_for()
+ Path("site-screenshots/technology").mkdir(exist_ok=True)
+ for record in technology:
+  slug=record["slug"]
+  page.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=page.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+  assert page.get_by_role("heading",name="What it means",exact=True).count()==1
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  controls=panel.locator("[data-tech-control]")
+  if controls.count():
+   assert panel.locator(".tech-metric").count()>=1
+   before=panel.locator(".tech-metrics").inner_text()
+   first=controls.first
+   first.evaluate("(el) => { el.value = el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+   # Restore the default for the screenshot.
+   first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   canvas=panel.locator(".tech-chart canvas")
+   if canvas.is_visible():
+    page.wait_for_function("""() => { const c=document.querySelector('[data-technology-visual] canvas'); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+    assert canvas.get_attribute("aria-label"),slug+" missing visual description"
+   else:
+    assert panel.locator(".tech-bar").count()>=1,slug+" missing bars"
+  else:
+   assert panel.locator(".tech-diagram-card").count()>=2
+  panel.screenshot(path=f"site-screenshots/technology/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.close()
  mobile=browser.new_page(viewport={"width":390,"height":844},device_scale_factor=1,is_mobile=True,has_touch=True)
  mobile.on("pageerror",lambda e: errors.append(str(e)))
@@ -131,6 +166,12 @@ with sync_playwright() as p:
  mobile.get_by_role("button",name="Prepare contribution").click()
  assert mobile.locator("#contribution-preview").is_visible()
  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"mobile contribution preview overflow"
+ for slug in ["betzs-law","kranzbergs-first-law","dennard-scaling","the-nyquist-shannon-sampling-theorem","the-shannon-hartley-theorem"]:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  visual=mobile.locator("[data-technology-visual]")
+  visual.wait_for()
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  visual.screenshot(path=f"site-screenshots/technology/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology visualizations, mobile overflow","errors":errors}))
  browser.close()

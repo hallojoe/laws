@@ -10,8 +10,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "As transistors shrink, their power density holds constant, so smaller means faster for free.",
+  "themes": [
+    "scalability",
+    "measurement",
+    "trade-offs",
+    "bottlenecks"
+  ],
+  "statement": "Under ideal constant-field MOSFET scaling, reducing device dimensions and voltages together can increase density and switching speed while keeping power per unit area approximately constant.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -50,7 +55,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/dennard-scaling/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Dennard and colleagues described how MOSFET dimensions, supply voltage and other device parameters could be scaled together. If linear dimensions and voltage shrink by 1/s, ideal delay shrinks by 1/s, density rises by s² and power per device falls by 1/s², holding power density roughly constant. This helped explain historical performance gains alongside Moore's Law. When voltage scaling and leakage constraints became limiting, the ideal relationship stopped holding, making power and heat prominent design constraints.",
+  "mechanism": [
+    "In the ideal constant-field model, geometry and voltage scale together so internal electric fields remain similar.",
+    "Smaller capacitance and voltage reduce switching energy; faster switching changes power, while more devices fit into the same area.",
+    "Voltage thresholds, leakage and practical power budgets prevent indefinite constant-field scaling."
+  ],
+  "examples": [
+    {
+      "title": "Ideal halving",
+      "description": "With s = 2, the modeled dimensions and voltage halve, ideal switching rate doubles, per-device power drops to one-quarter and density quadruples. The product of per-device power and device density stays constant."
+    },
+    {
+      "title": "Design after scaling slows",
+      "description": "If voltage cannot fall as fast as dimensions, running every additional transistor at higher frequency can exceed the thermal budget. Designers may use specialization, parallelism and energy-aware controls instead."
+    }
+  ],
+  "limitations": [
+    "These relationships assume idealized MOSFET scaling, not arbitrary modern process nodes or chip designs.",
+    "Static leakage, interconnects, variation and nonideal voltage scaling alter real power and speed.",
+    "More transistors are not automatically equivalent to more usable performance."
+  ],
+  "formula": {
+    "notation": "L′/L = V′/V = 1/s; D′/D = s²; P′/P = 1/s²",
+    "description": "For ideal constant-field scaling by s ≥ 1, L is a linear dimension, V voltage, D device density and P power per device. The modeled power density DP remains constant."
+  },
+  "applications": [
+    "Evaluate density, frequency, voltage and energy separately when comparing semiconductor generations."
+  ],
+  "questions": [
+    "Does the proposed shrink also reduce voltage and per-device power as the model assumes?"
+  ],
+  "visualizationId": "technology-dennard-scaling"
 }

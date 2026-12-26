@@ -11,8 +11,14 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "One component fails, its load falls on the rest, and the overload topples them in turn until much of the system is gone.",
+  "themes": [
+    "failure",
+    "risk",
+    "feedback",
+    "systems-thinking",
+    "bottlenecks"
+  ],
+  "statement": "A local failure can trigger additional failures when surviving components inherit load or lose dependencies, potentially spreading disruption across a system.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +52,36 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cascading-failure/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A cascade is more than several independent outages. One failure changes the operating conditions of other parts of a network. If the remaining components lack spare capacity or depend on a failed service, they may also fail, creating another round of redistribution or dependency loss. The mechanism appears in power, communications, computing and other interdependent systems; its shape depends on topology and response rules.",
+  "mechanism": [
+    "The initial loss reroutes flows or removes an essential input from other components.",
+    "Remaining headroom, coupling and response speed determine whether the disturbance is absorbed or amplified.",
+    "New failures can alter flows again, creating a positive feedback loop until isolation, recovery or a stable state halts it."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative service cluster",
+      "description": "Five servers each handle 40 requests/s with capacity 45. If one fails, equal redistribution raises the surviving load to 50 requests/s, above capacity. With capacity 60 or graceful load shedding, the four could instead survive."
+    },
+    {
+      "title": "Dependency chain",
+      "description": "An authentication service becomes unavailable, clients retry, and the extra work saturates a shared database. Backoff, circuit breakers and isolation can prevent the disturbance from spreading."
+    }
+  ],
+  "limitations": [
+    "Not all failures cascade; spare capacity and protective controls may arrest propagation.",
+    "Simple equal-sharing models ignore heterogeneous demand, topology, failover timing and recovery.",
+    "Correlation or simultaneous outages alone do not prove a cascade."
+  ],
+  "applications": [
+    "Test capacity after a component loss, not only during normal operation.",
+    "Map shared dependencies and design load shedding, isolation and recovery."
+  ],
+  "questions": [
+    "After losing the busiest component, where does its load go?"
+  ],
+  "visualizationId": "technology-cascading-failure"
 }

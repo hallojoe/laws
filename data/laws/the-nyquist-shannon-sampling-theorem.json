@@ -10,8 +10,12 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "To capture a signal perfectly, sample it more than twice as fast as its highest frequency.",
+  "themes": [
+    "measurement",
+    "communication",
+    "trade-offs"
+  ],
+  "statement": "A signal bandlimited to a highest frequency B can be reconstructed from ideal uniform samples taken at a rate greater than 2B, under the sampling theorem's assumptions.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -31,7 +35,8 @@
   "sourceIds": [
     "src-52e8229ef2a004e8",
     "src-e3a9c457e0f23e31",
-    "src-37a03e8b8bf1f70d"
+    "src-37a03e8b8bf1f70d",
+    "src-5a53b7bf954bf0a9"
   ],
   "externalLinks": [
     {
@@ -51,7 +56,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nyquist-shannon-sampling-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Sampling records a continuous signal at discrete times. The theorem gives a condition under which these samples preserve all the information in a bandlimited signal and ideal interpolation can reconstruct it. If the sampling rate is too low, frequency components can become indistinguishable after sampling, a phenomenon called aliasing. Real systems use anti-alias filters and a margin above the theoretical threshold to manage practical limits.",
+  "mechanism": [
+    "Regular sampling creates repeated spectral copies spaced by the sampling frequency.",
+    "If the sample rate exceeds twice the bandlimit, these copies do not overlap and ideal reconstruction can separate the original spectrum.",
+    "Below the threshold, overlapping spectra produce aliases that cannot generally be distinguished from samples alone."
+  ],
+  "examples": [
+    {
+      "title": "Worked frequency example",
+      "description": "A 3 Hz sinusoid sampled at 4 samples/s has samples indistinguishable from an appropriately phased 1 Hz alias. Sampling above 6 samples/s avoids this ambiguity for a strictly 3 Hz bandlimited signal under ideal assumptions."
+    },
+    {
+      "title": "Sensor design",
+      "description": "A vibration monitor interested in signals up to 100 Hz needs a sampling rate above 200 samples/s and practical anti-alias filtering before sampling."
+    }
+  ],
+  "limitations": [
+    "Perfect reconstruction assumes a strictly bandlimited signal, ideal uniform samples and suitable ideal reconstruction.",
+    "A real measurement has finite resolution, duration, noise and nonideal filters.",
+    "At the exact boundary, phase and edge-frequency subtleties can cause ambiguity; a strict margin is prudent."
+  ],
+  "formula": {
+    "notation": "fₛ > 2B",
+    "description": "fₛ is sample rate in samples/s, B is maximum signal frequency in Hz. The Nyquist rate is 2B; the Nyquist frequency of a sampler is fₛ/2."
+  },
+  "applications": [
+    "Define the bandwidth of interest and select sampling rate and anti-alias filter together."
+  ],
+  "questions": [
+    "What frequencies might be present above the band you intend to measure?"
+  ],
+  "visualizationId": "technology-the-nyquist-shannon-sampling-theorem"
 }

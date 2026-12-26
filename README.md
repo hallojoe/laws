@@ -6,7 +6,7 @@ A structured, extensible catalog of named laws, principles, effects, paradoxes, 
 
 ## Website v1.1
 
-The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, and two illustrative experiments (Brooks's Law and Amdahl's Law).
+The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and a fully expanded technology collection.
 
 Build and serve the site locally with Node.js 22+:
 
@@ -16,6 +16,12 @@ npm run serve:site
 ```
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Technology collection enrichment
+
+The 24 technology concepts now contain editorial-draft summaries, mechanisms, two examples per entry, limitations, practical applications and questions. Quantitative entries include formula notes where appropriate. Original statements have been clarified where the earlier wording was too broad; the immutable import and source provenance are retained. Historical observations, hypotheses and mathematical results are distinguished in the explanations, not treated as equally verified.
+
+All 24 concept pages provide purpose-built teaching visuals: 19 parameter-driven models and five qualitative diagrams. Numerical curves are illustrative models rather than historical time series. The optional `visualizationId` in a law record links to a teaching model in `web/technology-visuals.mjs`; to add a model, provide its assumptions, accessible output, a stable identifier and a unit/browser test. It is not a new evidence status or a replacement for `simulationId`.
 
 ### Contribute to the collection
 

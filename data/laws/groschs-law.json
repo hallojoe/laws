@@ -8,8 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "Computer power rises as the square of the price, so bigger machines were the bargain.",
+  "themes": [
+    "scalability",
+    "measurement",
+    "trade-offs",
+    "throughput"
+  ],
+  "statement": "Grosch's historical hypothesis suggested that computer performance grew approximately with the square of hardware cost, favoring larger machines under comparable conditions.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -48,7 +53,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/groschs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Grosch's Law emerged when computing relied heavily on expensive shared machines. It proposed a strong economy of scale: a doubling of price would buy about four times the processing capability. It is an empirical historical claim rather than a physical law. Later commodity hardware, distributed computing, changing workloads and different measures of system cost weakened the generalization.",
+  "mechanism": [
+    "Expensive centralized machines could share overhead such as memory, peripherals and facilities while increasing processing capability.",
+    "A quadratic cost-performance hypothesis implies that capacity grows faster than acquisition price.",
+    "Technology shifts, software licensing, utilization and communication overhead can change the economics entirely."
+  ],
+  "examples": [
+    {
+      "title": "Model comparison",
+      "description": "In the stylized model, a system costing twice as much as a baseline offers four times its performance; a system costing three times as much offers nine times the performance. These are hypothetical ratios, not benchmark results."
+    },
+    {
+      "title": "Modern counterpressure",
+      "description": "Several inexpensive servers may process independent jobs efficiently, whereas a single larger machine might be preferable for work limited by shared memory. The actual choice requires workload benchmarks and total-cost analysis."
+    }
+  ],
+  "limitations": [
+    "It is not a universal rule for modern hardware, cloud computing or different hardware classes.",
+    "Performance must be measured for the same workload; acquisition price omits operational expenses.",
+    "Latency-sensitive and tightly coupled work may scale differently from independent jobs."
+  ],
+  "formula": {
+    "notation": "Q/Q₀ ≈ (C/C₀)²",
+    "description": "Historical stylized hypothesis: relative processing capability Q scales with squared relative cost C, with all other comparisons held consistent."
+  },
+  "applications": [
+    "Compare measured throughput, latency, utilization and total cost rather than assuming economies of scale."
+  ],
+  "questions": [
+    "Which workload and cost definition are used in your comparison?"
+  ],
+  "visualizationId": "technology-groschs-law"
 }

@@ -11,7 +11,12 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
+  "themes": [
+    "feedback",
+    "scalability",
+    "systems-thinking",
+    "power"
+  ],
   "statement": "New links in a growing network attach preferentially to nodes that already have many, so the well-connected grow fastest.",
   "origin": {
     "year": 1999,
@@ -46,7 +51,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/preferential-attachment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Preferential attachment is a family of growth models in which the chance of obtaining a new link increases with existing connectivity. In the Barabási–Albert model, a growing network selects existing nodes with probability proportional to their degree. This mechanism can generate hubs and an idealized heavy-tailed degree distribution. It is one possible explanation for concentration, not a rule that all observed networks follow.",
+  "mechanism": [
+    "A growing network repeatedly adds nodes and links.",
+    "With linear preferential attachment, the next link selects node i with probability kᵢ divided by the sum of all eligible degrees.",
+    "An early connectivity advantage can increase future exposure, reinforcing disparities across repeated growth steps."
+  ],
+  "examples": [
+    {
+      "title": "One-link toy model",
+      "description": "Two eligible pages have 8 and 2 existing links. With degree-proportional attachment, their probabilities for receiving the next link are 80% and 20%. The outcome is still random."
+    },
+    {
+      "title": "Research visibility",
+      "description": "A well-known research topic may receive more incoming citations because it is easy to discover. Relevance, novelty, field boundaries and other factors can also determine which work is cited."
+    }
+  ],
+  "limitations": [
+    "The mechanism does not prove that a particular network is scale-free; empirical distributions often differ.",
+    "Fitness, aging, saturation, recommendation rules and other mechanisms can alter attachment probabilities.",
+    "Degree in a model is not necessarily quality, trustworthiness or social value."
+  ],
+  "formula": {
+    "notation": "Pr(i) = kᵢ / Σⱼ kⱼ",
+    "description": "Simple linear preferential attachment over eligible nodes with positive total degree; kᵢ is the current degree of node i."
+  },
+  "applications": [
+    "Inspect how ranking and discovery mechanisms reinforce existing visibility and how alternative rules affect access."
+  ],
+  "questions": [
+    "Is new growth driven by existing connectivity, intrinsic relevance, or both?"
+  ],
+  "visualizationId": "technology-preferential-attachment"
 }

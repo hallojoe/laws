@@ -966,6 +966,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-ebd8ee30c056d422",
+    "citation": "MIT OpenCourseWare, 6.451 Principles of Digital Communication II (Spring 2005), complete lecture notes. Capacity and limitations of the additive white Gaussian noise channel.",
+    "url": "https://ocw.mit.edu/courses/6-451-principles-of-digital-communication-ii-spring-2005/bb895c1dee9ce0b39d6846e0aa984981_MIT6_451S05_FullLecNotes.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ec020ded4c3c3aab",
     "citation": "Coupon Collector Problem, Brilliant Math & Science Wiki. — the expected value and the per-stage geometric derivation.",
     "url": "https://brilliant.org/wiki/coupon-collector-problem/",

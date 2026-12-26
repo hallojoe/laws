@@ -8,8 +8,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "The value of a group-forming network can grow exponentially with its members.",
+  "themes": [
+    "group-performance",
+    "coordination",
+    "scalability",
+    "systems-thinking"
+  ],
+  "statement": "Reed's Law proposes that networks which support group formation may offer exponentially many potential groups as membership increases, although realized value need not grow exponentially.",
   "origin": {
     "year": 2001,
     "yearPrecision": "reported",
@@ -28,7 +33,8 @@
   },
   "sourceIds": [
     "src-5661371fb8305369",
-    "src-9673c2616ed94a4f"
+    "src-9673c2616ed94a4f",
+    "src-5ad9d458117a3366"
   ],
   "externalLinks": [
     {
@@ -48,7 +54,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/reeds-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A group-forming network supports more than broadcasting or one-to-one contact: members can assemble into many overlapping groups around shared purposes. With n members, there are 2ⁿ subsets, of which 2ⁿ−n−1 contain at least two people. The number is a mathematical possibility count; Reed's hypothesis is that the ability to form useful groups can create additional value beyond pairwise connections.",
+  "mechanism": [
+    "Each member can independently be included or excluded from a possible subset.",
+    "Removing empty and one-person subsets leaves the count of potential groups of at least two members.",
+    "Group discovery and coordination may allow new uses, while constraints on attention and compatibility limit realized groups."
+  ],
+  "examples": [
+    {
+      "title": "Possible groups",
+      "description": "Four members yield 16 subsets; removing the empty subset and four singletons leaves 11 potential groups. Six members allow 57 such groups."
+    },
+    {
+      "title": "Shared-interest platform",
+      "description": "A forum enables people to form groups around hobbies, projects and local needs. Most mathematically possible combinations will never interact, but meaningful group formation can add value."
+    }
+  ],
+  "limitations": [
+    "Combinatorial possibility is not realized economic value; most subsets are inactive or irrelevant.",
+    "Attention, coordination, trust and moderation limit group formation.",
+    "Exponential extrapolation of value is controversial and should not be used as an automatic valuation rule."
+  ],
+  "formula": {
+    "notation": "G = 2ⁿ − n − 1",
+    "description": "Exact number of member subsets containing at least two people, assuming unrestricted group formation. Exponential value growth is a separate hypothesis."
+  },
+  "applications": [
+    "Measure formed, active, healthy groups and the outcomes they enable, not merely possible subsets."
+  ],
+  "questions": [
+    "Does the platform make meaningful group formation easy enough to realize the potential?"
+  ],
+  "visualizationId": "technology-reeds-law"
 }

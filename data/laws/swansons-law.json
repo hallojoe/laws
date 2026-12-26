@@ -11,8 +11,13 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
-  "statement": "Solar module prices fall about 20% for every doubling of cumulative shipped volume.",
+  "themes": [
+    "learning",
+    "measurement",
+    "scalability",
+    "uncertainty"
+  ],
+  "statement": "Historically, photovoltaic module prices have often fallen by roughly 20% for each doubling of cumulative deployment or production, an approximate experience-curve observation.",
   "origin": {
     "year": 2012,
     "yearPrecision": "reported",
@@ -31,7 +36,8 @@
   },
   "sourceIds": [
     "src-a485564c908aa13e",
-    "src-14e9e5439bb6b8d9"
+    "src-14e9e5439bb6b8d9",
+    "src-4fe392c4ec867942"
   ],
   "externalLinks": [
     {
@@ -51,7 +57,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/swansons-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Swanson's Law is an application of an experience or learning curve to solar photovoltaic modules. Repeated manufacturing and deployment can bring process improvements, economies of scale, better materials and supply-chain efficiencies. When the measured learning rate is 20%, each doubling of cumulative volume is associated with a price factor of 0.8. The relationship is historical and statistical rather than a calendar-based or guaranteed future price decline.",
+  "mechanism": [
+    "Cumulative experience can improve yield, throughput, materials use and manufacturing techniques.",
+    "Scale, competition and supply chains can change unit prices as market deployment increases.",
+    "A fixed percentage per doubling implies a power-law relation to cumulative volume, not a constant absolute price drop."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative learning curve",
+      "description": "If an initial module price index is 100, a 20% learning rate yields 80 after one doubling and 64 after two. After three doublings it is 51.2. These are normalized model values, not actual market quotes."
+    },
+    {
+      "title": "System-cost distinction",
+      "description": "Even if module prices decline with cumulative volume, installation, permitting, grid connection, financing and storage may follow different trends. Whole-system cost must be analyzed separately."
+    }
+  ],
+  "limitations": [
+    "Historical learning rates depend on period, selected price measure, production or deployment data, and technology composition.",
+    "Price movements can also reflect input shortages, subsidies, exchange rates and competition; learning alone is not proven causal.",
+    "Panel module prices differ from complete installed-system costs and electricity prices."
+  ],
+  "formula": {
+    "notation": "P/P₀ = (1−L)^d; d = log₂(Q/Q₀)",
+    "description": "For illustrative learning rate L = 0.20, P is module price and Q cumulative volume; d counts doublings of that volume."
+  },
+  "applications": [
+    "Use multiple learning-rate scenarios rather than a single deterministic price projection."
+  ],
+  "questions": [
+    "Does your analysis measure cumulative volume, annual output, module price or whole-system cost?"
+  ],
+  "visualizationId": "technology-swansons-law"
 }

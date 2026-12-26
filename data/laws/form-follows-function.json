@@ -10,7 +10,12 @@
   "domains": [
     "technology"
   ],
-  "themes": [],
+  "themes": [
+    "clarity",
+    "problem-solving",
+    "trade-offs",
+    "critical-thinking"
+  ],
   "statement": "The shape of a thing should grow from what it is meant to do.",
   "origin": {
     "year": 1896,
@@ -30,7 +35,8 @@
   },
   "sourceIds": [
     "src-4b66479aa666bfb8",
-    "src-2032e4f702295195"
+    "src-2032e4f702295195",
+    "src-7972eaeb0c2a9afd"
   ],
   "externalLinks": [
     {
@@ -50,7 +56,36 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/form-follows-function/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Louis Sullivan's architectural principle asks designers to derive form from purpose instead of beginning with a preferred appearance. In technology, that means clarifying the job, constraints and people using a system before selecting the layout, controls or implementation. It does not demand visual austerity; appearance can itself serve orientation, legibility, delight and cultural meaning.",
+  "mechanism": [
+    "Define the intended function and context of use before committing to a form.",
+    "Make structure communicate purpose: controls, hierarchy and cues should match the user's tasks.",
+    "Iterate form and function together because new constraints or user needs can change both."
+  ],
+  "examples": [
+    {
+      "title": "Accessible control panel",
+      "description": "For a device used without looking, tactilely distinct controls and predictable placement help users identify actions. A decorative arrangement with identical controls would undermine that task."
+    },
+    {
+      "title": "Dashboard design",
+      "description": "A support team needs urgent failures first. A dashboard groups incidents by severity and next action, rather than arranging attractive but equally prominent metrics."
+    }
+  ],
+  "limitations": [
+    "Products often serve several functions at once, including emotional, social and aesthetic ones.",
+    "A single form does not necessarily follow from a given function; materials, context and constraints matter.",
+    "Sullivan's own architecture included ornament, so the maxim should not be read as a ban on decoration."
+  ],
+  "applications": [
+    "Write the primary user tasks before designing an interface or artifact.",
+    "Test whether each design choice supports usability, accessibility or another explicitly desired function."
+  ],
+  "questions": [
+    "What task does this design choice make easier, safer or clearer?"
+  ],
+  "visualizationId": "technology-form-follows-function"
 }
