@@ -30,7 +30,8 @@
   },
   "sourceIds": [
     "src-b936e31853837dda",
-    "src-617e596c0013337e"
+    "src-617e596c0013337e",
+    "src-66e8020431c99b24"
   ],
   "externalLinks": [
     {
@@ -52,5 +53,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Groupthink is Janis's proposed decision-making pattern in which striving for concurrence within a cohesive group can override careful appraisal of alternatives, risks and dissent. It is a lens on how decisions are made, rather than a synonym for any bad collective outcome.",
+  "mechanism": [
+    "Conformity pressure and self-censorship can reduce the independent information reaching the group.",
+    "Insulation from outside criticism and strong directional leadership can narrow the options considered."
+  ],
+  "examples": [
+    {
+      "title": "Product launch",
+      "description": "A leadership team accepts an optimistic launch plan after the sponsor signals a preferred date. Concerns about readiness go unspoken until an independent reviewer invites contrary evidence."
+    },
+    {
+      "title": "Vendor selection",
+      "description": "Everyone repeats a favored supplier's strengths while no one checks alternatives or exit costs; a separate evaluation team later identifies important omitted criteria."
+    }
+  ],
+  "limitations": [
+    "Strong cohesion can support productive disagreement and well-informed consensus; it does not inevitably cause groupthink.",
+    "Empirical support for the theory and its diagnostic criteria is mixed; avoid inferring groupthink from a failed decision alone."
+  ],
+  "applications": [
+    "Invite independent judgments before discussion, appoint a constructive challenger and record the evidence for rejecting alternatives."
+  ],
+  "questions": [
+    "Which alternative or uncomfortable fact has the group failed to examine?"
+  ],
+  "visualizationId": "management-groupthink"
 }

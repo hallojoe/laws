@@ -16,9 +16,11 @@
     "interruptions"
   ],
   "statement": "Fragmenting a concentration-intensive task can reduce efficiency.",
-  "summary": "Interruptions can create reorientation costs; Carlson's studies documented fragmented managerial work.",
+  "summary": "Carlson's managerial-work observations motivate the heuristic that concentration-intensive work can be less efficient when continually interrupted. Resuming a complex task may require reconstructing context, retrieving intermediate decisions and remembering what was left unfinished.",
   "limitations": [
-    "The precise law's wording and attribution are uncertain; interruptions may also provide useful information."
+    "The precise law's wording and attribution are uncertain; interruptions may also provide useful information.",
+    "The reorientation time varies by person, task and interruption; no universal restart duration follows from Carlson's study.",
+    "Interruptions may be essential for urgent needs, collaboration, safety or information that prevents wasted work."
   ],
   "origin": {
     "year": null,
@@ -36,7 +38,8 @@
     "status": "unverified"
   },
   "sourceIds": [
-    "src-951c7ea316113ae9"
+    "src-951c7ea316113ae9",
+    "src-dddf06fff3f03a43"
   ],
   "externalLinks": [],
   "provenance": {
@@ -45,5 +48,30 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Each switch can incur setup and reorientation time before productive work resumes.",
+    "Interrupted tasks may remain mentally active and compete for attention with the next task."
+  ],
+  "examples": [
+    {
+      "title": "Interrupted analysis",
+      "description": "An analyst needs two hours of actual modeling and faces six interruptions. If each resumption costs five minutes, the same work now consumes at least 150 minutes, before interruption durations."
+    },
+    {
+      "title": "Design review",
+      "description": "A designer schedules a focused hour for comparing interfaces and checks routine messages afterward, reducing the need to reconstruct partially evaluated assumptions."
+    }
+  ],
+  "applications": [
+    "Protect focus periods for deep work, define urgent escalation channels and schedule routine coordination around them."
+  ],
+  "questions": [
+    "How much of the day is spent resuming unfinished work rather than advancing it?"
+  ],
+  "formula": {
+    "notation": "T = W + n × r",
+    "description": "Illustrative time accounting only: W productive work time, n number of resumptions, r assumed reorientation time per resumption. Excludes interruption durations and benefits; not a fitted law."
+  },
+  "visualizationId": "management-carlsons-law"
 }

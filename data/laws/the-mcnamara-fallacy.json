@@ -11,7 +11,7 @@
     "management"
   ],
   "themes": [],
-  "statement": "Measure what you can, then decide the rest doesn't matter, and finally that it doesn't exist.",
+  "statement": "Mistaking easily measured quantities for the whole picture can exclude important but difficult-to-quantify outcomes.",
   "origin": {
     "year": 1972,
     "yearPrecision": "reported",
@@ -30,7 +30,8 @@
   },
   "sourceIds": [
     "src-e357d56ad99de4ec",
-    "src-6eee78c17369ce97"
+    "src-6eee78c17369ce97",
+    "src-430ae3a15019c7a3"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mcnamara-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The McNamara fallacy describes the mistake of treating readily quantified information as exhaustive evidence about what matters. The problem is not using numbers; it is allowing the availability of measurements to determine which goals, values and consequences count. Important qualitative or difficult-to-measure outcomes may be neglected entirely.",
+  "mechanism": [
+    "Available measures often receive more attention because they can be aggregated, ranked and reported.",
+    "Unmeasured consequences can disappear from decision frameworks, even when they are central to stakeholders' actual objectives."
+  ],
+  "examples": [
+    {
+      "title": "Support dashboard",
+      "description": "A service manager sees fast average handling times but omits empathy, accessibility and whether cases are resolved. Interviews reveal recurring concerns hidden by the numerical dashboard."
+    },
+    {
+      "title": "Design assessment",
+      "description": "A team ranks prototypes solely by completion speed. Observational testing reveals that the fastest design confuses first-time users and excludes important accessibility needs that the scoring system omitted."
+    }
+  ],
+  "limitations": [
+    "Qualitative evidence can be inconsistent or biased too; the remedy is representative and triangulated evidence, not rejection of quantitative analysis.",
+    "Some hard-to-measure goals can be measured with care, but a proxy should never be confused with the full outcome."
+  ],
+  "applications": [
+    "Start with the objective, then choose a mix of measures, qualitative evidence, stakeholder feedback and explicit uncertainty."
+  ],
+  "questions": [
+    "What matters to this decision but does not appear on the dashboard?"
+  ],
+  "visualizationId": "management-the-mcnamara-fallacy"
 }

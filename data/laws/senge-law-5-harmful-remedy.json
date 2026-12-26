@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "An intervention may create a burden greater than the original problem.",
-  "summary": "Consider adverse effects and alternative interventions.",
+  "summary": "The harmful-remedy principle warns that an attempted solution may create a new dependency, risk or burden whose total cost exceeds the original problem. It emphasizes the wider and longer-run cost of relief, including reduced capacity to solve problems independently.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Some temporary external support or stricter controls are valuable, especially where specialist help is required.",
+    "The balance of benefits, side effects and alternatives must be established in context; harm is not automatic."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "A remedy can create side effects that increase future workload or weaken independent capabilities.",
+    "Dependence on repeated assistance can reduce investment in preventive skills, tools or structural changes."
+  ],
+  "examples": [
+    {
+      "title": "Central troubleshooting",
+      "description": "An expert solves every routine issue personally instead of sharing methods. Initial resolution becomes faster, but a growing queue forms around the expert while the team loses chances to learn."
+    },
+    {
+      "title": "Extra reporting",
+      "description": "A manager adds several status reports to detect delivery risk. Preparing and reconciling duplicate reports takes time away from delivery and leaves less capacity for solving the actual problems."
+    }
+  ],
+  "applications": [
+    "Consider the total resource cost, future dependencies and whether the intervention builds or reduces local capability."
+  ],
+  "questions": [
+    "Does our remedy increase the system's ability to solve the problem, or make it more dependent on repeated intervention?"
+  ],
+  "visualizationId": "management-senge-law-5-harmful-remedy"
 }

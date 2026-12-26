@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "In a feedback system, increased intervention may trigger behavior that offsets the intervention.",
-  "summary": "Identify balancing feedback loops before increasing pressure.",
+  "summary": "This principle describes policy resistance: increasing intervention in a feedback system can provoke a response that offsets part of the intended benefit. Balancing loops may come from physical limits, human adaptation or other actors pursuing their own goals.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Resistance is not inevitable; feedback may reinforce rather than offset the intervention, or the intervention may remove the underlying constraint.",
+    "Adaptation is context-dependent; a simple balancing-loop model is an illustration, not an estimated behavioral response."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "An intervention changes conditions that influence other participants' decisions; their responses feed back into the original problem.",
+    "When the offset becomes stronger, escalating the intervention can yield smaller net improvements or worsen results."
+  ],
+  "examples": [
+    {
+      "title": "Overloaded approvals",
+      "description": "Managers add mandatory checks to reduce mistakes. Staff face slower decisions and route more requests through exceptions, weakening the intended control and increasing the need for oversight."
+    },
+    {
+      "title": "Overbooked service",
+      "description": "A facility offers more appointments in an attempt to shorten waiting. If the improved offer attracts new demand faster than capacity grows, the waiting list may not shrink as expected."
+    }
+  ],
+  "applications": [
+    "Identify who or what responds to the intervention and model that response before escalating pressure."
+  ],
+  "questions": [
+    "What response to our policy could cancel out the result we intended?"
+  ],
+  "visualizationId": "management-senge-law-2-system-resistance"
 }

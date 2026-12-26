@@ -9,7 +9,7 @@
     "management"
   ],
   "themes": [],
-  "statement": "Companies tend to promote their least-competent employees to management, to limit the damage they can do.",
+  "statement": "A satirical claim that organizations sometimes promote ineffective employees into management to remove them from their existing work.",
   "origin": {
     "year": 1995,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/dilbert-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Dilbert principle is a satirical claim that organizations may move ineffective workers into management roles to reduce the damage they do in technical jobs. Its value lies in prompting examination of perverse staffing incentives, not in labeling management as incompetent.",
+  "mechanism": [
+    "Moving someone away from a poorly performing role can transfer rather than resolve the underlying mismatch.",
+    "Promotion systems without role-specific assessment may reward removal from an old job rather than readiness for a new one."
+  ],
+  "examples": [
+    {
+      "title": "Misallocated promotion",
+      "description": "A fictional company assigns a struggling technician to supervise others without testing mentoring or planning skills, replacing one quality problem with coordination problems."
+    },
+    {
+      "title": "Career escape route",
+      "description": "A firm offers salary growth only through supervision, encouraging excellent or struggling specialists alike to move into leadership even when technical career paths better suit them."
+    }
+  ],
+  "limitations": [
+    "This is workplace satire, not an established empirical regularity; it should not be used to stereotype managers.",
+    "The Peter principle concerns promotion based on performance in prior roles; the Dilbert principle jokes about promotion despite poor performance."
+  ],
+  "applications": [
+    "Maintain separate expert and manager career paths; evaluate candidates against the responsibilities of the destination role."
+  ],
+  "questions": [
+    "Are promotions driven by demonstrated readiness, by compensation structures or by a desire to move a problem elsewhere?"
+  ],
+  "visualizationId": "management-dilbert-principle"
 }

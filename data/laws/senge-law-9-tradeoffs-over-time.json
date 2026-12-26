@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "Goals that seem incompatible at first may become compatible through changes across time.",
-  "summary": "Reconsider the time horizon and redesign rather than assuming a permanent dilemma.",
+  "summary": "Goals that appear incompatible under immediate constraints can sometimes be reconciled by changing the system or extending the evaluation horizon. The principle does not deny real trade-offs; it challenges assumptions that present constraints and time windows must remain fixed.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Some trade-offs are genuine, persistent or constrained by resources, physics or values.",
+    "Future benefits are uncertain and may not repay initial costs; evaluate evidence, the horizon and opportunity costs."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Investments in capability can impose a short-term cost while expanding future options.",
+    "Redesign may improve more than one outcome by addressing a shared cause of the apparent conflict."
+  ],
+  "examples": [
+    {
+      "title": "Speed and quality",
+      "description": "Creating reusable automated checks initially slows feature delivery while the checks are built, but over time they may reduce defects and make changes faster."
+    },
+    {
+      "title": "Cost and reliability",
+      "description": "A factory spends time on planned maintenance rather than production today. If breakdowns fall sufficiently, future availability may improve while emergency repair costs decline."
+    }
+  ],
+  "applications": [
+    "Define both objectives and test whether a change in process, sequencing or capability can improve them together."
+  ],
+  "questions": [
+    "Which assumption makes the two goals conflict today, and could changing it alter the trade-off tomorrow?"
+  ],
+  "visualizationId": "management-senge-law-9-tradeoffs-over-time"
 }

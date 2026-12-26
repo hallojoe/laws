@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "A system's important causes can be far from their effects in time or location.",
-  "summary": "Look beyond immediate events when diagnosing failures.",
+  "summary": "Important causes of a system's behavior may lie far from the observed effect in time or across organizational boundaries. An immediate event can be a trigger rather than the structural cause, so effective diagnosis often requires looking beyond the most recent action.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Remote explanations should not be preferred merely because they sound systemic; immediate causes can be decisive.",
+    "Multiple causes can interact, and causal claims need evidence rather than a retrospective story."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Delays separate causes from visible outcomes, making temporal association deceptive.",
+    "Dependencies transmit effects between teams or system components that may be measured independently."
+  ],
+  "examples": [
+    {
+      "title": "Quality failure",
+      "description": "A defect appears during final assembly, but investigation finds that an earlier supplier specification allowed inconsistent inputs; tightening final inspection alone leaves the upstream problem active."
+    },
+    {
+      "title": "Staff turnover",
+      "description": "A rise in resignations follows a busy quarter, but interviews and workload history suggest staffing decisions months earlier created persistent overload and limited development opportunities."
+    }
+  ],
+  "applications": [
+    "Reconstruct the timeline, examine upstream dependencies and test alternative explanations before acting."
+  ],
+  "questions": [
+    "What happened earlier or elsewhere that made this visible failure more likely?"
+  ],
+  "visualizationId": "management-senge-law-7-distance-of-causes"
 }

@@ -9,7 +9,7 @@
     "management"
   ],
   "themes": [],
-  "statement": "In a hierarchy, every employee tends to rise to his level of incompetence.",
+  "statement": "In a hierarchy, promoting people based on performance in their current role can place them in roles for which they are less well suited.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-f4b770a262031bd8",
-    "src-ebbcfec6883acd5c"
+    "src-ebbcfec6883acd5c",
+    "src-a22c42c08387ab93"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-peter-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Peter principle is a satirical and partly testable claim that promotion based primarily on success in a current role can place employees into roles requiring different capabilities. Hierarchical advancement can stop at a role where the person's skills and responsibilities no longer fit, unless selection, development and role design address the mismatch.",
+  "mechanism": [
+    "Performance in one job may predict promotion more strongly than aptitude for the destination job.",
+    "Once promoted, people who struggle in the new job may remain there if alternative career paths, training or reassignment are limited."
+  ],
+  "examples": [
+    {
+      "title": "Sales promotion",
+      "description": "A high-performing salesperson is promoted to manage a team. Individual sales skill does not automatically translate into coaching, conflict resolution or resource allocation, so the new manager needs support and different evaluation criteria."
+    },
+    {
+      "title": "Engineering career",
+      "description": "An excellent developer wants more pay but the only advancement path is managing people. A parallel specialist path allows growth without requiring a role that may not match their interests or capabilities."
+    }
+  ],
+  "limitations": [
+    "The satirical universal claim is too strong; promotion practices, training and role design can improve fit.",
+    "Empirical work has found evidence of promotion mismatches in some sales organizations, not proof of the effect in every workplace or individual."
+  ],
+  "applications": [
+    "Assess candidates on destination-role requirements, offer trial assignments and mentoring, and maintain nonmanagerial career progression."
+  ],
+  "questions": [
+    "Are we rewarding performance in the old role or selecting for the work required in the new one?"
+  ],
+  "visualizationId": "management-the-peter-principle"
 }

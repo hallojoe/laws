@@ -16,9 +16,11 @@
     "risk"
   ],
   "statement": "People may defer starting work until its deadline is close, consuming schedule contingency.",
-  "summary": "A generous individual deadline does not guarantee the extra time will be used to protect against variation.",
+  "summary": "Student syndrome is a critical-chain project management term describing the tendency to defer starting a task until a deadline approaches, thereby consuming available schedule contingency before the task's uncertainty is resolved. It overlaps with procrastination but emphasizes the effect on downstream commitments.",
   "limitations": [
-    "Procrastination varies by person, incentives, uncertainty and task conditions."
+    "Procrastination varies by person, incentives, uncertainty and task conditions.",
+    "An apparent late start may reflect real priorities, shared resource conflicts or unavailable inputs rather than procrastination.",
+    "The heuristic does not imply every task needs to start immediately, nor that contingency should be removed."
   ],
   "origin": {
     "year": null,
@@ -40,5 +42,30 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Generous deadlines may create a perception that work can safely be postponed despite uncertain durations.",
+    "Late starts leave less time to discover dependencies, recover from surprises or support subsequent tasks."
+  ],
+  "examples": [
+    {
+      "title": "Delayed research",
+      "description": "A task requires an estimated four days and has an eight-day window. Starting on day six leaves three days before the deadline, so even the expected effort overruns the available time."
+    },
+    {
+      "title": "Integration test",
+      "description": "A developer delays an unfamiliar integration until just before release. A missing dependency discovered on the first day can no longer be resolved within the planned buffer."
+    }
+  ],
+  "applications": [
+    "Make dependencies ready, monitor starts and completion forecasts, and protect shared contingency rather than hiding excessive buffers in every task."
+  ],
+  "questions": [
+    "How much uncertainty will remain when the planned start leaves little or no contingency?"
+  ],
+  "formula": {
+    "notation": "Remaining contingency = window − delayed start − expected duration",
+    "description": "Simple deterministic schedule accounting, not a model of human behavior. Negative values imply an expected overrun before unforeseen additional work."
+  },
+  "visualizationId": "management-student-syndrome"
 }

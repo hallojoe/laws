@@ -525,6 +525,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-66e8020431c99b24",
+    "citation": "Esser, J. K. (1998). Alive and Well after 25 Years: A Review of Groupthink Research. Organizational Behavior and Human Decision Processes, 73(2–3), 116–141. Review of historical and experimental research.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9705799/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-66efee948a1b646e",
     "citation": "Stokes's law, Encyclopaedia Britannica. — the drag on a sphere and the resulting terminal-velocity relation.",
     "url": "https://www.britannica.com/science/Stokess-law",
@@ -1006,6 +1013,13 @@
     "url": "https://en.wikipedia.org/wiki/Negativity_bias",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6d6a98e9ca7a6a44",
+    "citation": "Theory of Constraints Institute. Five Focusing Steps, a Process of On-Going Improvement. Describes Goldratt's focusing steps.",
+    "url": "https://www.tocinstitute.org/five-focusing-steps.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6dd603de19150214",

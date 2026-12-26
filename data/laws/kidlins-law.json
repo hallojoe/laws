@@ -17,9 +17,11 @@
     "decision-making"
   ],
   "statement": "A precisely stated problem is easier to solve.",
-  "summary": "Putting a vague concern into specific words makes assumptions and desired outcomes easier to examine.",
+  "summary": "Kidlin's law is an informal problem-solving adage: writing a specific, clear problem statement turns an undefined concern into something that can be examined, tested and shared. Clarity identifies the gap between the current and desired state without prematurely prescribing a solution.",
   "limitations": [
-    "A clear description may still be wrong or incomplete; writing it down does not guarantee a solution."
+    "A clear description may still be wrong or incomplete; writing it down does not guarantee a solution.",
+    "The identity and original attribution of Kidlin are uncertain; the wording is a widely circulated heuristic rather than a verified law.",
+    "A precisely stated problem can still select the wrong need, omit important stakeholders or define an inappropriate target."
   ],
   "origin": {
     "year": null,
@@ -42,5 +44,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Explicit wording reveals ambiguous terms, unstated assumptions and missing evidence.",
+    "A clear success condition helps people decide what observations or experiments would demonstrate progress."
+  ],
+  "examples": [
+    {
+      "title": "Slow application",
+      "description": "Instead of writing that the product is slow, a team specifies that the search page takes more than three seconds for a particular representative workload and measures the distribution of response times."
+    },
+    {
+      "title": "Onboarding drop-off",
+      "description": "A team replaces improve onboarding with a specific observation about where new users abandon the process, then investigates competing explanations before changing the interface."
+    }
+  ],
+  "applications": [
+    "Describe the observed state, desired state, scope, known evidence and unknowns before proposing solutions."
+  ],
+  "questions": [
+    "Could two people independently read the problem statement and agree on what would count as solving it?"
+  ],
+  "visualizationId": "management-kidlins-law"
 }

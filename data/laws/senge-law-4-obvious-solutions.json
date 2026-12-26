@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "A familiar quick fix can reproduce the conditions that made it necessary.",
-  "summary": "Examine recurring problems instead of repeating the same response.",
+  "summary": "This principle concerns recurring reliance on familiar responses that temporarily suppress symptoms without changing the structure creating them. The ease of repeating a known remedy can crowd out investigation of a more effective, less obvious improvement.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "A familiar remedy can be the best response when it addresses the actual cause or reliably controls a known condition.",
+    "Temporary relief may be necessary while a durable fix is developed; recurrence is a signal to investigate, not proof of failure."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "A quick fix lowers visible symptoms, reducing the immediate incentive to investigate the cause.",
+    "The cause remains active, so the symptom returns and the same intervention is repeated."
+  ],
+  "examples": [
+    {
+      "title": "Recurring outage",
+      "description": "A service is restarted whenever it slows down, restoring performance temporarily. Unless the accumulating resource leak is investigated, the same interruption keeps returning."
+    },
+    {
+      "title": "Repeated overtime",
+      "description": "A team responds to every deadline slip with overtime, avoiding a review of unstable scope and dependencies. The release ends, but the next schedule starts with the same structural problem."
+    }
+  ],
+  "applications": [
+    "Record recurring incidents and compare the effort spent treating symptoms with the cost and feasibility of correcting causes."
+  ],
+  "questions": [
+    "After applying the usual fix, what mechanism continues producing the same problem?"
+  ],
+  "visualizationId": "management-senge-law-4-obvious-solutions"
 }

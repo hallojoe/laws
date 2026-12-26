@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "Immediate improvement can hide delayed deterioration.",
-  "summary": "Track longer-term and system-wide outcomes.",
+  "summary": "An intervention can improve an observed result immediately while a delayed side effect accumulates and later outweighs the benefit. The apparent success depends on the evaluation window; delayed deterioration can be missed when attention moves to another problem too soon.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Short-term relief can be appropriate in an emergency if long-term recovery is explicitly planned.",
+    "Not every early improvement hides a later loss; use evidence across suitable time horizons rather than presume a reversal."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Symptoms often respond faster than the underlying conditions that generate them.",
+    "Delayed rework, fatigue or degradation can accumulate without appearing in the first measurement period."
+  ],
+  "examples": [
+    {
+      "title": "Deferred testing",
+      "description": "Skipping optional quality checks shortens an initial release by several days; defects discovered later can create rework and disruption exceeding the initial saving."
+    },
+    {
+      "title": "Support backlog",
+      "description": "A team temporarily clears tickets by reallocating training time to live support. Weeks later, new staff lack preparation, increasing escalations and repeat requests."
+    }
+  ],
+  "applications": [
+    "Specify early and late outcome measures and schedule follow-up checks after known feedback delays."
+  ],
+  "questions": [
+    "If we evaluated the intervention three months later instead of today, what could change the conclusion?"
+  ],
+  "visualizationId": "management-senge-law-3-short-term-improvement"
 }

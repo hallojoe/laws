@@ -63,6 +63,30 @@
     "language": "en"
   },
   "limitations": [
-    "Use documented examples of perverse incentives rather than treating the disputed origin story as established history."
-  ]
+    "Use documented examples of perverse incentives rather than treating the disputed origin story as established history.",
+    "The frequently retold colonial cobra-bounty story is not securely established, so it should not be treated as documented proof.",
+    "Not all incentives are perverse; the risk depends on how rewards, verification and alternative behaviors are designed."
+  ],
+  "summary": "The cobra effect describes a perverse incentive: a policy intended to reduce an unwanted condition rewards a proxy that can be increased without solving the underlying problem, sometimes making the condition worse. The well-known name comes from a historical anecdote whose details are disputed.",
+  "mechanism": [
+    "Participants optimize the rewardable action rather than the intended outcome.",
+    "When producing or relabeling the measured problem is profitable, the reward can increase the apparent or actual supply of that problem."
+  ],
+  "examples": [
+    {
+      "title": "Duplicate bug reports",
+      "description": "A fictional bounty pays for every reported defect, including duplicates. Reports multiply, verification work grows and the number of distinct repaired defects barely changes."
+    },
+    {
+      "title": "Inventory returns",
+      "description": "A store rewards branches for every returned package processed, including internal transfers. Branches circulate items through returns to collect credit, wasting staff time without reducing genuine customer issues."
+    }
+  ],
+  "applications": [
+    "Test whether rewarded actions correspond to verified outcomes and check for manipulation before expanding an incentive scheme."
+  ],
+  "questions": [
+    "Can participants increase their reward by creating, recycling or merely relabeling the problem?"
+  ],
+  "visualizationId": "management-cobra-effect"
 }

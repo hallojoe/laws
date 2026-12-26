@@ -17,9 +17,11 @@
     "execution"
   ],
   "statement": "Excellent execution cannot rescue a fundamentally misguided objective.",
-  "summary": "Choosing an appropriate goal is a separate problem from delivering it effectively.",
+  "summary": "This management aphorism distinguishes choosing the right objective from executing it efficiently. A project may meet its schedule and budget, deliver excellent technical quality and still fail to create value if its original objective rested on a mistaken assumption.",
   "limitations": [
-    "A weak initial idea may become useful if assumptions or objectives are revised."
+    "A weak initial idea may become useful if assumptions or objectives are revised.",
+    "A seemingly misguided idea can be valuable for another goal; assess it against explicitly stated objectives and evidence.",
+    "The reported attribution is not independently established by this draft, and the saying is a heuristic rather than a universal law."
   ],
   "origin": {
     "year": null,
@@ -46,5 +48,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Delivery metrics reward progress toward the specified objective even when the objective no longer addresses the need.",
+    "Commitment to implementation can make teams reluctant to revisit evidence about whether the initiative is worth pursuing."
+  ],
+  "examples": [
+    {
+      "title": "Unused feature",
+      "description": "A team ships a sophisticated reporting tool on time, but users primarily struggle with importing data. The implementation is impressive, yet the intended problem remains unresolved."
+    },
+    {
+      "title": "Wrong workflow",
+      "description": "A hospital administration automates a redundant approval form before checking whether the approval is needed. It saves typing time but leaves the avoidable process intact."
+    }
+  ],
+  "applications": [
+    "Set an outcome hypothesis, establish success criteria and test with small experiments before scaling delivery."
+  ],
+  "questions": [
+    "If this project succeeds exactly as specified, what actual problem will have been solved?"
+  ],
+  "visualizationId": "management-augustines-law-bad-ideas"
 }

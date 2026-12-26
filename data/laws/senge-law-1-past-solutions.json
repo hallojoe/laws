@@ -14,9 +14,11 @@
     "feedback"
   ],
   "statement": "A solution that shifts rather than resolves a problem can create a later difficulty.",
-  "summary": "Trace downstream consequences and delays.",
+  "summary": "Senge's first systems-thinking principle asks whether today's problem reproduces the unintended effects of yesterday's proposed solution. An intervention can move a burden to a different team, location or future period instead of eliminating the system condition that generates it.",
   "limitations": [
-    "Systems-thinking heuristic; test proposed relationships in the actual context."
+    "Systems-thinking heuristic; test proposed relationships in the actual context.",
+    "Past solutions can genuinely remove causes; do not assume that every current problem is a consequence of an earlier intervention.",
+    "A plausible feedback story is not causal proof. Check the timeline, alternative mechanisms and system boundary."
   ],
   "origin": {
     "year": 1990,
@@ -44,5 +46,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "A local improvement may transfer work, risk or cost outside the boundary used to evaluate success.",
+    "Delayed consequences can obscure the connection between the old solution and the new symptom."
+  ],
+  "examples": [
+    {
+      "title": "Deferred maintenance",
+      "description": "A unit meets its annual budget by delaying routine servicing. Equipment becomes less reliable the following year, so emergency repairs and downtime consume part of the saving."
+    },
+    {
+      "title": "Outsourced intake",
+      "description": "A service center reduces its call queue by sending requests to another team, whose growing backlog delays final resolution and creates repeat contacts."
+    }
+  ],
+  "applications": [
+    "Map the original intervention, its immediate benefit and where work, risk or cost may have moved."
+  ],
+  "questions": [
+    "What earlier decision improved one measure by shifting a burden elsewhere?"
+  ],
+  "visualizationId": "management-senge-law-1-past-solutions"
 }
