@@ -6,7 +6,7 @@ A structured, extensible catalog of named laws, principles, effects, paradoxes, 
 
 ## Website v1.1
 
-The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology, software, management, engineering, planning and statistics collections.
+The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology, software, management, engineering, planning, statistics and economics collections.
 
 Build and serve the site locally with Node.js 22+:
 
@@ -16,6 +16,10 @@ npm run serve:site
 ```
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Economics collection enrichment
+
+All 116 Economics-tagged concepts now include expanded explanations, mechanisms, practical examples, limitations, applications and reflective questions, with formulas where useful. Six cross-listed entries retain their existing content; 110 receive new editorial material. Sixty-two adjustable teaching models illustrate opportunity cost, voting, productivity, monetary identities, inequality, market concentration, game theory, growth, price and risk models. Forty-eight individually drafted conceptual diagrams cover institutional, historical, normative and qualitative mechanisms. Numerical inputs and outputs are hypothetical, not forecasts or individualized financial or legal guidance. Distinguish exact theorem conditions, empirical regularities, historical doctrines and contested hypotheses. Original identifiers, relations, provenance and source records are retained; new editorial content remains draft for independent review.
 
 ### Statistics collection enrichment
 

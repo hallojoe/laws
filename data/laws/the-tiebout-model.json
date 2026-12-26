@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Residents sort themselves among competing local governments by moving to the community whose bundle of public goods and taxes best matches their preferences.",
+  "statement": "The Tiebout model suggests that mobile households may sort among jurisdictions offering different local public-service and tax bundles under restrictive assumptions.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tiebout-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Tiebout's model treats residential choice as a potential way to reveal preferences for local public goods. Households compare bundles of services, taxes and location, and communities respond to demand. The idealized mechanism relies on mobility, information and limited spillovers.",
+  "mechanism": [
+    "Households choose jurisdictions based on the relative value of service and tax bundles.",
+    "Migration changes the demand and fiscal composition of communities, potentially sorting preferences."
+  ],
+  "examples": [
+    {
+      "title": "Fictional town choice",
+      "description": "One town offers more library and recreation services with higher taxes, another fewer services at lower taxes. Households may value these bundles differently."
+    },
+    {
+      "title": "Mobility constraint",
+      "description": "A household's work location, housing costs or caregiving needs can prevent moving to its preferred bundle despite clear preferences."
+    }
+  ],
+  "limitations": [
+    "Mobility and information are unequal; housing prices, exclusion, employment and spillovers complicate the mechanism.",
+    "Sorting can produce segregation or inequality, so efficiency and fairness cannot be assumed."
+  ],
+  "applications": [
+    "Assess service bundles, housing, ability to move, spillovers and inclusion when studying local choice."
+  ],
+  "questions": [
+    "Can households genuinely choose between jurisdictions without prohibitive constraints?"
+  ],
+  "visualizationId": "economics-the-tiebout-model"
 }

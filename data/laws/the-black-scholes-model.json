@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A European option’s price can be derived from the underlying asset’s price, strike, volatility, time to expiry, and the risk-free rate.",
+  "statement": "The Black–Scholes model derives a theoretical European option value under specified continuous-time market and asset-price assumptions.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-black-scholes-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model links option value to the underlying price, strike, time to expiry, volatility and risk-free rate using a replicating-portfolio argument. An option is a contingent payoff, and its theoretical value depends on the mathematical model rather than on a prediction of realized returns.",
+  "mechanism": [
+    "A continuously rebalanced hedge and no-arbitrage reasoning produce a pricing equation under idealized assumptions.",
+    "With lognormal diffusion, constant volatility and rates, the European call has a closed-form expression for a non-dividend-paying underlying."
+  ],
+  "examples": [
+    {
+      "title": "Course exercise",
+      "description": "A toy claim pays the positive difference between a final asset value and a strike. A pricing model compares its theoretical value under different assumed volatilities."
+    },
+    {
+      "title": "Model risk",
+      "description": "Two fictional contracts with identical payoff and expiry can have different estimated model values if their assumed volatility inputs differ."
+    }
+  ],
+  "limitations": [
+    "Real markets have transaction costs, jumps, changing volatility, dividends and liquidity constraints; European exercise differs from early-exercise options.",
+    "The result is a model price, not a guaranteed sale price, expected profit or recommendation to trade derivatives."
+  ],
+  "applications": [
+    "Use the equation to understand parameter sensitivity and model assumptions, not as a standalone trading decision."
+  ],
+  "questions": [
+    "Which input and idealization account for the difference between a model price and an observed quote?"
+  ],
+  "formula": {
+    "notation": "C = S N(d₁) − K exp(−rT) N(d₂); d₁=[ln(S/K)+(r+σ²/2)T]/(σ√T); d₂=d₁−σ√T",
+    "description": "Non-dividend-paying European call, S,K,σ,T>0, constant r and σ, idealized continuous-time market; N is normal CDF."
+  },
+  "visualizationId": "economics-the-black-scholes-model"
 }

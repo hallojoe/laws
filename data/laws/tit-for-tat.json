@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Start by cooperating, then do whatever the other did last.",
+  "statement": "Tit for tat is a repeated-game strategy that begins with cooperation and subsequently mirrors the other player's previous action.",
   "origin": {
     "year": 1981,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/tit-for-tat/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In an iterated two-action game, the strategy embodies a simple reciprocity rule. It performed well in particular simulated tournaments, but its success depends on game payoffs, opponent mix, error rates and horizon. Mirroring errors can create persistent retaliatory loops, so it is not universally optimal.",
+  "mechanism": [
+    "Initial cooperation allows reciprocal cooperation when the other participant does likewise.",
+    "Each next action responds to the prior observed action, making the strategy transparent but vulnerable to observation errors."
+  ],
+  "examples": [
+    {
+      "title": "Toy rounds",
+      "description": "Two fictional software teams exchange compatible updates. A reciprocal rule mirrors last round's participation in a stylized repeated point game."
+    },
+    {
+      "title": "Mistaken signal",
+      "description": "A one-time recorded noncooperation causes alternating responses in a toy sequence, illustrating why error correction or communication may matter."
+    }
+  ],
+  "limitations": [
+    "Exact tournament performance depends on opponent strategies, payoff matrices, repetition and noise.",
+    "In human relationships, rigid retaliation can be counterproductive; consent, context and constructive dialogue matter."
+  ],
+  "applications": [
+    "Compare repeated strategies under explicit simulation assumptions including observation error."
+  ],
+  "questions": [
+    "Would a mistaken or ambiguous action trigger a damaging sequence of reciprocal responses?"
+  ],
+  "formula": {
+    "notation": "a_t=b_{t−1} for t>1; a₁=cooperate",
+    "description": "Formal two-action tit-for-tat rule in an abstract repeated game."
+  },
+  "visualizationId": "economics-tit-for-tat"
 }

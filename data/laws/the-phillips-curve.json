@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "When unemployment is low, inflation tends to run high, and the reverse.",
+  "statement": "The Phillips curve describes a conditional empirical relationship among inflation, economic slack, expectations and shocks, not a stable permanent trade-off.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -29,7 +29,8 @@
   "sourceIds": [
     "src-4d7ae95f61a40f65",
     "src-c88e3f91bf51e7df",
-    "src-893c721d58c29adf"
+    "src-893c721d58c29adf",
+    "src-acc5bdda4f669287"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-phillips-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The original relation examined wage inflation and unemployment, while later models relate price inflation to expected inflation, slack and supply shocks. The slope and stability depend on institutional and policy regimes and the type of shocks affecting the economy.",
+  "mechanism": [
+    "A tight labor market can create wage and price pressure under some conditions.",
+    "Expectations, energy prices, productivity and other supply shocks can shift inflation at a given degree of slack."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "With expected inflation fixed at 2% and a 0.5 slope, a two-point unemployment gap lowers modeled inflation by one percentage point in an illustrative equation."
+    },
+    {
+      "title": "Supply shock",
+      "description": "An input-price rise can shift inflation upward even while unemployment increases, violating a simple fixed inverse relation."
+    }
+  ],
+  "limitations": [
+    "The curve's slope and intercept vary, and slack and expectations are estimated imperfectly.",
+    "There is no general permanent inflation-unemployment trade-off; empirical associations are not necessarily causal."
+  ],
+  "applications": [
+    "Specify expected inflation, slack measure and shocks when interpreting observed inflation data."
+  ],
+  "questions": [
+    "Is the economy moving along a conditional curve, or has the curve shifted?"
+  ],
+  "formula": {
+    "notation": "π=πᵉ−κ(u−u*)+s",
+    "description": "Illustrative expectations-augmented specification with slope κ and supply shock s."
+  },
+  "visualizationId": "economics-the-phillips-curve"
 }

@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Let the buyer beware: inspect before you buy, for the risk of hidden defects is yours.",
+  "statement": "Buyer beware describes a historical allocation of responsibility for inspecting purchases, subject to applicable disclosure duties, warranties and consumer protections.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/caveat-emptor/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Caveat emptor highlights information asymmetry at purchase. The classical doctrine may allocate certain discoverable risks to buyers, but actual rights depend on law, contractual terms and the nature of the sale, not on the maxim alone.",
+  "mechanism": [
+    "Inspection can reduce uncertainty about observable condition before an exchange.",
+    "Seller disclosure duties and warranties can change which party bears the risk of defects."
+  ],
+  "examples": [
+    {
+      "title": "Secondhand furniture",
+      "description": "A fictional buyer checks dimensions, condition and written terms before buying a used desk; inspection helps identify visible damage."
+    },
+    {
+      "title": "Software procurement",
+      "description": "A buyer evaluates a demo, accessibility and support terms instead of assuming every required feature is included."
+    }
+  ],
+  "limitations": [
+    "Consumer protection, concealment, fraud and warranty rules can override or limit the doctrine.",
+    "No general legal conclusion follows for a particular jurisdiction, product or transaction."
+  ],
+  "applications": [
+    "Compare independent information and written obligations; seek qualified local advice where rights matter."
+  ],
+  "questions": [
+    "Which risks are visible during inspection, and which depend on disclosure or applicable law?"
+  ],
+  "visualizationId": "economics-caveat-emptor"
 }

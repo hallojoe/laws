@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Asset prices already reflect all available information, so you can't reliably beat the market.",
+  "statement": "Market efficiency hypotheses propose that asset prices reflect specified information sets sufficiently that predictable excess returns are difficult to obtain under a corresponding pricing model.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-efficient-market-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The efficient-market hypothesis has weak, semi-strong and strong forms referring to different information sets. It concerns information incorporation and risk-adjusted predictability, not the claim that prices are always correct or that all investors have identical results.",
+  "mechanism": [
+    "Competition among traders can incorporate information into prices as it becomes available.",
+    "Testing anomalies jointly tests an expected-return model, transaction costs and the specified information set."
+  ],
+  "examples": [
+    {
+      "title": "News example",
+      "description": "A fictional company's public announcement changes expected future payments, and prices may react quickly; the unexpected component matters rather than the announcement's existence alone."
+    },
+    {
+      "title": "Historical analysis",
+      "description": "Researchers test whether a predeclared signal predicts net risk-adjusted returns in fresh data instead of treating an in-sample pattern as proof."
+    }
+  ],
+  "limitations": [
+    "Information is costly, trading is imperfect and limits to arbitrage can persist; different forms have different empirical support.",
+    "Predictability and profitability are not identical, and a failure may reflect the risk model or data-mining rather than inefficiency alone."
+  ],
+  "applications": [
+    "Define the information set, benchmark, costs and independent evaluation period when studying market efficiency."
+  ],
+  "questions": [
+    "What information was available at the time, and what risk and cost benchmark defines excess returns?"
+  ],
+  "visualizationId": "economics-the-efficient-market-hypothesis"
 }

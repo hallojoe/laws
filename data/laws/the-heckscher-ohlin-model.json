@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Countries export goods that intensively use their locally abundant factor of production and import goods intensive in their scarce factors.",
+  "statement": "The Heckscher–Ohlin framework explains possible trade patterns through relative factor endowments and differences in factor intensity across industries.",
   "origin": {
     "year": 1933,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-heckscher-ohlin-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model is a general-equilibrium structure in which goods require different combinations of labor, capital or other factors. Under standard conditions, differences in relative endowments influence production costs and relative autarky prices, giving rise to trade.",
+  "mechanism": [
+    "Relative factor abundance affects factor prices in the model.",
+    "Goods intensive in a locally abundant factor can have lower relative production costs, creating a trade motive."
+  ],
+  "examples": [
+    {
+      "title": "Toy economies",
+      "description": "One country is relatively capital-abundant, another labor-abundant; a capital-intensive good and a labor-intensive good may display different autarky prices."
+    },
+    {
+      "title": "Technology contrast",
+      "description": "An economy with abundant labor also has more productive capital technology. Differences in productivity may change predicted trade patterns beyond factor endowments."
+    }
+  ],
+  "limitations": [
+    "Identical technology, preferences, competitive markets and absence of factor-intensity reversal are important standard assumptions.",
+    "Transport costs, international factor mobility, supply chains, policy and productivity differences complicate empirical patterns."
+  ],
+  "applications": [
+    "Compare relative, not absolute, endowments and goods' factor intensities before applying the model."
+  ],
+  "questions": [
+    "Are factor abundance and factor intensity defined consistently across the compared economies?"
+  ],
+  "visualizationId": "economics-the-heckscher-ohlin-model"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The future's pull weakens sharply up close and gently far off, so plans flip.",
+  "statement": "A hyperbolic discount function assigns disproportionately greater weight to near-term rewards than an exponential discount function with constant proportional decay.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -44,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hyperbolic-discounting/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hyperbolic discounting models time preferences that may generate reversals: two delayed options can be ranked differently as both become imminent. It is an explanatory model for some intertemporal choices, not a claim that everyone values the future in the same way.",
+  "mechanism": [
+    "A simple hyperbolic factor 1/(1+kt) falls quickly near the present and more slowly at long delays.",
+    "As the choice date approaches, the relative discount between two outcomes changes, enabling a preference reversal."
+  ],
+  "examples": [
+    {
+      "title": "Project milestone",
+      "description": "A learner chooses immediate leisure over a task reward tomorrow but, a week earlier, intended to choose the larger delayed task reward."
+    },
+    {
+      "title": "Token experiment",
+      "description": "A fictional choice offers 10 points now or 15 next week; the same options shifted several weeks forward may be ranked differently by the model."
+    }
+  ],
+  "limitations": [
+    "Observed choices may also reflect uncertainty, liquidity constraints, deadlines or changing information.",
+    "Parameter estimates vary across people and tasks; hyperbolic discounting is not a diagnosis or normative standard."
+  ],
+  "applications": [
+    "Compare choices at multiple delays and identify whether constraints or changing information explain apparent inconsistency."
+  ],
+  "questions": [
+    "Why does the ranking change when identical relative delays are shifted in time?"
+  ],
+  "formula": {
+    "notation": "D(t)=1/(1+kt), k≥0",
+    "description": "One hyperbolic discount model; t measured in the stated time unit. Discounted value = reward × D(t)."
+  },
+  "visualizationId": "economics-hyperbolic-discounting"
 }

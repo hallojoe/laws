@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Beyond some tax rate, raising it further brings in less revenue, not more.",
+  "statement": "Tax revenue depends on both tax rates and taxable activity; in some models rising rates can eventually reduce revenue if the tax base contracts sufficiently.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-laffer-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Laffer curve illustrates that revenue is the product of a tax rate and its taxable base, which can respond to rates. A peak can arise in a model with a sufficiently declining base. Its location and even shape depend on the tax, behavioral elasticities and enforcement.",
+  "mechanism": [
+    "Holding the base fixed, a higher rate raises revenue proportionally.",
+    "Participation, reporting, avoidance and activity responses can shrink the base; sufficiently strong responses can offset the higher rate."
+  ],
+  "examples": [
+    {
+      "title": "Toy model",
+      "description": "With a hypothetical base of 100−100t and a rate t between zero and one, revenue t×(100−100t) peaks at t=0.5 by construction."
+    },
+    {
+      "title": "Alternative model",
+      "description": "If the fictional base stays fixed across ordinary rates, revenue rises with the rate throughout that range, demonstrating dependence on assumptions."
+    }
+  ],
+  "limitations": [
+    "Actual taxable bases need not vanish at a 100% rate; tax systems are complex and heterogeneous.",
+    "Revenue maximization is not necessarily welfare maximization; the model cannot determine real tax policy without evidence."
+  ],
+  "applications": [
+    "Estimate behavioral base responses and distinguish revenue objectives from distribution and welfare."
+  ],
+  "questions": [
+    "What empirical response of the taxable base would be required for a rate reduction to raise revenue?"
+  ],
+  "formula": {
+    "notation": "R(t)=t B(t)",
+    "description": "For differentiable B, local peak may satisfy B(t)+t B′(t)=0; illustrative, not policy prescription."
+  },
+  "visualizationId": "economics-the-laffer-curve"
 }

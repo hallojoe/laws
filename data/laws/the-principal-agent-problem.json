@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "When one person acts for another whose interests differ and whose watching is imperfect, the agent may serve themselves.",
+  "statement": "Delegation can create incentive and information problems when an agent's interests or knowledge differ from those of the principal.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principal-agent-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The principal-agent framework studies contracts and governance when one party acts on behalf of another. Hidden information or effort makes it difficult to align decisions with the principal's intended outcome. It covers moral hazard, adverse selection and monitoring costs, not simply bad intentions.",
+  "mechanism": [
+    "The agent may observe actions or conditions that the principal cannot fully verify.",
+    "Compensation, monitoring and accountability affect which outcomes are attractive, and incomplete contracts leave residual discretion."
+  ],
+  "examples": [
+    {
+      "title": "Procurement",
+      "description": "A fictional agent chooses a supplier; a bonus based solely on purchase price omits quality or maintenance costs borne by the principal."
+    },
+    {
+      "title": "Service delivery",
+      "description": "A manager rewards rapid case closure; workers may prioritize easily completed tasks, prompting a broader outcome measure and feedback."
+    }
+  ],
+  "limitations": [
+    "Agents and principals can share objectives and possess useful professional discretion; monitoring itself can create burdens and distortions.",
+    "Perfect alignment may be infeasible, and multiple principals or stakeholder goals complicate the model."
+  ],
+  "applications": [
+    "Clarify desired outcomes, information gaps, incentive measures and constructive accountability."
+  ],
+  "questions": [
+    "Does the performance measure reward the outcome that the principal actually values?"
+  ],
+  "visualizationId": "economics-the-principal-agent-problem"
 }

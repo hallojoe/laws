@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "When expected inflation rises, nominal interest rates rise with it, leaving the real return unchanged.",
+  "statement": "The Fisher effect hypothesizes that sustained changes in expected inflation tend to be reflected in nominal interest rates if the equilibrium real rate is unchanged.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fisher-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Fisher effect is a behavioral or equilibrium proposition about nominal rates adjusting to expected inflation. It should be distinguished from the exact mathematical relation among nominal, inflation and real purchasing-power returns. Real rates and expectations can change together in practice.",
+  "mechanism": [
+    "A lender or borrower cares about purchasing power rather than nominal units alone.",
+    "If expected inflation changes while equilibrium expected real return stays fixed, nominal rates must adjust to preserve that return."
+  ],
+  "examples": [
+    {
+      "title": "Toy price model",
+      "description": "With a fixed hypothetical real rate of 2%, increasing expected inflation from 1% to 3% raises the corresponding nominal rate from 3.02% to 5.06%."
+    },
+    {
+      "title": "Historical comparison",
+      "description": "A researcher compares nominal rates with survey-based inflation expectations, controlling policy and risk premia instead of assuming exact one-for-one adjustment."
+    }
+  ],
+  "limitations": [
+    "Expected inflation is unobservable directly and can differ from realized inflation; real rates and risk premia vary.",
+    "Short-run policy, contracts and economic shocks can prevent full adjustment, so the effect is not a mechanical causal guarantee."
+  ],
+  "applications": [
+    "Separate expected from realized inflation and verify the assumption of a stable real equilibrium rate."
+  ],
+  "questions": [
+    "Is the real rate being held fixed, and what measure of expected inflation is used?"
+  ],
+  "formula": {
+    "notation": "i=(1+r)(1+πᵉ)−1",
+    "description": "Conditional deterministic benchmark with fixed real rate r and expected inflation πᵉ; approximate i≈r+πᵉ for low rates."
+  },
+  "visualizationId": "economics-the-fisher-effect"
 }

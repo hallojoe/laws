@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Settlements form a hierarchy of central places whose hexagonal market areas are set by each good's threshold demand and maximum travel range.",
+  "statement": "An idealized settlement hierarchy can arise from goods with different minimum viable demand and maximum consumer travel distances.",
   "origin": {
     "year": 1933,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/central-place-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Central place theory models how settlements serve surrounding markets. Frequently used goods support smaller local centers, while specialized services need larger catchments. Hexagonal service areas emerge in an idealized uniform plane rather than describing every actual settlement.",
+  "mechanism": [
+    "Threshold demand is the minimum customer base needed to sustain an activity.",
+    "Range is the maximum distance customers are willing or able to travel, affected by cost and service frequency."
+  ],
+  "examples": [
+    {
+      "title": "Local grocery",
+      "description": "A neighborhood shop can rely on many frequent nearby purchases, whereas a specialist store may draw customers from several towns."
+    },
+    {
+      "title": "Public services",
+      "description": "A fictional district supports local libraries and fewer regional archives, which need larger catchments for specialized services."
+    }
+  ],
+  "limitations": [
+    "The classical geometry assumes homogeneous terrain, population and transport; real barriers and networks alter catchments.",
+    "Digital access, economies of scale and historical institutions complicate the hierarchy."
+  ],
+  "applications": [
+    "Map actual travel times and population thresholds instead of imposing ideal hexagons on a region."
+  ],
+  "questions": [
+    "Which services need larger demand thresholds and which constraints shape their ranges?"
+  ],
+  "visualizationId": "economics-central-place-theory"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Long periods of financial stability encourage rising leverage and risk-taking that eventually produce a sudden, self-reinforcing collapse in asset values.",
+  "statement": "A Minsky moment describes a rapid reversal in financial conditions after a period in which leverage and fragile financing have accumulated.",
   "origin": {
     "year": 1998,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-minsky-moment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Minsky's financial instability hypothesis suggests that sustained stability can change incentives and financing structures, making a system vulnerable to shocks. The later reversal may involve refinancing stress, asset-price declines and balance-sheet feedback. It is an explanatory framework, not a reliable crisis-timing rule.",
+  "mechanism": [
+    "Favorable conditions and confidence may encourage greater borrowing or reliance on refinancing.",
+    "Losses and funding pressure can lead to forced deleveraging and falling values, which worsen other balance sheets."
+  ],
+  "examples": [
+    {
+      "title": "Toy firm balance sheet",
+      "description": "An invented firm finances 80 of 100 asset units with debt. A reduction in asset value from 100 to 90 halves its equity cushion, illustrating leverage sensitivity."
+    },
+    {
+      "title": "Systemic comparison",
+      "description": "Several fictional institutions face a common funding shock; simultaneous adjustments may amplify the effect relative to one institution adjusting alone."
+    }
+  ],
+  "limitations": [
+    "Leverage is not necessarily destabilizing, and the timing, trigger and scale of reversals cannot be inferred from the concept alone.",
+    "Regulation, liquidity facilities, contracts and diversification affect outcomes; empirical diagnosis needs detailed balance sheets."
+  ],
+  "applications": [
+    "Distinguish debt exposure, liquidity, funding maturity and asset-value sensitivity when analyzing instability."
+  ],
+  "questions": [
+    "Which obligations require refinancing, and how would a common shock change balance-sheet buffers?"
+  ],
+  "formula": {
+    "notation": "Equity = assets − liabilities",
+    "description": "Simple balance-sheet identity, not a model that predicts crises."
+  },
+  "visualizationId": "economics-the-minsky-moment"
 }

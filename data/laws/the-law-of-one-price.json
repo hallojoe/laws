@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "In a frictionless market, the same good can have only one price.",
+  "statement": "Identical tradable goods should have the same price in comparable currency terms when arbitrage is frictionless and markets are integrated.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -43,7 +43,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-one-price/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of one price is an idealized arbitrage benchmark. If a truly identical good can be transferred without cost or restriction, a persistent price difference creates a potential exchange opportunity, which can help align prices. Real differences can reflect frictions rather than market failure.",
+  "mechanism": [
+    "Price comparisons must refer to identical quality, delivery terms, time and currency.",
+    "Transportation, taxes, search costs and restrictions can create a range in which prices differ without profitable arbitrage."
+  ],
+  "examples": [
+    {
+      "title": "Toy merchants",
+      "description": "A standardized part costs 100 units in city A and 108 in city B. If moving it costs 10, the apparent difference does not cover the transport cost."
+    },
+    {
+      "title": "Digital goods",
+      "description": "Two identical licenses may have different prices because contractual geographic restrictions prevent resale, even if delivery is technically inexpensive."
+    }
+  ],
+  "limitations": [
+    "Goods may differ in quality, availability and warranties; comparison errors can mimic price gaps.",
+    "Transaction costs, segmentation and exchange-rate risk limit equalization; the principle is not a trading recommendation."
+  ],
+  "applications": [
+    "Normalize currency, quality and delivery conditions and account for frictions before interpreting price differences."
+  ],
+  "questions": [
+    "Are prices actually comparable, and which expenses would have to be paid to transfer the good?"
+  ],
+  "formula": {
+    "notation": "Converted price gap = P_B−eP_A",
+    "description": "Comparable units with conversion factor e; frictionless benchmark gap zero, otherwise compare actual frictions."
+  },
+  "visualizationId": "economics-the-law-of-one-price"
 }

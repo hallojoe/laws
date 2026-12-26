@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "How a government funds its spending, by taxes now or borrowing to be repaid later, makes no difference to the economy.",
+  "statement": "Under restrictive assumptions, the timing of lump-sum taxes versus debt finance for a fixed path of government spending may not change private consumption.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/ricardian-equivalence/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ricardian equivalence is a benchmark intertemporal model. Forward-looking households may treat debt-financed tax reductions as future tax liabilities and increase saving by the same amount, leaving demand unchanged. The proposition is not a general claim that fiscal policy has no effects.",
+  "mechanism": [
+    "Government borrowing implies future financing under the intertemporal budget constraint.",
+    "Households that fully internalize future taxes adjust saving to offset a tax timing change."
+  ],
+  "examples": [
+    {
+      "title": "Toy budget",
+      "description": "A fixed public spending plan replaces a current 100-unit tax with borrowing. A household that anticipates equivalent present-value future taxes saves the 100-unit reduction."
+    },
+    {
+      "title": "Liquidity constraint",
+      "description": "A fictional household with limited access to credit may spend part of a tax reduction, violating the model's full offset assumption."
+    }
+  ],
+  "limitations": [
+    "Liquidity constraints, finite horizons, uncertainty, unequal tax burdens and distortionary taxes weaken equivalence.",
+    "Changing spending, tax structure or sovereign risk is distinct from changing timing under the same spending path."
+  ],
+  "applications": [
+    "Use the proposition to identify assumptions behind predictions of fiscal multipliers, not to assume an offset."
+  ],
+  "questions": [
+    "Will households both anticipate and be able to save against their future tax burden?"
+  ],
+  "formula": {
+    "notation": "Private saving change = current tax reduction",
+    "description": "Full-offset benchmark for fixed public spending and restrictive equivalence assumptions."
+  },
+  "visualizationId": "economics-ricardian-equivalence"
 }

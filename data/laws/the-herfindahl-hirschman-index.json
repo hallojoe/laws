@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The Herfindahl-Hirschman Index measures market concentration as the sum of the squared market shares of all firms in an industry.",
+  "statement": "The Herfindahl–Hirschman Index sums squared market shares, assigning more weight to larger participants.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-32a25235c7e566ef",
-    "src-e25d7ce64e435b24"
+    "src-e25d7ce64e435b24",
+    "src-81dbdbbf457fb5d7"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-herfindahl-hirschman-index/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "HHI is used to summarize market concentration. With shares expressed as percentages it ranges toward zero for many very small firms and reaches 10,000 for a monopoly. It captures both number and distribution of firm shares, but depends on how the market is defined.",
+  "mechanism": [
+    "Squaring shares makes a large firm contribute disproportionately relative to smaller firms.",
+    "A hypothetical merger of firms with shares a and b increases HHI by 2ab if other shares remain unchanged."
+  ],
+  "examples": [
+    {
+      "title": "Toy concentration",
+      "description": "Four equally sized firms have HHI 4×25²=2,500. Shares 40,30,20,10 give 3,000."
+    },
+    {
+      "title": "Merger calculation",
+      "description": "Two invented firms with 20% and 10% share combine while all other shares stay fixed; the change in HHI is 400 points."
+    }
+  ],
+  "limitations": [
+    "A market definition, period and share measure are required; entry, quality, buyer power and substitutes matter.",
+    "Competition law and enforcement thresholds vary by jurisdiction and time; HHI alone does not determine legality."
+  ],
+  "applications": [
+    "Use HHI as a descriptive concentration metric together with market-definition and competitive-effects evidence."
+  ],
+  "questions": [
+    "How would the concentration change if the market boundary or share measure changed?"
+  ],
+  "formula": {
+    "notation": "HHI=Σ s_i²; ΔHHI=2ab",
+    "description": "For percentage shares totaling 100; merger arithmetic assumes other shares fixed."
+  },
+  "visualizationId": "economics-the-herfindahl-hirschman-index"
 }

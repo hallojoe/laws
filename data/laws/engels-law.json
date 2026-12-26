@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The richer a household, the smaller the share of its budget spent on food.",
+  "statement": "As household income rises, the share of expenditure devoted to food tends to decline, although absolute food expenditure may rise.",
   "origin": {
     "year": 1857,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/engels-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Engel's law is an empirical regularity about budget composition. Food spending can rise with resources but less than proportionally, allowing additional expenditure on other goods and services. It is a useful distinction between absolute amounts and shares.",
+  "mechanism": [
+    "A spending share divides food expenditure by total expenditure, not necessarily reported income.",
+    "If food expenditure grows less than proportionally with total expenditure, the share falls."
+  ],
+  "examples": [
+    {
+      "title": "Budget comparison",
+      "description": "A hypothetical household spends 40 of 100 units on food; another spends 60 of 200. Absolute food expenditure rises, but the share falls from 40% to 30%."
+    },
+    {
+      "title": "Price change",
+      "description": "A rise in local food prices can raise the food budget share even when income is stable; separating prices from income matters."
+    }
+  ],
+  "limitations": [
+    "Household size, food prices, preferences and geography affect the observed pattern.",
+    "The pattern is not dietary guidance, a universal threshold or proof of well-being from the share alone."
+  ],
+  "applications": [
+    "Compare expenditure shares and absolute expenditure, adjusting for household size and prices where appropriate."
+  ],
+  "questions": [
+    "Is food spending rising in absolute terms but falling as a share of the total?"
+  ],
+  "formula": {
+    "notation": "Food share = food expenditure / total expenditure",
+    "description": "For a positive total budget; an empirical tendency, not a fixed relationship."
+  },
+  "visualizationId": "economics-engels-law"
 }

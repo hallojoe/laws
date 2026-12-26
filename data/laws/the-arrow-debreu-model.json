@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The Arrow–Debreu model proves that, given convex preferences, convex production sets, and complete competitive markets, a general equilibrium price vector exists.",
+  "statement": "Under specified regularity conditions, a competitive general-equilibrium model with complete markets admits a price and allocation equilibrium.",
   "origin": {
     "year": 1954,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-arrow-debreu-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Arrow–Debreu framework represents goods by type, time and state, with consumers, firms and budgets linked through prices. Its existence result shows that decentralized choices can be mutually consistent under mathematical assumptions, rather than predicting any actual economy's equilibrium or its stability.",
+  "mechanism": [
+    "Consumers maximize preferences subject to budget constraints while firms maximize profits over feasible production sets.",
+    "At an equilibrium, aggregate supplies and demands match; fixed-point arguments establish existence under suitable conditions."
+  ],
+  "examples": [
+    {
+      "title": "Two-good economy",
+      "description": "In a toy exchange model, relative prices adjust the feasible consumption bundles of two people until total demand matches endowments."
+    },
+    {
+      "title": "Contingent claims",
+      "description": "An abstract market distinguishes delivery of a good in different future states, illustrating what complete contingent markets mean."
+    }
+  ],
+  "limitations": [
+    "Existence requires careful assumptions such as continuity, convexity and adequate endowments; real markets can be incomplete.",
+    "Existence does not imply uniqueness, convergence, fairness or empirical accuracy."
+  ],
+  "applications": [
+    "Specify preferences, technologies, endowments and market completeness when interpreting a general-equilibrium model."
+  ],
+  "questions": [
+    "Which existence assumptions fail or become uncertain in the market being studied?"
+  ],
+  "visualizationId": "economics-the-arrow-debreu-model"
 }

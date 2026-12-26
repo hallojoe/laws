@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A rise in the relative price of a good raises the real return to the factor used intensively in producing it, and lowers the real return to the other factor.",
+  "statement": "In the standard two-good, two-factor competitive trade model with both goods produced, a rise in a good's relative price raises the real return to its intensive factor and lowers the real return to the other.",
   "origin": {
     "year": 1941,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stolper-samuelson-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Stolper–Samuelson theorem connects goods prices to factor rewards through zero-profit conditions. With fixed technologies and factor-intensity ordering, a relative price change has magnified effects on factor prices, measured in terms of both goods. It explains a possible distributional consequence of trade models.",
+  "mechanism": [
+    "Competitive goods prices equal unit input costs under the model.",
+    "A rise in one good's relative price shifts wage and rental rates consistent with both active sectors; the intensive factor gains in real terms."
+  ],
+  "examples": [
+    {
+      "title": "Toy sectors",
+      "description": "A labor-intensive product and capital-intensive product have fixed input coefficients; raising the relative price of the first increases the modeled wage and reduces the rental rate in the interior solution."
+    },
+    {
+      "title": "Distributional question",
+      "description": "A trade-price shock can affect households differently based on their factor income, even where aggregate consumption opportunities improve."
+    }
+  ],
+  "limitations": [
+    "The result depends on two factors, two goods, competitive prices, factor mobility within countries and interior production.",
+    "Skill heterogeneity, multiple goods, technology differences, institutions and mobility constraints change real-world distributional effects."
+  ],
+  "applications": [
+    "Use factor-cost equations to examine modeled gains and losses and report additional real-world constraints."
+  ],
+  "questions": [
+    "Which factor is relatively intensive in the product whose relative price changed?"
+  ],
+  "formula": {
+    "notation": "P_X=2w+r; P_Y=w+2r",
+    "description": "Illustrative fixed input coefficients; w=(2P_X−P_Y)/3, r=(2P_Y−P_X)/3, with positive factor prices."
+  },
+  "visualizationId": "economics-the-stolper-samuelson-theorem"
 }

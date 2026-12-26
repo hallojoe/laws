@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Countries rich in oil and minerals often grow slower, govern worse, and stay poorer than resource-poor ones.",
+  "statement": "The resource curse is a debated empirical hypothesis that natural-resource abundance or dependence can be associated with weaker development or institutions under some conditions.",
   "origin": {
     "year": 1993,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-resource-curse/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Large resource revenues can create opportunities for investment but also expose economies to volatile income, rent capture, conflict and sectoral concentration. Outcomes depend strongly on governance, institutions, diversification and whether abundance or dependence is being measured.",
+  "mechanism": [
+    "Concentrated rents and volatile revenues may alter political incentives and public budgets.",
+    "Boom-related relative-price changes and sectoral concentration can reduce resilience under some conditions."
+  ],
+  "examples": [
+    {
+      "title": "Toy fiscal dependence",
+      "description": "A fictional country finances much of its recurrent public budget from a volatile commodity; a price downturn exposes the dependence."
+    },
+    {
+      "title": "Comparative institutions",
+      "description": "Two resource-rich economies use revenue and governance arrangements differently, potentially leading to different public investment and diversification outcomes."
+    }
+  ],
+  "limitations": [
+    "Resource abundance is not a destiny; selection, measurement, geography and institutional differences complicate causal research.",
+    "Income, environmental costs, distribution and governance are distinct outcomes; no simple resource ranking follows."
+  ],
+  "applications": [
+    "Distinguish abundance from dependence and examine revenue volatility, institutions and alternative explanations."
+  ],
+  "questions": [
+    "Does the evidence identify a resource effect or a correlated institutional and historical condition?"
+  ],
+  "visualizationId": "economics-the-resource-curse"
 }

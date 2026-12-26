@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "An overpriced asset can still be profitably bought if a \"greater fool\" is later willing to pay an even higher price for it.",
+  "statement": "A speculative price can depend on expectations of resale to later buyers rather than on the underlying stream of benefits.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-greater-fool-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The greater-fool idea is a characterization of speculative reasoning, not a method for earning returns. When price justification relies exclusively on somebody else accepting a higher price, valuation becomes fragile to changes in demand and expectations.",
+  "mechanism": [
+    "A buyer may value an item by expected resale rather than its use or cash flows.",
+    "If resale demand fails to materialize, the premise collapses; liquidity and uncertainty matter."
+  ],
+  "examples": [
+    {
+      "title": "Collectible example",
+      "description": "A fictional collectible's price increases despite unchanged enjoyment value because buyers expect others to pay more later. A demand reversal exposes that assumption."
+    },
+    {
+      "title": "Model comparison",
+      "description": "A researcher distinguishes a valuation based on expected service or cash flows from one based only on continued price appreciation."
+    }
+  ],
+  "limitations": [
+    "A price increase does not itself prove a speculative bubble; beliefs about fundamentals may legitimately change.",
+    "The concept is descriptive and contested in application, not investment or trading guidance."
+  ],
+  "applications": [
+    "Ask which underlying benefits support a valuation and what alternative explanations could account for the price."
+  ],
+  "questions": [
+    "Would the valuation make sense without anticipated resale to another buyer?"
+  ],
+  "visualizationId": "economics-the-greater-fool-theory"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A one-point rise in unemployment goes with output falling roughly two percent below its potential.",
+  "statement": "Okun's law describes an empirical negative relationship between changes or gaps in unemployment and real output, with coefficients that vary across economies and time.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/okuns-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Okun studied how output and employment fluctuate together. When production is above trend, labor demand may rise; when it falls, unemployment can rise. Difference and gap versions use different variables, and no fixed multiplier follows from the name of the law.",
+  "mechanism": [
+    "Output can change through employment, hours worked and labor productivity.",
+    "Labor force participation, hiring delays and sectoral composition change the strength of the relationship."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "Assume a fitted difference model where a one-point unemployment rise corresponds to two percentage points lower output growth relative to a benchmark; the coefficient is hypothetical."
+    },
+    {
+      "title": "Recovery comparison",
+      "description": "Two countries with similar output changes may experience different unemployment movements because of working-time arrangements and participation."
+    }
+  ],
+  "limitations": [
+    "Potential output and normal unemployment are estimated and can be revised.",
+    "Coefficients vary by country, era, model and shock; the association is not an invariant causal rule."
+  ],
+  "applications": [
+    "State which Okun specification, period and baseline are used and report uncertainty."
+  ],
+  "questions": [
+    "Am I comparing growth rates, changes in unemployment or deviations from estimated potential?"
+  ],
+  "formula": {
+    "notation": "Output gap (%) ≈ −β × unemployment gap (pp)",
+    "description": "Illustrative gap specification with fitted positive β; not a universal parameter."
+  },
+  "visualizationId": "economics-okuns-law"
 }

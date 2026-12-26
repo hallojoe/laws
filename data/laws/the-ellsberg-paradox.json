@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "People will pay to avoid unknown odds, preferring a known gamble even when it cannot be squared with any consistent belief.",
+  "statement": "People may prefer a choice with known probabilities over one with ambiguous probabilities in ways inconsistent with a single subjective expected-probability model.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ellsberg-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ellsberg's urn experiments distinguish risk, with specified probabilities, from ambiguity, where probability information is incomplete. A pattern of preferences across two choices can violate the sure-thing principle, motivating ambiguity-sensitive decision models.",
+  "mechanism": [
+    "Known and unknown color proportions produce different levels of uncertainty about event probabilities.",
+    "Choosing known odds in both paired comparisons can conflict with one additive subjective probability assignment."
+  ],
+  "examples": [
+    {
+      "title": "Urn puzzle",
+      "description": "A fictional urn contains 30 red balls and 60 black or yellow balls in unknown proportions. A participant prefers a red payoff to black, then prefers black-or-yellow to red-or-yellow."
+    },
+    {
+      "title": "Forecast comparison",
+      "description": "Two hypothetical suppliers have the same estimated reliability but one estimate comes from extensive testing and the other from sparse information; choices may reflect uncertainty about estimates."
+    }
+  ],
+  "limitations": [
+    "The pattern is not inevitable; preferences and elicitation methods vary.",
+    "Real decisions can involve incentives, uncertainty about model validity and learning, not just missing probabilities."
+  ],
+  "applications": [
+    "Separate known randomness from uncertainty about probability estimates, and compare paired choices consistently."
+  ],
+  "questions": [
+    "Is the outcome probability known, or am I uncertain about the probability itself?"
+  ],
+  "visualizationId": "economics-the-ellsberg-paradox"
 }

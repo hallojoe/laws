@@ -14,7 +14,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A luxury wanted more precisely because it costs more, since the high price is the point.",
+  "statement": "A Veblen good may exhibit increased demand over a price range because a high price itself provides a status signal or prestige value.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -53,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/veblen-good/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Veblen behavior distinguishes a price-dependent social benefit from ordinary substitution and income effects. For a luxury or positional good, a higher price could increase perceived exclusivity enough to outweigh reduced affordability for some buyers. This is a conditional behavioral hypothesis, not a general law of luxury demand.",
+  "mechanism": [
+    "Price can signal exclusivity, status or perceived quality in addition to its monetary cost.",
+    "If the added status utility dominates substitution effects over some range, ordinary demand may slope upward in that range."
+  ],
+  "examples": [
+    {
+      "title": "Toy accessory",
+      "description": "An invented luxury accessory is marketed as more exclusive at a higher price; researchers would need to separate its signaling effect from changed quality or scarcity."
+    },
+    {
+      "title": "Controlled choice",
+      "description": "A hypothetical study varies displayed price while holding the item and information constant to investigate whether valuation responds to prestige cues."
+    }
+  ],
+  "limitations": [
+    "Higher price and higher quantity can reflect demand shifts, supply changes or quality differences rather than a Veblen demand curve.",
+    "Status preferences vary and budget constraints still matter; the effect is not the same as a Giffen good's income mechanism."
+  ],
+  "applications": [
+    "Distinguish price signaling from quality, scarcity and income effects using appropriately controlled evidence."
+  ],
+  "questions": [
+    "Does price itself change perceived status holding product and availability constant?"
+  ],
+  "visualizationId": "economics-veblen-good"
 }

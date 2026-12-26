@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "People evaluate outcomes as gains and losses relative to a reference point, weighting losses roughly 1.5–2.5 times more heavily than equivalent gains.",
+  "statement": "Prospect theory models decisions under risk using reference-dependent values and transformed decision weights, often with greater sensitivity to losses than equal gains.",
   "origin": {
     "year": 1979,
     "yearPrecision": "reported",
@@ -44,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/prospect-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Prospect theory describes patterns that depart from expected utility over final wealth. Outcomes are coded relative to a reference point, gains and losses may have different slopes, and probability weighting can change how people evaluate uncertain prospects. Parameters depend on context and evidence.",
+  "mechanism": [
+    "Reference dependence makes the same final outcome feel like a gain or loss relative to different starting points.",
+    "Loss aversion, diminishing sensitivity and probability weighting are distinct mechanisms in common versions of the model."
+  ],
+  "examples": [
+    {
+      "title": "Project evaluation",
+      "description": "A fictional team evaluates a 10-point outcome differently depending on whether it expected 5 or 15 points; the final outcome is identical."
+    },
+    {
+      "title": "Token choices",
+      "description": "Participants repeatedly choose between known uncertain token outcomes. A fitted reference-dependent model can be compared with expected utility, rather than assuming a fixed loss-aversion ratio."
+    }
+  ],
+  "limitations": [
+    "Not all people or tasks exhibit loss aversion, and fitted values vary with elicitation methods.",
+    "Reference points and decision weights are model inputs, not objective measures of welfare or financial advice."
+  ],
+  "applications": [
+    "Identify the reference point and compare alternative decision models before explaining observed choice."
+  ],
+  "questions": [
+    "What counts as a gain or loss to the decision-maker, and what evidence supports that reference point?"
+  ],
+  "formula": {
+    "notation": "v(x)=x^a for x≥0; v(x)=−λ(−x)^a for x<0",
+    "description": "Illustrative simplified value function, 0<a≤1 and λ>0; full prospect theory also transforms probabilities."
+  },
+  "visualizationId": "economics-prospect-theory"
 }

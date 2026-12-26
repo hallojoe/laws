@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "People plan consumption and saving across their whole lifetime, saving during working years to fund stable consumption after retirement.",
+  "statement": "The life-cycle hypothesis models consumption and saving as choices over a lifetime subject to expected resources, preferences and borrowing constraints.",
   "origin": {
     "year": 1954,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-life-cycle-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Modigliani and Brumberg's framework treats consumption as related to lifetime resources rather than only current earnings. A person may smooth consumption across working and nonworking periods, accumulating or drawing down resources in a simplified model. Actual households face uncertainty and constraints.",
+  "mechanism": [
+    "The intertemporal budget connects lifetime income, initial assets and consumption across periods.",
+    "Preferences over consumption timing and expected future resources determine a desired path; liquidity constraints can prevent smoothing."
+  ],
+  "examples": [
+    {
+      "title": "Two-period model",
+      "description": "An invented person has income 40 in period one and 80 in period two. With no interest and equal desired consumption, the unconstrained model allocates 60 per period."
+    },
+    {
+      "title": "Constraint example",
+      "description": "If the same fictional person cannot borrow in period one, consumption of 60 is infeasible despite the equal-lifetime-resource model."
+    }
+  ],
+  "limitations": [
+    "Uncertain income, lifespan, health costs, bequests, pensions and credit constraints alter observed behavior.",
+    "The model is explanatory; it does not prescribe a retirement or savings decision for anyone."
+  ],
+  "applications": [
+    "Use simplified lifetime budgets to understand why observed spending may not track earnings one-for-one."
+  ],
+  "questions": [
+    "Which borrowing constraints and uncertain future resources are omitted from the model?"
+  ],
+  "formula": {
+    "notation": "Σ C_t/(1+r)^t ≤ W₀+Σ Y_t/(1+r)^t",
+    "description": "Stylized discounted lifetime budget at constant rate r with comparable periods and no omitted liabilities."
+  },
+  "visualizationId": "economics-the-life-cycle-hypothesis"
 }

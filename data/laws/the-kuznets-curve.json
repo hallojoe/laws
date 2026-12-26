@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "The Kuznets curve hypothesises that income inequality first rises then falls as a country’s economy develops, tracing an inverted U-shape.",
+  "statement": "The Kuznets curve hypothesizes an inverted-U relationship between income inequality and economic development, with contested and context-specific evidence.",
   "origin": {
     "year": 1955,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kuznets-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Simon Kuznets proposed that structural transformation might initially widen income inequality and later narrow it as participation and institutions adjust. Subsequent research highlights different paths across countries and periods. A curve fit does not establish an inevitable transition.",
+  "mechanism": [
+    "Movement from lower-income to higher-income sectors can widen between-sector differences early in a stylized transformation.",
+    "Wage changes, education, urbanization, institutions and redistribution may alter within- and between-sector inequality over time."
+  ],
+  "examples": [
+    {
+      "title": "Toy transformation",
+      "description": "A small high-income urban sector grows within a low-income rural economy, initially increasing between-sector inequality; later convergence could reduce it."
+    },
+    {
+      "title": "Historical comparison",
+      "description": "Two economies at similar income levels may have different inequality because labor institutions and tax-transfer systems differ."
+    }
+  ],
+  "limitations": [
+    "Inequality is multidimensional; aggregate Gini and top-income measures can show different trajectories.",
+    "Historical pathways depend on policy and institutions; no automatic income turning point is established."
+  ],
+  "applications": [
+    "Compare longitudinal and distributional evidence rather than assuming development will resolve inequality."
+  ],
+  "questions": [
+    "What mechanism could produce the observed curve, and could other policies change the path?"
+  ],
+  "formula": {
+    "notation": "I(Y)=a+bY−cY², c>0",
+    "description": "Illustrative inverted-U shape over a relevant range, not a fitted inequality law."
+  },
+  "visualizationId": "economics-the-kuznets-curve"
 }

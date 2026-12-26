@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "For a choice between just two options, simple majority rule is the only method that treats voters and options fairly and responds the right way to a switched vote.",
+  "statement": "For two alternatives under standard voting assumptions, majority rule is uniquely characterized by anonymity, neutrality and positive responsiveness.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mays-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "May's theorem is an axiomatic result for collective choice between two alternatives. Treating voters symmetrically, treating alternatives symmetrically and responding positively to a vote shift identifies simple majority rule under the specified domain and tie convention.",
+  "mechanism": [
+    "Anonymity means voter identities do not affect the outcome; neutrality means relabeling alternatives relabels the result.",
+    "Positive responsiveness requires a favorable vote change to help rather than harm an alternative when appropriately tied or winning."
+  ],
+  "examples": [
+    {
+      "title": "Committee choice",
+      "description": "Five equally weighted committee members vote for one of two meeting options; three votes favor A and two favor B, so the majority picks A."
+    },
+    {
+      "title": "Tie case",
+      "description": "With four members splitting two and two, a neutral tie outcome avoids privileging either label; shifting one vote breaks the tie."
+    }
+  ],
+  "limitations": [
+    "The theorem concerns a binary choice and specific axioms; multi-option elections and preference intensity are outside its scope.",
+    "Whether these axioms are the right normative requirements is a separate question, including minority protections and participation rules."
+  ],
+  "applications": [
+    "Make a voting rule's domain, tie convention and fairness criteria explicit before claiming uniqueness."
+  ],
+  "questions": [
+    "Are there exactly two options, and which axioms are being required?"
+  ],
+  "visualizationId": "economics-mays-theorem"
 }

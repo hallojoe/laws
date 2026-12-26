@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "People pursuing their own gain are led, as if by an invisible hand, to promote the good of society.",
+  "statement": "Decentralized self-interested choices can sometimes coordinate productive activity through prices, under institutions and conditions that align private and social outcomes.",
   "origin": {
     "year": 1776,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-invisible-hand/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Adam Smith's metaphor concerns a potential unintended coordination effect, not a general theorem that individual self-interest always benefits society. Market exchange can transmit dispersed information and allocate resources while externalities, market power and unequal opportunities can produce different outcomes.",
+  "mechanism": [
+    "Prices convey information about relative scarcity and demand to participants.",
+    "Institutions and competition shape whether incentives align with broader costs and benefits."
+  ],
+  "examples": [
+    {
+      "title": "Neighborhood supply",
+      "description": "Several fictional shops adjust inventory as local demand changes, coordinating through orders and prices without central instructions."
+    },
+    {
+      "title": "Unpriced effect",
+      "description": "A profitable activity imposes noise on neighbors who are not parties to the exchange, illustrating a private-social incentive gap."
+    }
+  ],
+  "limitations": [
+    "Social outcomes depend on competition, information, rights, public goods, external effects and distribution.",
+    "The metaphor is not equivalent to the welfare theorems or proof that laissez-faire is optimal."
+  ],
+  "applications": [
+    "Distinguish useful decentralized coordination from market failures and distributional issues."
+  ],
+  "questions": [
+    "Are all affected costs and benefits reflected in the signals guiding private choices?"
+  ],
+  "visualizationId": "economics-the-invisible-hand"
 }

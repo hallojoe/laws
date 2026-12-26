@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "If everyone saves more at once in a slump, incomes fall and total saving may not rise at all.",
+  "statement": "In a demand-constrained economy, a collective attempt to save more through reduced consumption can lower income so that aggregate saving increases less than intended or not at all.",
   "origin": {
     "year": 1936,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-thrift/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The paradox of thrift distinguishes individual saving from aggregate outcomes in a stylized Keynesian short-run model. One household can save more at fixed income, but simultaneous consumption reductions change other households' incomes. The outcome depends on investment, policy and the state of the economy.",
+  "mechanism": [
+    "A fall in consumption reduces aggregate expenditure and firms' receipts in demand-constrained conditions.",
+    "Lower output and income can reduce realized saving, offsetting the higher desired saving share when other demand is fixed."
+  ],
+  "examples": [
+    {
+      "title": "Toy model",
+      "description": "With autonomous spending 20 and marginal propensity to consume 0.8, equilibrium income is 100; reducing the propensity to 0.6 lowers income to 50. Saving still equals fixed investment in the simple closed model."
+    },
+    {
+      "title": "Capacity contrast",
+      "description": "An economy with flexible investment demand and full employment may channel increased saving into additional capital formation rather than experience the same demand shortfall."
+    }
+  ],
+  "limitations": [
+    "The result depends on short-run demand determination, price adjustment, investment and policy; it is not advice against individual saving.",
+    "Open-economy flows, interest-rate responses and long-run growth can change the aggregate implication."
+  ],
+  "applications": [
+    "Distinguish intended saving from realized aggregate saving and identify the economic regime and expenditure response."
+  ],
+  "questions": [
+    "Whose income falls when many actors reduce expenditure at once?"
+  ],
+  "formula": {
+    "notation": "Y=I/(1−c), S=(1−c)Y=I",
+    "description": "Toy closed economy with C=cY, fixed autonomous investment I and demand-determined output."
+  },
+  "visualizationId": "economics-the-paradox-of-thrift"
 }

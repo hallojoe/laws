@@ -13,7 +13,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Each extra slice of cake gives you a little less pleasure than the one before.",
+  "statement": "Under many preference models, the additional utility from another unit of a good decreases as consumption of that good rises, holding other factors constant.",
   "origin": {
     "year": 1854,
     "yearPrecision": "reported",
@@ -47,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/diminishing-marginal-utility/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Diminishing marginal utility describes a concave utility representation in which successive identical units add less satisfaction. It distinguishes total benefit from incremental benefit, but utility is a model of preferences rather than a directly observed physical quantity.",
+  "mechanism": [
+    "Marginal utility is the change in represented utility when consumption increases slightly.",
+    "A concave utility function has declining slope, so the incremental gain from successive units shrinks."
+  ],
+  "examples": [
+    {
+      "title": "Reading time",
+      "description": "An extra hour of leisure reading may be more valuable on a busy day than after many free hours; the example holds other conditions fixed."
+    },
+    {
+      "title": "Storage capacity",
+      "description": "An initial unit of storage makes an essential workflow possible, while successive units beyond current requirements add smaller incremental convenience."
+    }
+  ],
+  "limitations": [
+    "Some goods display thresholds, complementarity or increasing marginal benefit over part of their range.",
+    "Ordinal utility can be transformed; numerical marginal utility depends on a chosen representation and is not directly comparable between people."
+  ],
+  "applications": [
+    "Consider incremental rather than total value and identify thresholds and complementarities."
+  ],
+  "questions": [
+    "How valuable is the next unit given what is already available?"
+  ],
+  "formula": {
+    "notation": "For U(q)=a√q, ΔU=U(q+1)−U(q)",
+    "description": "Illustrative concave utility representation; not a measured satisfaction scale."
+  },
+  "visualizationId": "economics-diminishing-marginal-utility"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "As a nation's income grows, pollution first rises then falls, tracing an inverted-U curve, but the pattern is contested and fails for greenhouse gases.",
+  "statement": "The environmental Kuznets curve hypothesizes that some environmental pressures rise and later fall with income, with pollutant-specific and contested empirical support.",
   "origin": {
     "year": 1991,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-environmental-kuznets-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model links environmental indicators to economic development through scale, sector composition, technology and regulation. Growth can initially increase resource use and pollution; cleaner methods and changes in economic structure may later reduce some indicators. There is no automatic environmental turning point.",
+  "mechanism": [
+    "Scale effects expand activity while composition and technology can alter pollution per unit of output.",
+    "Regulation, trade, consumption and relocation may explain local declines without reducing global impacts."
+  ],
+  "examples": [
+    {
+      "title": "Urban pollution",
+      "description": "A fictional city expands industrial production, then introduces cleaner technology and changes its industry mix. Local emissions may rise and later fall."
+    },
+    {
+      "title": "Global accounting",
+      "description": "A country imports products whose pollution occurs abroad; territorial emissions can fall even if its consumption-related footprint does not."
+    }
+  ],
+  "limitations": [
+    "Relationships vary across pollutants, countries and periods; greenhouse-gas trajectories do not generally follow a universal inverted U.",
+    "A fitted curve does not establish a causal income threshold and can mask exported pollution and ecological limits."
+  ],
+  "applications": [
+    "Compare specific pollutants, production and consumption boundaries, and policy variables rather than relying on income alone."
+  ],
+  "questions": [
+    "Which environmental impact is measured, and where does its pollution actually occur?"
+  ],
+  "formula": {
+    "notation": "E(Y)=aY−bY², a,b>0",
+    "description": "Illustrative inverted-U shape over a specified nonnegative range; not a universal empirical law."
+  },
+  "visualizationId": "economics-the-environmental-kuznets-curve"
 }

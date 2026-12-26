@@ -13,7 +13,7 @@
     "incentives",
     "feedback"
   ],
-  "statement": "Making a resource more efficient to use can increase, not decrease, how much of it is used.",
+  "statement": "An efficiency improvement can increase total resource use when induced demand and wider adjustments more than offset the resource saved per unit of service.",
   "origin": {
     "year": 1865,
     "yearPrecision": "reported",
@@ -55,5 +55,35 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Jevons's paradox is the strong case of rebound: efficiency lowers the resources required per unit, but can lower effective service cost and stimulate use so much that total consumption rises. Rebound may be partial, complete or greater than the initial engineering saving.",
+  "mechanism": [
+    "Resource use equals service demand multiplied by input per unit of service.",
+    "Changes in effective price, behavior, income and economy-wide activity can change demand, offsetting engineering savings."
+  ],
+  "examples": [
+    {
+      "title": "Lighting",
+      "description": "An invented system reduces energy per hour of light by half; if lighting hours triple, total energy becomes 1.5 times the initial amount."
+    },
+    {
+      "title": "Transport",
+      "description": "A more efficient fictional fleet uses fewer units of fuel per kilometer, but longer trips can offset part of expected savings; actual rebound requires data."
+    }
+  ],
+  "limitations": [
+    "Efficiency does not necessarily increase total consumption; demand response may be smaller than the efficiency gain.",
+    "Estimates depend on boundary, time horizon, prices and indirect effects; correlation is not proof of rebound."
+  ],
+  "applications": [
+    "Measure service quantity and total resource use before and after interventions, not efficiency alone."
+  ],
+  "questions": [
+    "How much additional demand would erase the engineering saving?"
+  ],
+  "formula": {
+    "notation": "R₁/R₀ = (service₁/service₀)×(input per service₁/input per service₀)",
+    "description": "Accounting ratio for comparable system boundaries."
+  },
+  "visualizationId": "economics-jevons-paradox"
 }

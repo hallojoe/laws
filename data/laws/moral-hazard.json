@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Shielded from the consequences, people take more risks than they otherwise would.",
+  "statement": "When protection or incomplete monitoring changes who bears consequences, people or organizations may change behavior in ways that increase expected risk or cost.",
   "origin": {
     "year": 1963,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-hazard/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Moral hazard is an incentive problem arising after a contract or protection changes the allocation of consequences. It does not imply moral failing; it describes potential behavioral responses to incomplete information and misaligned incentives.",
+  "mechanism": [
+    "An agent may bear only part of an action's cost while receiving its benefit.",
+    "If protective behavior is costly and hard to observe, contractual coverage can change marginal incentives."
+  ],
+  "examples": [
+    {
+      "title": "Equipment lease",
+      "description": "A fictional lease covers wear regardless of handling effort, while maintenance is difficult to observe. Comparing handling under alternative contracts could test an incentive effect."
+    },
+    {
+      "title": "Delivery service",
+      "description": "A team rewarded only for fast dispatch does not bear the follow-up cost of incomplete packages; monitoring quality alongside speed may change incentives."
+    }
+  ],
+  "limitations": [
+    "Insurance and protection can improve welfare and enable useful risk-taking; changed behavior cannot be presumed.",
+    "Adverse selection is a distinct pre-contract information problem; observed risk differences may reflect selection rather than behavior."
+  ],
+  "applications": [
+    "Design fair incentives and monitoring, distinguishing changed behavior after coverage from pre-existing differences."
+  ],
+  "questions": [
+    "Who receives the benefit and who bears the consequence of each action?"
+  ],
+  "visualizationId": "economics-moral-hazard"
 }

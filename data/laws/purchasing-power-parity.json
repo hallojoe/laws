@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Exchange rates should adjust until the same basket of goods costs the same across countries.",
+  "statement": "Purchasing power parity compares currencies using the cost of a comparable basket; relative PPP hypothesizes that exchange-rate changes track inflation differentials over time.",
   "origin": {
     "year": 1918,
     "yearPrecision": "reported",
@@ -32,7 +32,8 @@
   "sourceIds": [
     "src-e1908cefead236dd",
     "src-aa726c39b34035df",
-    "src-629a6267aace8bdd"
+    "src-629a6267aace8bdd",
+    "src-1687ba6e0f3bb019"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/purchasing-power-parity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "PPP translates prices into a purchasing-power comparison rather than relying solely on market exchange rates. Absolute PPP requires comparable baskets and no significant trading frictions; relative PPP describes changes in relative price levels, often considered over longer periods.",
+  "mechanism": [
+    "Price parity for tradable goods motivates the comparison of domestic and foreign price levels.",
+    "Nontradables, taxes, transport and market segmentation can sustain deviations from equal purchasing power."
+  ],
+  "examples": [
+    {
+      "title": "Toy basket",
+      "description": "An identical bundle costs 100 units in A and 200 in B, implying a PPP conversion of two B units per A unit."
+    },
+    {
+      "title": "Inflation comparison",
+      "description": "If the fictional A price level is unchanged and B rises 10%, the relative PPP benchmark rises 10%, although actual exchange rates may move differently."
+    }
+  ],
+  "limitations": [
+    "Market exchange rates reflect capital flows, monetary policy and expectations as well as goods prices.",
+    "Consumption patterns, quality and nontradable prices differ; PPP is not a forecast of currency movements."
+  ],
+  "applications": [
+    "Compare like-for-like baskets and state exchange-rate quotation and base period."
+  ],
+  "questions": [
+    "Is the aim to compare local purchasing power or to describe the actual market exchange rate?"
+  ],
+  "formula": {
+    "notation": "E_PPP = P_B/P_A",
+    "description": "Units of currency B per A for an equivalent basket priced in the respective currencies."
+  },
+  "visualizationId": "economics-purchasing-power-parity"
 }

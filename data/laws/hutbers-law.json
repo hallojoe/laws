@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Improvement means deterioration.",
+  "statement": "Hutber's law is a satirical warning that changes described as improvements can make important aspects of a product or service worse.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hutbers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The maxim encourages skepticism about marketing language and proxy measurements. A redesign may improve one dimension while degrading reliability, convenience or accessibility, especially when designers optimize visible features without measuring experienced outcomes.",
+  "mechanism": [
+    "Improvement depends on the chosen objective, baseline and the people affected.",
+    "Trade-offs can be concealed when only favorable metrics are reported or costs are shifted to users."
+  ],
+  "examples": [
+    {
+      "title": "Interface redesign",
+      "description": "A fictional checkout gains animations and a modern look but requires more steps and keyboard navigation becomes harder."
+    },
+    {
+      "title": "Process improvement",
+      "description": "A team reduces average ticket time by closing cases prematurely; reopens and unresolved problems reveal a worsening user outcome."
+    }
+  ],
+  "limitations": [
+    "Some improvements genuinely improve many dimensions; the adage is not an empirical prediction.",
+    "Users can value trade-offs differently, and one negative measure does not establish overall deterioration."
+  ],
+  "applications": [
+    "Before and after a change, track user outcomes, accessibility and regressions alongside advertised benefits."
+  ],
+  "questions": [
+    "Which important metric or user experience was omitted from the claim of improvement?"
+  ],
+  "visualizationId": "economics-hutbers-law"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A retail center attracts trade from a surrounding area in direct proportion to its size and in inverse proportion to the square of the distance to it.",
+  "statement": "A simple retail-gravity model makes attraction proportional to center size and inversely proportional to squared distance.",
   "origin": {
     "year": 1931,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/reillys-law-of-retail-gravitation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Reilly's law is an early spatial interaction heuristic for predicting which retail center attracts shoppers in an idealized region. Relative attraction depends on the centers' size and separation, not solely on geographic proximity.",
+  "mechanism": [
+    "Larger centers are assumed to provide more retail attraction.",
+    "Distance reduces attraction at a specified inverse-square rate; the modeled threshold lies where attractions match."
+  ],
+  "examples": [
+    {
+      "title": "Two towns",
+      "description": "A fictional large center has four times the population of a small center, 30 km apart; the modeled boundary is 20 km from the larger town."
+    },
+    {
+      "title": "Transport variation",
+      "description": "A river crossing makes a geographically close store slow to reach, illustrating why a distance-only attraction function might fail."
+    }
+  ],
+  "limitations": [
+    "Population is an imperfect proxy for attractiveness; travel time, product variety and online shopping matter.",
+    "The exponent is assumed rather than universally calibrated; actual demand and catchments require evidence."
+  ],
+  "applications": [
+    "Use the model as a starting benchmark, then compare observed trip data and network travel times."
+  ],
+  "questions": [
+    "Is travel distance the relevant friction, and how is each center's attraction measured?"
+  ],
+  "formula": {
+    "notation": "d_A = D/(1+√(P_B/P_A))",
+    "description": "Boundary measured from center A along a line between centers of positive sizes P_A and P_B and separation D."
+  },
+  "visualizationId": "economics-reillys-law-of-retail-gravitation"
 }

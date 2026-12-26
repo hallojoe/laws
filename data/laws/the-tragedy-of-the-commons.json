@@ -13,7 +13,7 @@
     "systems-thinking",
     "group-decisions"
   ],
-  "statement": "Each user, gaining fully but sharing the cost, overuses a shared resource until it is ruined.",
+  "statement": "A subtractable shared resource can be overused when individual users receive private benefits while much of the depletion cost is shared.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -55,5 +55,35 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The tragedy of the commons describes an incentive problem in open-access or poorly governed common-pool resources. Unlike pure public goods, additional extraction reduces what remains for others. Collective institutions, monitoring and agreed access rules can prevent degradation, so tragedy is not inevitable.",
+  "mechanism": [
+    "Each user gains from additional extraction while the harm of depletion is distributed across users.",
+    "Aggregate use above regenerative capacity can shrink the stock and future benefits; governance can alter incentives."
+  ],
+  "examples": [
+    {
+      "title": "Toy fishery",
+      "description": "A fictional stock can replenish 50 units each period under a simplified fixed-capacity assumption; total extraction of 60 reduces stock by 10 units per period until conditions change."
+    },
+    {
+      "title": "Shared workspace",
+      "description": "Uncoordinated reservation of scarce equipment can leave little availability to others, while transparent booking rules improve shared access."
+    }
+  ],
+  "limitations": [
+    "Commons are not necessarily open access; communities often develop successful rules and monitoring.",
+    "Resource dynamics can be nonlinear and uncertain, and access restrictions can have distributional consequences."
+  ],
+  "applications": [
+    "Measure shared stock, regeneration, use and governance rather than assuming privatization or depletion is inevitable."
+  ],
+  "questions": [
+    "Is total use exceeding regeneration, and which arrangements distribute benefits and costs?"
+  ],
+  "formula": {
+    "notation": "Stock_next=Stock+regeneration−extraction",
+    "description": "Toy one-period accounting without feedback or carrying-capacity limits."
+  },
+  "visualizationId": "economics-the-tragedy-of-the-commons"
 }

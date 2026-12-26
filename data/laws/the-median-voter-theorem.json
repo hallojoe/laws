@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Under majority rule on a single issue, the median voter's preferred option beats every other.",
+  "statement": "Under majority voting on a one-dimensional issue with single-peaked preferences and suitable tie conditions, a median ideal point is a majority winner.",
   "origin": {
     "year": 1948,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-median-voter-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The median voter theorem provides a conditional outcome in a structured voting domain. When every voter has an ideal point and prefers closer alternatives on either side, the median ideal point defeats any alternative by majority comparison under standard assumptions.",
+  "mechanism": [
+    "For a proposal left of the median, voters at or right of the median weakly favor the median proposal.",
+    "A symmetric argument applies to proposals right of the median; the ordered preference structure is essential."
+  ],
+  "examples": [
+    {
+      "title": "Meeting time",
+      "description": "Five fictional participants have ideal start times at 9,10,11,13 and 15, with single-peaked preferences; 11 is the median and a majority winner."
+    },
+    {
+      "title": "Multi-issue contrast",
+      "description": "Choosing both venue and time can lack a single line of preferences, so cycling majorities may appear instead."
+    }
+  ],
+  "limitations": [
+    "Multidimensional issues, strategic agenda-setting, abstention and nonsingle-peaked preferences can invalidate the theorem.",
+    "A median outcome is not necessarily fair or optimal according to welfare, rights or intensity of preference."
+  ],
+  "applications": [
+    "Check dimensionality, preference shape and voting rules before inferring a median winner."
+  ],
+  "questions": [
+    "Can all alternatives and voters' preferences be represented on one common ordered dimension?"
+  ],
+  "formula": {
+    "notation": "Median ideal position = ordered middle position (odd n)",
+    "description": "Under single-peaked preferences and simple pairwise majority with appropriate ties."
+  },
+  "visualizationId": "economics-the-median-voter-theorem"
 }

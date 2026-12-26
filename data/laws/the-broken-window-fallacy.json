@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Destruction is not wealth: the spending it forces only diverts what would have been spent elsewhere.",
+  "statement": "Spending on replacing destroyed property is not automatically a net economic benefit because the resources have alternative uses and an existing asset was lost.",
   "origin": {
     "year": 1850,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-broken-window-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bastiat's parable illustrates opportunity cost and the distinction between visible transactions and unseen alternatives. Repair activity can generate measured expenditure and income, but the original damage has reduced wealth relative to a counterfactual in which the asset remained intact.",
+  "mechanism": [
+    "Replacing damaged property uses labor and materials that could have supplied other goods or improvements.",
+    "GDP measures production flows rather than all changes in wealth or welfare; the repair can raise measured output without undoing the opportunity cost."
+  ],
+  "examples": [
+    {
+      "title": "Toy storefront",
+      "description": "A broken window costs 100 units to replace. The repair employs labor, but without the damage the owner could retain the window and spend those units on another good."
+    },
+    {
+      "title": "Public assets",
+      "description": "A storm damages a fictional facility. Reconstruction generates activity, but comparing wealth and service requires accounting for the lost asset and foregone alternatives."
+    }
+  ],
+  "limitations": [
+    "Spending multipliers may differ when resources are idle, but damage is not required to mobilize them.",
+    "Replacement can improve quality; compare with the no-damage counterfactual rather than treating every rebuilding expense as pure loss."
+  ],
+  "applications": [
+    "Track visible spending, destroyed value and forgone alternatives separately."
+  ],
+  "questions": [
+    "What could the same resources have produced if the damage had not occurred?"
+  ],
+  "visualizationId": "economics-the-broken-window-fallacy"
 }

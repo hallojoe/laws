@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A central bank should raise its interest rate by more than one point for each point of inflation, adjusting also for economic slack.",
+  "statement": "A Taylor-type rule is a benchmark formula relating a central bank's nominal policy rate to inflation and economic slack using specified coefficients.",
   "origin": {
     "year": 1993,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-taylor-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Taylor's original-style rule adds inflation and an estimated equilibrium real rate, then adjusts for inflation and output gaps. It is an analytical benchmark for monetary policy, not a binding instruction or proof of the correct rate. Actual institutions may use broader information and objectives.",
+  "mechanism": [
+    "A positive inflation-gap coefficient raises the modeled nominal rate more than inflation alone, giving a real-rate response under fixed other inputs.",
+    "A positive output-gap term reflects economic activity relative to estimated potential."
+  ],
+  "examples": [
+    {
+      "title": "Toy policy formula",
+      "description": "Using target inflation 2%, neutral real rate 2%, actual inflation 4% and zero output gap, the illustrative original-style expression yields 7%."
+    },
+    {
+      "title": "Slack variation",
+      "description": "With the same fictional inflation inputs and an output gap of −2%, a 0.5 output-gap coefficient reduces the modeled rate by one point."
+    }
+  ],
+  "limitations": [
+    "Potential output and the neutral rate are unobservable and uncertain; coefficients and targets differ.",
+    "Financial stability, forecasts, effective lower bounds, shocks and objectives can make a simple benchmark inappropriate as actual policy."
+  ],
+  "applications": [
+    "Use a Taylor-type rule for model comparison and sensitivity, not as a prescription for a central bank."
+  ],
+  "questions": [
+    "How sensitive is the benchmark to unobservable gaps and assumed coefficients?"
+  ],
+  "formula": {
+    "notation": "i=r*+π+0.5(π−π*)+0.5 gap",
+    "description": "Illustrative original-style percentage-point formula, not a calibrated recommendation."
+  },
+  "visualizationId": "economics-the-taylor-rule"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Every non-dictatorial voting rule with three or more possible outcomes and a full range of outcomes is manipulable by some voter's strategic misreporting.",
+  "statement": "With at least three alternatives, unrestricted strict rankings and an onto deterministic voting rule, strategy-proofness implies dictatorship.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gibbard-satterthwaite-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theorem proves a limitation on collective choice: under its exact assumptions, any deterministic non-dictatorial single-winner rule capable of selecting every alternative is manipulable for some preference profile. It does not claim every election is manipulated or that a voter knows how to manipulate it.",
+  "mechanism": [
+    "Strategy-proofness means truthful reporting is always weakly optimal regardless of others' reports.",
+    "Unrestricted preferences, at least three alternatives and onto selection together impose a strong incompatibility with non-dictatorship."
+  ],
+  "examples": [
+    {
+      "title": "Three-option committee",
+      "description": "A group chooses among A, B and C. Comparing preference profiles can reveal that some non-dictatorial rule fails the strategy-proofness condition."
+    },
+    {
+      "title": "Restricted domain",
+      "description": "With single-peaked preferences on a line, median-based rules can avoid the unrestricted-domain limitation under suitable assumptions."
+    }
+  ],
+  "limitations": [
+    "Randomized rules, restricted preference domains and alternative outcome structures are outside the standard theorem.",
+    "The result does not specify practical manipulability, its frequency or the normative best voting rule."
+  ],
+  "applications": [
+    "Compare voting rules by their domain, outcome range and incentive properties, not just popularity."
+  ],
+  "questions": [
+    "Which assumptions about preference profiles and deterministic selection are required?"
+  ],
+  "visualizationId": "economics-the-gibbard-satterthwaite-theorem"
 }

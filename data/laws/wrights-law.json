@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Every time cumulative production doubles, the cost per unit falls by a constant percentage.",
+  "statement": "Wright's law models unit cost or labor input decreasing by a roughly constant proportion with each doubling of cumulative production in a specified learning process.",
   "origin": {
     "year": 1936,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wrights-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The experience or learning curve relates accumulated production to modeled cost changes. Practice, design refinement, tooling and supplier learning can reduce labor or unit costs. The constant proportional improvement is an empirical approximation whose definition and range matter.",
+  "mechanism": [
+    "Cumulative output counts repeated production experience rather than production rate alone.",
+    "A constant retained-cost fraction per doubling gives a power function of cumulative production; other cost drivers can shift it."
+  ],
+  "examples": [
+    {
+      "title": "Toy manufacturing",
+      "description": "At cumulative output 100, a unit costs 100 units; with an 80% retained-cost ratio, modeled cost is 80 at 200 and 64 at 400."
+    },
+    {
+      "title": "Software process",
+      "description": "Repeated deployments may reduce time per deployment, but automation changes, outages and scope differences can alter the measured learning curve."
+    }
+  ],
+  "limitations": [
+    "Wright's original aircraft work considered labor learning; cumulative-average and unit-cost curve conventions differ.",
+    "Costs can rise, plateau or change with input prices, quality, scale and design; fitted learning rates are not guaranteed forecasts."
+  ],
+  "applications": [
+    "Define cumulative output, cost measure and baseline, then estimate and validate the curve over a relevant range."
+  ],
+  "questions": [
+    "Is cost falling because of cumulative experience or because prices, scale or product specifications changed?"
+  ],
+  "formula": {
+    "notation": "C(Q)=C₀ r^(log₂(Q/Q₀))",
+    "description": "Illustrative unit-cost specification, Q,Q₀>0 and retained fraction r>0; distinguish from cumulative-average convention."
+  },
+  "visualizationId": "economics-wrights-law"
 }

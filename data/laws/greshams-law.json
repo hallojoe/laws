@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Bad money drives out good.",
+  "statement": "When monies of differing market value are required or accepted at the same official nominal value, the relatively undervalued money tends to disappear from ordinary circulation.",
   "origin": {
     "year": 1858,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/greshams-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gresham's law concerns a specific monetary arrangement, not the general idea that bad products displace good ones. If two coins buy the same amount but contain differently valued metal, people have an incentive to retain or exchange the more valuable coin elsewhere.",
+  "mechanism": [
+    "Official parity can differ from relative intrinsic or market values.",
+    "Users tend to spend the overvalued medium and retain the undervalued one when the two discharge the same nominal obligation."
+  ],
+  "examples": [
+    {
+      "title": "Toy tokens",
+      "description": "Two tokens are accepted for 10 units each while one has a nonmonetary value of 12 and the other 8. The more valuable token may be retained rather than tendered."
+    },
+    {
+      "title": "Coin history",
+      "description": "A mint changes metal content while face values remain equal. Researchers may examine which coins stay in routine circulation and which are withdrawn."
+    }
+  ],
+  "limitations": [
+    "The mechanism depends on fixed or constrained exchange parity and alternative uses; freely varying prices can change the outcome.",
+    "Legal restrictions, transaction costs and trust can prevent straightforward substitution; no general monetary prediction follows."
+  ],
+  "applications": [
+    "Distinguish official denomination, market value and exchange arrangements when explaining currency substitution."
+  ],
+  "questions": [
+    "Are the two forms of money treated as equal in payment even though their market values differ?"
+  ],
+  "visualizationId": "economics-greshams-law"
 }

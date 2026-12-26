@@ -11,7 +11,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Competitors tend to make their products as similar as possible, clustering in the middle of the market.",
+  "statement": "In some spatial competition models, firms may locate near consumers or competitors, but clustering and equilibrium depend on pricing, transport costs and demand.",
   "origin": {
     "year": 1929,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hotellings-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hotelling's location model explores differentiation in a linear market. A firm moving closer to competitors may gain customers near the center under fixed-price conditions. Different price games and transport-cost functions can instead favor differentiation, so the popular minimum-differentiation rule is conditional.",
+  "mechanism": [
+    "Customer location and travel cost influence the effective price of competing sellers.",
+    "A location change moves the indifferent customer's boundary; strategic pricing and rival responses can change the equilibrium."
+  ],
+  "examples": [
+    {
+      "title": "Beach analogy",
+      "description": "Customers are uniformly spread along a fictional beach and buy from the nearer of two equal-price kiosks. Moving a kiosk shifts the division of customers."
+    },
+    {
+      "title": "Service design",
+      "description": "Two firms consider similar features to appeal to the same customer segment, but differentiation could be more profitable when price competition is intense."
+    }
+  ],
+  "limitations": [
+    "The classic result is sensitive to transport cost, the order of location and price decisions, and customer distribution.",
+    "Real markets include capacity, multiple dimensions of quality and competitors, so middle clustering is not universal."
+  ],
+  "applications": [
+    "Model the customer distribution and location-price game before drawing conclusions about differentiation."
+  ],
+  "questions": [
+    "What is held fixed when competitors move, and how can consumers and rivals respond?"
+  ],
+  "formula": {
+    "notation": "Boundary = (x_A+x_B)/2",
+    "description": "For two ordered locations, equal prices, uniform consumers and equal travel-cost rates; interior market shares follow."
+  },
+  "visualizationId": "economics-hotellings-law"
 }

@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Trade benefits both sides when each specializes in what it gives up the least to produce.",
+  "statement": "Specialization and exchange can create mutual gains when participants have different opportunity costs, even if one has an absolute productivity advantage in both activities.",
   "origin": {
     "year": 1817,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/comparative-advantage/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Comparative advantage concerns what must be given up to produce a good, not simply who produces it faster. Different relative productivity creates a possible range of exchange terms that can increase feasible consumption for both parties.",
+  "mechanism": [
+    "Calculate opportunity cost using the output forgone when resources shift between activities.",
+    "If opportunity costs differ, reallocating production and exchanging at an intermediate relative price can create joint gains."
+  ],
+  "examples": [
+    {
+      "title": "Workshop",
+      "description": "A can make 10 chairs or 20 stools in a day; B can make 6 chairs or 6 stools. A's stool costs half a chair, B's one chair; A has comparative advantage in stools."
+    },
+    {
+      "title": "Team specialization",
+      "description": "One colleague is faster at both editing and design, but their relative advantage is larger in design. Dividing work by opportunity cost can raise total output."
+    }
+  ],
+  "limitations": [
+    "Transport, capacity, adjustment costs, market power and distributional effects can reduce or redistribute gains.",
+    "The model does not guarantee every person benefits or prescribe a country's actual trade policy."
+  ],
+  "applications": [
+    "Compare relative rather than absolute productivity, then assess feasibility and distribution of gains."
+  ],
+  "questions": [
+    "What alternative output is sacrificed for one more unit of this activity?"
+  ],
+  "formula": {
+    "notation": "OC(X) = maximum Y / maximum X",
+    "description": "For a linear production possibility frontier with fixed resources and two products."
+  },
+  "visualizationId": "economics-comparative-advantage"
 }

@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Labor productivity growth is positively related to output growth, with productivity generally rising proportionally to roughly the square root of output growth.",
+  "statement": "Verdoorn's law is an empirical positive association between growth in manufacturing output and growth in labor productivity, often modeled with a fitted coefficient.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/verdoorns-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Verdoorn relationship emphasizes dynamic returns to scale, learning and productivity changes accompanying output growth. It is often associated with Kaldorian growth theory. A fitted coefficient near one half in some studies is not a universal constant or a square-root rule for productivity levels.",
+  "mechanism": [
+    "Growing output may support learning, investment, specialization and scale economies.",
+    "The direction can also run from productivity to output, and common shocks can affect both, requiring careful causal analysis."
+  ],
+  "examples": [
+    {
+      "title": "Toy growth relation",
+      "description": "With a fitted intercept of 1% and slope 0.5, output growth of 4% corresponds to modeled labor-productivity growth of 3% in an invented regression."
+    },
+    {
+      "title": "Industry contrast",
+      "description": "A manufacturing sector grows output through long hours while technology stays unchanged; measured productivity behavior may differ from a sector investing in process innovation."
+    }
+  ],
+  "limitations": [
+    "Estimates vary by sector, geography, time and use of labor hours or workers.",
+    "Correlation does not isolate causal learning effects, and extrapolation beyond the fitted range can fail."
+  ],
+  "applications": [
+    "Define output and productivity growth consistently and investigate simultaneity and structural breaks."
+  ],
+  "questions": [
+    "Does output growth cause productivity growth, or do productivity and common factors also drive output?"
+  ],
+  "formula": {
+    "notation": "p=a+bq",
+    "description": "Empirical growth-rate specification p productivity growth, q output growth, fitted intercept and coefficient."
+  },
+  "visualizationId": "economics-verdoorns-law"
 }

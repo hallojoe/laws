@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "When the market values a firm's capital above what it costs to replace, it pays to build more; below that, it does not.",
+  "statement": "Tobin's q compares the market value of installed capital or a firm with its estimated replacement cost; some investment models relate marginal q to investment incentives.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/tobins-q/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The q ratio is a valuation benchmark linking financial valuation to the cost of reproducing productive capital. In simple neoclassical models, high marginal q can signal a value of additional capital above its acquisition cost. Observed average q is an imperfect proxy for marginal q and not an investment recommendation.",
+  "mechanism": [
+    "The numerator reflects expected future returns and valuation of existing assets; the denominator reflects estimated replacement cost.",
+    "Adjustment costs and assumptions about technology and competition determine whether average q tracks the value of an additional unit."
+  ],
+  "examples": [
+    {
+      "title": "Toy capital model",
+      "description": "A hypothetical capital stock is valued at 120 units and costs 100 units to replace, giving average q of 1.2."
+    },
+    {
+      "title": "Intangible assets",
+      "description": "Two fictional firms have identical tangible replacement cost but different proprietary knowledge; market valuations differ and measured q may capture omitted intangible value."
+    }
+  ],
+  "limitations": [
+    "Replacement cost is difficult to estimate and may omit intangible assets, debt, growth options and market power.",
+    "A high ratio does not guarantee profitable expansion or reliable returns; marginal and average q are conceptually distinct."
+  ],
+  "applications": [
+    "Use q as a descriptive ratio and assess valuation, replacement accounting and model assumptions separately."
+  ],
+  "questions": [
+    "Does the measured ratio represent the value of newly added capital or only the average of existing assets?"
+  ],
+  "formula": {
+    "notation": "q=market value of installed capital/replacement cost",
+    "description": "Positive comparable replacement cost; average q is not necessarily marginal q."
+  },
+  "visualizationId": "economics-tobins-q"
 }

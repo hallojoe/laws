@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "With convex preferences and production sets, every Pareto-efficient allocation can be achieved as a competitive equilibrium via lump-sum redistribution of endowments.",
+  "statement": "Under suitable convexity and other regularity conditions, a Pareto-efficient allocation can be supported by competitive prices after appropriate redistribution of endowments, with technical qualifications.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-second-welfare-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The second welfare theorem separates a conditional efficiency mechanism from an initial distribution decision. With convex preferences and technologies, supporting prices can decentralize certain efficient allocations after suitable lump-sum transfers. Existence of a supporting price equilibrium is distinct from the ability to enact redistribution.",
+  "mechanism": [
+    "Convexity allows a supporting price hyperplane at an efficient allocation under standard conditions.",
+    "Adjusting endowments or lump-sum purchasing power can make the target allocation affordable at those supporting prices."
+  ],
+  "examples": [
+    {
+      "title": "Toy economy",
+      "description": "A planner selects one efficient allocation between two consumers; an ideal lump-sum redistribution changes their budgets so trade at supporting prices can reproduce it."
+    },
+    {
+      "title": "Implementation gap",
+      "description": "A real transfer may depend on income or behavior, changing incentives and violating the assumed lump-sum implementation."
+    }
+  ],
+  "limitations": [
+    "The result requires stronger assumptions than the first theorem; technical cases may yield a price quasi-equilibrium needing further conditions.",
+    "Information, political feasibility, nonconvexity, market power and externalities complicate actual redistribution and markets."
+  ],
+  "applications": [
+    "Distinguish a mathematical supporting allocation from a workable or equitable policy design."
+  ],
+  "questions": [
+    "What redistribution and supporting prices would be required, and can they be implemented without changing incentives?"
+  ],
+  "visualizationId": "economics-the-second-welfare-theorem"
 }

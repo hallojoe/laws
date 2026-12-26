@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "A country exports the good that uses intensively the production factor with which it is relatively abundantly endowed.",
+  "statement": "In the standard two-country, two-good, two-factor model under specified conditions, a country exports the good intensive in its relatively abundant factor.",
   "origin": {
     "year": 1933,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-heckscher-ohlin-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theorem is a particular result within the Heckscher–Ohlin framework. Relative factor abundance and factor intensity determine relative autarky prices and the direction of trade when technologies and other assumptions align. The theorem is not a universal empirical rule for national exports.",
+  "mechanism": [
+    "A relatively abundant factor tends to be relatively cheaper under the model's conditions.",
+    "The good using that factor intensively is relatively cheaper before trade, creating comparative advantage."
+  ],
+  "examples": [
+    {
+      "title": "Textbook case",
+      "description": "Two fictional economies share technologies; the more capital-abundant one has lower autarky relative price for the capital-intensive product and exports it when trade opens."
+    },
+    {
+      "title": "Counterexample context",
+      "description": "An economy has abundant semiskilled labor but specializes in capital-intensive exports through unique technology or a global supply chain, outside standard assumptions."
+    }
+  ],
+  "limitations": [
+    "Factor-intensity ordering, identical technology, similar preferences and competitive markets are important restrictions.",
+    "Actual trade data may not satisfy these conditions, and factor abundance is measured in multiple ways."
+  ],
+  "applications": [
+    "Use the theorem as a conditional prediction and test the assumptions separately from trade outcomes."
+  ],
+  "questions": [
+    "Is the country relatively abundant in the factor that the export uses relatively intensively?"
+  ],
+  "visualizationId": "economics-the-heckscher-ohlin-theorem"
 }

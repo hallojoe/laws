@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "People judge money by its face value and forget that inflation quietly shrinks what it buys.",
+  "statement": "Money illusion is a tendency to interpret nominal monetary changes as real changes without fully adjusting for price levels.",
   "origin": {
     "year": 1928,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-money-illusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Nominal income, prices and balances are measured in currency units, while real values reflect purchasing power relative to a price index. People may respond differently to equivalent real outcomes framed as nominal gains or losses, though behavior may also reflect contracts and expectations.",
+  "mechanism": [
+    "A nominal change combines real purchasing-power change and change in the price level.",
+    "Framing and a salient nominal reference point can affect perceived gains or losses."
+  ],
+  "examples": [
+    {
+      "title": "Toy pay comparison",
+      "description": "A 4% nominal increase with 6% inflation yields a real change of 1.04/1.06−1, about −1.89%, despite the higher paycheck."
+    },
+    {
+      "title": "Price impression",
+      "description": "An item costs 110 units instead of 100 after the overall basket price rises 10%; its relative price is unchanged in the simplified index."
+    }
+  ],
+  "limitations": [
+    "A price index represents a basket, not every individual's consumption or taxes.",
+    "Nominal effects may reflect genuine contractual, tax or liquidity constraints, not just cognitive bias."
+  ],
+  "applications": [
+    "Report both nominal and appropriately deflated real changes over matched periods."
+  ],
+  "questions": [
+    "What purchasing power does this nominal amount represent compared with the baseline?"
+  ],
+  "formula": {
+    "notation": "Real change=(1+nominal change)/(1+inflation)−1",
+    "description": "Exact for comparable periods and a specified price index."
+  },
+  "visualizationId": "economics-the-money-illusion"
 }

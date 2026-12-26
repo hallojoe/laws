@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Every strictly competitive game has a value both players can guarantee.",
+  "statement": "In a finite two-player zero-sum game, the maximum guaranteed expected payoff equals the minimum maximum payoff when mixed strategies are allowed.",
   "origin": {
     "year": 1928,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-minimax-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Von Neumann's minimax theorem establishes the existence of a game value in finite zero-sum games. Each player can choose a probability mixture that guarantees the value against any opposing mixture. This is a theoretical equilibrium result rather than a universal decision rule under uncertainty.",
+  "mechanism": [
+    "A player evaluates the worst expected payoff against possible opponent choices; the opposing player minimizes the maximum.",
+    "Allowing mixtures makes strategy sets convex and aligns these bounds at the game value."
+  ],
+  "examples": [
+    {
+      "title": "Matching symbols",
+      "description": "In a zero-sum toy game, a player earns one point if two symbols match and loses one otherwise. Equal randomization guarantees expected value zero."
+    },
+    {
+      "title": "Matrix comparison",
+      "description": "A fictional payoff matrix can be solved by comparing expected payoff against each pure opponent action and finding the intersection of guarantees."
+    }
+  ],
+  "limitations": [
+    "The standard theorem applies to finite two-player zero-sum games; general-sum games have distinct equilibrium concepts.",
+    "Expected value is not a guaranteed realized outcome in a single play, and real strategic objectives may not be zero-sum."
+  ],
+  "applications": [
+    "State payoff matrix, information and admissible mixtures before interpreting a guaranteed value."
+  ],
+  "questions": [
+    "Are both interests exactly opposed, and is the guarantee about expectation rather than each outcome?"
+  ],
+  "formula": {
+    "notation": "max_p min_q pᵀAq = min_q max_p pᵀAq",
+    "description": "Finite zero-sum payoff matrix A, p and q probability vectors."
+  },
+  "visualizationId": "economics-the-minimax-theorem"
 }

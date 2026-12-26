@@ -344,6 +344,46 @@ with sync_playwright() as p:
   if slug in {"anscombes-quartet","bayes-theorem","central-limit-theorem","simpsons-paradox","the-bertrand-paradox","the-birthday-problem","the-bonferroni-correction","the-poisson-distribution","the-weibull-distribution","twymans-law"}:
    panel.screenshot(path=f"site-screenshots/statistics/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ # Economics collection: check the 110 new entries; six overlaps were checked earlier.
+ economics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "economics" in r["domains"]]
+ assert len(economics)==116
+ Path("site-screenshots/economics").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=economics",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="economics"
+ page.screenshot(path="site-screenshots/economics/library.png")
+ for record in economics:
+  if not record.get("visualizationId","").startswith("economics-"): continue
+  slug=record["slug"]
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  if record.get("visualizationId"):
+   panel=page.locator("[data-technology-visual]")
+   panel.wait_for()
+   assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+   controls=panel.locator("[data-tech-control]")
+   if controls.count():
+    assert panel.locator(".tech-metric").count()>=1
+    before=panel.locator(".tech-metrics").inner_text()
+    first=controls.first
+    first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+    first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    canvas=panel.locator(".tech-chart canvas")
+    if canvas.is_visible():
+     page.wait_for_function("""() => { const c=document.querySelector('[data-technology-visual] canvas'); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+     assert canvas.get_attribute("aria-label")
+    else:
+     assert panel.locator(".tech-bar").count()>=1
+   else:
+    assert panel.locator(".tech-diagram-card").count()>=3
+  else:
+   panel=page.locator(".experiment")
+   panel.wait_for()
+  if slug in {"comparative-advantage","baumols-cost-disease","condorcets-jury-theorem","the-gini-coefficient","the-herfindahl-hirschman-index","the-laffer-curve","the-nash-equilibrium","the-solow-swan-model","the-phillips-curve","the-taylor-rule","the-winners-curse","the-impossible-trinity","wrights-law"}:
+   panel.screenshot(path=f"site-screenshots/economics/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
@@ -404,6 +444,13 @@ with sync_playwright() as p:
   assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
   assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
   panel.screenshot(path=f"site-screenshots/statistics/mobile-{slug}.png")
+ for slug in ["comparative-advantage","condorcets-jury-theorem","the-gini-coefficient","the-herfindahl-hirschman-index","the-laffer-curve","the-nash-equilibrium","the-solow-swan-model","the-impossible-trinity","wrights-law"]:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=mobile.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  panel.screenshot(path=f"site-screenshots/economics/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning and 49 statistics visualizations, responsive typography, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, and 116 economics visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()

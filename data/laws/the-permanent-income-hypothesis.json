@@ -9,7 +9,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "People base consumption mainly on their expected long-run average income, not on temporary fluctuations in current income.",
+  "statement": "The permanent-income hypothesis models consumption as responding more to expected sustained resources than to transitory movements in current income.",
   "origin": {
     "year": 1957,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-permanent-income-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Friedman's framework separates observed income into permanent and transitory components. Individuals with access to intertemporal smoothing may respond differently to temporary and persistent changes. Permanent income is expected annuitized resources in a model, not an observed constant.",
+  "mechanism": [
+    "Forward-looking consumption depends on expected longer-run resources and preferences.",
+    "A transitory gain changes lifetime resources by less than an equally sized permanent flow, often producing a smaller modeled consumption response."
+  ],
+  "examples": [
+    {
+      "title": "Toy resource comparison",
+      "description": "A one-time fictional 100-unit payment adds 100 to lifetime resources; a 100-unit annual increase for ten years adds far more before discounting."
+    },
+    {
+      "title": "Unexpected expense",
+      "description": "A household with no liquid buffer may adjust current spending strongly to a temporary income loss, contrary to a frictionless smoothing prediction."
+    }
+  ],
+  "limitations": [
+    "Liquidity constraints, uncertainty, behavioral factors and changing expectations can make transitory responses substantial.",
+    "Estimating permanent income requires assumptions and expectations; the model is not personal financial guidance."
+  ],
+  "applications": [
+    "Distinguish anticipated persistent changes from surprise temporary income changes in consumption research."
+  ],
+  "questions": [
+    "How persistent is the change expected to be, and can the household smooth consumption?"
+  ],
+  "visualizationId": "economics-the-permanent-income-hypothesis"
 }

@@ -12,7 +12,7 @@
     "economics"
   ],
   "themes": [],
-  "statement": "Grabbing a bigger slice of the pie by working the system, instead of baking a bigger pie.",
+  "statement": "Rent-seeking describes using resources to obtain economic rents through privileged rules or transfers rather than creating corresponding new productive value.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/rent-seeking/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The concept distinguishes competition to produce useful goods from costly efforts to capture existing benefits. An economic rent is a return above the amount needed to keep a resource in its use. Not every advocacy effort or profit is rent-seeking.",
+  "mechanism": [
+    "Scarce privileges, entry barriers or preferential treatment can create rents.",
+    "Competition for a privilege can consume resources and distort allocation even if the transfer itself cancels across parties."
+  ],
+  "examples": [
+    {
+      "title": "License competition",
+      "description": "In a fictional market a limited license gives holders a surplus; firms spend resources seeking preferential access instead of improving service."
+    },
+    {
+      "title": "Public procurement",
+      "description": "An evaluation distinguishes legitimate efforts to meet quality standards from attempts to secure an exclusive advantage unrelated to performance."
+    }
+  ],
+  "limitations": [
+    "Identifying rents and counterfactual productive outcomes is difficult; advocacy can also supply useful information.",
+    "The concept is not proof of wrongdoing, and lawful distributional objectives can be justified independently."
+  ],
+  "applications": [
+    "Assess what value is created, what resources are consumed and how the privilege changes outcomes."
+  ],
+  "questions": [
+    "Would the expenditure create value if the exclusive advantage were absent?"
+  ],
+  "visualizationId": "economics-rent-seeking"
 }
