@@ -46,7 +46,8 @@ test("software teaching models calculate the specified mathematical examples",()
  assert.equal(get("gustafsons-law",{processors:16,serial:10}).metrics[0].value,"14.5×");
  assert.equal(get("fitts-law",{distance:100,width:100}).metrics[0].value,"1 bits");
  assert.equal(get("hicks-law",{choices:7}).metrics[1].value,"650 ms");
- assert.equal(get("heaps-law",{tokens:1,exponent:.5}).metrics[0].value,"632");
+ assert.equal(get("heaps-law",{tokens:1,exponent:.5}).metrics[0].value,"316");
+ assert.ok(Number(get("heaps-law",{tokens:1,exponent:.65}).metrics[0].value.replace(/,/g,""))<=1000);
  assert.equal(get("the-euclidean-algorithm",{a:84,b:126}).metrics[0].value,"42");
  assert.equal(get("the-euclidean-algorithm",{a:1,b:1}).metrics[0].value,"1");
  assert.equal(get("the-traveling-salesman-problem",{cities:6}).metrics[0].value,"60");
