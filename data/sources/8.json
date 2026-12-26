@@ -770,6 +770,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-8bcaedcb01e64dcb",
+    "citation": "Penn State STAT 414, Lesson 6: Bayes’ Theorem. Conditional probabilities, partitions and the law of total probability.",
+    "url": "https://online.stat.psu.edu/stat414/Lesson06",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-8bcb40a6c213a778",
     "citation": "Hess's law, Wikipedia. — the statement, the state-function basis, and the Born–Haber and formation-enthalpy applications.",
     "url": "https://en.wikipedia.org/wiki/Hess's_law",

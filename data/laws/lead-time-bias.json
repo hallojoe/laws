@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Finding a disease earlier makes survival look longer even if the patient dies at the same time.",
+  "statement": "Earlier diagnosis can increase measured time from diagnosis to an outcome without postponing that outcome.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lead-time-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lead-time bias is a measurement artifact in comparisons of survival after detection. Starting the observation clock earlier automatically increases measured post-diagnosis survival even if the underlying disease trajectory and time of death are unchanged. Screening may also have genuine benefits or harms; survival after diagnosis alone cannot distinguish them.",
+  "mechanism": [
+    "The measured interval equals outcome date minus diagnosis date, so moving diagnosis earlier while holding the outcome fixed lengthens the interval.",
+    "Screening can also alter which cases are detected, including slower-progressing cases or overdiagnosis; these separate mechanisms can distort comparisons of survival."
+  ],
+  "examples": [
+    {
+      "title": "Fictional timeline",
+      "description": "An outcome occurs at year 10 in either scenario. Diagnosis at year 7 gives three years of measured survival, while diagnosis at year 4 gives six, without any change in the outcome date."
+    },
+    {
+      "title": "Comparing research designs",
+      "description": "Two hypothetical screening cohorts have different diagnosis times. Researchers need outcomes defined from comparable starting points, such as randomized-group mortality over a specified follow-up, rather than inferring effectiveness from survival alone."
+    }
+  ],
+  "limitations": [
+    "The example holds the outcome fixed deliberately; real screening can change outcomes, and this illustration does not evaluate any screening intervention.",
+    "Length bias, overdiagnosis, selection and changes in treatment need separate consideration. Study design, harms and outcome definitions affect interpretation."
+  ],
+  "applications": [
+    "Compare clinically relevant outcomes in appropriately designed studies with comparable time origins and population denominators."
+  ],
+  "questions": [
+    "Was the outcome postponed, or did the observation clock simply start earlier?"
+  ],
+  "formula": {
+    "notation": "Measured survival = outcome date − diagnosis date",
+    "description": "Holding outcome date constant, moving diagnosis earlier by L increases measured survival by L. This is time accounting, not an outcome forecast."
+  },
+  "visualizationId": "statistics-lead-time-bias"
 }

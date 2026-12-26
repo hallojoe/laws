@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "The Poisson distribution gives the probability of a number of independent events occurring in a fixed interval at a known constant average rate.",
+  "statement": "A Poisson random variable with parameter λ≥0 has probability exp(−λ) λ^k/k! of taking nonnegative integer value k; its mean and variance equal λ.",
   "origin": {
     "year": 1837,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-4eb8020b30d259fd",
-    "src-0db68a53219e70b9"
+    "src-0db68a53219e70b9",
+    "src-986d49e5fef9ae66"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-poisson-distribution/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Poisson distribution models event counts in a fixed exposure interval when events arise from an idealized process with independent increments and a constant intensity. It is also a limiting approximation to certain binomial count models. Its one parameter λ represents expected count, not the probability of an individual event.",
+  "mechanism": [
+    "In a homogeneous Poisson process, disjoint intervals have independent counts, with mean proportional to their length.",
+    "The distribution arises as a limit of many independent, rare Bernoulli opportunities with fixed total expected count; equidispersion is a useful diagnostic."
+  ],
+  "examples": [
+    {
+      "title": "Helpdesk requests",
+      "description": "A fictional support queue receives an average of three independent arrivals per hour under constant rate. The probability of no arrivals in an hour under the Poisson model equals exp(−3), about 5%."
+    },
+    {
+      "title": "Small defects",
+      "description": "If a notional material has rare independent defects distributed at constant spatial intensity, counts per equal-sized inspected area may approximately follow a Poisson model; clustering would contradict that premise."
+    }
+  ],
+  "limitations": [
+    "Real arrival rates can vary with time, arrivals can cluster or inhibit one another, and counts may have more or less variance than the mean.",
+    "A Poisson model for counts does not automatically hold for correlated events or fixed-capacity processes; exposure and unit definitions matter."
+  ],
+  "applications": [
+    "Compare observed count distributions, exposure and variance with model assumptions before using Poisson probabilities."
+  ],
+  "questions": [
+    "Is λ an expected count over a specified interval, and are event occurrences plausibly independent with stable intensity?"
+  ],
+  "formula": {
+    "notation": "P(X=k)=exp(−λ)λ^k/k!, k=0,1,…",
+    "description": "For λ>0, mean and variance both λ; λ=0 is degenerate at zero."
+  },
+  "visualizationId": "statistics-the-poisson-distribution"
 }

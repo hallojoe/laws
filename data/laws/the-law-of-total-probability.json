@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "If B1, B2, ... partition the sample space, then P(A) equals the sum over n of P(A given Bn) times P(Bn).",
+  "statement": "For an exhaustive partition into mutually exclusive events of positive probability, the probability of an event is the sum of its conditional probabilities weighted by the partition probabilities.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-aa6a50c6bcb31528",
-    "src-47b7f18979bf5f83"
+    "src-47b7f18979bf5f83",
+    "src-8bcaedcb01e64dcb"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-total-probability/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of total probability combines conditional probabilities across distinct possible cases to produce a marginal probability. It provides the denominator for Bayes' theorem and formalizes the idea of weighting groups by how frequently they occur, not treating groups of unequal size as equally important.",
+  "mechanism": [
+    "Each intersection of the event with a partition member is disjoint from the other intersections, so their probabilities can be added.",
+    "The intersection probability equals the probability of the partition member multiplied by the conditional probability of the event within it."
+  ],
+  "examples": [
+    {
+      "title": "Factory lots",
+      "description": "An invented factory receives 70% of components from plant A and 30% from B; their defect probabilities are 2% and 5%. The overall probability is 0.7×0.02+0.3×0.05=2.9%."
+    },
+    {
+      "title": "Service demand",
+      "description": "A fictional helpline has different probabilities of receiving a complex request on weekdays and weekends. Overall probability requires weighting those rates by the actual proportions of calls on each type of day."
+    }
+  ],
+  "limitations": [
+    "The groups must be mutually exclusive and collectively exhaustive, or overlap must be explicitly accounted for.",
+    "Conditional probabilities and weights must refer to the same defined population and time period; population composition can change observed marginal rates."
+  ],
+  "applications": [
+    "Build a probability tree with a complete partition and multiply along paths before adding event probabilities."
+  ],
+  "questions": [
+    "Have I included all distinct cases and used their true weights rather than an unweighted mean?"
+  ],
+  "formula": {
+    "notation": "P(A)=Σᵢ P(A given Bᵢ) P(Bᵢ)",
+    "description": "For a countable partition of the sample space by Bᵢ, using positive-probability terms."
+  },
+  "visualizationId": "statistics-the-law-of-total-probability"
 }

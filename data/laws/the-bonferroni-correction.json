@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "To control the family-wise error rate across m hypothesis tests, each individual test is judged significant only if its p-value is below alpha divided by m.",
+  "statement": "Testing m hypotheses at individual level α/m controls the family-wise probability of at least one false rejection at no more than α.",
   "origin": {
     "year": 1936,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bonferroni-correction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Bonferroni correction is a multiple-testing adjustment based on a probability union bound. It divides a chosen family-wise error budget across a prespecified family of tests, ensuring the chance of any false rejection is bounded even when test statistics are dependent. Its simplicity comes at the possible cost of reduced power.",
+  "mechanism": [
+    "If each true-null rejection probability is at most α/m, the probability of at least one such rejection is at most their sum.",
+    "The guarantee does not require independence, although independent tests permit a specific exact family-wise probability and other corrections may be more powerful."
+  ],
+  "examples": [
+    {
+      "title": "Interface experiments",
+      "description": "A team assesses ten prespecified independent outcome hypotheses and wants a 5% family-wise false-rejection probability. Bonferroni assigns each test a threshold of 0.005 rather than 0.05."
+    },
+    {
+      "title": "Research reporting",
+      "description": "A study examines 20 separate confirmatory comparisons. Reporting all comparisons and the chosen family makes the error guarantee interpretable instead of selecting only the smallest raw p-value."
+    }
+  ],
+  "limitations": [
+    "The tests must have valid individual error control and the tested family must be appropriately defined; hidden selection or repeated uncorrected peeking undermines interpretation.",
+    "Bonferroni can be conservative, especially with dependent tests, and controls family-wise error rather than false discovery rate or effect-size uncertainty."
+  ],
+  "applications": [
+    "Prespecify the family and error metric, then consider an adjustment and report effect sizes with uncertainty."
+  ],
+  "questions": [
+    "How many hypotheses were genuinely considered, and what error rate matters for the decision?"
+  ],
+  "formula": {
+    "notation": "p threshold = α/m; P(any false rejection)≤Σ α/m≤α",
+    "description": "Valid individual tests in a family of m comparisons, with 0<α<1; no independence assumption is needed for the guarantee."
+  },
+  "visualizationId": "statistics-the-bonferroni-correction"
 }

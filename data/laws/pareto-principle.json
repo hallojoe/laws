@@ -16,7 +16,7 @@
     "bottlenecks",
     "measurement"
   ],
-  "statement": "Roughly 80% of effects come from 20% of causes.",
+  "statement": "In many systems a relatively small share of contributors accounts for a large share of outcomes; 80/20 is a heuristic, not a universal ratio.",
   "origin": {
     "year": 1941,
     "yearPrecision": "reported",
@@ -61,6 +61,34 @@
     "language": "en"
   },
   "limitations": [
-    "The 80/20 ratio is illustrative, not a fixed mathematical proportion for every dataset."
-  ]
+    "The 80/20 ratio is illustrative, not a fixed mathematical proportion for every dataset.",
+    "Concentration can change across periods, and low-frequency events can have disproportionate safety, ethical or strategic importance.",
+    "An observed share says nothing by itself about causality, marginal returns, or the consequences of reallocating resources; not all distributions are power laws."
+  ],
+  "summary": "The Pareto principle is an informal observation about concentration, often useful for prioritization. Ranking contributors by their measured impact can reveal where a small subset accounts for a large share of the total. The exact percentages depend on the distribution, the definition of contributor and the period measured.",
+  "mechanism": [
+    "When outcomes are unevenly distributed, cumulative impact grows rapidly for the highest-ranked contributors and more slowly for the rest.",
+    "A Pareto chart orders categories by effect size and compares their cumulative shares, helping identify concentration without assuming a fixed ratio."
+  ],
+  "examples": [
+    {
+      "title": "Support issues",
+      "description": "A fictional service categorizes 100 support requests. If the two largest of ten categories account for 75 requests, the team can investigate their causes while retaining coverage of critical rarer issues."
+    },
+    {
+      "title": "Business inventory",
+      "description": "A shop ranks products by sales volume and discovers the top 20% account for 65%, not 80%, of units sold. It can use the actual concentration measure rather than force the data into the popular rule."
+    }
+  ],
+  "applications": [
+    "Create an ordered cumulative-share chart using the outcome that actually matters and review rare high-consequence cases separately."
+  ],
+  "questions": [
+    "What share of the measured outcome comes from the top share of contributors, and what does that omit?"
+  ],
+  "formula": {
+    "notation": "Cumulative share(k)=Σ top k contributions / Σ all contributions",
+    "description": "For nonnegative contributions and positive total; 80/20 is an observed possibility rather than a required value."
+  },
+  "visualizationId": "statistics-pareto-principle"
 }

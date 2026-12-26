@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A flawed calculation says the other envelope is always worth more, so you should switch forever.",
+  "statement": "In a symmetric two-envelope setup, an argument that switching must always increase expected value improperly assigns conditional probabilities or interchanges incompatible expectations.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-two-envelope-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The two-envelope problem uses two hidden quantities, one double the other, to expose incorrect conditioning. Before observing a randomly assigned envelope, symmetry implies the two assignments have the same distribution. After seeing a value, the probability that it is the lower amount depends on how the pair was generated, not automatically on a 50–50 assumption.",
+  "mechanism": [
+    "Conditional on the observed value x, the other could be x/2 or 2x; the relative probabilities depend on the distribution of underlying pairs.",
+    "A 50–50 calculation at every x generally conflicts with a proper pair-generation distribution, and equality of unconditional distributions does not imply identical conditional expectations."
+  ],
+  "examples": [
+    {
+      "title": "Toy pair generator",
+      "description": "Generate pairs (10,20) or (20,40) with equal probability and assign an envelope uniformly. Observing 10 guarantees the alternate contains 20; observing 40 guarantees it contains 20; observing 20 leaves both cases equally likely."
+    },
+    {
+      "title": "Unobserved assignment",
+      "description": "Before opening either envelope in the same model, their value distributions are identical. Average value is 22.5 points for either envelope, regardless of whether one swaps unopened."
+    }
+  ],
+  "limitations": [
+    "Improper or infinite-mean prior models can create extra subtleties; some standard expected-value manipulations then fail.",
+    "The result depends on the specified generative model and revealed information. It does not imply a universal optimum for arbitrary choices or actual financial decisions."
+  ],
+  "applications": [
+    "Write down the explicit pair distribution, assignment rule and available information before comparing conditional and unconditional expectations."
+  ],
+  "questions": [
+    "What process generated the pair, and does observing x change the probability that x is the smaller value?"
+  ],
+  "formula": {
+    "notation": "E[other given X=x]=2x·P(X is lower given x)+(x/2)·P(X is higher given x)",
+    "description": "Conditional probabilities depend on the pair-generation model and assignment."
+  },
+  "visualizationId": "statistics-the-two-envelope-problem"
 }

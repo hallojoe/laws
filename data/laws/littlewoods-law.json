@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "You can expect a one-in-a-million 'miracle' about once a month.",
+  "statement": "An event that is rare per opportunity may be unsurprising when a person encounters many opportunities; the monthly-miracle estimate is a heuristic.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/littlewoods-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Littlewood's law is a popular reflection on the frequency of coincidences. A nominal one-in-a-million event becomes less surprising across a million relevant opportunities. The familiar monthly estimate depends on a stylized rate of observable events and an arbitrary definition of what counts as exceptional; attribution and literal interpretation are uncertain.",
+  "mechanism": [
+    "The expected number of events across n opportunities with common marginal probability p is np, even without independence.",
+    "If attempts are independent, the probability of at least one event is one minus the chance that none occur; retrospective selection among many possible surprises makes the effective opportunity count hard to define."
+  ],
+  "examples": [
+    {
+      "title": "Messages",
+      "description": "Suppose an uncommon pattern has one-in-10,000 probability in each of 10,000 independent messages. The expected count is one, but the chance of seeing it at least once is only about 63.2%."
+    },
+    {
+      "title": "Chance meetings",
+      "description": "A person notices a striking coincidence among many encounters and travel days. Estimating how surprising it is requires defining the kind of coincidence in advance and how many relevant opportunities occurred."
+    }
+  ],
+  "limitations": [
+    "The number of opportunities and probability used in the original heuristic are not measured universal quantities.",
+    "Dependence, changes in event rates and selecting an event after observing it can make a simple independent-trial calculation inappropriate."
+  ],
+  "applications": [
+    "When evaluating a striking coincidence, specify the event and reference class before estimating its surprise."
+  ],
+  "questions": [
+    "How many different events would have seemed equally remarkable after the fact?"
+  ],
+  "formula": {
+    "notation": "E[count]=np; P(at least one)=1−(1−p)^n",
+    "description": "The expectation holds with common marginal p; the probability formula assumes independent opportunities."
+  },
+  "visualizationId": "statistics-littlewoods-law"
 }

@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Two unrelated traits can look negatively correlated within a group selected on having at least one of them.",
+  "statement": "Conditioning on a selection criterion influenced by two variables can induce an association between variables that were independent in the source population.",
   "origin": {
     "year": 1946,
     "yearPrecision": "reported",
@@ -52,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/berksons-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Berkson's paradox is a selection-bias mechanism, often called collider bias. When either of two independent attributes increases the chance of entering a sample, knowing that someone is already in the sample makes one attribute informative about the absence of the other. The observed association can differ dramatically from the population relationship.",
+  "mechanism": [
+    "Selection is a common effect of both attributes; conditioning on the common effect can open a statistical dependency between them.",
+    "If inclusion requires either attribute, people without one must have the other, while people with one can be included regardless of the other."
+  ],
+  "examples": [
+    {
+      "title": "Selective clubs",
+      "description": "Suppose two skills occur independently in 50% of applicants and membership requires either skill. Among the selected applicants without skill A, everyone has skill B; among selected applicants with A, only half have B."
+    },
+    {
+      "title": "Customer support",
+      "description": "A fictional issue tracker includes tickets with either a billing difficulty or an interface difficulty. An analysis restricted to those tickets may suggest that the problems rarely coexist even if they are independent among all customers."
+    }
+  ],
+  "limitations": [
+    "A collider can generate positive or negative association depending on the selection rule and underlying distribution; not all selected samples create Berkson's pattern.",
+    "Observational records alone may not identify the sample-selection mechanism or allow population association to be recovered."
+  ],
+  "applications": [
+    "Draw a causal diagram that explicitly includes inclusion, referral and missingness before interpreting correlations among selected cases."
+  ],
+  "questions": [
+    "Who was excluded from the dataset, and does inclusion depend on both variables being compared?"
+  ],
+  "formula": {
+    "notation": "P(B given A, A∪B)=P(B); P(B given not A, A∪B)=1",
+    "description": "For independent A and B with positive probabilities and an inclusion rule requiring A or B."
+  },
+  "visualizationId": "statistics-berksons-paradox"
 }

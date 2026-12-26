@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "The more trials you run, the closer the average gets to the true value.",
+  "statement": "Under standard independent, identically distributed finite-mean assumptions, sample averages converge to the population mean as sample size tends to infinity.",
   "origin": {
     "year": 1713,
     "yearPrecision": "reported",
@@ -43,7 +43,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/law-of-large-numbers/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of large numbers formalizes the stabilization of averages across increasing independent samples. In its weak form convergence is in probability; in its strong form it is almost sure. It describes long-run behavior under the stated assumptions, not a requirement that every successive sample average improve.",
+  "mechanism": [
+    "For iid variables with finite variance, the variance of the sample mean falls in proportion to 1/n, illustrating why fluctuations of averages decrease.",
+    "More generally, under the finite expected absolute value assumption the strong law gives almost-sure convergence of iid averages."
+  ],
+  "examples": [
+    {
+      "title": "Coin observations",
+      "description": "After ten fair flips a sample proportion of heads may be 70%; after many independent flips the proportion is likely to be nearer 50%, although it can still move away on the next flip."
+    },
+    {
+      "title": "Usage sampling",
+      "description": "A fictional service randomly samples independent session durations from a stable distribution with a finite mean. Averaging more representative sessions improves long-run stability, unlike repeatedly sampling only one subgroup."
+    }
+  ],
+  "limitations": [
+    "A large but biased or dependent sample does not automatically become representative, and some distributions lack a finite mean.",
+    "Neither version promises monotonic improvement, an exact finite-sample error margin or compensation for a run of unusual outcomes."
+  ],
+  "applications": [
+    "Plot averages at increasing sample sizes and check representativeness and stability of the population before trusting the apparent convergence."
+  ],
+  "questions": [
+    "Is the sample growing independently from the same process, or are we simply repeating the same bias?"
+  ],
+  "formula": {
+    "notation": "X̄ₙ → μ almost surely (strong law, iid E[abs(X)]<∞)",
+    "description": "The sequence of sample averages converges to the common mean with probability one."
+  },
+  "visualizationId": "statistics-law-of-large-numbers"
 }

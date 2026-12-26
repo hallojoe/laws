@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Any figure that looks interesting or different is usually wrong.",
+  "statement": "A remarkably surprising metric should trigger verification because data errors, reporting artifacts and chance can produce apparently interesting results.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/twymans-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Twyman's law is an informal data-analysis maxim encouraging heightened skepticism about unusual figures. When genuine large changes are uncommon but instrumentation and analytical errors are possible, a surprising result may have multiple plausible explanations. It recommends verification rather than dismissing every anomaly.",
+  "mechanism": [
+    "A metric reflects not only the underlying process but also collection, classification, filtering, denominators and transformations.",
+    "Unexpected results often arise from rare true changes, noise or systematic errors; the relative probability of those causes depends on prior information and evidence."
+  ],
+  "examples": [
+    {
+      "title": "Conversion dashboard",
+      "description": "A fictional conversion rate suddenly doubles. Inspecting its numerator and denominator reveals a dropped tracking event for nonconverting sessions; the apparent improvement disappears after correcting the measurement."
+    },
+    {
+      "title": "Legitimate discovery",
+      "description": "Another metric changes unexpectedly after a verified release. Independent instrumentation and a prespecified comparison support a real effect, demonstrating why verification should not turn into automatic rejection."
+    }
+  ],
+  "limitations": [
+    "The aphorism is not a universal statistical probability, and true discoveries can be surprising.",
+    "Excessive skepticism can delay recognition of genuine changes; verification should use an independent reference, uncertainty and evidence quality rather than the magnitude alone."
+  ],
+  "applications": [
+    "Trace unusual results through data lineage, compare independent sources and replicate the analysis before drawing conclusions."
+  ],
+  "questions": [
+    "Is the number surprising because the world changed, because measurement changed, or because I searched for a surprising result?"
+  ],
+  "visualizationId": "statistics-twymans-law"
 }

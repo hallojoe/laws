@@ -7,6 +7,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-e0196fc61c2124fa",
+    "citation": "Penn State STAT 500, Lesson 4: Sampling Distributions. Sampling means and the central limit theorem.",
+    "url": "https://online.stat.psu.edu/stat500/Lesson04",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-e021b27a5597fdf8",
     "citation": "Looking-glass self, Wikipedia. — Cooley's 1902 concept from Human Nature and the Social Order, the self formed from imagining how we appear to and are judged by others, the three elements of appearance, judgment, and self-feeling, and its place in symbolic interactionism.",
     "url": "https://en.wikipedia.org/wiki/Looking-glass_self",
@@ -201,6 +208,13 @@
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK538172/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-e2ac218fdd9edc25",
+    "citation": "Cochrane Handbook for Systematic Reviews of Interventions, Chapter 15, section 15.4: Interpreting results from dichotomous outcomes (including numbers needed to treat).",
+    "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-e2c389ecd4f4d06e",

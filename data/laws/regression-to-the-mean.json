@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Extreme measurements tend to be followed by ones closer to the average.",
+  "statement": "When correlated repeated measurements are imperfectly associated, a group selected for an unusually high or low initial measurement tends to have a less extreme average subsequent measurement.",
   "origin": {
     "year": 1886,
     "yearPrecision": "reported",
@@ -29,7 +29,8 @@
   "sourceIds": [
     "src-b809b21e954bdfbc",
     "src-d6520a997a4263a7",
-    "src-d55cbd7e1bba3a10"
+    "src-d55cbd7e1bba3a10",
+    "src-572cdd7cca41307a"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/regression-to-the-mean/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Regression to the mean arises from conditioning on extreme observations that partly reflect transient variation or noise. A later observation may be closer to the population average even if no intervention changed the underlying process. The effect applies to conditional averages under suitable joint distributions; individuals can move farther from the mean.",
+  "mechanism": [
+    "An extreme score can combine a stable component with unusually large random variation; selecting extreme scores also selects some unusually large fluctuations.",
+    "If earlier and later measurements have an imperfect linear association, the expected repeat standardized score for a given initial score is closer to zero by the correlation factor in a linear conditional-mean model."
+  ],
+  "examples": [
+    {
+      "title": "Exam retest",
+      "description": "A class selects students who performed unusually poorly on one noisy quiz. If the second quiz is comparable and scores are imperfectly correlated, their average may improve even without extra instruction."
+    },
+    {
+      "title": "Service complaints",
+      "description": "The week with the highest complaint count is followed by a more typical week. Crediting a coincident procedural change without a comparison group could confuse regression with a causal effect."
+    }
+  ],
+  "limitations": [
+    "Not every individual or sequence moves toward the mean; a trend, learning, changed population or real intervention may shift the baseline.",
+    "The simple correlation relationship assumes suitable linear conditional means and comparable standardized scales. Regression to the mean does not imply the gambler's fallacy."
+  ],
+  "applications": [
+    "Use repeated baseline measures, comparison groups and a prespecified analysis when evaluating changes after selection on extremes."
+  ],
+  "questions": [
+    "Would I have expected improvement or deterioration even without the intervention because the starting observation was unusually extreme?"
+  ],
+  "formula": {
+    "notation": "E[Z₂ given Z₁=z]=ρz",
+    "description": "When standardized measurements have a linear conditional expectation (e.g. joint normality); ρ is their correlation."
+  },
+  "visualizationId": "statistics-regression-to-the-mean"
 }

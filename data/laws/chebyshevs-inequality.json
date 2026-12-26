@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "For any random variable with finite variance, the probability it deviates from its mean by k standard deviations or more is at most 1/k².",
+  "statement": "For a random variable with finite nonzero variance, the probability of a deviation of at least k standard deviations from the mean is at most 1/k² for k>0.",
   "origin": {
     "year": 1867,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-0cb33a537f8c0755",
-    "src-0e66fb0211b1ea34"
+    "src-0e66fb0211b1ea34",
+    "src-a45f544f0eb5249f"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/chebyshevs-inequality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Chebyshev's inequality gives a distribution-free upper bound for the probability of being far from a mean. Rather than assuming a normal curve, it uses only the mean and variance. This makes the bound widely applicable, although it can be much looser than probabilities calculated from a known distribution.",
+  "mechanism": [
+    "Apply Markov's inequality to the nonnegative squared deviation from the mean; a deviation of k standard deviations corresponds to a squared deviation of k² times variance.",
+    "The resulting bound limits the mass outside a symmetric interval regardless of distribution shape; for k below 1 it can be trivial."
+  ],
+  "examples": [
+    {
+      "title": "Inventory variation",
+      "description": "A fictional daily demand has mean 100 and standard deviation 10. At most 25% of demand values can be at least 20 units away from the mean, given those population moments."
+    },
+    {
+      "title": "Quality measurement",
+      "description": "A process has an established mean and variance but its distribution is unknown; Chebyshev supplies a conservative statement about large deviations without inventing a normal model."
+    }
+  ],
+  "limitations": [
+    "The bound is not an estimate of the actual tail probability and cannot establish a specific distribution.",
+    "True population moments must exist and be known or separately estimated; replacing them with uncertain sample estimates does not automatically preserve the guarantee."
+  ],
+  "applications": [
+    "Use the inequality to express conservative uncertainty when only reliable moments are available."
+  ],
+  "questions": [
+    "Can I distinguish a worst-case bound from the actual probability in this situation?"
+  ],
+  "formula": {
+    "notation": "P(deviation from μ ≥ kσ) ≤ 1/k²",
+    "description": "For finite variance σ²>0 and k>0; the useful probability bound is the minimum of 1 and 1/k²."
+  },
+  "visualizationId": "statistics-chebyshevs-inequality"
 }

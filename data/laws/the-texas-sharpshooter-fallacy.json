@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Fire wildly, then draw the bullseye around the tightest cluster and call yourself a marksman.",
+  "statement": "Selecting a pattern after examining data and then treating it as though it had been predicted in advance exaggerates the evidence for that pattern.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-texas-sharpshooter-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Texas sharpshooter fallacy is a metaphor for drawing a target around observations selected after the fact. Exploratory analysis can discover valuable hypotheses, but the apparent fit of a pattern in the data used to choose it is not independent confirmatory evidence. The problem is selection and undercounted comparisons, not exploration itself.",
+  "mechanism": [
+    "Random noise produces clusters, peaks and alignments when enough subsets, scales or time windows are examined.",
+    "Choosing the most interesting pattern after seeing outcomes changes its sampling distribution; significance calculations that ignore selection are typically too optimistic."
+  ],
+  "examples": [
+    {
+      "title": "Product dashboard",
+      "description": "A team checks many metrics and time windows, then highlights the interval with the largest apparent increase. The highlighted change is exploratory unless the selection process is accounted for or it is replicated."
+    },
+    {
+      "title": "Nature observations",
+      "description": "A citizen-science dataset contains several visually dense regions by chance. Selecting one cluster and then claiming it is statistically surprising requires considering the other possible regions that could have been selected."
+    }
+  ],
+  "limitations": [
+    "Real clusters may have meaningful causes, and exploration is necessary for hypothesis generation.",
+    "Preregistration, independent replication and multiple-comparison methods can address different selection problems; a visually compelling cluster alone is not proof of significance."
+  ],
+  "applications": [
+    "Label post-hoc hypotheses as exploratory and test them on an independent or prespecified sample."
+  ],
+  "questions": [
+    "Was the pattern recognized before or after seeing the observations, and how many alternative patterns were effectively considered?"
+  ],
+  "formula": {
+    "notation": "P(any false positive)=1−(1−α)^m",
+    "description": "Illustrative independent valid null tests; the probability of some rejection increases as m grows. Real post-hoc searches may be dependent."
+  },
+  "visualizationId": "statistics-the-texas-sharpshooter-fallacy"
 }

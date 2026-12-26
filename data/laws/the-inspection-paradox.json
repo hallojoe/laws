@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "When you sample by encounter, big things show up more than their share.",
+  "statement": "Sampling intervals or groups in proportion to their size makes the encountered intervals or groups larger on average than uniformly sampled ones.",
   "origin": {
     "year": 1991,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-inspection-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The inspection paradox describes size-biased sampling. An observer arriving at a randomly selected time is more likely to fall inside long intervals than short intervals, while a randomly selected group member is more likely to belong to a large group. The resulting experience can differ systematically from an average computed over intervals or groups.",
+  "mechanism": [
+    "Sampling a random point within a collection selects each group or interval with probability proportional to the number of points it contains or its duration.",
+    "The size-biased expectation is the second moment divided by the first moment, exceeding the ordinary mean when there is positive variation and suitable finite moments."
+  ],
+  "examples": [
+    {
+      "title": "Bus gaps",
+      "description": "Suppose equally many 5-minute and 15-minute gaps occur. Their average length is 10 minutes, but a randomly selected time falls in a 15-minute gap 75% of the time, giving experienced gap length 12.5 minutes."
+    },
+    {
+      "title": "Class sizes",
+      "description": "Two classes have 10 and 30 students. Average class size across classes is 20, but a random student experiences expected class size (10²+30²)/40=25."
+    }
+  ],
+  "limitations": [
+    "Actual arrivals may not be uniformly distributed in time, and waiting time remaining is not the same as the full encountered interval.",
+    "The expectation formula requires positive finite mean and finite second moment. Sampling units and weighting determine whether length bias is appropriate or misleading."
+  ],
+  "applications": [
+    "When reporting an average, distinguish a typical interval or group from the interval or group encountered by a typical observer."
+  ],
+  "questions": [
+    "What is sampled uniformly: the groups, their members or the time spent in them?"
+  ],
+  "formula": {
+    "notation": "E[X_size-biased]=E[X²]/E[X]=E[X]+Var(X)/E[X]",
+    "description": "For nonnegative sizes and positive finite mean and finite second moment, using size-proportional sampling."
+  },
+  "visualizationId": "statistics-the-inspection-paradox"
 }

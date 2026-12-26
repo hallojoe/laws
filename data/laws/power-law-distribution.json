@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A few events are enormous and almost all are tiny, and the frequency of an event falls as a power of its size.",
+  "statement": "Above a stated lower bound, a power-law distribution has probabilities or density proportional to a negative power of magnitude, with a stated exponent and support.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/power-law-distribution/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A power-law distribution describes scaling behavior in which changes in magnitude multiply relative frequency by a predictable factor. It can produce a heavy tail with observations far larger than typical ones. A fitted power law is a specific distributional hypothesis, not a generic label for every unequal or right-skewed dataset.",
+  "mechanism": [
+    "For a continuous Pareto-type density above xmin, multiplying x by a factor c multiplies density by c to the negative exponent.",
+    "The tail exponent determines how much mass lies at large values and whether moments such as mean and variance exist in the idealized unbounded model."
+  ],
+  "examples": [
+    {
+      "title": "File magnitudes",
+      "description": "A fictional system shows many small files and a few very large ones. A fitted tail model may be useful for summarizing large sizes, but the entire observed distribution may not follow one power law."
+    },
+    {
+      "title": "City populations",
+      "description": "Observed rank and magnitude can sometimes exhibit approximate scaling over part of the range. A lognormal or truncated distribution could produce visually similar patterns, so competing models matter."
+    }
+  ],
+  "limitations": [
+    "A straight-looking log-log graph is insufficient evidence; fitting, threshold selection, goodness-of-fit and alternatives should be assessed.",
+    "Finite systems often have upper cutoffs, and an unbounded pure power law can have undefined moments depending on the exponent. Discrete and continuous forms differ."
+  ],
+  "applications": [
+    "Plot a complementary cumulative distribution and compare a fitted tail with plausible alternatives rather than extrapolating blindly."
+  ],
+  "questions": [
+    "Over what magnitude range does the proposed scaling hold, and how sensitive is the estimate to the cutoff?"
+  ],
+  "formula": {
+    "notation": "f(x)=(α−1)xmin^(α−1)x^(−α), x≥xmin, α>1",
+    "description": "Normalized continuous unbounded power-law density; P(X≥x)=(x/xmin)^(1−α). Mean is finite for α>2 and variance for α>3."
+  },
+  "visualizationId": "statistics-power-law-distribution"
 }

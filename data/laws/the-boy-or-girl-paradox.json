@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Told a family of two has at least one boy, the chance both are boys is one in three, not one in two.",
+  "statement": "The probability of both children having a specified binary label conditional on information about at least one depends on how that information was obtained.",
   "origin": {
     "year": 1959,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-boy-or-girl-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The two-child paradox is a lesson in conditional probability and information protocols. Under the traditional simplified model of two independently assigned equally probable binary labels, excluding the pair with neither label leaves three equally likely ordered pairs, one with both. A different observation protocol induces a different conditional sample space.",
+  "mechanism": [
+    "The four ordered outcomes BB, BG, GB and GG have equal prior probability in the simplified model.",
+    "Conditioning on at least one B removes GG; observing a specified child labeled B leaves only BB and one mixed pair. These are different events."
+  ],
+  "examples": [
+    {
+      "title": "Random-family question",
+      "description": "In the abstract model, select a family uniformly and ask whether at least one label is B. Among yes answers one of three equally likely pairs is BB, yielding 1/3."
+    },
+    {
+      "title": "Specified-child observation",
+      "description": "Select a family and inspect the older child's label. If the older child is B, the younger is independently B with probability 1/2; the information protocol differs from the previous example."
+    }
+  ],
+  "limitations": [
+    "The binary, equally likely independent labels are simplifying mathematical assumptions, not a complete depiction of sex or gender in actual families.",
+    "A conversational report or nonuniform family-selection rule can change the likelihood of reporting a label, so the exact words alone may not resolve the protocol."
+  ],
+  "applications": [
+    "State the sampling and observation mechanism explicitly when solving a conditional-probability puzzle."
+  ],
+  "questions": [
+    "What event was actually observed, and how likely would the same report be in each possible state?"
+  ],
+  "formula": {
+    "notation": "P(BB given at least one B)= (1/4)/(3/4)=1/3",
+    "description": "Under independent equally probable binary labels and conditioning on the specified event."
+  },
+  "visualizationId": "statistics-the-boy-or-girl-paradox"
 }

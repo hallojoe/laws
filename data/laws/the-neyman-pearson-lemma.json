@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Among all tests of a simple hypothesis against a simple alternative at a fixed significance level, the likelihood-ratio test is the most powerful.",
+  "statement": "For testing one simple hypothesis against another, a suitable likelihood-ratio rejection rule maximizes statistical power among tests of a given maximum size.",
   "origin": {
     "year": 1933,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-neyman-pearson-lemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Neyman–Pearson lemma identifies the most powerful test for a fully specified null distribution and a fully specified alternative under a constrained Type I error probability. The rejection region prioritizes outcomes that are relatively more likely under the alternative than the null. The result is a foundational optimality statement, not a universal test-design recipe.",
+  "mechanism": [
+    "The likelihood ratio orders possible observations by evidence favoring the specified alternative relative to the specified null.",
+    "A threshold is chosen to respect the false-rejection constraint under the null; for discrete distributions randomized boundary decisions may be needed to reach an exact size."
+  ],
+  "examples": [
+    {
+      "title": "Toy coin model",
+      "description": "A researcher tests a fair coin against a specifically biased coin with higher head probability. For a fixed number of independent flips, large head counts tend to have higher likelihood ratios and form the most powerful upper-tail test at the chosen size."
+    },
+    {
+      "title": "Sensor classification",
+      "description": "Under two completely specified distributions of a measured signal, a likelihood-ratio rule prioritizes readings relatively characteristic of the alternative while constraining the null false-alarm probability."
+    }
+  ],
+  "limitations": [
+    "The standard lemma is for simple versus simple hypotheses. Composite hypotheses, nuisance parameters, multiple tests and model misspecification may require other approaches.",
+    "Power concerns detection probability under a specified alternative; it does not give a posterior probability of either hypothesis or prove practical relevance."
+  ],
+  "applications": [
+    "State null and alternative models, the size constraint and the consequences of errors before assessing the power of a test."
+  ],
+  "questions": [
+    "Which exact alternative is the test optimized for, and what happens if the real alternative differs?"
+  ],
+  "formula": {
+    "notation": "Reject H₀ for f₁(x)/f₀(x)>c, with possible randomization at equality",
+    "description": "Choose c (and boundary randomization if necessary) to achieve the maximum permitted Type I error; regular common dominating measure."
+  },
+  "visualizationId": "statistics-the-neyman-pearson-lemma"
 }

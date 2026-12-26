@@ -532,6 +532,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f6d8ec100e44f4c0",
+    "citation": "NIST/SEMATECH e-Handbook of Statistical Methods, 1.3.6.6.4: t Distribution.",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3664.htm",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f6e66d99a6b3c4c7",
     "citation": "Simpson's paradox, Wikipedia. — the mechanism, the Berkeley/kidney-stone/batting cases, and Pearl's causal resolution.",
     "url": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",

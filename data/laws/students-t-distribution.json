@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Student's t-distribution generalizes the normal distribution with heavier tails, letting statisticians estimate means from small samples of unknown variance.",
+  "statement": "Student's t distribution is the distribution of a standard normal variable divided by the square root of an independent chi-square variable divided by its degrees of freedom.",
   "origin": {
     "year": 1908,
     "yearPrecision": "reported",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-f767f05c60b988c2",
-    "src-490cfb692f5b5f83"
+    "src-490cfb692f5b5f83",
+    "src-f6d8ec100e44f4c0"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/students-t-distribution/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Student's t distribution resembles a standard normal distribution but has heavier tails for small degrees of freedom. It arises when standardized uncertainty includes an estimated variance, notably for a sample mean from an independent normal population with unknown variance. As degrees of freedom increase, the t distribution approaches normality.",
+  "mechanism": [
+    "The standardized sample mean with a known population standard deviation would be normal under iid normal sampling; estimating standard deviation adds random denominator uncertainty.",
+    "For independent normal observations, the sample mean and sample variance are independent and the latter yields a chi-square statistic, creating a t ratio with n−1 degrees of freedom."
+  ],
+  "examples": [
+    {
+      "title": "Calibration measurements",
+      "description": "With five independent normally distributed measurements and unknown variance, a two-sided confidence interval for the mean uses a t critical value with four degrees of freedom, reflecting uncertainty in estimated spread."
+    },
+    {
+      "title": "Large samples",
+      "description": "For 100 independent normal observations, the 99-degree-of-freedom t distribution is close to the standard normal, while still using the appropriate estimated standard error."
+    }
+  ],
+  "limitations": [
+    "Exact one-sample t inference requires iid normal observations; robustness to nonnormality is context-specific and can be poor for small or heavily skewed samples.",
+    "Dependence, heteroskedasticity or multiple comparisons can require different inference. The distribution is not a remedy for biased sampling."
+  ],
+  "applications": [
+    "When estimating a mean with unknown variance, select the appropriate inferential model and degrees of freedom; inspect the observations and design."
+  ],
+  "questions": [
+    "Why is the variance being estimated, and what assumptions make the t ratio appropriate?"
+  ],
+  "formula": {
+    "notation": "T = Z/√(V/ν), Z~N(0,1), V~χ²ν, independent",
+    "description": "T has ν degrees of freedom. Classical one-sample t=(X̄−μ)/(s/√n) has ν=n−1 for iid normal data."
+  },
+  "visualizationId": "statistics-students-t-distribution"
 }

@@ -6,7 +6,7 @@ A structured, extensible catalog of named laws, principles, effects, paradoxes, 
 
 ## Website v1.1
 
-The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology, software, management, engineering and planning collections.
+The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology, software, management, engineering, planning and statistics collections.
 
 Build and serve the site locally with Node.js 22+:
 
@@ -16,6 +16,10 @@ npm run serve:site
 ```
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Statistics collection enrichment
+
+All 49 Statistics-tagged concepts now include individually expanded explanations, mechanisms, two worked examples, limitations, practical applications and reflection questions, with formulas where useful. Forty-three interactive models show the effects of mathematical assumptions and six conceptual diagrams explain abstract results or analytical pitfalls. Explore Anscombe's four scatterplots, Bayes' base-rate calculation, the central limit approximation, conditional probabilities, sampling and classification biases, confidence and error bounds, distribution shapes, and optimal-stopping puzzles. Numerical examples are explicitly hypothetical except for Anscombe's published numerical quartet; the models distinguish exact theorem conditions, empirical patterns and informal heuristics. Hypothetical clinical research examples illustrate statistics, not medical decisions. Original identifiers, relations, provenance and source records are retained, and new editorial material remains draft pending independent review.
 
 ### Planning collection enrichment
 

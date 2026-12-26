@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Add up many independent random quantities and their total tends to a bell curve.",
+  "statement": "Under standard independent, identically distributed finite-variance assumptions, a centered and standardized sum converges in distribution to a standard normal random variable as sample size increases.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-26d36a1c93b76d26",
-    "src-a78aa878f973aa4e"
+    "src-a78aa878f973aa4e",
+    "src-e0196fc61c2124fa"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/central-limit-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The central limit theorem explains why averages and sums often have nearly normal sampling distributions even when individual observations do not. It concerns a distribution over repeated samples after suitable centering and scaling, not the shape of the raw observations. Convergence speed depends on the underlying distribution and assumptions.",
+  "mechanism": [
+    "Independent deviations can accumulate; centering subtracts expected growth and scaling by standard deviation keeps the fluctuation on a comparable scale.",
+    "For the classical iid version, the standardized sample mean approaches normality, while the unscaled mean becomes more concentrated around the population mean."
+  ],
+  "examples": [
+    {
+      "title": "Coin-flip sums",
+      "description": "A single fair flip is binary, not normal. The number of heads across many independent flips has a binomial distribution whose standardized shape becomes increasingly bell-shaped."
+    },
+    {
+      "title": "Delivery averages",
+      "description": "Individual fictional delivery times can be right-skewed. Independent averages of 30 deliveries may be less skewed than single deliveries, motivating—but not guaranteeing—a normal approximation for averages."
+    }
+  ],
+  "limitations": [
+    "A finite nonzero variance and independence matter for this classical form; heavy tails, long-range dependence and dominant observations can prevent its conclusion.",
+    "There is no universally adequate sample size: extreme skew, discrete outcomes and rare events may require more data or an exact alternative."
+  ],
+  "applications": [
+    "Before applying a normal approximation to sums or means, distinguish raw distribution from sampling distribution and assess dependence and tail behavior."
+  ],
+  "questions": [
+    "Which quantity is supposed to be normally distributed, and what justifies the approximation for this sample size?"
+  ],
+  "formula": {
+    "notation": "Zₙ = √n (X̄ₙ − μ)/σ → N(0,1) in distribution",
+    "description": "Classical iid finite-variance theorem, with 0<σ²<∞."
+  },
+  "visualizationId": "statistics-central-limit-theorem"
 }

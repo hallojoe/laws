@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Collecting the whole set takes far longer than the last few items, because the final ones almost never turn up.",
+  "statement": "Collecting every one of n equally likely independent coupon types takes n times the nth harmonic number draws on average.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coupon-collectors-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The coupon collector's problem quantifies the growing difficulty of finding uncollected categories in random sampling with replacement. Early draws tend to be new because many types remain missing. Near completion, most draws are duplicates, and the final type alone can require many attempts.",
+  "mechanism": [
+    "When k distinct types have been collected, the chance of a new type on the next draw is (n−k)/n.",
+    "The geometric expected waiting time for the next new type is n/(n−k). Adding these stage expectations gives n times the harmonic number."
+  ],
+  "examples": [
+    {
+      "title": "Toy stickers",
+      "description": "With six equally likely sticker types, the expected total is 6×(1+1/2+…+1/6)=14.7 draws. The last unseen type takes six draws on average by itself."
+    },
+    {
+      "title": "Test coverage",
+      "description": "A fictional test generator chooses uniformly among ten independent states. Random testing eventually reaches all states almost surely, but the last missing state can dominate the time to completion."
+    }
+  ],
+  "limitations": [
+    "The average is not a completion deadline; waiting times vary widely, and random draws can take arbitrarily long.",
+    "Unequal type probabilities, dependent draws, sampling without replacement and deliberate coverage strategies change the model."
+  ],
+  "applications": [
+    "Estimate the cost of random coverage and consider direct enumeration when guaranteed coverage is important."
+  ],
+  "questions": [
+    "How many categories remain unobserved, and are they genuinely equally likely?"
+  ],
+  "formula": {
+    "notation": "E[T]=n Hₙ = n Σ_{j=1}^n 1/j",
+    "description": "Independent uniformly distributed draws with replacement; Hₙ is the nth harmonic number."
+  },
+  "visualizationId": "statistics-the-coupon-collectors-problem"
 }

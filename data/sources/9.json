@@ -476,6 +476,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-9597ba85d591f9c7",
+    "citation": "Imperial College London, Stochastic Processes lecture 13 (2010): The Borel–Cantelli lemmas and the zero–one law.",
+    "url": "https://www.ma.ic.ac.uk/~bin06/Stochastic-Processes/2010/spl13.pdf#page=1",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-9598502d4665c277",
     "citation": "Ward, The Medea Hypothesis: Is Life on Earth Ultimately Self-Destructive? (Princeton University Press, 2009). — the hypothesis and its evidence.",
     "url": "https://press.princeton.edu/books/paperback/9780691165806/the-medea-hypothesis",
@@ -656,6 +663,13 @@
     "url": "https://www.rfc-editor.org/rfc/rfc793.txt",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-986d49e5fef9ae66",
+    "citation": "NIST/SEMATECH e-Handbook of Statistical Methods, 1.3.6.6.19: Poisson Distribution.",
+    "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda366j.htm",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9875c4713c024173",

@@ -11,7 +11,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Any tail event of a sequence of independent random variables has probability exactly 0 or exactly 1, never anything in between.",
+  "statement": "Every tail event of a sequence of mutually independent random variables has probability either zero or one.",
   "origin": {
     "year": 1933,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   "sourceIds": [
     "src-23e79e29ffb7516b",
     "src-3549699a7a24c104",
-    "src-128f61f5b190e53f"
+    "src-128f61f5b190e53f",
+    "src-9597ba85d591f9c7"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kolmogorovs-zero-one-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kolmogorov's zero–one law describes events whose truth cannot be altered by changing any finite initial segment of independent random variables. Such tail events can have only the probabilities zero and one. It does not say the law determines which of those two probabilities applies, or that individual random outcomes become certain.",
+  "mechanism": [
+    "A tail event is measurable with respect to the variables after every finite index; it ignores the contents of every finite prefix.",
+    "For an independent sequence the event is independent of every finite prefix, hence of the whole sequence and of itself; its probability must equal its square."
+  ],
+  "examples": [
+    {
+      "title": "Infinite coin sequence",
+      "description": "The event that infinitely many heads occur is unchanged if the first 10 or first million flips are changed. With independent fair flips its probability is one, as can be shown separately."
+    },
+    {
+      "title": "Non-tail comparison",
+      "description": "Whether the first toss is heads has probability 1/2 for a fair coin. It is not a tail event because changing the first result changes whether it occurs."
+    }
+  ],
+  "limitations": [
+    "Mutual independence of the variables matters, and the theorem concerns genuine tail events, not arbitrary events defined on infinite sequences.",
+    "The theorem by itself does not identify whether an event has probability zero or one; additional reasoning such as Borel–Cantelli may be required."
+  ],
+  "applications": [
+    "Check whether a property is invariant to every finite prefix before using a zero–one argument."
+  ],
+  "questions": [
+    "Could a finite change turn this event from true to false?"
+  ],
+  "formula": {
+    "notation": "P(A)=P(A)², hence P(A)∈{0,1}",
+    "description": "For a tail event A in the independent sequence's tail sigma-algebra."
+  },
+  "visualizationId": "statistics-kolmogorovs-zero-one-law"
 }

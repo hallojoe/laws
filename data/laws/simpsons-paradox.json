@@ -11,7 +11,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "A trend that appears in every group of data can reverse when the groups are combined.",
+  "statement": "An association within each subgroup can reverse when data are pooled because the groups contribute different weights to each comparison.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/simpsons-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Simpson's paradox illustrates how aggregate associations depend on the composition of the groups being compared. Differences between group sizes and baseline outcomes can overwhelm consistent within-group patterns. Which comparison is scientifically meaningful depends on the question and causal structure, not on a rule that subgroup results are always preferable.",
+  "mechanism": [
+    "A pooled outcome rate is a weighted average of subgroup rates, with weights determined by subgroup participation in each comparison.",
+    "If one group is disproportionately observed in low-baseline strata and another in high-baseline strata, their aggregate comparison can reverse despite consistent within-stratum comparisons."
+  ],
+  "examples": [
+    {
+      "title": "Course completion",
+      "description": "Program A completes 9/10 advanced participants and 40/100 beginners; program B completes 80/100 advanced and 3/10 beginners. A is higher in both groups, but B enrolls far more advanced participants and has the higher pooled rate."
+    },
+    {
+      "title": "Service outcomes",
+      "description": "Service A resolves 19/20 routine cases and 48/80 complex cases; B resolves 72/80 routine cases and 10/20 complex cases. A is better within each stratum (95% vs 90%, 60% vs 50%), yet its overall 67% is below B's 82%."
+    }
+  ],
+  "limitations": [
+    "A reversal need not indicate an error; pooled and stratified comparisons answer different descriptive questions.",
+    "Conditioning on a mediator or collider can distort causal inference. Causal interpretation requires knowledge of the data-generating process, not indiscriminate adjustment."
+  ],
+  "applications": [
+    "Report stratified and aggregate rates with their denominators, and justify the adjustment set for any causal question."
+  ],
+  "questions": [
+    "Are differences in composition driving the combined comparison, and which grouping answers the actual question?"
+  ],
+  "formula": {
+    "notation": "P(Y given A)=Σ P(Y given A,G=g) P(G=g given A)",
+    "description": "The weighted average within group A over mutually exclusive exhaustive strata."
+  },
+  "visualizationId": "statistics-simpsons-paradox"
 }

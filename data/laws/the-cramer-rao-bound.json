@@ -9,7 +9,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "The variance of any unbiased estimator of a parameter is bounded below by the reciprocal of the Fisher information.",
+  "statement": "Under regularity conditions, an unbiased estimator of a scalar parameter has variance at least the reciprocal of the sample's Fisher information.",
   "origin": {
     "year": 1945,
     "yearPrecision": "reported",
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cramer-rao-bound/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Cramér–Rao bound is a lower limit on the variability of unbiased estimators in regular parametric models. Fisher information measures sensitivity of the data's likelihood to changes in the parameter. More information raises the theoretical precision available, though a particular estimator may not reach the bound.",
+  "mechanism": [
+    "Under differentiability and integrability conditions, the score has mean zero and the covariance of an unbiased estimator with the score is one.",
+    "Cauchy–Schwarz bounds that covariance by the product of their variances, yielding a lower bound involving the score's variance (Fisher information). Independent observations add information."
+  ],
+  "examples": [
+    {
+      "title": "Gaussian location",
+      "description": "Independent normal readings with known variance σ² carry n/σ² information about their unknown mean. The sample mean has variance σ²/n and attains the regular unbiased bound."
+    },
+    {
+      "title": "Sensor comparisons",
+      "description": "Two fictional calibrated sensors have different known noise variances. Under independent normal models, lower measurement variance provides more information about a common mean; the bound is a benchmark, not a guarantee of any estimator's accuracy."
+    }
+  ],
+  "limitations": [
+    "The regular bound can fail for parameter-dependent support and irregular models; extensions are needed for biased estimators, constraints and vector parameters.",
+    "An asymptotic or theoretical lower bound does not imply an available finite-sample estimator attains it or has low total error."
+  ],
+  "applications": [
+    "Use Fisher information to assess theoretical estimator precision within a justified model and compare proposed estimators to the bound."
+  ],
+  "questions": [
+    "What model and unbiasedness assumptions make this lower bound valid, and is it achievable?"
+  ],
+  "formula": {
+    "notation": "Var(θ̂)≥1/Iₙ(θ)",
+    "description": "Regular scalar parameter, unbiased estimator, finite positive Fisher information Iₙ for the sample."
+  },
+  "visualizationId": "statistics-the-cramer-rao-bound"
 }

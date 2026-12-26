@@ -12,7 +12,7 @@
     "statistics"
   ],
   "themes": [],
-  "statement": "Asked the chance a random chord is longer than a triangle's side, three natural methods give three different answers.",
+  "statement": "Different reasonable definitions of a uniformly random chord of a circle yield different probabilities for the chord being longer than the side of an inscribed equilateral triangle.",
   "origin": {
     "year": 1889,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bertrand-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bertrand's paradox demonstrates that continuous randomness is not uniquely defined by informal language. For a chord in a circle, sampling endpoints, sampling a uniform perpendicular midpoint distance, or sampling the midpoint uniformly over area creates distinct probability measures. Each can be mathematically valid and give a different answer to an apparently identical question.",
+  "mechanism": [
+    "A chord's length exceeds √3 times the radius exactly when its midpoint lies closer than half a radius to the center.",
+    "Uniform angle, uniform radial distance and uniform area imply different distributions of the midpoint distance, producing probabilities 1/3, 1/2 and 1/4 respectively."
+  ],
+  "examples": [
+    {
+      "title": "Endpoint method",
+      "description": "Choose two independent uniform points on a circle. Relative to the first, the chord is longer than the triangle side when the second point lies on an arc covering one third of the circumference."
+    },
+    {
+      "title": "Area method",
+      "description": "Choose a midpoint uniformly over the disk and use the chord perpendicular to the radius through it. The qualifying inner disk has one-quarter of the outer disk's area, so the probability is one quarter."
+    }
+  ],
+  "limitations": [
+    "The three answers concern three distinct experiments; no contradiction remains once the probability measure is specified.",
+    "A physical chord-generating process may have a different distribution from any idealized method, and degenerate cases of measure zero require conventions."
+  ],
+  "applications": [
+    "Before describing continuous sampling as random or uniform, explicitly define the variable and reference measure."
+  ],
+  "questions": [
+    "Uniform with respect to angle, radius, area or some other quantity?"
+  ],
+  "formula": {
+    "notation": "P(long chord)=P(R_mid<R/2)",
+    "description": "For a circle of radius R. Endpoint-uniform, radius-uniform, and area-uniform constructions give 1/3, 1/2, and 1/4 respectively."
+  },
+  "visualizationId": "statistics-the-bertrand-paradox"
 }
