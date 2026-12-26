@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People change their behaviour when they know they are being watched.",
+  "statement": "Behavior may change when people know they are being studied, but the original industrial evidence is ambiguous.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hawthorne-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Hawthorne label commonly denotes research participation or observation effects. Reanalyses of the historical studies challenge the simple story that any attention improves productivity; study conditions, incentives and expectations matter.",
+  "mechanism": [
+    "Awareness of observation can alter effort or reporting through expectations.",
+    "Changes in experimental conditions or management practices can be mistaken for observation effects."
+  ],
+  "examples": [
+    {
+      "title": "Usability study",
+      "description": "A participant explains each action carefully while observed, although they normally navigate the product without narration."
+    },
+    {
+      "title": "Work measurement",
+      "description": "A temporary change in how a team records output coincides with improved figures, warranting checks for reporting changes."
+    }
+  ],
+  "limitations": [
+    "The size and direction of observation effects vary, and Hawthorne is not one precise mechanism.",
+    "Historical data and designs cannot establish a universal productivity boost."
+  ],
+  "applications": [
+    "Use appropriate controls and multiple measures when studying behavior in natural settings."
+  ],
+  "questions": [
+    "How could a comparison distinguish altered reporting from altered performance?"
+  ],
+  "visualizationId": "psychology-hawthorne-effect"
 }

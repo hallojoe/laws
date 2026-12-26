@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A small blunder makes a highly competent person more likable, but makes an average one less so.",
+  "statement": "A minor mistake can sometimes increase likability of someone already viewed as highly capable, but can also reduce it.",
   "origin": {
     "year": 1966,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-d89804a4fb82ed7a",
-    "src-eb8670e22f3ea4cc"
+    "src-eb8670e22f3ea4cc",
+    "src-20b66ffca9ac71b5"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pratfall-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The pratfall effect comes from a specific social perception experiment in which a blunder interacted with prior competence information. Humanizing impressions and changed expectations are plausible explanations, but the result is not a general prescription for making mistakes.",
+  "mechanism": [
+    "Previously high competence can alter how an observer interprets a minor imperfection.",
+    "A mistake may change perceived relatability without necessarily changing objective competence."
+  ],
+  "examples": [
+    {
+      "title": "Presentation",
+      "description": "An experienced speaker acknowledges a harmless slip and continues; listeners may view the moment differently from a repeated serious error."
+    },
+    {
+      "title": "Peer introduction",
+      "description": "Observers compare impressions of a fictional person with established skills after learning about a minor unrelated mistake."
+    }
+  ],
+  "limitations": [
+    "Effects depend on existing impressions, culture, severity and context; some mistakes cause real harm.",
+    "Historical findings do not establish that deliberately making errors increases likability."
+  ],
+  "applications": [
+    "Evaluate competence and ordinary human imperfection separately; address actual mistakes responsibly."
+  ],
+  "questions": [
+    "How could prior competence information change interpretations of an identical minor slip?"
+  ],
+  "visualizationId": "psychology-the-pratfall-effect"
 }

@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Study spread over time sticks; study crammed into one session fades.",
+  "statement": "Distributing learning across separate sessions often improves later retention compared with equal practice concentrated into one session.",
   "origin": {
     "year": 1885,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   "sourceIds": [
     "src-339226f5cb1b2277",
     "src-1027fe1073a9582a",
-    "src-862ced29ac19a983"
+    "src-862ced29ac19a983",
+    "src-ad1f32f580f0e375"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-spacing-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The spacing effect is a widely studied learning phenomenon. Its usefulness depends on the material, retention interval, practice type and spacing schedule; there is no universally optimal gap for every learner or learning goal.",
+  "mechanism": [
+    "Separated encounters require retrieval in changing temporal contexts.",
+    "Spacing can allow consolidation and reduce redundant immediate processing, although mechanisms vary."
+  ],
+  "examples": [
+    {
+      "title": "Vocabulary revision",
+      "description": "A student practices the same words on several different days instead of spending the same total minutes in one sitting."
+    },
+    {
+      "title": "Professional learning",
+      "description": "A team revisits an unfamiliar procedure across several meetings and checks understanding after a delay."
+    }
+  ],
+  "limitations": [
+    "Appropriate spacing depends on desired retention and existing knowledge.",
+    "The schedule demonstration holds time constant but does not estimate a person's retention."
+  ],
+  "applications": [
+    "Distribute meaningful practice and adjust review intervals using retrieval evidence."
+  ],
+  "questions": [
+    "How would the desired date of a later application influence an appropriate review schedule?"
+  ],
+  "visualizationId": "psychology-the-spacing-effect"
 }

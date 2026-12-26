@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A child offered one treat now or two if they wait reveals a capacity for delayed gratification, once thought to predict success.",
+  "statement": "Children's delay-of-gratification performance reflects both individual processes and circumstances; it does not determine future success.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-bc39f61c788ca08e",
-    "src-ba0f0c3a2d3e94b8"
+    "src-ba0f0c3a2d3e94b8",
+    "src-3ce42e408a1b18f5"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-marshmallow-test/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The historical marshmallow task examined how children waited for a later reward. Later longitudinal research finds that associations with subsequent outcomes are reduced substantially when background, early skills and environment are considered; reliability and trust also matter.",
+  "mechanism": [
+    "Waiting behavior can reflect attention, preferences, understanding and expectations of reliability.",
+    "Family and environmental conditions can contribute to both task performance and later outcomes."
+  ],
+  "examples": [
+    {
+      "title": "Classroom research",
+      "description": "Children completing a waiting task may interpret the adult's promise differently depending on previous experiences of reliability."
+    },
+    {
+      "title": "Longitudinal analysis",
+      "description": "Researchers compare associations before and after controlling for background and earlier skills rather than attributing later grades to one task."
+    }
+  ],
+  "limitations": [
+    "Correlations do not show that increasing waiting causes later achievement.",
+    "A single trial is not a measure of a child's character, worth or future prospects."
+  ],
+  "applications": [
+    "Use the research to teach confounding and context rather than label individual children."
+  ],
+  "questions": [
+    "Which variables could influence both waiting behavior and later educational outcomes?"
+  ],
+  "visualizationId": "psychology-the-marshmallow-test"
 }

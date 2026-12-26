@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People often perform simple or well-learned tasks better, but complex tasks worse, in the presence of others.",
+  "statement": "The presence of others can alter performance, sometimes aiding familiar tasks while impairing difficult or unfamiliar ones.",
   "origin": {
     "year": 1898,
     "yearPrecision": "reported",
@@ -44,7 +44,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/social-facilitation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Social facilitation research examines co-action, audience presence and evaluation. A dominant or well-practiced response may become more likely under some conditions, but presence has variable effects depending on task and social context.",
+  "mechanism": [
+    "Arousal, evaluation concerns and divided attention are possible contributing processes.",
+    "Increasing the likelihood of a dominant response may help practiced tasks and hinder novel ones."
+  ],
+  "examples": [
+    {
+      "title": "Typing practice",
+      "description": "A practiced typist completes familiar text while working beside peers, but a novel shortcut exercise feels more demanding."
+    },
+    {
+      "title": "Presentation rehearsal",
+      "description": "A speaker comfortable with memorized material responds differently to an audience than during an unfamiliar technical demonstration."
+    }
+  ],
+  "limitations": [
+    "Audience effects are not universal, and performance can improve or decline for many reasons.",
+    "Social facilitation differs from social loafing, which concerns effort in collective tasks."
+  ],
+  "applications": [
+    "Choose practice and review settings that suit task familiarity and participant preferences."
+  ],
+  "questions": [
+    "How would you distinguish the effect of mere presence from being evaluated?"
+  ],
+  "visualizationId": "psychology-social-facilitation"
 }

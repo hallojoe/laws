@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People believe their inner nerves, feelings, and lies show on the outside far more than they really do.",
+  "statement": "People may overestimate how readily others can detect their internal emotions, intentions or knowledge.",
   "origin": {
     "year": 1998,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-illusion-of-transparency/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The illusion of transparency highlights differences between the richness of one's own internal experience and the cues available to another observer. Egocentric perspective can make private states feel more publicly evident than they are.",
+  "mechanism": [
+    "A person's internal feelings are immediately accessible to them.",
+    "Other observers see only partial behavioral and contextual cues and may interpret them differently."
+  ],
+  "examples": [
+    {
+      "title": "Presentation",
+      "description": "A speaker feels that hesitation is obvious, while audience members mainly remember the content and report little visible nervousness."
+    },
+    {
+      "title": "Collaboration",
+      "description": "A team member assumes dissatisfaction was apparent from silence, although colleagues interpreted the silence as concentration."
+    }
+  ],
+  "limitations": [
+    "Some emotions or intentions are genuinely visible; accuracy depends on context and familiarity.",
+    "This effect does not establish what particular people think or feel."
+  ],
+  "applications": [
+    "Use clear communication rather than assume private knowledge or feelings are self-evident."
+  ],
+  "questions": [
+    "How could predicted observer judgments be compared with independently reported judgments?"
+  ],
+  "visualizationId": "psychology-the-illusion-of-transparency"
 }

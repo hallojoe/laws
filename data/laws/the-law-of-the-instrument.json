@@ -13,7 +13,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "If the only tool you have is a hammer, everything starts to look like a nail.",
+  "statement": "Familiar tools and frameworks can become overused when they are treated as the default answer to unrelated problems.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-the-instrument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of the instrument, often expressed as the hammer-and-nail metaphor, is a heuristic about solution bias. Expertise, institutional incentives and availability can narrow how a problem is represented and which alternatives receive attention.",
+  "mechanism": [
+    "Familiar tools lower the initial cost of proposing a solution.",
+    "A problem may be reframed around capabilities of the available tool instead of the original need."
+  ],
+  "examples": [
+    {
+      "title": "Software architecture",
+      "description": "A team initially proposes a database for a simple static lookup because its previous projects relied on databases."
+    },
+    {
+      "title": "Survey design",
+      "description": "An organization collects another questionnaire when the missing information might be better obtained from existing transaction records."
+    }
+  ],
+  "limitations": [
+    "Familiar tools are often appropriate because of genuine expertise and maintenance advantages.",
+    "The heuristic does not imply that unfamiliar methods are superior or worth adopting without evidence."
+  ],
+  "applications": [
+    "Define the problem and compare approaches before committing to a favored tool."
+  ],
+  "questions": [
+    "What would the problem look like if the familiar tool were unavailable?"
+  ],
+  "visualizationId": "psychology-the-law-of-the-instrument"
 }

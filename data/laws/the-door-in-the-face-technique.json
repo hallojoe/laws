@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Ask for far too much first, get refused, then the real, smaller request suddenly seems reasonable.",
+  "statement": "A declined request may affect responses to a subsequent smaller request, but the sequential effect is variable.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-door-in-the-face-technique/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Door-in-the-face research examines whether a contrast between requests or perceived reciprocal concession changes compliance. The phenomenon is descriptive; it does not justify pressuring people, and freely informed refusal remains essential.",
+  "mechanism": [
+    "People may interpret a reduced request as a concession or recalibrate its perceived size.",
+    "Social expectations and the relationship between requests influence responses."
+  ],
+  "examples": [
+    {
+      "title": "Consumer awareness",
+      "description": "A shopper observes that a proposed optional add-on seems smaller after declining a more expensive offer and evaluates it on its own merits."
+    },
+    {
+      "title": "Research ethics",
+      "description": "A consent review examines whether sequential requests could make participants feel pressured rather than freely able to decline."
+    }
+  ],
+  "limitations": [
+    "Effects depend on request and context and may reflect several mechanisms.",
+    "A smaller request is not automatically fair or acceptable merely because a larger one was declined."
+  ],
+  "applications": [
+    "Evaluate each request against its own costs and benefits and respect a refusal without further pressure."
+  ],
+  "questions": [
+    "What would make a second request independently acceptable apart from its contrast with the first?"
+  ],
+  "visualizationId": "psychology-the-door-in-the-face-technique"
 }

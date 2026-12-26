@@ -13,7 +13,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People's confidence in their own judgements is reliably greater than the accuracy of those judgements.",
+  "statement": "Confidence can exceed accuracy, but overestimation, overplacement and overprecision are distinct forms of miscalibration.",
   "origin": {
     "year": 1960,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-overconfidence-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Overconfidence research examines subjective confidence relative to observable performance or uncertainty. Some tasks produce underconfidence instead, and group averages may hide variation. Repeated probabilistic forecasts can be assessed for calibration.",
+  "mechanism": [
+    "Limited feedback can leave subjective certainty disconnected from actual success rates.",
+    "Difficulty, measurement error and reference groups affect apparent overestimation or overplacement."
+  ],
+  "examples": [
+    {
+      "title": "Quiz calibration",
+      "description": "A student checks whether questions answered with 80% confidence are correct about 80% of the time over many comparable questions."
+    },
+    {
+      "title": "Planning ranges",
+      "description": "A team compares its stated prediction intervals against historical outcomes to see whether too many fall outside the intervals."
+    }
+  ],
+  "limitations": [
+    "Different forms of overconfidence are not interchangeable.",
+    "Small samples, noisy outcomes and noncomparable tasks complicate calibration estimates."
+  ],
+  "applications": [
+    "Record probabilistic judgments and evaluate them against repeated comparable outcomes."
+  ],
+  "questions": [
+    "What proportion of outcomes should occur among well-calibrated 70% forecasts?"
+  ],
+  "visualizationId": "psychology-the-overconfidence-effect"
 }

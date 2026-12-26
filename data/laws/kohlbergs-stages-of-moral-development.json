@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Moral reasoning develops through six stages, from avoiding punishment to following universal principles.",
+  "statement": "Kohlberg proposed levels of moral reasoning based on the justification a person gives for judgments, not on their moral worth.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kohlbergs-stages-of-moral-development/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The framework describes movement from consequence-oriented and conventional reasoning toward reasoning about rights and principles. It studies reasoning in response to dilemmas rather than predicting moral behavior or ranking people.",
+  "mechanism": [
+    "Different justifications can support the same stated decision.",
+    "Development, social experience and reflection may change the considerations invoked."
+  ],
+  "examples": [
+    {
+      "title": "Classroom rule",
+      "description": "Two students favor the same rule, one emphasizing consequences and another explaining how it supports fair participation."
+    },
+    {
+      "title": "Community dilemma",
+      "description": "A discussion of a shared resource reveals distinct appeals to custom, duties, rights and collective welfare."
+    }
+  ],
+  "limitations": [
+    "Stage universality, cultural applicability and the emphasis on justice reasoning are contested.",
+    "Reasoning about a hypothetical dilemma does not guarantee corresponding behavior."
+  ],
+  "applications": [
+    "Compare the reasoning behind positions without assigning people moral rankings."
+  ],
+  "questions": [
+    "Why might two people choose the same action for different moral reasons?"
+  ],
+  "visualizationId": "psychology-kohlbergs-stages-of-moral-development"
 }

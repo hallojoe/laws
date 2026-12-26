@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We hear a sound as coming from wherever we see its likely source, so the voice seems to come from the moving puppet.",
+  "statement": "The perceived location of a sound can shift toward a plausible visual source when auditory and visual locations differ.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ventriloquist-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The ventriloquism effect illustrates multisensory spatial inference. Vision often provides precise spatial information, yet integration depends on timing, spatial discrepancy, relative reliability and whether cues seem to originate from a common cause.",
+  "mechanism": [
+    "Visual and auditory cues provide different estimates of source location.",
+    "The perceptual system may combine compatible cues or separate them when discrepancy is sufficiently evident."
+  ],
+  "examples": [
+    {
+      "title": "Cinema",
+      "description": "A viewer experiences speech as coming from an actor on the screen even though speakers are positioned elsewhere in the room."
+    },
+    {
+      "title": "Video call",
+      "description": "A moving speaking face provides a visual reference for sound emitted by a separate computer speaker."
+    }
+  ],
+  "limitations": [
+    "Visual dominance is not inevitable and depends on cue reliability and context.",
+    "A schematic weighted average models only one possible integration assumption, not measured individual localization."
+  ],
+  "applications": [
+    "Use coherent audio and visual cues when designing communication systems and assess accessibility."
+  ],
+  "questions": [
+    "How would reducing confidence in the visual cue change a weighted-location model?"
+  ],
+  "formula": {
+    "notation": "x = wv·xv + (1−wv)·xa",
+    "description": "Illustrative common-source weighted position model; sensory weights are assumed, not estimated here."
+  },
+  "visualizationId": "psychology-the-ventriloquist-effect"
 }

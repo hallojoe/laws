@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People tend to attribute their own actions to the situation but others' identical actions to enduring disposition.",
+  "statement": "Actors and observers may emphasize different explanations for a behavior, although the classic general asymmetry is not consistently supported.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-05d2e657fb1ce609",
-    "src-74e1e1e08f38210a"
+    "src-74e1e1e08f38210a",
+    "src-fdfca98adf48cb4d"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-actor-observer-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The actor-observer distinction concerns whether one's own actions are explained situationally and others' actions dispositionally. Meta-analytic work finds contextual qualifications rather than a reliable universal asymmetry; information access and valence matter.",
+  "mechanism": [
+    "Actors have access to intentions and circumstances that observers may not see.",
+    "Observers can focus on salient actions while missing the surrounding constraints."
+  ],
+  "examples": [
+    {
+      "title": "Late arrival",
+      "description": "A commuter explains their own delay by a train cancellation but initially describes someone else's delay as disorganization."
+    },
+    {
+      "title": "Project outcome",
+      "description": "A contributor knows about a dependency failure that a reviewer interpreting the late output has not seen."
+    }
+  ],
+  "limitations": [
+    "Meta-analytic evidence does not support a simple overall actor-observer rule.",
+    "People sometimes explain their own failures dispositionally and others' behavior situationally."
+  ],
+  "applications": [
+    "Gather relevant circumstances and use symmetric explanatory standards."
+  ],
+  "questions": [
+    "What relevant information is available to the actor but not the observer?"
+  ],
+  "visualizationId": "psychology-the-actor-observer-bias"
 }

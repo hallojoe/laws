@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Three notched circles conjure a bright white triangle with crisp edges that are not actually there.",
+  "statement": "Arranged partial shapes can evoke the appearance of a solid triangle whose edges are not physically drawn.",
   "origin": {
     "year": 1955,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kanizsa-triangle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Kanizsa triangle demonstrates illusory contours and perceptual completion. The visual system organizes local elements into coherent surfaces and boundaries, including apparent occlusion, even when some contours are absent from the stimulus.",
+  "mechanism": [
+    "Aligned local edge terminations support an inferred contour between elements.",
+    "Gestalt grouping and surface organization contribute to a coherent foreground interpretation."
+  ],
+  "examples": [
+    {
+      "title": "Printed graphic",
+      "description": "Three dark disks with aligned missing sectors produce the impression of an intervening white triangular surface."
+    },
+    {
+      "title": "Visual design",
+      "description": "A designer can reveal actual drawn edges to distinguish the implied triangle from the physical elements in a pattern."
+    }
+  ],
+  "limitations": [
+    "The strength of illusory contours depends on alignment, contrast, scale and individual viewing conditions.",
+    "The demonstration does not locate a single processing mechanism or assess visual health."
+  ],
+  "applications": [
+    "Use implied contours as an example of perceptual organization rather than literal sensor reproduction."
+  ],
+  "questions": [
+    "What happens when local elements no longer align to suggest a common boundary?"
+  ],
+  "visualizationId": "psychology-the-kanizsa-triangle"
 }

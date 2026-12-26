@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The Kübler-Ross model proposes that grieving or dying people move through denial, anger, bargaining, depression, and acceptance.",
+  "statement": "Kübler-Ross described five responses to impending death; grief does not follow a universal sequence of stages.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-f345510cc01abc72",
-    "src-e78f2dc81f6e0b4a"
+    "src-e78f2dc81f6e0b4a",
+    "src-4f18b54543fc57cb"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kubler-ross-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The original model discussed denial, anger, bargaining, depression and acceptance in the context of people facing death. It was later widely applied to bereavement, despite limited evidence for an obligatory stage order or the idea that everyone experiences each response.",
+  "mechanism": [
+    "People may have varied emotional and cognitive responses to loss that fluctuate across situations.",
+    "Support, relationships, culture and circumstances influence how people experience and express grief."
+  ],
+  "examples": [
+    {
+      "title": "Bereavement education",
+      "description": "A class examines the historical vocabulary while recognizing that a bereaved person may experience several, none or recurring responses."
+    },
+    {
+      "title": "Supportive workplace",
+      "description": "Colleagues allow flexibility following a loss instead of expecting a coworker to show a prescribed emotional sequence."
+    }
+  ],
+  "limitations": [
+    "The model is not a timeline, treatment plan or diagnostic checklist.",
+    "Ordinary variation in grief should not be pathologized when it does not match the model."
+  ],
+  "applications": [
+    "Discuss the model as historical language while respecting individual experiences and preferences."
+  ],
+  "questions": [
+    "Why would a non-linear depiction be more faithful than an obligatory five-step staircase?"
+  ],
+  "visualizationId": "psychology-the-kubler-ross-model"
 }

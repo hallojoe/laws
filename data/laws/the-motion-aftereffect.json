@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Stare at a waterfall, then at the rocks beside it, and the still rocks seem to drift upward.",
+  "statement": "After viewing motion in one direction, a stationary pattern can appear to drift oppositely for a short time.",
   "origin": {
     "year": 1834,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-motion-aftereffect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Motion aftereffects illustrate adaptation of visual mechanisms sensitive to direction and motion relationships. They show that perceived motion depends on recent viewing history, not solely on instantaneous physical movement.",
+  "mechanism": [
+    "Direction-selective responses adapt during sustained motion.",
+    "After the adapting influence ends, the balance between responses may favor an apparent opposite direction."
+  ],
+  "examples": [
+    {
+      "title": "Historical waterfall observation",
+      "description": "Descriptions of stationary rocks appearing to move after viewing flowing water illustrate perceived motion without physical movement of the rocks."
+    },
+    {
+      "title": "Vision teaching",
+      "description": "A static schematic compares physical movement during adaptation with the reported apparent direction afterward."
+    }
+  ],
+  "limitations": [
+    "Effects depend on test patterns, adaptation conditions and observer variation.",
+    "This page avoids moving induction patterns and prolonged viewing tasks."
+  ],
+  "applications": [
+    "Use static arrows to explain directional adaptation without inducing visual discomfort."
+  ],
+  "questions": [
+    "How can the same stationary scene support different perceptions after different viewing histories?"
+  ],
+  "visualizationId": "psychology-the-motion-aftereffect"
 }

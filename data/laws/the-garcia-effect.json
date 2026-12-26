@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A single pairing of a novel taste with later illness can produce a lasting aversion to that taste, even after long delays.",
+  "statement": "Some learned aversions can form despite long cue-outcome delays, illustrating biological and contextual constraints on associative learning.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-garcia-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Garcia's research on conditioned taste aversion challenged the view that all stimulus-response associations are equally easy to establish or require close temporal proximity. Learning depends on cue relevance, biological preparedness and experience.",
+  "mechanism": [
+    "Specific sensory cues can be especially informative about certain subsequent outcomes.",
+    "Some associations persist across longer intervals than conventional conditioning demonstrations suggest."
+  ],
+  "examples": [
+    {
+      "title": "Food association",
+      "description": "A person may find a previously liked flavor unpleasant after a coincidental experience of nausea, even when the food was unrelated."
+    },
+    {
+      "title": "Comparative psychology",
+      "description": "Researchers studying existing findings compare the learning of taste-related and unrelated cues across different kinds of outcomes."
+    }
+  ],
+  "limitations": [
+    "An acquired aversion does not prove that the associated food caused illness.",
+    "Animal findings do not establish a uniform response in humans; no exposure or aversion experiment is needed."
+  ],
+  "applications": [
+    "Use the phenomenon to distinguish causal evidence from learned associations."
+  ],
+  "questions": [
+    "Why might an association be learned even when the cue did not cause the later event?"
+  ],
+  "visualizationId": "psychology-the-garcia-effect"
 }

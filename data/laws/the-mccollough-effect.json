@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Stare at colored stripes for minutes and black-and-white stripes look tinted for hours, days, even weeks afterward.",
+  "statement": "Exposure to particular color-orientation combinations can produce orientation-contingent color aftereffects.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mccollough-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The McCollough effect illustrates long-lasting, pattern-dependent adaptation: achromatic gratings at different orientations may appear subtly tinted following exposure to colored oriented patterns. Multiple accounts of its neural basis have been proposed.",
+  "mechanism": [
+    "Adaptation can depend jointly on visual features such as orientation and chromatic information.",
+    "Later perception of related patterns reflects changes in response to those feature combinations."
+  ],
+  "examples": [
+    {
+      "title": "Research description",
+      "description": "Published experiments compare color reports for achromatic patterns of different orientations after controlled exposure histories."
+    },
+    {
+      "title": "Visual theory",
+      "description": "A classroom examines schematic orientation and color pairings to distinguish feature-contingent adaptation from a simple global tint."
+    }
+  ],
+  "limitations": [
+    "Persistence and magnitude vary by exposure, testing method and observer.",
+    "This entry uses static conceptual explanations only, not a prolonged viewing or induction procedure."
+  ],
+  "applications": [
+    "Teach feature-specific adaptation without attempting to induce an aftereffect."
+  ],
+  "questions": [
+    "Why would an orientation-specific result challenge a uniform color-adaptation explanation?"
+  ],
+  "visualizationId": "psychology-the-mccollough-effect"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Two groups of boys at a summer camp turned hostile when made to compete, then reconciled only when forced to cooperate on shared goals.",
+  "statement": "Sherif's historical field study examined how competition and shared goals could affect intergroup relationships.",
   "origin": {
     "year": 1954,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-robbers-cave-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Robbers Cave research is a landmark in realistic conflict theory and studies of cooperation. Its highly specific historical sample, investigator involvement and ethical limitations mean that it does not establish an inevitable sequence of conflict and reconciliation.",
+  "mechanism": [
+    "Competition over valued outcomes can increase perceived conflict between groups.",
+    "Shared goals requiring cooperative effort can sometimes support more constructive interaction."
+  ],
+  "examples": [
+    {
+      "title": "School project",
+      "description": "Students from two classes work together on a mutually valued exhibition, with clear fair roles and adult support."
+    },
+    {
+      "title": "Organizational study",
+      "description": "Teams examine how conflicting performance metrics influence collaboration and whether removing the conflict improves coordination."
+    }
+  ],
+  "limitations": [
+    "The historical study involved deception and research practices that warrant ethical criticism.",
+    "Shared goals alone do not eliminate structural inequality, mistrust or serious conflict."
+  ],
+  "applications": [
+    "Design equitable collaborative tasks without creating conflict to test reconciliation."
+  ],
+  "questions": [
+    "How might conflicting incentives and mutually beneficial goals affect intergroup behavior differently?"
+  ],
+  "visualizationId": "psychology-the-robbers-cave-experiment"
 }

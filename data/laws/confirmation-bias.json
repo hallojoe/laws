@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We seek, read, and remember evidence that confirms what we already believe.",
+  "statement": "People may preferentially seek, interpret or remember information that supports an existing expectation.",
   "origin": {
     "year": 1960,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/confirmation-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Confirmation bias encompasses several information-processing tendencies rather than one inevitable mistake. Selective questioning and interpretation can create convincing but unbalanced evidence even when a person sincerely seeks the truth.",
+  "mechanism": [
+    "Existing expectations influence which information people choose to inspect.",
+    "Ambiguous observations may receive different interpretations depending on the favored hypothesis."
+  ],
+  "examples": [
+    {
+      "title": "Software diagnosis",
+      "description": "A developer investigates logs supporting a suspected database issue while initially overlooking evidence about a recent configuration change."
+    },
+    {
+      "title": "Reading reviews",
+      "description": "A buyer remembers positive comments about a favored product while dismissing similarly credible negative reviews."
+    }
+  ],
+  "limitations": [
+    "Testing a promising hypothesis is not itself biased when alternatives are also examined.",
+    "Bias magnitude depends on goals, knowledge, evidence quality and incentives."
+  ],
+  "applications": [
+    "Record competing hypotheses and specify what would count against each one."
+  ],
+  "questions": [
+    "Which result would be surprising if your preferred explanation were correct?"
+  ],
+  "visualizationId": "psychology-confirmation-bias"
 }

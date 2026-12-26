@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Two identical bars laid across converging railway tracks look unequal, the upper one seeming larger.",
+  "statement": "Equal-sized objects can appear unequal when arranged within a scene suggesting different distances.",
   "origin": {
     "year": 1911,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ponzo-illusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Ponzo illusion illustrates contextual size judgments, often using converging lines that resemble perspective depth cues. When equal retinal or display lengths are interpreted within a depth context, perceived extent can differ, though alternative geometrical accounts also matter.",
+  "mechanism": [
+    "Converging boundaries can suggest depth or distance differences.",
+    "Relative size and surrounding geometry influence estimates of object extent."
+  ],
+  "examples": [
+    {
+      "title": "Perspective drawing",
+      "description": "Two equal-width bars placed between converging rails appear differently sized despite measuring the same on the page."
+    },
+    {
+      "title": "Scene composition",
+      "description": "A designer checks equal object sizes against pixel guides when an illustration's perspective makes them look dissimilar."
+    }
+  ],
+  "limitations": [
+    "Depth interpretation is not the only possible explanation and the effect varies with arrangement.",
+    "The diagram establishes equal displayed lengths, not each observer's perceptual response."
+  ],
+  "applications": [
+    "Check measured dimensions independently of perspective cues in technical designs."
+  ],
+  "questions": [
+    "Does removing the converging context change the apparent lengths while physical lengths stay equal?"
+  ],
+  "visualizationId": "psychology-the-ponzo-illusion"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Faced with a group unanimously giving an obviously wrong answer, many people go along with it.",
+  "statement": "Asch's line-judgment studies demonstrated that unanimous group judgments can influence some individuals' public answers.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-asch-conformity-experiments/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Asch examined agreement with an apparently mistaken majority in a simple perceptual task. The study distinguishes public conformity from necessarily changing private beliefs and shows substantial individual and contextual variation.",
+  "mechanism": [
+    "People may be reluctant to dissent from a unanimous group publicly.",
+    "Others' observations can also be interpreted as information, increasing uncertainty about one's own judgment."
+  ],
+  "examples": [
+    {
+      "title": "Design meeting",
+      "description": "A participant privately questions an obvious labeling error but hesitates after several colleagues endorse the design."
+    },
+    {
+      "title": "Peer assessment",
+      "description": "Anonymous initial responses reveal different judgments that were not visible during a unanimous public discussion."
+    }
+  ],
+  "limitations": [
+    "The historical samples and procedure limit broad generalization.",
+    "Agreement may reflect normative pressure, uncertainty or genuine consensus rather than one motive."
+  ],
+  "applications": [
+    "Invite independent responses and ensure respectful opportunities for disagreement."
+  ],
+  "questions": [
+    "How could private and public answers help distinguish different forms of conformity?"
+  ],
+  "visualizationId": "psychology-the-asch-conformity-experiments"
 }

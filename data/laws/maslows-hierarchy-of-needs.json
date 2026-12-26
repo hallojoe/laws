@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Human needs rise in levels, from food and safety at the base to self-fulfillment at the summit.",
+  "statement": "Maslow proposed that needs such as safety, belonging, esteem and fulfillment influence motivation, often concurrently.",
   "origin": {
     "year": 1943,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/maslows-hierarchy-of-needs/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The hierarchy is a historical motivational theory that foregrounds both basic material conditions and broader human aspirations. The familiar rigid pyramid is an oversimplification: needs can overlap and their relative importance changes with context.",
+  "mechanism": [
+    "Unmet material or safety needs can constrain available attention and opportunities.",
+    "Social relationships, recognition and meaningful activity can motivate people even amid hardship."
+  ],
+  "examples": [
+    {
+      "title": "School environment",
+      "description": "Reliable food access, physical safety and supportive relationships help students participate in learning and pursue personal interests."
+    },
+    {
+      "title": "Community work",
+      "description": "People may engage in meaningful collective projects despite unsettled housing or employment circumstances."
+    }
+  ],
+  "limitations": [
+    "A universal fixed sequence has weak empirical support and varies across cultures.",
+    "The framework is not a checklist for diagnosing motivation or judging priorities."
+  ],
+  "applications": [
+    "Consider multiple needs and contextual barriers together when designing supportive environments."
+  ],
+  "questions": [
+    "Why might someone pursue creative goals while other needs remain unmet?"
+  ],
+  "visualizationId": "psychology-maslows-hierarchy-of-needs"
 }

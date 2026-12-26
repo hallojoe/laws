@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Perceived intensity grows with the logarithm of the stimulus, so we sense proportion, not amount.",
+  "statement": "Over certain ranges, discrimination thresholds may scale with stimulus magnitude, yielding a logarithmic psychophysical model under additional assumptions.",
   "origin": {
     "year": 1860,
     "yearPrecision": "reported",
@@ -30,7 +30,8 @@
     "src-22a2f4384ff615a6",
     "src-2258f601743f18f7",
     "src-709a16055639875b",
-    "src-ae84e47cc66840c6"
+    "src-ae84e47cc66840c6",
+    "src-3234d1b9a7c4e403"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/weber-fechner-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Weber's law approximates a constant ratio of just-noticeable difference to baseline stimulus intensity. Fechner integrated relative increments under the assumption of equal subjective steps, producing a logarithmic scale. Empirical relationships vary across modalities and ranges.",
+  "mechanism": [
+    "A similar relative change can be more discriminable than the same absolute change at different baselines.",
+    "Assuming each just-noticeable difference represents an equal subjective increment leads mathematically to a logarithm."
+  ],
+  "examples": [
+    {
+      "title": "Object comparison",
+      "description": "A small added weight may be easier to discriminate on a light object than on a substantially heavier one under comparable conditions."
+    },
+    {
+      "title": "Visual magnitude",
+      "description": "A laboratory compares discrimination thresholds across several controlled luminance levels instead of assuming a fixed absolute threshold."
+    }
+  ],
+  "limitations": [
+    "Weber fractions can change at very low or high intensities and across procedures.",
+    "Fechner's equal-increment assumption is theoretical; alternative power-function models may fit better."
+  ],
+  "applications": [
+    "Use measured discrimination thresholds for the relevant context and treat formulas as conditional models."
+  ],
+  "questions": [
+    "What happens to the absolute threshold when the baseline intensity doubles in the Weber model?"
+  ],
+  "formula": {
+    "notation": "ΔI/I≈k; S=k' ln(I/I₀)",
+    "description": "Weber ratio and Fechner logarithmic model under an assumed subjective-increment relationship."
+  },
+  "visualizationId": "psychology-weber-fechner-law"
 }

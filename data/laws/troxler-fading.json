@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Fix your gaze and hold it still, and unchanging things in the corner of your eye quietly fade from view.",
+  "statement": "Under particular stable viewing conditions, a low-contrast peripheral stimulus can become less noticeable over time.",
   "origin": {
     "year": 1804,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/troxler-fading/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Troxler fading illustrates the interaction of adaptation, visual sampling and contextual filling-in. It is most often described for relatively stationary peripheral features, but eye movements, contrast, task and attention influence what remains visible.",
+  "mechanism": [
+    "Stable sensory input can lead to adaptation in visual processing.",
+    "Eye movements and changes can refresh responses to spatial features, while surrounding context contributes to perceived continuity."
+  ],
+  "examples": [
+    {
+      "title": "Perception history",
+      "description": "A classroom examines published descriptions of peripheral fading and distinguishes a reduced percept from the physical disappearance of a stimulus."
+    },
+    {
+      "title": "Display design",
+      "description": "A designer uses the observation as a reminder that persistent low-salience decorative elements may not reliably communicate information."
+    }
+  ],
+  "limitations": [
+    "Findings depend on viewing conditions and individual perception.",
+    "The page does not require prolonged fixation or provide a visual health test."
+  ],
+  "applications": [
+    "Use explicit, accessible signals and labels rather than rely on subtle peripheral cues."
+  ],
+  "questions": [
+    "Why would a change in the stimulus or viewing position affect visibility?"
+  ],
+  "visualizationId": "psychology-troxler-fading"
 }

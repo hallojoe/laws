@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Different witnesses to a single event produce contradictory yet sincerely held accounts shaped by their own subjective perspective.",
+  "statement": "Different accounts of a shared event can diverge because observers have different information, perspectives and memories.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rashomon-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Named after the film Rashomon, the concept highlights difficulties in reconstructing events from differing narratives. Honest differences, errors, incomplete observation and deliberate misrepresentation are all possibilities; disagreement does not establish equal credibility.",
+  "mechanism": [
+    "Observers encode different details due to position, attention and prior expectations.",
+    "Later memory and communication reconstruct events within personal or institutional narratives."
+  ],
+  "examples": [
+    {
+      "title": "Meeting recap",
+      "description": "Two attendees recall different reasons for a decision because they focused on different parts of the discussion."
+    },
+    {
+      "title": "Product incident",
+      "description": "Separate support teams provide inconsistent accounts of a problem until researchers reconstruct the sequence from contemporaneous records."
+    }
+  ],
+  "limitations": [
+    "Some accounts are better supported than others; not all disagreements are irresolvable.",
+    "The concept is a descriptive analogy rather than a single experimentally defined effect."
+  ],
+  "applications": [
+    "Triangulate accounts with independent evidence, shared timelines and documented uncertainty."
+  ],
+  "questions": [
+    "Which facts are common across accounts and which can be independently verified?"
+  ],
+  "visualizationId": "psychology-the-rashomon-effect"
 }

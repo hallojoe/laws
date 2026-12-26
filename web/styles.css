@@ -420,3 +420,7 @@ h1+p,h2+p,h3+p{margin-top:12px}
 .tech-network-routes{color:var(--text);font-size:.8125rem;line-height:1.55;border-top:1px solid var(--line);padding:9px 2px 0;overflow-wrap:anywhere}
 .tech-network-key{grid-column:1/-1;color:var(--muted);margin:0}
 @media(max-width:500px){.tech-networks figure{padding:9px}.tech-networks canvas{height:208px}}
+/* Still, responsive perception illustrations; no automatically changing stimuli. */
+.psych-diagram figure{overflow:hidden}
+.psych-diagram canvas{height:auto;aspect-ratio:24/11;border-radius:6px;min-height:0}
+.psych-diagram figcaption{font-size:.875rem;line-height:1.55;color:var(--muted);padding:10px 2px 0}

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Behavior followed by reward tends to recur, and behavior followed by punishment tends to fade.",
+  "statement": "The consequences of an action can influence the probability of that action in similar contexts.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/operant-conditioning/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Operant conditioning describes learning through relations between behavior and its consequences. Reinforcement is defined by increased behavior, while punishment refers to decreased behavior; positive and negative identify addition and removal, not goodness or badness.",
+  "mechanism": [
+    "A consequence can change subsequent response rates if it is contingent on behavior.",
+    "Discrimination and reinforcement schedules affect when a learned response occurs."
+  ],
+  "examples": [
+    {
+      "title": "Learning a tool",
+      "description": "A student repeats a keyboard shortcut because it reliably completes an otherwise tedious operation."
+    },
+    {
+      "title": "Classroom feedback",
+      "description": "Timely informative feedback helps a learner repeat effective problem-solving steps and revise unsuccessful ones."
+    }
+  ],
+  "limitations": [
+    "Behavior depends on context, motivation and competing consequences.",
+    "Lab schedules do not automatically generalize to complex human goals; avoid coercive practices."
+  ],
+  "applications": [
+    "Use transparent, respectful feedback and examine whether it actually supports the desired learning."
+  ],
+  "questions": [
+    "How would you distinguish reinforcement from a consequence that did not alter behavior?"
+  ],
+  "visualizationId": "psychology-operant-conditioning"
 }

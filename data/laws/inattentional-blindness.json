@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Absorbed in one task, people can miss something as obvious as a gorilla in plain sight.",
+  "statement": "An unexpected visible object can go unnoticed when attention is occupied by a different task.",
   "origin": {
     "year": 1998,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/inattentional-blindness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Inattentional blindness concerns failure to notice a stimulus that is visible under ordinary viewing conditions, especially when it is unexpected. It illustrates the selectivity of attention without implying that unattended information is never processed.",
+  "mechanism": [
+    "A demanding target task narrows attention toward features relevant to its goal.",
+    "Unexpected stimuli may not receive the processing needed for conscious report."
+  ],
+  "examples": [
+    {
+      "title": "Proofreading",
+      "description": "A reader looking for spelling errors overlooks a substantial change in the document's layout."
+    },
+    {
+      "title": "Map task",
+      "description": "A person following one route on a busy map fails to notice a new annotation elsewhere on the screen."
+    }
+  ],
+  "limitations": [
+    "Noticing depends on task difficulty, stimulus similarity, expectations and observer differences.",
+    "Failure to report is not equivalent to absence of all processing."
+  ],
+  "applications": [
+    "Use separate review passes for different kinds of information and make critical signals distinct."
+  ],
+  "questions": [
+    "How could changing the observer's task alter whether the same stimulus is noticed?"
+  ],
+  "visualizationId": "psychology-inattentional-blindness"
 }

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The more people who witness an emergency, the less likely any one of them helps.",
+  "statement": "People in a group may sometimes be less likely to intervene than when alone, but helping often occurs in real groups.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bystander-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bystander research studies how social context affects noticing, interpreting and responding to a situation. Diffusion of responsibility, ambiguity and perceived costs may inhibit helping, while coordinated groups can also support effective assistance.",
+  "mechanism": [
+    "Responsibility may feel less individually assigned when others are present.",
+    "People may use others' reactions to interpret ambiguous circumstances."
+  ],
+  "examples": [
+    {
+      "title": "Meeting issue",
+      "description": "Several participants notice missing accessibility information but each assumes another person will raise it until roles are clarified."
+    },
+    {
+      "title": "Community logistics",
+      "description": "At an event, multiple volunteers promptly help when a shared need is clear and responsibilities are coordinated."
+    }
+  ],
+  "limitations": [
+    "Group size alone does not determine helping; situational danger and relationships matter.",
+    "Laboratory paradigms do not establish that real-life crowds are invariably passive."
+  ],
+  "applications": [
+    "Clarify non-coercive responsibilities and reduce ambiguity in ordinary collaborative settings."
+  ],
+  "questions": [
+    "How can the same group size support or inhibit helping depending on the situation?"
+  ],
+  "visualizationId": "psychology-the-bystander-effect"
 }

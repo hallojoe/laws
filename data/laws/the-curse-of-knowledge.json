@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Once you know something, you cannot imagine what it is like not to know it.",
+  "statement": "People who know something may have difficulty accurately estimating what someone without that knowledge can infer.",
   "origin": {
     "year": 1989,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-curse-of-knowledge/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Knowledge can make explanations feel obvious to the knowledgeable person because background concepts are already accessible. A mismatch between expert and novice representations can lead to omitted steps, jargon and inaccurate judgments of difficulty.",
+  "mechanism": [
+    "Established schemas compress multiple steps into familiar units.",
+    "It can be difficult to mentally reconstruct the uncertainty of a less-informed observer."
+  ],
+  "examples": [
+    {
+      "title": "Software documentation",
+      "description": "An engineer describes a setup process using an internal abbreviation that new users cannot interpret without an example."
+    },
+    {
+      "title": "Teaching mathematics",
+      "description": "A teacher automatically performs intermediate algebra steps that students need to see explicitly."
+    }
+  ],
+  "limitations": [
+    "Expertise can also improve teaching when experts use learner feedback and pedagogical strategies.",
+    "Not every communication failure reflects knowledge asymmetry; language and access matter."
+  ],
+  "applications": [
+    "Test explanations with intended readers and identify prerequisite knowledge explicitly."
+  ],
+  "questions": [
+    "Which assumptions become invisible to an experienced practitioner?"
+  ],
+  "visualizationId": "psychology-the-curse-of-knowledge"
 }

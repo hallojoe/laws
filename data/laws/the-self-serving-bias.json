@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We take credit for our successes and blame our failures on everything else.",
+  "statement": "People may explain favorable outcomes more by personal contributions and unfavorable outcomes more by external circumstances.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-self-serving-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Self-serving attribution patterns describe asymmetry in how successes and failures are explained. Motivation, information access, expectations and cultural norms may all contribute; the pattern is not inevitable and cannot establish the true causes of any outcome.",
+  "mechanism": [
+    "Positive outcomes may be integrated into a favorable self-concept.",
+    "External constraints may receive greater attention when accounting for unfavorable outcomes."
+  ],
+  "examples": [
+    {
+      "title": "Project review",
+      "description": "A contributor credits their planning for a successful delivery but emphasizes supplier delays for a comparable unsuccessful one."
+    },
+    {
+      "title": "Student reflection",
+      "description": "A learner compares preparation, task difficulty and feedback across both successful and unsuccessful assignments using the same criteria."
+    }
+  ],
+  "limitations": [
+    "Actual causes may differ across successes and failures, making asymmetric explanations appropriate.",
+    "Cultural norms and self-critical patterns can yield other attribution tendencies."
+  ],
+  "applications": [
+    "Use consistent criteria for reviewing good and bad outcomes, including both agency and constraints."
+  ],
+  "questions": [
+    "Would your explanation change if an otherwise comparable colleague experienced the same outcome?"
+  ],
+  "visualizationId": "psychology-the-self-serving-bias"
 }

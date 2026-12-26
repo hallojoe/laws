@@ -13,7 +13,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "One bad trait colours the whole judgement: a person seen as failing in one respect is assumed to be failing in others.",
+  "statement": "A negative initial impression can lower judgments of unrelated qualities without independent supporting evidence.",
   "origin": {
     "year": 1920,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-horn-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The horn effect is the unfavorable counterpart of the halo effect. A salient negative cue influences evaluations on other dimensions, especially when evidence is ambiguous or criteria are not independently assessed.",
+  "mechanism": [
+    "Negative information can organize later impressions and interpretations.",
+    "Global evaluation may influence ratings that should concern distinct attributes."
+  ],
+  "examples": [
+    {
+      "title": "Interview assessment",
+      "description": "A candidate's minor presentation error influences ratings of their technical ability before the work sample is scored."
+    },
+    {
+      "title": "Service review",
+      "description": "One frustrating delivery experience causes someone to downgrade perceptions of features unrelated to delivery quality."
+    }
+  ],
+  "limitations": [
+    "A negative attribute can legitimately be relevant to some other judgments.",
+    "The term is descriptive rather than a single standardized mechanism with a fixed effect size."
+  ],
+  "applications": [
+    "Score separate criteria independently and give relevant counterevidence appropriate weight."
+  ],
+  "questions": [
+    "Which evaluation criteria actually depend on the negative feature you observed?"
+  ],
+  "visualizationId": "psychology-the-horn-effect"
 }

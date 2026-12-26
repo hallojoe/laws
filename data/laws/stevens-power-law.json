@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Perceived intensity rises as a power of the stimulus, the exponent set by the sense.",
+  "statement": "Perceived magnitude can be modeled as a power of physical stimulus magnitude over specified experimental ranges.",
   "origin": {
     "year": 1957,
     "yearPrecision": "reported",
@@ -29,7 +29,8 @@
   "sourceIds": [
     "src-f635985b7b92f839",
     "src-fe82e7c8a58fe85a",
-    "src-04cde1b8c234d67a"
+    "src-04cde1b8c234d67a",
+    "src-3234d1b9a7c4e403"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/stevens-power-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Stevens proposed a psychophysical relationship between stimulus intensity and reported subjective magnitude. Exponents differ by sensory modality and measurement context; the mathematical model is useful without implying a universal scale of subjective experience.",
+  "mechanism": [
+    "Magnitude estimation relates reported intensity to controlled physical stimulus changes.",
+    "The exponent determines whether the modeled response grows sublinearly, linearly or superlinearly."
+  ],
+  "examples": [
+    {
+      "title": "Brightness comparison",
+      "description": "A psychophysics experiment asks participants to compare brightness levels under controlled illumination, then fits a response curve."
+    },
+    {
+      "title": "Weight comparison",
+      "description": "Participants estimate relative heaviness for standardized objects, allowing researchers to compare response shapes."
+    }
+  ],
+  "limitations": [
+    "Exponents depend on methods, units, stimulus ranges and context.",
+    "A power-law fit does not uniquely determine the neural mechanism or predict an individual's perception."
+  ],
+  "applications": [
+    "Compare candidate psychophysical functions using appropriately measured data and uncertainty."
+  ],
+  "questions": [
+    "What difference does an exponent below one make to the response when stimulus magnitude doubles?"
+  ],
+  "formula": {
+    "notation": "S = kIⁿ",
+    "description": "Modeled subjective magnitude S, positive physical intensity I, scale k and fitted exponent n."
+  },
+  "visualizationId": "psychology-stevens-power-law"
 }

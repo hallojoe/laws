@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Infant monkeys clung to a soft cloth mother that gave no food over a wire one that did, showing comfort matters more than feeding.",
+  "statement": "Harlow's historical macaque research highlighted the significance of contact comfort and social relationships beyond feeding alone.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harlow-experiments/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The studies contributed to attachment research by challenging simple feeding-based accounts of bonding. They involved ethically unacceptable animal suffering by contemporary standards and cannot be treated as direct models of human caregiving or as demonstrations to reproduce.",
+  "mechanism": [
+    "Contact comfort and security can matter independently of feeding in the historical observations.",
+    "Social and environmental experiences contribute to development in ways not captured by a single reward mechanism."
+  ],
+  "examples": [
+    {
+      "title": "Historical interpretation",
+      "description": "A psychology class examines published descriptions and contrasts feeding-only explanations with broader accounts of social needs."
+    },
+    {
+      "title": "Modern research design",
+      "description": "Researchers study naturally occurring caregiver responsiveness using noninvasive observation and contemporary ethical safeguards."
+    }
+  ],
+  "limitations": [
+    "Severe deprivation paradigms have major ethical and external-validity limitations.",
+    "Nonhuman findings cannot specify human caregiving requirements or establish individual developmental outcomes."
+  ],
+  "applications": [
+    "Teach the historical contributions alongside research ethics and humane alternatives."
+  ],
+  "questions": [
+    "Why would a feeding-only theory fail to explain preferences for comforting contact?"
+  ],
+  "visualizationId": "psychology-the-harlow-experiments"
 }

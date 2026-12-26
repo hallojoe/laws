@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "To understand others, we grasp that they have beliefs and desires of their own, which may differ from ours.",
+  "statement": "Theory of mind concerns the ability to reason about other people's beliefs, knowledge, intentions and perspectives.",
   "origin": {
     "year": 1978,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-theory-of-mind/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mental-state reasoning helps explain how people understand that others may possess different information or beliefs. It develops through multiple processes, varies by task and context, and no single false-belief task represents all social understanding.",
+  "mechanism": [
+    "Perspective-taking requires distinguishing one's own knowledge from another person's available information.",
+    "Language, memory, inhibition and social experience can contribute to task performance."
+  ],
+  "examples": [
+    {
+      "title": "Story comprehension",
+      "description": "A reader tracks that a fictional character did not see an object's relocation and therefore may search its earlier location."
+    },
+    {
+      "title": "Collaborative work",
+      "description": "A colleague explains a change explicitly because another team member was absent from the meeting where it was discussed."
+    }
+  ],
+  "limitations": [
+    "Task performance depends on language and executive demands as well as mental-state reasoning.",
+    "The framework is not a test of empathy, a diagnosis or a basis for stereotyping neurotypes."
+  ],
+  "applications": [
+    "Communicate missing information explicitly and avoid assuming shared knowledge."
+  ],
+  "questions": [
+    "What does each person actually know, and what is merely inferred about their beliefs?"
+  ],
+  "visualizationId": "psychology-the-theory-of-mind"
 }

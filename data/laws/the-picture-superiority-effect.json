@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We remember pictures far better than the same ideas presented as words.",
+  "statement": "Pictures are often remembered better than equivalent words in particular recognition and recall tasks.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-picture-superiority-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Picture superiority findings relate to distinctiveness, perceptual richness and possible verbal-plus-visual coding. The advantage varies with how material is encoded and tested, and it does not establish that images are always better instructional representations.",
+  "mechanism": [
+    "A picture can support perceptual and semantic encoding and sometimes a verbal label.",
+    "Distinctive visual information can provide additional retrieval cues."
+  ],
+  "examples": [
+    {
+      "title": "Vocabulary lesson",
+      "description": "A learner associates a picture with a concrete object name and later recognizes the concept using either its image or its written label."
+    },
+    {
+      "title": "Safety documentation",
+      "description": "A well-designed illustration and accurate text together clarify an assembly orientation that would be difficult to convey with words alone."
+    }
+  ],
+  "limitations": [
+    "Complex or decorative images can distract or mislead; abstract concepts may require text and explanation.",
+    "Recognition and recall outcomes differ, and equivalent informational content is difficult to ensure."
+  ],
+  "applications": [
+    "Choose informative visuals and accessible text according to the learning goal."
+  ],
+  "questions": [
+    "Would a picture advantage persist if visual distinctiveness and semantic detail were controlled?"
+  ],
+  "visualizationId": "psychology-the-picture-superiority-effect"
 }

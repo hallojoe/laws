@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People fixate on an object's conventional use, which blocks them from seeing how it could solve a problem in an unconventional way.",
+  "statement": "Familiar object functions can obscure alternative uses when solving a novel problem.",
   "origin": {
     "year": 1935,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/functional-fixedness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Functional fixedness is a constraint on flexible problem solving: learned categories make ordinary actions efficient but can make other affordances less salient. The obstacle can be reduced by recoding an object's properties separately from its customary purpose.",
+  "mechanism": [
+    "Conventional labels activate familiar action schemas.",
+    "Reframing objects as components or affordances can broaden the search for solutions."
+  ],
+  "examples": [
+    {
+      "title": "Cable organization",
+      "description": "An office worker initially overlooks a binder clip as a removable cable holder because it is categorized as stationery."
+    },
+    {
+      "title": "Design workshop",
+      "description": "A team repurposes a cardboard packaging insert as a temporary spacing template after examining its physical shape."
+    }
+  ],
+  "limitations": [
+    "Familiar functions are often useful and safe constraints rather than errors.",
+    "Solutions depend on material properties, prior experience and task demands."
+  ],
+  "applications": [
+    "Describe what an available component can do before assuming it serves only its customary role."
+  ],
+  "questions": [
+    "Which descriptions of an object reveal alternative affordances without overlooking safety?"
+  ],
+  "visualizationId": "psychology-functional-fixedness"
 }

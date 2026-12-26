@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Gardner argued intelligence is not one thing but several, from linguistic to musical to interpersonal.",
+  "statement": "Gardner proposed diverse domains of human capability; separate empirically established intelligences and matching instruction remain contested.",
   "origin": {
     "year": 1983,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gardners-multiple-intelligences/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Multiple intelligences theory broadened educational discussion beyond a narrow test score by emphasizing language, reasoning, spatial, musical, interpersonal and other capabilities. Its independent-intelligences claim and classroom matching prescriptions have limited empirical support.",
+  "mechanism": [
+    "The framework describes different valued forms of performance and expertise.",
+    "Varied tasks can reveal skills not captured by a single assessment without proving independent latent intelligences."
+  ],
+  "examples": [
+    {
+      "title": "Class presentation",
+      "description": "Students communicate understanding through diagrams, explanations and demonstrations using the same evidence criteria."
+    },
+    {
+      "title": "Project team",
+      "description": "A group benefits from different members' experience in spatial design, written communication and collaboration."
+    }
+  ],
+  "limitations": [
+    "Evidence for independent intelligence modules is disputed; abilities often correlate.",
+    "Do not confuse the framework with validated learning styles or assign students fixed instruction categories."
+  ],
+  "applications": [
+    "Offer varied ways to demonstrate mastery while using evidence-based teaching methods."
+  ],
+  "questions": [
+    "How would you test whether two proposed abilities are empirically distinct?"
+  ],
+  "visualizationId": "psychology-gardners-multiple-intelligences"
 }

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People judge risks and benefits by consulting their immediate gut feeling toward something rather than analyzing it.",
+  "statement": "Immediate feelings about an option may influence judgments of its benefits, costs and risks.",
   "origin": {
     "year": 2000,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-affect-heuristic/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The affect heuristic describes how emotional evaluations simplify complex judgments when information or time is limited. Feelings may reflect valuable experience but can also obscure independent evidence about different attributes.",
+  "mechanism": [
+    "A global positive or negative reaction can become a readily available evaluative cue.",
+    "Risk and benefit judgments may shift together even when the underlying quantities are independent."
+  ],
+  "examples": [
+    {
+      "title": "Product review",
+      "description": "A customer excited about a familiar brand initially estimates both benefits and reliability favorably before reading test results."
+    },
+    {
+      "title": "Planning discussion",
+      "description": "A disliked proposal receives pessimistic forecasts across unrelated metrics until the team examines each metric separately."
+    }
+  ],
+  "limitations": [
+    "Affective reactions can contain valid experiential information.",
+    "The effect varies with knowledge, context and measurement; feelings are not inherently irrational."
+  ],
+  "applications": [
+    "Record evidence for individual decision criteria alongside emotional impressions."
+  ],
+  "questions": [
+    "How could two options with similar evidence evoke different affective judgments?"
+  ],
+  "visualizationId": "psychology-the-affect-heuristic"
 }

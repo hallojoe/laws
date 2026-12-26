@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "As light fades to dusk, reds darken and blues brighten as the eye shifts to its rods.",
+  "statement": "As illumination falls, relative visual sensitivity shifts toward shorter wavelengths as rod-mediated vision becomes more important.",
   "origin": {
     "year": 1819,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-purkinje-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Purkinje shift describes changes in relative brightness sensitivity between photopic and scotopic vision. Rod and cone pathways have different spectral sensitivities; mesopic conditions involve both, and color experience cannot be reduced to one brightness curve.",
+  "mechanism": [
+    "Cone-supported photopic and rod-supported scotopic sensitivity curves peak at different wavelengths.",
+    "Changing illumination shifts their relative contribution to visual processing."
+  ],
+  "examples": [
+    {
+      "title": "Garden at dusk",
+      "description": "Red and blue-green surfaces that look similarly bright in daylight may differ in relative brightness as ambient light decreases."
+    },
+    {
+      "title": "Lighting research",
+      "description": "Investigators compare standardized relative sensitivity functions under specified adaptation conditions."
+    }
+  ],
+  "limitations": [
+    "Perceived brightness depends on spectra, context, adaptation and observer variation.",
+    "A monitor approximation cannot recreate actual adaptation or diagnose night vision."
+  ],
+  "applications": [
+    "Use qualitative spectral diagrams to explain why relative brightness can change with illumination."
+  ],
+  "questions": [
+    "Why can two surfaces exchange their relative brightness ordering as light levels fall?"
+  ],
+  "visualizationId": "psychology-the-purkinje-effect"
 }

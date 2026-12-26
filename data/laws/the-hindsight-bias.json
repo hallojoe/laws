@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Once you know how it turned out, it feels as if you knew it all along.",
+  "statement": "Knowing an outcome can make that outcome appear more predictable than it was beforehand.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hindsight-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hindsight bias can alter remembered estimates, perceived inevitability and explanations of the past. Once an outcome is known, people reconstruct earlier information in light of it; contemporaneous records help separate prediction from retrospective interpretation.",
+  "mechanism": [
+    "Outcome knowledge makes supporting explanations more accessible.",
+    "Reconstruction can obscure uncertainty and alternatives that were plausible before the event."
+  ],
+  "examples": [
+    {
+      "title": "Retrospective meeting",
+      "description": "After a project exceeds its budget, participants recall warning signs as more decisive than their dated forecasts suggested."
+    },
+    {
+      "title": "Sports prediction",
+      "description": "An observer recalls expecting a particular result until their earlier written prediction reveals considerable uncertainty."
+    }
+  ],
+  "limitations": [
+    "Retrospective learning about genuine warning signs can be valid.",
+    "Not every change in remembered probability is bias; records and comparable forecasts are needed."
+  ],
+  "applications": [
+    "Record predictions, assumptions and uncertainty before outcomes are known."
+  ],
+  "questions": [
+    "How does your dated forecast compare with your recollection after the outcome?"
+  ],
+  "visualizationId": "psychology-the-hindsight-bias"
 }

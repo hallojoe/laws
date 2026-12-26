@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Ordinary people, ordered by an authority, kept delivering shocks they thought were harming a stranger.",
+  "statement": "Milgram's historical obedience studies investigated how authority and situational pressures influence behavior under conflict.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-milgram-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The studies are important to the history of social psychology and research ethics. They suggest that institutional legitimacy, perceived responsibility and identification can influence responses, but their procedures, interpretation and participants' beliefs are debated.",
+  "mechanism": [
+    "Authority and institutional roles may change perceived expectations and responsibility.",
+    "Participants can respond differently depending on situational context, trust and willingness to dissent."
+  ],
+  "examples": [
+    {
+      "title": "Research-methods class",
+      "description": "Students examine historical interpretations and ethical criticisms without recreating distressing procedures."
+    },
+    {
+      "title": "Workplace ethics",
+      "description": "An organization creates safe channels for questioning decisions and clarifies that authority does not remove individual accountability."
+    }
+  ],
+  "limitations": [
+    "The experiments involved serious ethical concerns and debated credibility and demand characteristics.",
+    "They do not establish that people inevitably obey authority or explain specific real-world atrocities."
+  ],
+  "applications": [
+    "Teach accountability, protected dissent and ethical safeguards using nonharmful examples."
+  ],
+  "questions": [
+    "How could perceived legitimacy and participants' interpretation of a study affect conclusions about obedience?"
+  ],
+  "visualizationId": "psychology-the-milgram-experiment"
 }

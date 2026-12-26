@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Human colour vision runs on just three kinds of cone, so three primaries can recreate any hue.",
+  "statement": "Typical daylight human color vision begins with three classes of cone photoreceptors with overlapping spectral sensitivities.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/trichromacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Young-Helmholtz trichromatic theory explains why many distinct spectral mixtures can produce matching color appearances under specified conditions. Cone signals undergo further opponent and contextual processing; three classes do not correspond to isolated red, green and blue detectors.",
+  "mechanism": [
+    "Short-, medium- and long-wavelength-sensitive cones respond over overlapping wavelength ranges.",
+    "Color matching depends on relative activation patterns and subsequent neural processing."
+  ],
+  "examples": [
+    {
+      "title": "Display technology",
+      "description": "A screen uses three primary channels to produce many color matches under ordinary viewing conditions without reproducing every natural spectrum."
+    },
+    {
+      "title": "Color matching",
+      "description": "Two physically different spectral mixtures can produce similar cone-response patterns and appear alike under specified illumination."
+    }
+  ],
+  "limitations": [
+    "Cone sensitivities and color vision vary among people and species, and color constancy affects appearance.",
+    "Schematic curves are not standardized color-matching fundamentals or screening tools."
+  ],
+  "applications": [
+    "Use accessible redundant cues rather than color alone and understand the limits of RGB representations."
+  ],
+  "questions": [
+    "Why can physically different spectra yield a similar color appearance?"
+  ],
+  "visualizationId": "psychology-trichromacy"
 }

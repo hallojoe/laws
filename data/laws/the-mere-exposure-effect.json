@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The more often we encounter something, the more we tend to like it.",
+  "statement": "Repeated exposure to a stimulus can increase positive evaluation in some conditions, although familiarity is not always preferred.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mere-exposure-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mere exposure research finds that encountering an initially unfamiliar item repeatedly can influence liking without explicit reward. Ease of processing, reduced uncertainty and learned familiarity have been proposed, but exposure histories and stimulus valence matter.",
+  "mechanism": [
+    "Processing may become easier as a stimulus becomes familiar.",
+    "Familiarity can reduce uncertainty, but additional repetition can also produce boredom or reactance."
+  ],
+  "examples": [
+    {
+      "title": "Visual patterns",
+      "description": "A participant evaluates unfamiliar abstract symbols after seeing some of them in earlier unrelated tasks."
+    },
+    {
+      "title": "Interface icons",
+      "description": "Users become comfortable recognizing a familiar icon set, while still finding some frequently encountered icons unclear."
+    }
+  ],
+  "limitations": [
+    "Unpleasant stimuli need not become liked through repetition.",
+    "The relationship with repeated exposure can be nonlinear and depends on prior evaluation and attention."
+  ],
+  "applications": [
+    "Consider familiarity when evaluating preferences, alongside actual quality and informed choice."
+  ],
+  "questions": [
+    "How would you distinguish familiarity-related liking from genuine improvement in usefulness?"
+  ],
+  "visualizationId": "psychology-the-mere-exposure-effect"
 }

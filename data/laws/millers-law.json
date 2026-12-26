@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Working memory holds about seven items, plus or minus two.",
+  "statement": "Immediate memory for discrete items is limited; grouping can change what counts as an item or chunk.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/millers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Miller's classic paper surveyed limits in absolute judgment and immediate memory, popularly summarized as seven plus or minus two. Later working-memory research often estimates fewer chunks under controlled conditions; capacity depends on task and representation.",
+  "mechanism": [
+    "Meaningful grouping lets several related elements function as one learned unit.",
+    "Rehearsal, familiarity and interference affect recall and cannot be reduced to a fixed number."
+  ],
+  "examples": [
+    {
+      "title": "Reading a code",
+      "description": "A long reference number becomes easier to retain briefly when its digits are presented in familiar groups."
+    },
+    {
+      "title": "Pattern grouping",
+      "description": "A learner groups a sequence of geometric symbols into familiar repeating patterns rather than retaining each symbol separately."
+    }
+  ],
+  "limitations": [
+    "The famous number is not a universal interface menu limit.",
+    "Chunk size depends on knowledge; the visualization counts groups rather than diagnosing capacity."
+  ],
+  "applications": [
+    "Organize complex information into meaningful structures and test with the intended audience."
+  ],
+  "questions": [
+    "How does knowledge of a pattern change the number of functional units?"
+  ],
+  "visualizationId": "psychology-millers-law"
 }

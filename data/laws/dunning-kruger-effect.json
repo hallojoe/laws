@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The skills you need to do a task well are the same skills you need to know you are doing it badly.",
+  "statement": "People with lower task performance may overestimate their relative skill, but measured patterns have multiple explanations.",
   "origin": {
     "year": 1999,
     "yearPrecision": "reported",
@@ -30,7 +30,8 @@
     "src-bc3aabe854b791ea",
     "src-b0474088e50ff076",
     "src-e17cc553c389c331",
-    "src-0db54dc1b48873ab"
+    "src-0db54dc1b48873ab",
+    "src-154035578d326f96"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/dunning-kruger-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Dunning and Kruger studied accuracy of self-assessment in specific tasks. The familiar grouped performance pattern does not justify a universal confidence-versus-expertise curve: measurement error, bounded scales and regression to the mean can contribute.",
+  "mechanism": [
+    "Task knowledge may help people recognize errors and calibrate their judgments.",
+    "Grouping by noisy observed scores can create systematic differences between measured performance and self-ratings."
+  ],
+  "examples": [
+    {
+      "title": "Spreadsheet exercise",
+      "description": "A learner estimates that their formula solution is correct before a test reveals several missed conditions."
+    },
+    {
+      "title": "Experienced editor",
+      "description": "A skilled editor checks uncertainty against independent review rather than assuming a high self-rating proves accuracy."
+    }
+  ],
+  "limitations": [
+    "The statistical pattern alone does not establish a metacognitive deficit.",
+    "It is not a label for people, intelligence or the shape of the popular confidence curve."
+  ],
+  "applications": [
+    "Use independent assessments and feedback to study calibration at the task level."
+  ],
+  "questions": [
+    "How would repeated independent performance measures change the interpretation of a grouped plot?"
+  ],
+  "visualizationId": "psychology-dunning-kruger-effect"
 }

@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The one thing that stands out from the rest is the one you remember.",
+  "statement": "An item that differs meaningfully from surrounding items may be remembered better than otherwise similar items.",
   "origin": {
     "year": 1933,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-von-restorff-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The isolation effect concerns memory for distinctive information within a context. Distinctiveness depends on the surrounding set, the features attended to and retrieval conditions; highlighting everything removes the relative isolation.",
+  "mechanism": [
+    "Differences from the local context can focus attention at encoding.",
+    "Distinctive features can provide retrieval cues relative to otherwise similar alternatives."
+  ],
+  "examples": [
+    {
+      "title": "Study list",
+      "description": "A single geometrical symbol among comparable words is conspicuous, allowing researchers to compare later memory across matched conditions."
+    },
+    {
+      "title": "Document design",
+      "description": "A clearly labeled exceptional requirement stands out among standard instructions, making it easier to locate during a review."
+    }
+  ],
+  "limitations": [
+    "Novelty does not always improve learning; irrelevant details can distract from the intended material.",
+    "Distinctiveness, attention and semantic differences may be difficult to separate experimentally."
+  ],
+  "applications": [
+    "Use meaningful emphasis sparingly and preserve accessible labels and structure."
+  ],
+  "questions": [
+    "What happens to relative distinctiveness when all items receive the same emphasis?"
+  ],
+  "visualizationId": "psychology-the-von-restorff-effect"
 }

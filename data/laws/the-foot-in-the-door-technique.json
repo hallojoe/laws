@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Agree to a small request first, and you become far more likely to grant a big one later.",
+  "statement": "Agreement to an initial small request can sometimes affect willingness to consider a related later request.",
   "origin": {
     "year": 1966,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-foot-in-the-door-technique/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Foot-in-the-door research concerns sequential compliance and possible consistency or self-perception processes. An earlier voluntary agreement provides no ethical entitlement to further agreement, and the pattern is neither inevitable nor uniform.",
+  "mechanism": [
+    "People may interpret previous voluntary actions as information about their commitments.",
+    "Related requests can evoke continuity or perceived consistency within a particular social context."
+  ],
+  "examples": [
+    {
+      "title": "Consent review",
+      "description": "A participant who agreed to a short survey is later offered an optional interview and must be able to decline freely."
+    },
+    {
+      "title": "Consumer awareness",
+      "description": "A person who signs up for a free trial evaluates subsequent paid commitments independently rather than treating initial enrollment as approval."
+    }
+  ],
+  "limitations": [
+    "Effects vary with request similarity, context, incentives and whether consent felt voluntary.",
+    "An initial agreement does not imply consent to future actions or a duty of consistency."
+  ],
+  "applications": [
+    "Maintain clear, separate consent for each new request and evaluate commitments independently."
+  ],
+  "questions": [
+    "Would the later request still be acceptable if the earlier agreement had never occurred?"
+  ],
+  "visualizationId": "psychology-the-foot-in-the-door-technique"
 }

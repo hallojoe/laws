@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "In a noisy room you can lock onto one conversation, yet your own name in another still snaps your attention.",
+  "statement": "Listeners can selectively attend to one auditory stream amid competing sounds, while other salient information may still attract attention.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cocktail-party-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The effect concerns auditory scene analysis and selective attention. Timing, location, voice characteristics and cognitive goals can help separate overlapping sound sources, but the effectiveness varies across environments and listeners.",
+  "mechanism": [
+    "Auditory cues help group sound energy into candidate streams.",
+    "Attentional selection prioritizes a stream while some unattended information may still be processed."
+  ],
+  "examples": [
+    {
+      "title": "Conversation",
+      "description": "In a bustling café a listener follows one speaker, occasionally noticing a familiar name from nearby conversation."
+    },
+    {
+      "title": "Online meeting",
+      "description": "Overlapping talk makes following a discussion difficult, whereas clear turn-taking reduces competition between streams."
+    }
+  ],
+  "limitations": [
+    "Attention and intelligibility decline when streams overlap strongly or conditions are poor.",
+    "Noticing a personally relevant sound is variable and does not imply full comprehension of unattended speech."
+  ],
+  "applications": [
+    "Improve communication with clear turn-taking and accessible transcripts."
+  ],
+  "questions": [
+    "How do spatial separation and voice similarity affect stream segregation?"
+  ],
+  "visualizationId": "psychology-the-cocktail-party-effect"
 }

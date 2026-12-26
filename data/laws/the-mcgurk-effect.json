@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "What you see a mouth doing changes what you hear it say.",
+  "statement": "Visible speech movements can alter the speech sound a listener perceives when auditory and visual cues disagree.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mcgurk-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The McGurk effect illustrates audiovisual integration in speech perception: under certain mismatched cues, listeners may report a percept different from either isolated input. Integration depends on stimulus, language, timing and individual perception.",
+  "mechanism": [
+    "Visual mouth movements provide information about speech articulation.",
+    "The perceptual system can combine or weight multiple sensory signals rather than simply prioritize sound."
+  ],
+  "examples": [
+    {
+      "title": "Video communication",
+      "description": "A mismatched dubbed mouth movement can influence what a viewer thinks was said, especially when the sound is unclear."
+    },
+    {
+      "title": "Accessibility research",
+      "description": "Researchers examine how visible speaking cues contribute to comprehension under particular acoustic conditions."
+    }
+  ],
+  "limitations": [
+    "Not all listeners experience fusion or report the same percept.",
+    "The laboratory illusion does not capture all audiovisual speech understanding; no audio stimulus or hearing test is supplied."
+  ],
+  "applications": [
+    "Support communication with accurate synchronized captions and clear audiovisual information."
+  ],
+  "questions": [
+    "How might temporal misalignment change the interpretation of auditory and visual cues?"
+  ],
+  "visualizationId": "psychology-the-mcgurk-effect"
 }

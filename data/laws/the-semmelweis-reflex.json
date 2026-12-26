@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "New evidence is reflexively rejected when it contradicts established beliefs, norms, or paradigms.",
+  "statement": "New evidence can be rejected when it conflicts with established beliefs or institutional practices, especially if evaluation is not open to revision.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-semmelweis-reflex/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The term draws on historical resistance to Semmelweis's work and is used metaphorically for reflexive rejection of unfamiliar claims. It should not be confused with a rule that controversial ideas are probably true; rigorous criticism and independent verification remain essential.",
+  "mechanism": [
+    "Existing practices and professional identities can shape which evidence receives attention.",
+    "Institutional incentives may discourage revisiting entrenched assumptions, while legitimate uncertainties can also explain caution."
+  ],
+  "examples": [
+    {
+      "title": "Process redesign",
+      "description": "A team initially dismisses an unfamiliar tool because it conflicts with established practice before assessing results from a bounded pilot."
+    },
+    {
+      "title": "Research review",
+      "description": "A reviewer evaluates a surprising result against study design and independent evidence rather than accepting or rejecting it based on novelty."
+    }
+  ],
+  "limitations": [
+    "Historical circumstances are more complicated than a single resistance mechanism.",
+    "Novel proposals need appropriate evidence; skepticism is not itself proof of bias."
+  ],
+  "applications": [
+    "Establish transparent, revisable evidence standards for both established and new claims."
+  ],
+  "questions": [
+    "What result would justify revising an established practice without abandoning appropriate scrutiny?"
+  ],
+  "visualizationId": "psychology-the-semmelweis-reflex"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "By pairing a white rat with a frightening noise, researchers taught an infant to fear the rat and other furry things.",
+  "statement": "Watson and Rayner's historical study attempted to demonstrate learned fear through conditioning in an infant.",
   "origin": {
     "year": 1920,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-little-albert-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Little Albert study became an influential example in behaviorist psychology, but its methods, documentation and interpretation have substantial limitations. It involved an infant without safeguards required today and is not an experiment to recreate.",
+  "mechanism": [
+    "The historical hypothesis was that emotional responses could become associated with previously neutral cues.",
+    "Generalization was proposed when related stimuli reportedly evoked responses."
+  ],
+  "examples": [
+    {
+      "title": "Historical teaching",
+      "description": "Students analyze published accounts of the study's stated hypotheses without reenacting fear-inducing procedures."
+    },
+    {
+      "title": "Ethical review",
+      "description": "A research-methods course considers how modern consent, safeguarding and approved nonharmful designs change the study of emotional learning."
+    }
+  ],
+  "limitations": [
+    "A single historical case with questionable measurement cannot establish universality or long-term effects.",
+    "Its methods are ethically unacceptable by contemporary standards."
+  ],
+  "applications": [
+    "Teach conditioning separately from harmful historical procedures and emphasize ethical research design."
+  ],
+  "questions": [
+    "What evidence beyond one uncontrolled case would support a general claim about learned fear?"
+  ],
+  "visualizationId": "psychology-the-little-albert-experiment"
 }

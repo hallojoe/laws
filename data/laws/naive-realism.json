@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People assume they see reality objectively and conclude that those who disagree must be uninformed, irrational, or biased.",
+  "statement": "People can experience their own interpretation as objective and infer that disagreement reflects ignorance or bias.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -44,7 +44,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/naive-realism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Naive realism highlights the tendency to treat personal perception as a direct reading of reality. Divergent information, priorities and interpretations can yield sincere disagreement without establishing that either perspective is wholly objective.",
+  "mechanism": [
+    "Inference processes often feel immediate rather than constructed.",
+    "People may attribute disagreement to others' motivation instead of examining differences in assumptions."
+  ],
+  "examples": [
+    {
+      "title": "Policy meeting",
+      "description": "Two colleagues interpret the same survey differently because each emphasizes a different outcome while treating their interpretation as obvious."
+    },
+    {
+      "title": "Team conflict",
+      "description": "Members recall a tense discussion differently depending on what they were responsible for and which details they noticed."
+    }
+  ],
+  "limitations": [
+    "Disagreement can reflect genuinely unequal evidence quality or harmful conduct.",
+    "The concept is not a reason to treat every position as equally supported."
+  ],
+  "applications": [
+    "Ask participants to distinguish shared observations, assumptions and interpretations."
+  ],
+  "questions": [
+    "Which parts of a disagreement can be tested independently of anyone's viewpoint?"
+  ],
+  "visualizationId": "psychology-naive-realism"
 }

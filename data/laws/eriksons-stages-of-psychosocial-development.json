@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Life unfolds through eight stages, each posing a crisis whose resolution shapes a person's strengths.",
+  "statement": "Erikson proposed eight recurring psychosocial tensions across the lifespan, not a mandatory developmental timetable.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/eriksons-stages-of-psychosocial-development/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model describes age-associated concerns such as trust, autonomy, identity, intimacy and generativity. It offers a narrative framework for understanding social development while recognizing that earlier concerns can reappear and change.",
+  "mechanism": [
+    "Development unfolds through interactions between personal needs and social opportunities.",
+    "Relationships and roles contribute to how people navigate identity and belonging."
+  ],
+  "examples": [
+    {
+      "title": "Entering adulthood",
+      "description": "A young adult explores work and relationships while reconsidering family and community expectations about identity."
+    },
+    {
+      "title": "Later career",
+      "description": "An experienced worker finds meaning in mentoring others while also reevaluating personal goals."
+    }
+  ],
+  "limitations": [
+    "Stage boundaries and proposed universality are contested across cultures and life histories.",
+    "The theory is not a diagnostic tool or causal forecast of later adjustment."
+  ],
+  "applications": [
+    "Use the themes to discuss diverse life transitions without prescribing a single correct path."
+  ],
+  "questions": [
+    "How might a person revisit earlier developmental concerns after a major life transition?"
+  ],
+  "visualizationId": "psychology-eriksons-stages-of-psychosocial-development"
 }

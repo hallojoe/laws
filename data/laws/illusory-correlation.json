@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People perceive a relationship between two variables or events even when no real relationship exists in the data they observed.",
+  "statement": "People may perceive an association between events even when the underlying observations show little or no relationship.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -43,7 +43,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/illusory-correlation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Illusory correlation can arise when distinctive co-occurrences are memorable, when expectations guide interpretation, or when denominators are neglected. A contingency table helps distinguish salience from statistical association.",
+  "mechanism": [
+    "Rare or striking events can receive disproportionate attention in memory.",
+    "Comparisons require conditional rates across both groups, not isolated confirming counts."
+  ],
+  "examples": [
+    {
+      "title": "Technical support",
+      "description": "A rare device model and a rare error occur together; memorable cases seem linked until the team's logs show comparable rates."
+    },
+    {
+      "title": "Weather observations",
+      "description": "A commuter remembers wet days with delays but overlooks dry-day delays and uneventful rainy journeys."
+    }
+  ],
+  "limitations": [
+    "Small samples produce noisy estimates and real relationships can also be present.",
+    "Correlation, even when real, does not establish causality."
+  ],
+  "applications": [
+    "Compare complete contingency tables and uncertainty before concluding two events are linked."
+  ],
+  "questions": [
+    "What are the rates among cases where the suspected feature is absent?"
+  ],
+  "formula": {
+    "notation": "P(B given A)−P(B given not A)",
+    "description": "Risk difference used here to compare observed conditional proportions, not a psychological effect size."
+  },
+  "visualizationId": "psychology-illusory-correlation"
 }

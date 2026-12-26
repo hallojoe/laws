@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People assume their own views and habits are far more common than they really are.",
+  "statement": "People may overestimate how widely other people share their own choices, attitudes or beliefs.",
   "origin": {
     "year": 1977,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-false-consensus-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The false consensus effect describes biased estimates of the prevalence of personal positions. Self-selection into social environments and interpretation of ambiguous evidence can make one's own perspective appear more common than it is.",
+  "mechanism": [
+    "Personal experience is highly accessible when estimating unfamiliar populations.",
+    "Social networks may contain disproportionately similar people, making local agreement unrepresentative."
+  ],
+  "examples": [
+    {
+      "title": "Feature preference",
+      "description": "A developer assumes most users prefer a keyboard shortcut used by the team but a broader survey reveals different preferences."
+    },
+    {
+      "title": "Community survey",
+      "description": "A resident expects their opinion to be widely shared after hearing agreement among friends, whose views are not a representative sample."
+    }
+  ],
+  "limitations": [
+    "People may instead underestimate shared traits in some settings, and consensus can genuinely be high.",
+    "Survey estimates depend on wording, sampling and the relevant population."
+  ],
+  "applications": [
+    "Use representative data rather than extrapolating from personal preferences and social circles."
+  ],
+  "questions": [
+    "How would you distinguish your own network's consensus from population-wide consensus?"
+  ],
+  "visualizationId": "psychology-the-false-consensus-effect"
 }

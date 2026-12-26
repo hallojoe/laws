@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The closer you get to a goal, the harder you push to reach it.",
+  "statement": "Effort or engagement sometimes changes as a person approaches a perceived goal, often increasing near completion.",
   "origin": {
     "year": 1932,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-goal-gradient-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Goal-gradient research examines the relationship between perceived distance to a goal and behavior. Progress, feedback, feasibility and perceived value can all affect motivation, and approaching an endpoint can also produce fatigue or disengagement.",
+  "mechanism": [
+    "Perceived proximity changes the apparent remaining effort relative to progress.",
+    "Feedback about completion can help organize attention and action around a clear endpoint."
+  ],
+  "examples": [
+    {
+      "title": "Reading project",
+      "description": "A reader approaches the last chapters of a voluntary book project and reports renewed interest in finishing."
+    },
+    {
+      "title": "Course progress",
+      "description": "A learner compares completed modules with the remaining workload to decide how to allocate study time."
+    }
+  ],
+  "limitations": [
+    "Progress percentage does not establish an individual's motivation or likely performance.",
+    "Goals can conflict, be ill-designed or become less valuable over time."
+  ],
+  "applications": [
+    "Make progress and remaining requirements transparent; allow people to revise or abandon goals freely."
+  ],
+  "questions": [
+    "How could equivalent remaining work feel different when represented against different totals?"
+  ],
+  "visualizationId": "psychology-the-goal-gradient-effect"
 }

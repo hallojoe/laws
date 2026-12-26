@@ -13,7 +13,7 @@
     "conflict",
     "decision-making"
   ],
-  "statement": "Never attribute to malice that which is adequately explained by stupidity.",
+  "statement": "Do not infer malicious intent when an ordinary mistake or coordination failure adequately explains the evidence.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -56,5 +56,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hanlon's razor is a practical interpretive heuristic, not a behavioral law. It encourages examining nonmalicious explanations before assigning motive while leaving intentional misconduct open when supported by evidence.",
+  "mechanism": [
+    "Ambiguous outcomes often arise from missing information, incentives, capacity or simple error.",
+    "Separating observable behavior from inferred intent can reduce unnecessary interpersonal escalation."
+  ],
+  "examples": [
+    {
+      "title": "Missed invitation",
+      "description": "A colleague excluded from a meeting investigates whether an outdated mailing list caused the omission before assuming hostility."
+    },
+    {
+      "title": "Incorrect invoice",
+      "description": "A customer asks about an unexpected charge and finds that the billing system applied an obsolete price rule."
+    }
+  ],
+  "limitations": [
+    "Errors and intentional harm can coexist; repeated warning signs deserve attention.",
+    "The heuristic must not excuse abuse, discrimination or other misconduct."
+  ],
+  "applications": [
+    "Start by identifying plausible explanations and independently checking evidence and impacts."
+  ],
+  "questions": [
+    "What observation would distinguish an honest error from a deliberate pattern?"
+  ],
+  "visualizationId": "psychology-hanlons-razor"
 }

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Responses followed by a satisfying outcome grow more likely to recur, while those followed by discomfort grow less likely.",
+  "statement": "Responses followed by satisfying outcomes tend to recur in similar situations, under conditions that support the learned association.",
   "origin": {
     "year": 1911,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/thorndikes-law-of-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Thorndike's law of effect emerged from historical studies of instrumental learning and influenced modern reinforcement theory. Later revisions and research distinguish strengthening through consequences from simple symmetrical claims about satisfaction and discomfort.",
+  "mechanism": [
+    "Behavior and its consequences can become associated over repeated interactions.",
+    "Contingency, context and alternative actions influence what is learned and reproduced."
+  ],
+  "examples": [
+    {
+      "title": "Learning a shortcut",
+      "description": "A person repeats a newly discovered command because it reliably accomplishes a familiar task more efficiently."
+    },
+    {
+      "title": "Problem solving",
+      "description": "A learner repeats a successful solution strategy after clear informative feedback and modifies it when task conditions change."
+    }
+  ],
+  "limitations": [
+    "Not all satisfying events reinforce a preceding response, and timing alone does not establish a causal contingency.",
+    "Complex cognition, goals and context limit simple generalization from historical animal experiments."
+  ],
+  "applications": [
+    "Observe the actual response-outcome relation and use respectful feedback to support learning."
+  ],
+  "questions": [
+    "How would behavior differ if the same outcome occurred independently of the response?"
+  ],
+  "visualizationId": "psychology-thorndikes-law-of-effect"
 }

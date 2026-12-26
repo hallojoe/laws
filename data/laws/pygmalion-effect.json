@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Higher expectations of a person tend to raise their performance.",
+  "statement": "Other people's expectations can sometimes influence outcomes through differences in opportunity, interaction and feedback.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/pygmalion-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Pygmalion effect refers to interpersonal expectancy effects, especially in education. Expectations may shape the support or challenges people receive, but the canonical classroom findings should not be interpreted as a guaranteed power of belief.",
+  "mechanism": [
+    "Expectations can influence how much instruction, opportunity and feedback someone receives.",
+    "Differential treatment can affect practice, confidence and later performance."
+  ],
+  "examples": [
+    {
+      "title": "Classroom assessment",
+      "description": "A teacher reviews whether equally prepared students receive comparable opportunities to answer challenging questions."
+    },
+    {
+      "title": "Team mentoring",
+      "description": "A supervisor audits access to complex assignments and feedback so initial impressions do not determine opportunities."
+    }
+  ],
+  "limitations": [
+    "Effects depend on context and method, and expectations may also reflect actual prior performance.",
+    "Positive expectations cannot overcome every structural barrier and can become unhelpful pressure."
+  ],
+  "applications": [
+    "Provide equitable opportunities and meaningful feedback based on documented learning needs."
+  ],
+  "questions": [
+    "How could an experiment separate expectations from actual prior performance?"
+  ],
+  "visualizationId": "psychology-pygmalion-effect"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Doing someone a favour makes you like them more, not the other way round.",
+  "statement": "People sometimes report more favorable attitudes toward someone after doing them a favor, but the effect is context-dependent.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ben-franklin-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Ben Franklin effect is a historical anecdote and experimental claim about attitudes following helpful actions. Self-perception and dissonance have been proposed as explanations, but favor-giving may also reflect prior liking or reciprocal interaction.",
+  "mechanism": [
+    "A voluntary action may become evidence people use to infer their own attitudes.",
+    "A helpful interaction can generate additional information or positive social experience."
+  ],
+  "examples": [
+    {
+      "title": "Peer collaboration",
+      "description": "A colleague volunteers to help another troubleshoot a problem and later reports a warmer impression after their cooperative exchange."
+    },
+    {
+      "title": "Class group",
+      "description": "Students who choose to share useful materials become more familiar with one another's work, potentially changing initial impressions."
+    }
+  ],
+  "limitations": [
+    "A favor may instead create resentment, burden or no attitude change.",
+    "Selection and prior liking complicate causal interpretations; no obligation to help follows."
+  ],
+  "applications": [
+    "Recognize that mutual, freely chosen collaboration may affect relationships without treating favors as a persuasion tactic."
+  ],
+  "questions": [
+    "How could prior liking be measured before studying attitude change after a voluntary favor?"
+  ],
+  "visualizationId": "psychology-the-ben-franklin-effect"
 }

@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Believing a run of one outcome makes the opposite 'due' in independent trials.",
+  "statement": "In independent random trials, previous outcomes do not make a particular next outcome due.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gamblers-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The gambler's fallacy mistakes the long-run tendency of relative frequencies to stabilize for a short-run corrective force. Under truly independent trials with constant probabilities, a streak leaves the next-trial distribution unchanged.",
+  "mechanism": [
+    "Small samples often contain streaks rather than alternating in a balanced-looking pattern.",
+    "The law of large numbers concerns relative frequencies over many trials, not immediate compensation."
+  ],
+  "examples": [
+    {
+      "title": "Coin example",
+      "description": "After several heads from an ideal independent fair coin, the probability of heads in the next modeled toss is still one half."
+    },
+    {
+      "title": "Random test fixture",
+      "description": "A synthetic binary event generator produces a run of zeros; the next value remains governed by its specified independent distribution."
+    }
+  ],
+  "limitations": [
+    "Real processes can be dependent or change probability over time.",
+    "Independence is a modeling assumption requiring justification, not a property of all sequences."
+  ],
+  "applications": [
+    "Identify the generating process and its assumptions before interpreting a streak."
+  ],
+  "questions": [
+    "What mechanism, if any, would connect the next outcome to the previous ones?"
+  ],
+  "formula": {
+    "notation": "P(H next given prior tosses)=0.5",
+    "description": "For an ideal independent fair coin, regardless of preceding outcomes."
+  },
+  "visualizationId": "psychology-the-gamblers-fallacy"
 }

@@ -13,10 +13,12 @@
     "media-literacy",
     "critical-thinking"
   ],
-  "statement": "Reporting may seem reliable until it concerns something the reader knows firsthand.",
-  "summary": "The saying encourages applying consistent scrutiny across familiar and unfamiliar subjects.",
+  "statement": "People may judge reporting less trustworthy on topics they know well than on unfamiliar topics.",
+  "summary": "Knoll's law is an aphorism about uneven scrutiny of news, related to the observation that experts notice errors in their own fields. It is a prompt for source evaluation rather than an empirically established rule about all journalism.",
   "limitations": [
-    "It is not a claim that all journalism is inaccurate."
+    "It is not a claim that all journalism is inaccurate.",
+    "Expertise can itself be narrow or biased; reliable specialist reporting exists.",
+    "The aphorism provides neither an error rate nor evidence that all unfamiliar claims are false."
   ],
   "origin": {
     "year": null,
@@ -43,5 +45,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Domain expertise makes omissions and mistaken interpretations easier to recognize.",
+    "Without comparable background knowledge, readers may rely more on presentation and institutional reputation."
+  ],
+  "examples": [
+    {
+      "title": "Engineering article",
+      "description": "An engineer spots a misleading explanation of battery capacity but lacks equally detailed knowledge when reading an article on agriculture."
+    },
+    {
+      "title": "Local reporting",
+      "description": "A resident notices a factual error about a familiar location while having no immediate way to check details in a distant story."
+    }
+  ],
+  "applications": [
+    "Apply consistent source checking and seek knowledgeable corroboration for consequential claims."
+  ],
+  "questions": [
+    "What verification habits could transfer from familiar to unfamiliar subjects?"
+  ],
+  "visualizationId": "psychology-knolls-law-of-media-accuracy"
 }

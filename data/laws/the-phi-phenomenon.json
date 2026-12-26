@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Flash two lights in quick succession and the eye sees a single light moving, motion present in neither frame.",
+  "statement": "Under suitable temporal conditions, separate stationary visual stimuli can give rise to an experience of apparent movement.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-phi-phenomenon/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wertheimer's work on apparent motion helped establish Gestalt psychology. Phi is often confused with beta movement and other apparent-motion forms; perceived motion depends on the interval, spacing and properties of the stimuli rather than actual displacement.",
+  "mechanism": [
+    "Visual processing relates events across nearby positions and times.",
+    "The timing of distinct presentations can support an impression of motion or other visual experiences."
+  ],
+  "examples": [
+    {
+      "title": "Animation explanation",
+      "description": "A storyboard of separate stationary positions demonstrates how sequential frames can support apparent motion when viewed over time."
+    },
+    {
+      "title": "Perception history",
+      "description": "Students compare published descriptions of motion without a clearly moving object with ordinary apparent object displacement."
+    }
+  ],
+  "limitations": [
+    "Phi and beta terminology is not always used consistently.",
+    "No universal interval determines the percept; the visualization is a static timeline, not a flashing demonstration."
+  ],
+  "applications": [
+    "Use static diagrams to teach the difference between physical displacement and perceived motion."
+  ],
+  "questions": [
+    "What physical properties of successive displays could influence whether apparent motion occurs?"
+  ],
+  "visualizationId": "psychology-the-phi-phenomenon"
 }

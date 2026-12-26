@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Misleading information encountered after an event can distort a person's memory of what they originally witnessed.",
+  "statement": "Information encountered after an event can influence later reports of what was originally experienced.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-misinformation-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Misinformation research examines how post-event suggestions, questions and discussion interact with reconstructive memory. A later report may incorporate new material or confuse its source, without establishing that the original trace was necessarily erased.",
+  "mechanism": [
+    "Later information can be encoded alongside original event details.",
+    "Source-monitoring difficulty may cause a person to attribute subsequently learned material to direct observation."
+  ],
+  "examples": [
+    {
+      "title": "Vacation memory",
+      "description": "A friend describes an object in a photograph; later someone recalls seeing it during the outing even though they may only know it from the description."
+    },
+    {
+      "title": "Meeting records",
+      "description": "A recap includes an incorrect date that becomes familiar and is later recalled as part of the original conversation."
+    }
+  ],
+  "limitations": [
+    "Memory-change mechanisms vary and incorrect reports may reflect response strategies as well as altered recollection.",
+    "Suggestions do not inevitably create false memories; independent records remain important."
+  ],
+  "applications": [
+    "Record observations separately before reviewing others' accounts and use neutral questioning."
+  ],
+  "questions": [
+    "How could source-monitoring questions distinguish direct observation from later information?"
+  ],
+  "visualizationId": "psychology-the-misinformation-effect"
 }

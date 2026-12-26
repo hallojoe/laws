@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People thrive when their needs for autonomy, competence, and relatedness are met, and act best from genuine interest.",
+  "statement": "Autonomy, competence and relatedness are proposed psychological needs that help explain quality of motivation.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/self-determination-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Self-determination theory distinguishes autonomous motivation from controlled motivation and examines how social environments support or frustrate basic needs. It emphasizes experienced volition, effective engagement and connection rather than independence in every situation.",
+  "mechanism": [
+    "Meaningful choice and rationale can support a sense of volition.",
+    "Informative feedback and supportive relationships can foster competence and belonging."
+  ],
+  "examples": [
+    {
+      "title": "Learning project",
+      "description": "A teacher sets clear constraints but lets students choose a topic and provides feedback as their skills develop."
+    },
+    {
+      "title": "Workplace improvement",
+      "description": "A team participates in designing a process and receives resources, constructive feedback and collegial support."
+    }
+  ],
+  "limitations": [
+    "Needs and their expression vary across contexts; autonomy is not unrestricted choice.",
+    "Associations with well-being and outcomes do not prove every proposed causal pathway."
+  ],
+  "applications": [
+    "Design clear, supportive environments that invite participation without coercion."
+  ],
+  "questions": [
+    "How can a task be structured yet still feel autonomous to its participant?"
+  ],
+  "visualizationId": "psychology-self-determination-theory"
 }

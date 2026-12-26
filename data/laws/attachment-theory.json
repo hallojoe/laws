@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Infants are born to form a close bond with a caregiver, a secure base that shapes their development.",
+  "statement": "Early and ongoing caregiver relationships can shape expectations about safety, closeness and support; development remains open to change.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/attachment-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bowlby's attachment theory describes a behavioral system that helps children seek protection and explore when they feel secure. Later research examines relationship patterns across contexts rather than assigning people permanent personality types.",
+  "mechanism": [
+    "A familiar responsive caregiver can serve as a secure base for exploration and a source of comfort under stress.",
+    "Repeated interactions contribute to expectations about whether support is available."
+  ],
+  "examples": [
+    {
+      "title": "Exploring a room",
+      "description": "A toddler explores unfamiliar toys and periodically checks back with a familiar adult before resuming play."
+    },
+    {
+      "title": "Starting a new school",
+      "description": "A child draws confidence from a predictable goodbye routine and reliable support from trusted adults."
+    }
+  ],
+  "limitations": [
+    "Attachment classifications are context-sensitive and are not diagnoses or destiny.",
+    "Culture, temperament, life changes and multiple relationships complicate simple causal stories."
+  ],
+  "applications": [
+    "Use the framework to consider how environments support reliable, responsive relationships."
+  ],
+  "questions": [
+    "How could a child's expectations change after repeated experiences with a new caregiver?"
+  ],
+  "visualizationId": "psychology-attachment-theory"
 }

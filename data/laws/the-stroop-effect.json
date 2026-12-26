@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Naming the ink colour of a word is slow and error-prone when the word spells a different colour.",
+  "statement": "Naming an attribute can be slower or more error-prone when a competing automatic response conflicts with it.",
   "origin": {
     "year": 1935,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stroop-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The classic color-word Stroop task compares naming ink colors for congruent and incongruent words. The interference demonstrates competition between learned reading responses and the requested color-naming task, with variation across practice, language and task design.",
+  "mechanism": [
+    "Well-practiced word recognition can activate a response irrelevant to naming the ink color.",
+    "Response and attentional conflict may increase processing demands when the attributes disagree."
+  ],
+  "examples": [
+    {
+      "title": "Interface labels",
+      "description": "A warning label whose text names a different color from its display can create confusing competing cues."
+    },
+    {
+      "title": "Research task",
+      "description": "Researchers compare reaction time and error data from matched congruent and incongruent trials under controlled conditions."
+    }
+  ],
+  "limitations": [
+    "The magnitude depends on reading, color accessibility, procedure and measurement.",
+    "The untimed visual illustration is not a cognitive, color-vision or clinical assessment."
+  ],
+  "applications": [
+    "Avoid unnecessary conflict between text labels and visual signals, and provide redundant accessible cues."
+  ],
+  "questions": [
+    "How does changing the instructed response alter which feature is task-relevant?"
+  ],
+  "visualizationId": "psychology-the-stroop-effect"
 }

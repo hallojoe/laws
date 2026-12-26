@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Memory fades fastest right after learning, then the loss slows.",
+  "statement": "Memory accessibility can decline over time, often more rapidly initially, with substantial variation by material and learning history.",
   "origin": {
     "year": 1885,
     "yearPrecision": "reported",
@@ -29,7 +29,8 @@
   "sourceIds": [
     "src-93be165ebad3b924",
     "src-305c9f24be8dda2a",
-    "src-dfc4aab51a0baf97"
+    "src-dfc4aab51a0baf97",
+    "src-ad1f32f580f0e375"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/ebbinghaus-forgetting-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ebbinghaus investigated retention using relearning of syllables. Forgetting curves describe memory performance across delays, not inevitable percentages of knowledge lost. The shape depends on practice, retrieval cues, interference and measurement.",
+  "mechanism": [
+    "Weakening accessibility and interference can make retrieval more difficult over time.",
+    "Successful retrieval and additional meaningful practice can change later accessibility."
+  ],
+  "examples": [
+    {
+      "title": "New vocabulary",
+      "description": "Someone recalls unfamiliar words shortly after study but needs more cues a week later unless they have practiced retrieval."
+    },
+    {
+      "title": "Procedure",
+      "description": "A rarely used software command becomes harder to recall, whereas routine use keeps its steps accessible."
+    }
+  ],
+  "limitations": [
+    "The original studies used specific tasks and a narrow participant base.",
+    "Exponential decay is one illustrative model, not a universal fitted law across memory systems."
+  ],
+  "applications": [
+    "Use low-stakes retrieval checks over time to adapt review rather than assume a fixed forgetting percentage."
+  ],
+  "questions": [
+    "How might the curve differ for meaningful knowledge versus unfamiliar syllables?"
+  ],
+  "formula": {
+    "notation": "R(t) = R₀ exp(−λt)",
+    "description": "Illustrative exponential retention model with an assumed rate λ; not Ebbinghaus's universal empirical formula."
+  },
+  "visualizationId": "psychology-ebbinghaus-forgetting-curve"
 }

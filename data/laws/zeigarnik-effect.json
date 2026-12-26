@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People remember unfinished tasks better than completed ones.",
+  "statement": "Incomplete or interrupted activities can sometimes remain more cognitively accessible than completed activities.",
   "origin": {
     "year": 1927,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/zeigarnik-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Zeigarnik's historical study examined memory for interrupted versus completed tasks. Later findings are mixed and depend on goal involvement, interruption, relevance and testing; intrusive reminders or resumption behavior are related but distinct phenomena.",
+  "mechanism": [
+    "An unfinished goal can remain cognitively active when completion is still relevant.",
+    "Interruption can change rehearsal, distinctiveness and retrieval cues independently of task completion."
+  ],
+  "examples": [
+    {
+      "title": "Project notes",
+      "description": "An unresolved design issue keeps returning to a contributor's attention until its status and next action are documented."
+    },
+    {
+      "title": "Research comparison",
+      "description": "Participants' recall of completed and interrupted activities is compared with controls for time spent and task relevance."
+    }
+  ],
+  "limitations": [
+    "Interrupted tasks are not always remembered better; replication and experimental details matter.",
+    "The effect is not a universal explanation of rumination or evidence that leaving tasks unfinished improves work."
+  ],
+  "applications": [
+    "Use explicit task records and clear stopping points rather than deliberately creating unresolved work."
+  ],
+  "questions": [
+    "How could a study distinguish goal activation from differences in exposure time?"
+  ],
+  "visualizationId": "psychology-zeigarnik-effect"
 }

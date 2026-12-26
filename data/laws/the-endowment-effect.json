@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We value a thing more once we own it.",
+  "statement": "Owning an item can increase its stated valuation compared with valuations from nonowners in some settings.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-endowment-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The endowment effect is often studied through differences between willingness to accept payment for giving up an item and willingness to pay to acquire it. Reference dependence, expectations, elicitation procedures and transaction costs can all contribute.",
+  "mechanism": [
+    "Ownership may establish a reference point from which relinquishing the item is experienced as a loss.",
+    "Different buyer and seller roles can change information, bargaining incentives or perceived value."
+  ],
+  "examples": [
+    {
+      "title": "Used book",
+      "description": "An owner requests more for a familiar book than they would have paid for an identical copy at the same time."
+    },
+    {
+      "title": "Experiment",
+      "description": "Participants' valuations of a plain object are elicited using clearly explained buying and selling procedures."
+    }
+  ],
+  "limitations": [
+    "Willingness-to-pay and willingness-to-accept differences can reflect wealth effects, transaction costs or misunderstanding.",
+    "Results vary with experience, incentives and procedures; ownership does not always raise value."
+  ],
+  "applications": [
+    "Separate sentimental, replacement and transaction values when comparing options."
+  ],
+  "questions": [
+    "What procedures would make buyer and seller valuations meaningfully comparable?"
+  ],
+  "visualizationId": "psychology-the-endowment-effect"
 }

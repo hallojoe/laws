@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "An animal or person repeatedly subjected to unavoidable harm stops trying to escape, even when escape becomes possible.",
+  "statement": "Experiences of uncontrollability can change later expectations and behavior even when opportunities for control become available.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/learned-helplessness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Research on learned helplessness investigates how uncontrollable outcomes influence subsequent learning, motivation and expectations. Modern accounts distinguish learning about control from broad claims about personality or clinical conditions.",
+  "mechanism": [
+    "Repeated lack of contingency between action and outcome can affect expectations of control.",
+    "New environments may require evidence that a different action can make a difference."
+  ],
+  "examples": [
+    {
+      "title": "Broken feedback system",
+      "description": "A student stops submitting suggestions after a form repeatedly fails, even when the form has been repaired."
+    },
+    {
+      "title": "Workplace process",
+      "description": "A team stops proposing improvements after repeated dismissal until it observes that a new process acts on suggestions."
+    }
+  ],
+  "limitations": [
+    "Animal findings and laboratory tasks do not directly explain every human experience of adversity.",
+    "The term is not a diagnosis and should not be used to blame people for constraints."
+  ],
+  "applications": [
+    "Make available choices and reliable feedback visible, and remove actual barriers to participation."
+  ],
+  "questions": [
+    "What evidence demonstrates that a changed environment now offers meaningful control?"
+  ],
+  "visualizationId": "psychology-learned-helplessness"
 }

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "When choosing which of two options scores higher on some criterion, people infer that the one they recognize has the higher value.",
+  "statement": "When one option is recognized and another is not, recognition can serve as a cue in certain uncertain comparisons.",
   "origin": {
     "year": 1999,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-recognition-heuristic/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The recognition heuristic studies inference when familiarity correlates with a criterion, such as relative size or prevalence. It can be ecologically rational in those environments but fails when publicity or exposure is unrelated to the target.",
+  "mechanism": [
+    "Recognized names may reflect meaningful prior exposure in relevant environments.",
+    "Ignoring other information can simplify an uncertain comparison, sometimes beneficially and sometimes not."
+  ],
+  "examples": [
+    {
+      "title": "Geography question",
+      "description": "A learner recognizes one fictional city name from repeated news coverage and treats that as a possible clue about its population."
+    },
+    {
+      "title": "Vendor comparison",
+      "description": "A familiar brand name is easy to recognize, but an evaluator checks whether familiarity actually predicts the relevant quality measure."
+    }
+  ],
+  "limitations": [
+    "Recognition validity depends on the relationship between exposure and the target criterion.",
+    "Marketing, regional exposure and selection effects can break that relationship."
+  ],
+  "applications": [
+    "Check whether familiarity is informative for the particular attribute being judged."
+  ],
+  "questions": [
+    "When would an unfamiliar option be more likely to have the desired property?"
+  ],
+  "visualizationId": "psychology-the-recognition-heuristic"
 }

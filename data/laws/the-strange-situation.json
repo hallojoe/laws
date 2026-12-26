@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "By watching how an infant reacts to leaving and reunion, the procedure reveals the quality of its attachment.",
+  "statement": "The Strange Situation is a standardized observational assessment of infant-caregiver attachment behavior under specified conditions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-strange-situation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ainsworth's procedure examines exploration, proximity seeking and responses to reunion with a familiar caregiver. Classifications reflect observed relationship behavior within a structured context; they do not label a child's personality or determine later relationships.",
+  "mechanism": [
+    "Patterns of exploration and comfort-seeking provide information about the relationship in that setting.",
+    "Observational coding distinguishes patterns from simple measures of distress alone."
+  ],
+  "examples": [
+    {
+      "title": "Developmental research",
+      "description": "Trained observers assess consented records using standardized coding and compare agreement between independent evaluators."
+    },
+    {
+      "title": "Interpretive discussion",
+      "description": "A class considers how familiarity with short separations and culturally patterned caregiving might influence observations."
+    }
+  ],
+  "limitations": [
+    "Classification requires trained assessment and should not be replicated as a home test.",
+    "Culture, relationship history and situational variation limit deterministic interpretation."
+  ],
+  "applications": [
+    "Understand attachment observations as relationship-specific data requiring contextual interpretation."
+  ],
+  "questions": [
+    "Why is the amount of distress alone insufficient to classify attachment behavior?"
+  ],
+  "visualizationId": "psychology-the-strange-situation"
 }

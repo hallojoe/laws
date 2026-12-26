@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Once you notice something, you start seeing it everywhere.",
+  "statement": "Once something becomes salient, it can seem suddenly more frequent without a real increase in its prevalence.",
   "origin": {
     "year": 2005,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/baader-meinhof-phenomenon/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The frequency illusion combines changes in attention and memory with the tendency to notice confirming encounters. The experience is real, but the apparent increase in the outside world needs independent evidence.",
+  "mechanism": [
+    "A newly learned category makes previously ignored occurrences easier to recognize.",
+    "Memorable confirmations are recalled more readily than instances when the item was absent."
+  ],
+  "examples": [
+    {
+      "title": "New vocabulary",
+      "description": "After learning the term dendrochronology, a reader notices it in two articles that previously would not have stood out."
+    },
+    {
+      "title": "Car model",
+      "description": "Someone considering a particular car notices it repeatedly on their commute, although registrations may not have changed."
+    }
+  ],
+  "limitations": [
+    "True increases in exposure can also occur, including through recommendation algorithms.",
+    "The phrase describes a family of attentional processes, not a standardized diagnostic effect."
+  ],
+  "applications": [
+    "Compare perceived frequency with recorded observations and a stable denominator."
+  ],
+  "questions": [
+    "What would distinguish increased attention from increased actual frequency?"
+  ],
+  "visualizationId": "psychology-baader-meinhof-phenomenon"
 }

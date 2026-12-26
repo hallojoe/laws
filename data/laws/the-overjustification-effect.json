@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Pay people for something they already loved doing, and their inner motivation for it can wither.",
+  "statement": "Introducing expected external rewards for an already interesting activity can sometimes reduce later freely chosen engagement.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-overjustification-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Overjustification research examines circumstances in which extrinsic incentives alter intrinsic motivation. Reward type, expectations, informational feedback, control and task interest matter; external rewards can also support motivation or be entirely appropriate.",
+  "mechanism": [
+    "People may interpret an activity differently when its reward becomes salient or controlling.",
+    "Informative performance feedback can have different consequences from contingent incentives experienced as pressure."
+  ],
+  "examples": [
+    {
+      "title": "Art activity",
+      "description": "A class compares historical studies of children choosing a previously enjoyable drawing activity before and after different reward contexts."
+    },
+    {
+      "title": "Voluntary project",
+      "description": "An organizer considers whether a new performance metric changes why participants engage, while ensuring fair compensation for work."
+    }
+  ],
+  "limitations": [
+    "Effects depend on reward design, task interest, measurement and context.",
+    "The theory should not justify withholding fair pay or assuming external rewards are intrinsically harmful."
+  ],
+  "applications": [
+    "Separate fair compensation, supportive feedback and controlling incentives when evaluating motivation."
+  ],
+  "questions": [
+    "How could a study distinguish freely chosen engagement from performance during an incentive period?"
+  ],
+  "visualizationId": "psychology-the-overjustification-effect"
 }

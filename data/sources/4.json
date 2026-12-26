@@ -112,6 +112,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-414d9dea92a29f04",
+    "citation": "Rosenhan revisited: successful scientific fraud (2023). Historical critique of the documentation underlying the original study; the title expresses the author's conclusion.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36737877/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-41548f49f3d4b05b",
     "citation": "Theory of multiple intelligences, Wikipedia. — Gardner's 1983 Frames of Mind, the original seven intelligences and the later naturalistic and possible existential ones, the popularity in education, and the criticisms that the intelligences lack empirical support, are not independent, and are hard to test.",
     "url": "https://en.wikipedia.org/wiki/Theory_of_multiple_intelligences",
@@ -798,6 +805,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-4a957311fff281fd",
+    "citation": "Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science 349, aac4716. Large-scale replication project; not a verdict on each individual effect.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26315443/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-4aa90a1439e5b962",
     "citation": "Peltzman, S. (1975). \"The Effects of Automobile Safety Regulation.\" Journal of Political Economy, 83(4), 677–725.",
     "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/260352",
@@ -1188,6 +1202,13 @@
     "url": "https://can-acn.org/donald-olding-hebb/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-4f18b54543fc57cb",
+    "citation": "Let's Stop “Staging” Persons Who Are Coping With Loss (2015). Illness, Crisis & Loss. Critique of stage-based interpretation.",
+    "url": "https://journals.sagepub.com/doi/10.1177/1054137315585423",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-4f1fa5468313fe18",
