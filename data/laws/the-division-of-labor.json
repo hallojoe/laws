@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Durkheim argued that specialization does more than boost output; it binds a modern society together through interdependence.",
+  "statement": "Durkheim argued that increasing specialization can create interdependence among people and institutions, transforming the basis of social solidarity.",
   "origin": {
     "year": 1893,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-division-of-labor/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In The Division of Labor in Society, Durkheim distinguished mechanical solidarity, associated with similarity and shared practices, from organic solidarity, associated with complementary specialized functions. He also discussed forms of abnormal division of labor; specialization can support coordination but does not guarantee cohesion, fairness or efficiency.",
+  "mechanism": [
+    "Differentiated roles make individuals dependent on contributions that others provide.",
+    "Norms, institutions and coordination practices can regulate interdependent relationships and distribute its benefits and burdens."
+  ],
+  "examples": [
+    {
+      "title": "Product development",
+      "description": "Designers, engineers and researchers perform distinct tasks but depend on reliable interfaces, shared decisions and each other's expertise."
+    },
+    {
+      "title": "Public infrastructure",
+      "description": "Communities rely on specialized maintenance, administration and service roles whose quality depends partly on coordination across organizations."
+    }
+  ],
+  "limitations": [
+    "Specialization can create bottlenecks, unequal power and alienating conditions; interdependence is not identical to solidarity.",
+    "Durkheim's historical categories are idealized and different forms of solidarity can coexist in modern settings."
+  ],
+  "applications": [
+    "Map dependencies, shared expectations and accountability when organizing specialized work."
+  ],
+  "questions": [
+    "What coordination mechanisms turn complementary specialized tasks into reliable cooperation?"
+  ],
+  "visualizationId": "sociology-the-division-of-labor"
 }

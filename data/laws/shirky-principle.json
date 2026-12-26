@@ -13,7 +13,7 @@
     "power",
     "organizational-change"
   ],
-  "statement": "Institutions will try to preserve the problem to which they are the solution.",
+  "statement": "An institution can develop incentives that favor the continuation of a problem it was created to solve.",
   "origin": {
     "year": 2010,
     "yearPrecision": "reported",
@@ -54,5 +54,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Shirky principle is a critical heuristic about organizational incentives, dependency and mission persistence. It suggests investigating whether funding, status or processes reward the continuing presence of a problem, while allowing that genuinely effective institutions can prevent recurrence, adapt their mission or close when no longer needed.",
+  "mechanism": [
+    "Resources and evaluation measures may be tied to the volume of ongoing cases rather than reduced need.",
+    "Established routines and specialized capabilities can make transition to a new purpose costly or difficult."
+  ],
+  "examples": [
+    {
+      "title": "Technical support",
+      "description": "A service unit is rewarded for tickets processed rather than avoidable incidents eliminated, so managers review measures that better represent actual service improvements."
+    },
+    {
+      "title": "Community program",
+      "description": "A temporary project reaches its original goals and reviews whether to close, maintain prevention work or redirect its capabilities toward a demonstrable new need."
+    }
+  ],
+  "limitations": [
+    "Persistence of a problem may reflect real complexity, underfunding or changing circumstances rather than institutional self-interest.",
+    "Prevention and maintenance can be legitimate ongoing work; discontinuing services can have harmful consequences."
+  ],
+  "applications": [
+    "Evaluate incentives with mission outcomes, prevention measures and the needs of those served rather than infer intent from persistence alone."
+  ],
+  "questions": [
+    "What evidence would show that program funding aligns with reducing the underlying need?"
+  ],
+  "visualizationId": "sociology-shirky-principle"
 }

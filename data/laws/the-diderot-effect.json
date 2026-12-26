@@ -11,7 +11,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "One fine new thing can make everything you own look shabby, so you buy more.",
+  "statement": "Acquiring a new item can change perceived compatibility with existing possessions and motivate consideration of complementary purchases.",
   "origin": {
     "year": 1988,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-diderot-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Named after Denis Diderot's account of an elegant dressing gown, the Diderot effect concerns the relationship between consumption, identity and perceived consistency of possessions. A new item may introduce genuine compatibility needs or a changed aesthetic reference point; additional purchases are neither inevitable nor necessarily irrational.",
+  "mechanism": [
+    "Possessions may form a coherent practical or aesthetic set, so a change can alter perceived fit.",
+    "An acquisition can change the reference point against which existing possessions are evaluated."
+  ],
+  "examples": [
+    {
+      "title": "Home furnishing",
+      "description": "A replacement lamp makes existing furnishings seem visually inconsistent, but the resident considers whether the perceived mismatch affects actual usability."
+    },
+    {
+      "title": "Technology purchase",
+      "description": "A new device creates genuine questions about compatibility with existing accessories, distinct from a preference for a matching visual style."
+    }
+  ],
+  "limitations": [
+    "Complementary purchases may be necessary for interoperability or independently valuable, rather than driven by a psychological effect.",
+    "Preferences and budget constraints vary; the anecdote does not establish a quantitative law or purchase recommendation."
+  ],
+  "applications": [
+    "Separate actual compatibility requirements from aesthetic preferences and assess each potential purchase on its own merits."
+  ],
+  "questions": [
+    "Which additional changes solve a functional problem rather than merely satisfy a new reference point?"
+  ],
+  "visualizationId": "sociology-the-diderot-effect"
 }

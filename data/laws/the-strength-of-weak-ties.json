@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Acquaintances, not close friends, are often the ones who bring you genuinely new information.",
+  "statement": "Relatively weak connections can sometimes provide access to nonredundant information by linking different social circles.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-40766a1d4d396f17",
-    "src-54d2ada165b2d39f"
+    "src-54d2ada165b2d39f",
+    "src-c7fbb473a1763b88"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-strength-of-weak-ties/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Granovetter's work examines the relation between tie strength and network overlap: close ties often have overlapping contacts, while some weaker ties bridge otherwise less connected groups. The structural location of a tie matters as well as its relational strength, and close ties can supply valuable trust and support.",
+  "mechanism": [
+    "Connections across clusters can expose people to information not circulating within their own group.",
+    "Close relationships can be valuable for repeated support, trust and coordination; weaker links can complement rather than replace them."
+  ],
+  "examples": [
+    {
+      "title": "Professional learning",
+      "description": "A researcher hears about a public workshop through an acquaintance in a different field, while close collaborators help interpret its relevance."
+    },
+    {
+      "title": "Community exchange",
+      "description": "Two clubs share a volunteer connection that allows each to learn about the other's events without implying that every member needs direct ties to every other member."
+    }
+  ],
+  "limitations": [
+    "Not every weak tie is a bridge, and strong ties can also connect groups or deliver novel information.",
+    "Access to information differs from the ability to use it; social ties are not merely instrumental resources."
+  ],
+  "applications": [
+    "Support voluntary, inclusive cross-group exchange while respecting privacy and sustaining close relationships."
+  ],
+  "questions": [
+    "Why is a connection's bridging position different from how often or closely two people interact?"
+  ],
+  "visualizationId": "sociology-the-strength-of-weak-ties"
 }

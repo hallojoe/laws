@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Visible disorder invites more disorder, and eventually serious crime.",
+  "statement": "The broken windows hypothesis proposes links between visible disorder, social perceptions, informal control and later disorder or crime, but its causal claims and policy implications are disputed.",
   "origin": {
     "year": 1982,
     "yearPrecision": "reported",
@@ -29,7 +29,8 @@
   "sourceIds": [
     "src-69cfd11cbf6f76ee",
     "src-6066a75c01c60a4e",
-    "src-0366a4b79feba3bd"
+    "src-0366a4b79feba3bd",
+    "src-f290fd5bd37b008e"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-broken-windows-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wilson and Kelling's theory became influential in policing debates. Research distinguishes community-oriented, place-based problem-solving from aggressive enforcement of minor offenses. Reviews find different evidence across interventions; associations between disorder and crime are not proof of a universal causal pathway, and social harms, fairness and legitimacy require separate evaluation.",
+  "mechanism": [
+    "Perceived neglect may affect residents' expectations about maintenance, institutional support and public-space use.",
+    "Underlying structural conditions can influence both visible disorder and crime, creating confounding in observed associations."
+  ],
+  "examples": [
+    {
+      "title": "Building maintenance",
+      "description": "Residents document damaged common-area fixtures and review timely repair, lighting and access to services as quality-of-life outcomes in their own right."
+    },
+    {
+      "title": "Community research",
+      "description": "A study compares maintenance, trust, reported incidents and contextual factors before and after a nonpunitive public-space improvement."
+    }
+  ],
+  "limitations": [
+    "Disorder does not inevitably cause serious crime and statistical associations may reflect shared causes.",
+    "Different interventions have different effects; aggressive enforcement can damage trust or impose inequitable burdens. No policing recommendation follows from the theory alone."
+  ],
+  "applications": [
+    "Evaluate nonpunitive maintenance and community priorities with multiple outcomes and appropriate comparisons; do not infer risk from people's appearance or neighborhood membership."
+  ],
+  "questions": [
+    "What evidence would distinguish a direct causal effect of physical disorder from common structural causes?"
+  ],
+  "visualizationId": "sociology-the-broken-windows-theory"
 }

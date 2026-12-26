@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Who says organization, says oligarchy.",
+  "statement": "Michels argued that growing organizations tend toward concentrated leadership, even when founded on democratic ideals.",
   "origin": {
     "year": 1911,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/iron-law-of-oligarchy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The iron law of oligarchy is a historical sociological thesis about how organizational scale, specialization, information asymmetries and leadership tenure may support concentration of authority. It is not a demonstrated inevitable law; organizations can develop countervailing participation, transparency and accountability mechanisms.",
+  "mechanism": [
+    "Complex operations may require delegated authority and specialist expertise, increasing information advantages for leaders.",
+    "Control over agendas, administrative resources and continuity can make leadership difficult to challenge."
+  ],
+  "examples": [
+    {
+      "title": "Membership association",
+      "description": "A growing association delegates administration to a small executive team while members find it harder to follow operational decisions."
+    },
+    {
+      "title": "Volunteer cooperative",
+      "description": "A cooperative regularly reviews election rules, rotating roles, reporting and accessible participation to assess whether authority is becoming unnecessarily concentrated."
+    }
+  ],
+  "limitations": [
+    "Concentrated authority is not identical to abuse, and delegation can be accountable and effective.",
+    "The inevitability claim is disputed and results vary across institutional designs, cultures and organizational histories."
+  ],
+  "applications": [
+    "Track where information, decision rights and accountability reside; design accessible participation and oversight."
+  ],
+  "questions": [
+    "What observations would distinguish necessary delegation from durable concentration of unaccountable power?"
+  ],
+  "visualizationId": "sociology-iron-law-of-oligarchy"
 }

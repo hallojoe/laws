@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "In any dispute, the intensity of feeling is inversely proportional to the value of the issues at stake.",
+  "statement": "Sayre's aphorism suggests that conflicts over modest stakes can become surprisingly intense; it is not a measured inverse relationship.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sayres-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The saying is often associated with academic politics and emphasizes the possible mismatch between objective stakes and experienced conflict. An issue that looks small to an outsider may carry symbolic importance, fairness concerns, accumulated history or implications for future precedent. There is no established formula relating conflict intensity to low stakes.",
+  "mechanism": [
+    "Seemingly small decisions may signal status, recognition, autonomy or procedural fairness.",
+    "Recurring disagreements and scarce opportunities can make apparently minor issues personally meaningful."
+  ],
+  "examples": [
+    {
+      "title": "Meeting agenda",
+      "description": "Colleagues disagree intensely about the order of presentation slots because the process carries implications about whose work is recognized."
+    },
+    {
+      "title": "Shared workspace",
+      "description": "A dispute over a minor scheduling inconvenience reveals unresolved concerns about whether allocation rules are applied consistently."
+    }
+  ],
+  "limitations": [
+    "Stakes are multidimensional and cannot reliably be reduced to a single monetary value.",
+    "High-stakes disagreements can also be intense; the aphorism must not be used to belittle others' concerns."
+  ],
+  "applications": [
+    "Clarify substantive, symbolic and procedural stakes separately before attempting to resolve disagreements."
+  ],
+  "questions": [
+    "What hidden consequence might make an apparently small disagreement important to participants?"
+  ],
+  "visualizationId": "sociology-sayres-law"
 }

@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "The more people who are present, the less any single person feels responsible for acting.",
+  "statement": "When responsibility is shared or ambiguous, individuals may feel less personally accountable for responding, although clear group coordination can support action.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/diffusion-of-responsibility/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Diffusion of responsibility is one proposed mechanism in research on helping, organizational accountability and group decisions. It concerns perceived assignment of responsibility, not a simple mathematical division of moral duty; ambiguity, others' interpretations and available capabilities also matter.",
+  "mechanism": [
+    "When responsibility is not explicitly allocated, each person may expect another to act.",
+    "Clear ownership, confirmation and coordination reduce uncertainty about who is attending to a task."
+  ],
+  "examples": [
+    {
+      "title": "Project handoff",
+      "description": "Several reviewers notice an incomplete noncritical specification but no one knows which role is responsible for submitting the correction."
+    },
+    {
+      "title": "Community event",
+      "description": "Volunteers allocate ordinary setup tasks to named roles and confirm completion instead of assuming every shared task will automatically be covered."
+    }
+  ],
+  "limitations": [
+    "More people can increase available expertise, support and actual helping; group size alone is not determinative.",
+    "A failure to act may reflect missing information, limited ability or legitimate constraints rather than reduced concern."
+  ],
+  "applications": [
+    "Assign and confirm responsibility for shared work without discouraging voluntary coordination or respectful assistance."
+  ],
+  "questions": [
+    "What is the difference between having many capable participants and having a clearly accountable task owner?"
+  ],
+  "visualizationId": "sociology-diffusion-of-responsibility"
 }

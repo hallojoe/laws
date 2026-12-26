@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "People buy costly, visible luxuries less to use them than to display their wealth and status to others.",
+  "statement": "Some visible consumption communicates status or social identity in addition to providing practical utility.",
   "origin": {
     "year": 1899,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/conspicuous-consumption/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Veblen's concept of conspicuous consumption examines goods and activities valued partly because their expense, rarity or visibility conveys social position. Status signaling can occur across income groups and need not be deliberate; functional quality, aesthetics, cultural meaning and group norms are alternative or complementary reasons for a purchase.",
+  "mechanism": [
+    "Observable consumption can convey information about resources, affiliations or aspirations when those signals are socially recognized.",
+    "Comparisons within a reference group may affect perceived value independently of functional characteristics."
+  ],
+  "examples": [
+    {
+      "title": "Accessories",
+      "description": "Two similarly functional bags differ in recognizable branding; a buyer may value design and durability as well as how the brand is perceived by others."
+    },
+    {
+      "title": "Office spaces",
+      "description": "An organization chooses an elaborate reception area partly for symbolic impressions while its practical seating requirements are comparatively modest."
+    }
+  ],
+  "limitations": [
+    "Expensive purchases do not prove status motivation; quality, personal enjoyment and circumstances matter.",
+    "Status signals vary across cultures and can favor understated products or nonmaterial achievements instead of visible luxury."
+  ],
+  "applications": [
+    "Distinguish practical needs, personal preferences and social signals when analyzing consumer behavior."
+  ],
+  "questions": [
+    "What evidence would distinguish a preference for visible status from a preference for product quality?"
+  ],
+  "visualizationId": "sociology-conspicuous-consumption"
 }

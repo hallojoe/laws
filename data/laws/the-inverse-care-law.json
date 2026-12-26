@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Good medical care tends to be least available exactly where the need for it is greatest.",
+  "statement": "Hart's inverse care law warns that access to good medical care can be least available in populations with greater need, particularly under certain resource-allocation arrangements.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-439f1e766dc5bad8",
-    "src-d520bf2c2bbe5b1a"
+    "src-d520bf2c2bbe5b1a",
+    "src-22637b523eca90d3"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-inverse-care-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Julian Tudor Hart proposed the inverse care law in 1971 as a critique of how medical services are distributed. Research examines availability, affordability, geographic access, workload and quality relative to health needs. The law is a population-level empirical and institutional concern, not a claim that every service system exhibits the same inequality.",
+  "mechanism": [
+    "Resource allocation may not track the distribution of health needs, especially when supply, payment and access incentives differ.",
+    "Transport, staffing, administrative and socioeconomic barriers can constrain effective access independently of nominal service availability."
+  ],
+  "examples": [
+    {
+      "title": "Service planning",
+      "description": "A fictional region with higher assessed service needs has fewer appointment slots per resident, prompting an examination of local workload, access barriers and allocation criteria."
+    },
+    {
+      "title": "Population research",
+      "description": "Investigators compare need-adjusted access and quality indicators between communities while accounting for demographics and differences in measurement."
+    }
+  ],
+  "limitations": [
+    "Medical need and care quality are multidimensional; a single utilization ratio does not establish adequacy or causality.",
+    "Systems can allocate resources proportionate to need, and observed gaps vary by service, location and period; this is not guidance for an individual's care."
+  ],
+  "applications": [
+    "Use reliable population indicators and equity-focused evaluation when studying access; assess need, availability and utilization separately."
+  ],
+  "questions": [
+    "Which data would distinguish a shortage of appointments from financial or geographic barriers to attending them?"
+  ],
+  "visualizationId": "sociology-the-inverse-care-law"
 }

@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Winner-take-all elections tend to produce two dominant parties.",
+  "statement": "Single-member plurality electoral systems tend to favor two competitive candidates or parties within districts, but the pattern is not inevitable.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-0de6a397a44323d9",
-    "src-e4ffc754c483d7be"
+    "src-e4ffc754c483d7be",
+    "src-6099f290a6642e3c"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/duvergers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Duverger distinguished the mechanical effect of translating votes into seats and psychological or strategic responses to electoral incentives. Comparative research finds a tendency toward fewer competitive candidates in plurality districts, while regional party systems, social divisions and coordination failures can sustain more than two parties nationally or locally.",
+  "mechanism": [
+    "In a single-member plurality district, only the option with the highest vote total receives the seat, even without a majority.",
+    "Voters, candidates and parties may respond to expected viability, but those responses depend on information, institutions and context."
+  ],
+  "examples": [
+    {
+      "title": "Fictional district",
+      "description": "Three candidates receive 45%, 35% and 20% of votes; only the first receives the seat, unlike the shares of votes cast."
+    },
+    {
+      "title": "Regional variation",
+      "description": "Different parties may be competitive in different districts, allowing several parties nationally even where only two are competitive in many local races."
+    }
+  ],
+  "limitations": [
+    "Plurality is not the same as all winner-take-all arrangements; thresholds, district magnitude and other rules matter.",
+    "The law is an empirical institutional tendency, not a theorem guaranteeing two parties or a recommendation about voting behavior."
+  ],
+  "applications": [
+    "Compare how electoral systems translate identical hypothetical preferences into representation and distinguish district from national outcomes."
+  ],
+  "questions": [
+    "Why could two-party competition within most districts coexist with multiple parties nationally?"
+  ],
+  "visualizationId": "sociology-duvergers-law"
 }

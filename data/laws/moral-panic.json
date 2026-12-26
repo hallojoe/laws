@@ -11,7 +11,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "Society sometimes erupts in fear of a scapegoat far out of proportion to the actual threat it poses.",
+  "statement": "A moral panic is a proposed pattern in which public concern about a perceived threat becomes disproportionate to evidence or is amplified through social and institutional reactions.",
   "origin": {
     "year": 1972,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-panic/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Stanley Cohen's work on moral panics examines how media representation, public reactions and institutional responses can construct or intensify a perceived social problem. Later researchers debate how to define disproportionality, consensus and volatility; legitimate concerns must not be dismissed simply because they attract attention.",
+  "mechanism": [
+    "Highly salient descriptions and recurring coverage can amplify attention independently of the underlying incidence of an issue.",
+    "Labels and simplified narratives may concentrate blame on groups rather than distinguish documented harms, contexts and remedies."
+  ],
+  "examples": [
+    {
+      "title": "School discussion",
+      "description": "A widely circulated anecdote about a new technology produces broad concern; educators review systematic evidence and local circumstances before changing policy."
+    },
+    {
+      "title": "Media analysis",
+      "description": "Researchers compare changes in coverage of a fictional neighborhood issue with verified records and examine whether the framing changes public interpretation."
+    }
+  ],
+  "limitations": [
+    "Assessing proportionality requires clear definitions, evidence and attention to actual harm; not every intense concern is unwarranted.",
+    "Avoid using labels to dismiss affected people or stigmatize social groups; discourse and incidence may influence each other."
+  ],
+  "applications": [
+    "Compare independently verified incidence, severity and coverage trends before drawing conclusions about disproportionate concern."
+  ],
+  "questions": [
+    "What baseline and corroborating evidence would be required to evaluate proportionality fairly?"
+  ],
+  "visualizationId": "sociology-moral-panic"
 }

@@ -448,6 +448,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-361d4ed9ae0b17f4",
+    "citation": "Watts, D. J. and Strogatz, S. H. (1998). Collective dynamics of 'small-world' networks. Nature 393, 440–442. Original model of clustering and short paths.",
+    "url": "https://www.nature.com/articles/30918",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-361fab504c961cf2",
     "citation": "Spotlight effect, Wikipedia. — the overestimation of others' attention and its relation to the illusion of transparency.",
     "url": "https://en.wikipedia.org/wiki/Spotlight_effect",

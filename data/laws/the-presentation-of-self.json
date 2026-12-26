@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "In everyday life we are like actors on a stage, managing the impressions we give to our audience.",
+  "statement": "Goffman's dramaturgical framework examines how people manage impressions and coordinate social encounters in different settings.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-presentation-of-self/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Presentation of Self in Everyday Life uses the metaphor of performance to analyze interaction, roles, audiences and the organization of front and back regions. Impression management includes ordinary cooperation, privacy and context-sensitive behavior, not necessarily deception or inauthenticity.",
+  "mechanism": [
+    "Shared expectations shape what behavior, language and information are relevant in a particular encounter.",
+    "People coordinate roles and boundaries between contexts while responding to the reactions of others."
+  ],
+  "examples": [
+    {
+      "title": "Professional appointment",
+      "description": "A worker uses a formal greeting and task-focused vocabulary with a client, then discusses logistical details differently with colleagues."
+    },
+    {
+      "title": "Community event",
+      "description": "A volunteer changes the level of detail in an explanation for newcomers compared with experienced participants while keeping the information accurate."
+    }
+  ],
+  "limitations": [
+    "Dramaturgy is an interpretive framework, not proof that all conduct is deliberately staged.",
+    "Self-presentation varies with culture, relationship, power and context; privacy or role variation does not imply dishonesty."
+  ],
+  "applications": [
+    "Examine how roles, audiences and privacy boundaries affect communication without making assumptions about motives."
+  ],
+  "questions": [
+    "Why can different presentations in different settings both be authentic and appropriate?"
+  ],
+  "visualizationId": "sociology-the-presentation-of-self"
 }

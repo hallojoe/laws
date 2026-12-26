@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "To those who have, more is given: advantage accumulates and the eminent gain more than their share.",
+  "statement": "Initial advantage can accumulate when existing recognition or resources improve access to subsequent opportunities.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -52,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/matthew-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Merton introduced the Matthew effect to describe differential recognition of scientists, later extending it to cumulative advantage more broadly. Prior visibility, resources and network position can shape subsequent opportunities, sometimes amplifying relatively small starting differences without implying that outcomes reflect merit alone.",
+  "mechanism": [
+    "Recognition can improve access to resources, attention and collaborative opportunities.",
+    "When subsequent opportunities depend partly on prior advantage, a feedback loop can widen absolute differences."
+  ],
+  "examples": [
+    {
+      "title": "Scientific recognition",
+      "description": "A well-known researcher's contribution may receive more attention than a comparable contribution from an unfamiliar collaborator, warranting careful attribution."
+    },
+    {
+      "title": "Learning resources",
+      "description": "A student with early access to supportive materials may gain opportunities for further practice, while institutional support can reduce unequal starting conditions."
+    }
+  ],
+  "limitations": [
+    "Cumulative advantage differs across contexts, and ceilings, competition, chance and corrective institutions may interrupt the loop.",
+    "Observed inequality alone does not establish self-reinforcement or unfairness; longitudinal evidence is needed."
+  ],
+  "applications": [
+    "Examine how resources and recognition are allocated over time and whether access barriers compound earlier disparities."
+  ],
+  "questions": [
+    "How does equal proportional growth differ from equal additive growth when two groups start at different levels?"
+  ],
+  "formula": {
+    "notation": "Rₜ=R₀(1+g)ᵗ",
+    "description": "Toy proportional accumulation with fixed positive growth rate g; actual feedback processes need not be exponential."
+  },
+  "visualizationId": "sociology-matthew-effect"
 }

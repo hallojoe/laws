@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "On average, your friends have more friends than you do.",
+  "statement": "In any finite undirected network with at least one edge, the degree of a uniformly sampled edge endpoint is on average at least the degree of a uniformly sampled node.",
   "origin": {
     "year": 1991,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-fdfcd3ccfa2575e6",
-    "src-51dbd7ddc06b63f7"
+    "src-51dbd7ddc06b63f7",
+    "src-bbcf183c15b0a58e"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-friendship-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Feld's friendship paradox arises because highly connected nodes appear more frequently in lists of neighbors. In a simple undirected graph, the average endpoint degree equals the sum of squared degrees divided by the sum of degrees, exceeding the node-average degree whenever degree variance is positive. This weighting differs from averaging each person's friends' average degree equally.",
+  "mechanism": [
+    "Each node appears as a neighbor once for each incident edge, creating degree-weighted sampling.",
+    "The difference between endpoint-average degree and node-average degree equals degree variance divided by mean degree, using population variance."
+  ],
+  "examples": [
+    {
+      "title": "Star network",
+      "description": "A hub connected to four otherwise unconnected leaves has degree four and each leaf degree one. The node-average degree is 1.6, but the endpoint-average degree is 2.5."
+    },
+    {
+      "title": "Classroom sampling",
+      "description": "Sampling contacts through reciprocal friendship nominations gives highly nominated students more opportunities to appear than sampling students directly, under a fixed network definition."
+    }
+  ],
+  "limitations": [
+    "The result concerns a particular aggregate average and does not imply every person or necessarily a majority has fewer friends than their friends.",
+    "Directed, weighted, changing or incompletely observed networks and different sampling conventions require adapted formulas."
+  ],
+  "applications": [
+    "Distinguish node sampling from contact sampling when interpreting network data; do not use aggregate degree to judge social worth or relationship quality."
+  ],
+  "questions": [
+    "Under what graph structure are the node-average and endpoint-average degree exactly equal?"
+  ],
+  "formula": {
+    "notation": "μₑ = Σdᵢ²/Σdᵢ = μ + Var(d)/μ",
+    "description": "For a finite undirected graph with positive mean degree μ and population degree variance."
+  },
+  "visualizationId": "sociology-the-friendship-paradox"
 }

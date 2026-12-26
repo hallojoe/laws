@@ -1001,6 +1001,20 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-0e4ea30d2b6cd996",
+    "citation": "United Nations, Department of Economic and Social Affairs, Population Division (2022). Global Population Growth and Sustainable Development. Discusses demographic transition, changing age structures and regional diversity.",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2022_global_population_growth.pdf#page=14",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-0e568d133c0100cd",
+    "citation": "Merton, R. K. (1938). Social Structure and Anomie. American Sociological Review. Excerpt of the historical formulation of strain between culturally defined goals and institutional means.",
+    "url": "https://study.sagepub.com/system/files/Merton%2C_Robert_K._-_Social_Structure_and_Anomie.pdf#page=6",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-0e66fb0211b1ea34",
     "citation": "\"Chebyshev’s inequality,\" Encyclopaedia Britannica. — that the probability of exceeding k standard deviations is at most 1/k², with shared Bienaymé credit.",
     "url": "https://www.britannica.com/science/Chebyshevs-inequality",

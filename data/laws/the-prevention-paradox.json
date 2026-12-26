@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "A measure that saves many across a population offers almost nothing to any one person taking it.",
+  "statement": "A modest reduction in risk across a large population can prevent more events in total than a larger reduction among a small higher-risk group.",
   "origin": {
     "year": 1981,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-b9817a825b6ea0c0",
-    "src-503f488b01ca6f9d"
+    "src-503f488b01ca6f9d",
+    "src-deb8d5907ed94958"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-prevention-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Geoffrey Rose's population-prevention framework distinguishes determinants of population incidence from determinants of individual susceptibility. The prevention paradox describes the possibility of large aggregate benefits alongside small expected absolute benefits for many individuals. It is not an argument that all population measures are worthwhile or that targeted approaches should be abandoned.",
+  "mechanism": [
+    "Total events depend on the numbers of people in risk groups as well as the probabilities of events in those groups.",
+    "An intervention that modestly changes incidence across many people can produce a substantial expected aggregate difference, depending on effectiveness, harms and uptake."
+  ],
+  "examples": [
+    {
+      "title": "Service reliability analogy",
+      "description": "An improvement reduces the annual failure probability for each of 10,000 fictional devices by one percentage point, yielding 100 fewer expected failures, despite a small per-device change."
+    },
+    {
+      "title": "Public-health research",
+      "description": "Researchers compare population and high-risk strategies using measured baseline incidence, intervention effects, costs, possible harms and equity rather than extrapolating from individual risk alone."
+    }
+  ],
+  "limitations": [
+    "Expected avoided events are not guaranteed outcomes, and absolute effects, costs and harms can vary across groups.",
+    "Population and targeted strategies can complement one another; the example is not guidance about personal healthcare or a real intervention."
+  ],
+  "applications": [
+    "Distinguish individual absolute risk difference from aggregate expected impact; assess evidence, trade-offs and distribution of benefits and harms."
+  ],
+  "questions": [
+    "How large would a lower-risk group need to be for a modest absolute reduction to avert more expected events than a targeted reduction?"
+  ],
+  "formula": {
+    "notation": "Expected events avoided = N × (p₀ − p₁)",
+    "description": "Conditional expectation for a group of N with specified baseline and changed event probabilities; not an actual intervention effect."
+  },
+  "visualizationId": "sociology-the-prevention-paradox"
 }

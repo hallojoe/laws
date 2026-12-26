@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "At any moment, only a limited range of policies is politically acceptable to the mainstream.",
+  "statement": "The Overton window is a metaphor for the range of policy proposals considered publicly or institutionally acceptable within a given context.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/overton-window/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated with Joseph Overton, the framework describes perceived political feasibility rather than the inherent merit of a proposal. Public opinion, institutional rules, political incentives and changing circumstances can affect which proposals receive serious consideration; different audiences have different ranges of acceptability.",
+  "mechanism": [
+    "Institutions and audiences can distinguish proposals they regard as routine, negotiable or outside prevailing expectations.",
+    "Changes in evidence, circumstances and public values can change perceived feasibility over time."
+  ],
+  "examples": [
+    {
+      "title": "Local transport policy",
+      "description": "A city's public discussion includes several parking and transit alternatives, and the set of seriously considered proposals changes following published consultation results."
+    },
+    {
+      "title": "Institutional governance",
+      "description": "Members of an association consider a wider set of meeting formats after observing operational evidence and revising their shared expectations."
+    }
+  ],
+  "limitations": [
+    "No objective universal boundary defines the window, and acceptability varies across institutions and groups.",
+    "The framework is not a proven linear sequence or a guide to manipulating opinion; feasibility does not establish ethical merit."
+  ],
+  "applications": [
+    "Separate evidence of current support from policy quality and document whose perspectives were included."
+  ],
+  "questions": [
+    "Could two different communities have different ranges of acceptability for the same proposal, and how would you measure that?"
+  ],
+  "visualizationId": "sociology-overton-window"
 }

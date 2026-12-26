@@ -9,7 +9,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "No ranked voting system can be fair on every reasonable count at once.",
+  "statement": "With at least three alternatives, no rank-order aggregation rule satisfies unrestricted domain, collective rationality, Pareto unanimity, independence of irrelevant alternatives and nondictatorship simultaneously.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/arrows-impossibility-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Arrow's theorem is a precise result in social choice theory about converting individual complete and transitive preference orders into a collective complete and transitive order. It establishes incompatibility among specified conditions, not that democracy is impossible or all electoral systems are equally defective. Different collective-choice procedures trade off different conditions or restrict the domain.",
+  "mechanism": [
+    "Unrestricted domain permits every logically possible profile of individual rankings; the result requires a collective ordering satisfying completeness and transitivity.",
+    "Pairwise independence requires the collective ordering of two options to depend only on individuals' rankings of that pair, while Pareto and nondictatorship impose further constraints."
+  ],
+  "examples": [
+    {
+      "title": "Committee ranking",
+      "description": "Five members rank three fictional proposals. A positional scoring rule can reverse the collective order of two proposals when only their placement relative to the third changes."
+    },
+    {
+      "title": "Institutional choice",
+      "description": "A committee compares majority voting, positional scoring and a restricted-domain rule against explicitly stated axioms rather than claiming that any procedure is uniquely fair."
+    }
+  ],
+  "limitations": [
+    "The theorem applies to a particular framework of ordinal social welfare functions; not every meaning of fairness is represented by its axioms.",
+    "It does not rule out useful voting rules, cardinal ratings, deliberation, restricted preferences or rules producing only a winner instead of a full ordering."
+  ],
+  "applications": [
+    "State the desired axioms and trade-offs explicitly when designing or comparing collective ranking procedures."
+  ],
+  "questions": [
+    "Which condition does positional scoring violate in the illustrated example, and why is that not a proof that every rule fails that same condition?"
+  ],
+  "visualizationId": "sociology-arrows-impossibility-theorem"
 }

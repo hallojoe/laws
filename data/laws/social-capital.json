@@ -12,7 +12,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "The networks, norms, and trust that connect people are a resource, letting groups get things done together.",
+  "statement": "Social capital refers to resources accessible through social relationships, shared norms and networks, although definitions and levels of analysis vary.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/social-capital/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Sociologists use social capital to examine how relationships facilitate access to information, cooperation, support and opportunities. Bourdieu, Coleman and Putnam developed different accounts of individual and collective resources, and bonding, bridging and linking ties are useful but nonexclusive distinctions.",
+  "mechanism": [
+    "Repeated interactions, shared expectations and network connections can support trust, information exchange and coordinated action.",
+    "Network position and institutional access influence which resources are available and to whom."
+  ],
+  "examples": [
+    {
+      "title": "Neighborhood association",
+      "description": "Residents coordinate a shared garden by drawing on existing relationships, clear agreements and contacts with local organizations."
+    },
+    {
+      "title": "Learning community",
+      "description": "Members share expertise and introductions across professional groups, connecting participants to resources not available in their immediate circles."
+    }
+  ],
+  "limitations": [
+    "Networks can exclude outsiders, reproduce inequalities or impose burdens; strong internal trust is not automatically beneficial to everyone.",
+    "Trust, network ties and outcomes are distinct measures; correlation does not establish direction of causation."
+  ],
+  "applications": [
+    "Support inclusive and reciprocal relationships while measuring access, distribution and possible exclusion."
+  ],
+  "questions": [
+    "What is the difference between the resources available within a close group and the connections linking groups?"
+  ],
+  "visualizationId": "sociology-social-capital"
 }

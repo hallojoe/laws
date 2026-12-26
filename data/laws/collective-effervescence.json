@@ -11,7 +11,7 @@
     "sociology"
   ],
   "themes": [],
-  "statement": "When a crowd gathers in shared ritual, a surge of collective energy lifts people beyond themselves.",
+  "statement": "Shared rituals can generate an experience of heightened collective energy and belonging, reinforcing a group's symbols and meanings.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/collective-effervescence/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Durkheim introduced collective effervescence to explain aspects of religious and communal rituals. The idea links synchronized or jointly attended activity with intensified emotion and group identification; contemporary work studies related processes using diverse measures rather than treating collective energy as a literal force.",
+  "mechanism": [
+    "Shared focus, rhythm, attention and emotional expression can produce mutually reinforcing experiences.",
+    "Ritual symbols may become associated with collective identity and experiences of solidarity."
+  ],
+  "examples": [
+    {
+      "title": "Community celebration",
+      "description": "Residents gather to celebrate a local anniversary through shared ceremonies, storytelling and coordinated participation, reporting a sense of connection."
+    },
+    {
+      "title": "Professional gathering",
+      "description": "Participants in a voluntary annual conference describe renewed affiliation with their community after mutually meaningful events and exchanges."
+    }
+  ],
+  "limitations": [
+    "Crowds can also produce exclusion, discomfort, disagreement or no sense of unity; participation does not guarantee shared feelings.",
+    "Reported solidarity can reflect prior identification, and causal effects of specific ritual elements are difficult to isolate."
+  ],
+  "applications": [
+    "Study inclusive, voluntary shared experiences and evaluate whether they actually support belonging across participants."
+  ],
+  "questions": [
+    "How could a study distinguish newly strengthened belonging from pre-existing commitment among those who chose to attend?"
+  ],
+  "visualizationId": "sociology-collective-effervescence"
 }
