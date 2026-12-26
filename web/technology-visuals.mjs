@@ -2,6 +2,7 @@
 // are illustrative, not historical measurements, except exact model results.
 import { SOFTWARE_VISUALS } from "./software-visuals.mjs";
 import { MANAGEMENT_VISUALS } from "./management-visuals.mjs";
+import { ENGINEERING_VISUALS } from "./engineering-visuals.mjs";
 const fmt=(n,d=2)=>Number(n).toLocaleString("en",{maximumFractionDigits:d});
 const pct=(n,d=1)=>fmt(n*100,d)+"%";
 const ratio=n=>fmt(n)+"×";
@@ -104,7 +105,7 @@ export const TECHNOLOGY_VISUALS={
 
 const escape=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const esc=escape;
-export function getTechnologyVisualization(id){return Object.hasOwn(TECHNOLOGY_VISUALS,id)?TECHNOLOGY_VISUALS[id]:Object.hasOwn(SOFTWARE_VISUALS,id)?SOFTWARE_VISUALS[id]:Object.hasOwn(MANAGEMENT_VISUALS,id)?MANAGEMENT_VISUALS[id]:null;}
+export function getTechnologyVisualization(id){return Object.hasOwn(TECHNOLOGY_VISUALS,id)?TECHNOLOGY_VISUALS[id]:Object.hasOwn(SOFTWARE_VISUALS,id)?SOFTWARE_VISUALS[id]:Object.hasOwn(MANAGEMENT_VISUALS,id)?MANAGEMENT_VISUALS[id]:Object.hasOwn(ENGINEERING_VISUALS,id)?ENGINEERING_VISUALS[id]:null;}
 export function computeTechnologyVisualization(id,values={}){
  const cfg=getTechnologyVisualization(id);if(!cfg||cfg.kind!=="interactive")return null;
  const chosen={};for(const c of cfg.controls){const raw=Number(values[c.id]??c.value);chosen[c.id]=Number.isFinite(raw)?Math.min(c.max,Math.max(c.min,raw)):c.value;}
@@ -114,7 +115,7 @@ export function technologyVisualizationMarkup(id){
  const cfg=getTechnologyVisualization(id);if(!cfg)return "";
  const header='<p class="eyebrow">'+(cfg.kind==="interactive"?"Interactive teaching model":"Conceptual illustration")+'</p><h2>'+esc(cfg.title)+'</h2><p class="small">'+esc(cfg.description)+'</p>';
  if(cfg.kind==="conceptual")return '<section class="tech-visual detail-panel" data-technology-visual="'+esc(id)+'">'+header+'<div class="tech-diagram">'+cfg.cards.map(c=>'<div class="tech-diagram-card"><h3>'+esc(c.title)+'</h3><p>'+esc(c.body)+'</p></div>').join("")+'</div><p class="small tech-visual-note">'+esc(cfg.note)+'</p></section>';
- return '<section class="tech-visual detail-panel" data-technology-visual="'+esc(id)+'">'+header+'<div class="tech-controls">'+cfg.controls.map(c=>'<div class="tech-control"><div class="control-row"><label for="tech-'+esc(c.id)+'">'+esc(c.label)+'</label><output class="value" for="tech-'+esc(c.id)+'"></output></div><input id="tech-'+esc(c.id)+'" type="range" min="'+c.min+'" max="'+c.max+'" step="'+c.step+'" value="'+c.value+'" data-tech-control="'+esc(c.id)+'"></div>').join("")+'</div><div class="tech-metrics" aria-live="polite"></div><div class="tech-chart" hidden><canvas role="img"></canvas><div class="tech-legend"></div></div><div class="tech-bars"></div><p class="small tech-visual-note"></p></section>';
+ return '<section class="tech-visual detail-panel" data-technology-visual="'+esc(id)+'">'+header+'<div class="tech-controls">'+cfg.controls.map(c=>'<div class="tech-control"><div class="control-row"><label for="tech-'+esc(c.id)+'">'+esc(c.label)+'</label><output class="value" for="tech-'+esc(c.id)+'"></output></div><input id="tech-'+esc(c.id)+'" type="range" min="'+c.min+'" max="'+c.max+'" step="'+c.step+'" value="'+c.value+'" data-tech-control="'+esc(c.id)+'"></div>').join("")+'</div><div class="tech-metrics" aria-live="polite"></div>'+(cfg.supplement?.markup()??"")+'<div class="tech-chart" hidden><canvas role="img"></canvas><div class="tech-legend"></div></div><div class="tech-bars"></div><p class="small tech-visual-note"></p></section>';
 }
 const palette=["#4b8969","#b98549","#b37a48","#688bb6"];
 function drawPlot(canvas,plot,description){
@@ -149,11 +150,13 @@ export function mountTechnologyVisualization(root,id){
  const cfg=getTechnologyVisualization(id),section=root.querySelector("[data-technology-visual]");if(!section||!cfg||cfg.kind!=="interactive")return ()=>{};
  const controls=Array.from(section.querySelectorAll("[data-tech-control]")),metrics=section.querySelector(".tech-metrics"),chart=section.querySelector(".tech-chart"),canvas=chart.querySelector("canvas"),legend=chart.querySelector(".tech-legend"),bars=section.querySelector(".tech-bars"),note=section.querySelector(".tech-visual-note");
  let current=null,frame=0;
- const paint=()=>{if(current?.plot&&!chart.hidden)drawPlot(canvas,current.plot,current.metrics.map(m=>m.label+": "+m.value).join(". "));};
+ const supplement=cfg.supplement?.mount(section);
+ const paint=()=>{if(current?.plot&&!chart.hidden)drawPlot(canvas,current.plot,current.metrics.map(m=>m.label+": "+m.value).join(". "));supplement?.paint();};
  const draw=()=>{
   const values={};for(const el of controls){const c=cfg.controls.find(x=>x.id===el.dataset.techControl);values[c.id]=Number(el.value);el.parentElement.querySelector("output").textContent=fmt(values[c.id],3)+c.unit;}
   current=computeTechnologyVisualization(id,values);
   metrics.innerHTML=current.metrics.map(m=>'<div class="tech-metric"><span class="stat-label">'+esc(m.label)+'</span><strong>'+esc(m.value)+'</strong></div>').join("");
+  supplement?.update(current);
   chart.hidden=!current.plot;
   if(current.plot){legend.innerHTML=current.plot.series.map((s,i)=>'<span><i style="--legend-color:'+palette[i%palette.length]+'"></i>'+esc(s.label)+'</span>').join("");cancelAnimationFrame(frame);frame=requestAnimationFrame(paint);}
   const v=current.bars??[],max=Math.max(1,...v.map(b=>Math.abs(b.value)));
@@ -163,7 +166,8 @@ export function mountTechnologyVisualization(root,id){
  controls.forEach(el=>el.addEventListener("input",draw));draw();
  const observer=new ResizeObserver(()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(paint);});
  if(canvas)observer.observe(canvas);
+ section.querySelectorAll("[data-network-canvas]").forEach(c=>observer.observe(c));
  const media=matchMedia("(prefers-color-scheme: dark)");media.addEventListener("change",paint);
  const themeObserver=new MutationObserver(paint);themeObserver.observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
- return ()=>{observer.disconnect();themeObserver.disconnect();media.removeEventListener("change",paint);cancelAnimationFrame(frame);controls.forEach(el=>el.removeEventListener("input",draw));};
+ return ()=>{observer.disconnect();themeObserver.disconnect();supplement?.destroy?.();media.removeEventListener("change",paint);cancelAnimationFrame(frame);controls.forEach(el=>el.removeEventListener("input",draw));};
 }

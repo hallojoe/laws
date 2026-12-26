@@ -1085,6 +1085,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-0f2fba3684d11daa",
+    "citation": "Braess, D., Nagurney, A. & Wakolbinger, T. (2005). On a Paradox of Traffic Planning. Transportation Science 39(4), 446–450. English translation of the original 1968 paper; copy hosted by Dietrich Braess.",
+    "url": "https://homepage.rub.de/Dietrich.Braess/Paradox-BNW.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-0f6defe7b3d883d1",
     "citation": "Chinese remainder theorem, Wikipedia. — the statement for coprime moduli, the Sunzi puzzle answer 23, and Qin Jiushao's general algorithm.",
     "url": "https://en.wikipedia.org/wiki/Chinese_remainder_theorem",

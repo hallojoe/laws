@@ -17,7 +17,7 @@
     "complexity",
     "bottlenecks"
   ],
-  "statement": "Adding a road to a congested network can make everyone's journey slower.",
+  "statement": "In some congestible networks, adding a route can increase equilibrium travel time when travelers independently choose their fastest routes.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -37,7 +37,9 @@
   "sourceIds": [
     "src-5ee4c6bded041f3b",
     "src-456913916da5d62f",
-    "src-4b0ec81dc8000e43"
+    "src-4b0ec81dc8000e43",
+    "src-0f2fba3684d11daa",
+    "src-9d62889f2d76bdb6"
   ],
   "externalLinks": [
     {
@@ -59,5 +61,50 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Braess's paradox is a counterintuitive property of traffic networks in which travelers choose routes according to their individually perceived travel times. A new connection can attract traffic onto routes that share congestible links, changing the equilibrium so that travel becomes slower than it was without the new connection. The paradox separates a user equilibrium, where no individual traveler can improve by switching routes at the prevailing flows, from a system optimum, where total travel time is minimized. More available routes cannot make the theoretical system optimum worse when previous routes remain feasible and their costs are unchanged, but decentralized choices can produce a worse equilibrium.",
+  "mechanism": [
+    "The time needed to traverse a congestible link increases with the flow using that link, so each route's cost depends on the route choices of other travelers.",
+    "Opening a new connection changes the available routes. A seemingly attractive shortcut may draw travelers into using two congestible links that were formerly distributed across separate routes.",
+    "At a Wardrop user equilibrium, every used route has minimum travel time among the available routes at the current aggregate flows. Each infinitesimal traveler has no incentive to switch alone, although a coordinated reallocation could reduce total travel time.",
+    "The new link increases feasible route choices; a planner minimizing total travel time can still choose the old allocation. The loss is therefore due to the equilibrium response, not simply the existence of more physical capacity."
+  ],
+  "examples": [
+    {
+      "title": "The classic four-node network",
+      "description": "Imagine 4,000 vehicles per hour traveling from S to T. Without the shortcut, the S–A–T and S–B–T paths each carry 2,000 vehicles per hour; one leg on each costs flow/100 minutes and the other 45 minutes. Both paths take 65 minutes. Open a zero-time one-way A–B link. At the new user equilibrium, all 4,000 vehicles per hour travel S–A–B–T, taking 40 + 0 + 40 = 80 minutes. A unilateral switch to either old route would take 85 minutes at the prevailing flows. The new equilibrium is 15 minutes slower."
+    },
+    {
+      "title": "The paradox depends on demand",
+      "description": "Keep the same network and zero-time shortcut, but reduce demand to 2,000 vehicles per hour. The two original routes each take 55 minutes at equilibrium. The new shortcut route attracts all demand and takes 40 minutes instead. Adding the same link helps at this lower demand. At 4,000 vehicles per hour, a coordinated system optimum with the link available could instead send just 500 through the shortcut and 1,750 along each direct route, averaging 64.6875 minutes."
+    },
+    {
+      "title": "Shared resources in a computing network",
+      "description": "Suppose independent jobs choose a currently attractive route through a processing network. Adding a direct handoff might encourage many jobs to use the same two congestible resources instead of spreading across parallel paths. A simplified routing model with flow-dependent delays can reveal the same equilibrium mechanism; whether it occurs in a real computing network depends on its topology, routing rules and load."
+    }
+  ],
+  "limitations": [
+    "The paradox is not a general rule that road construction worsens congestion. It requires a network, demand level, travel-time functions and route-choice behavior that produce the relevant equilibrium response.",
+    "The teaching model is a deterministic static assignment of a fixed flow of identical, infinitesimal travelers. It excludes traffic dynamics, spillback, changing demand, capacity limits, uncertainty, route preferences and multiple origins or destinations.",
+    "A user equilibrium minimizes individual route costs at the prevailing flows, not the sum of all travel times. A system-optimal allocation can require coordination and may not be individually stable or equitable.",
+    "Do not infer that a particular real road should be added, removed or restricted from this example. Real transportation decisions require site-specific evidence and calibrated demand and traffic models."
+  ],
+  "formula": {
+    "notation": "z_UE = clamp(200(45 − s) − Q, 0, Q); z_SO = clamp(100(45 − s) − Q, 0, Q)",
+    "description": "For this specific symmetric four-node model, Q is total demand in vehicles/hour and s is fixed shortcut time in minutes. z is shortcut flow; each direct path carries (Q − z)/2. Variable links carry (Q + z)/2 and take their flow divided by 100 minutes. The first expression gives equilibrium shortcut flow; the second minimizes total vehicle-minutes. A clamp keeps the value between zero and Q. These expressions are for this example, not universal formulas for arbitrary networks."
+  },
+  "counterexamples": [
+    "In the same example, at 2,000 vehicles/hour and s = 0, the shortcut decreases equilibrium travel time from 55 to 40 minutes.",
+    "At 10,000 vehicles/hour with a zero-time shortcut, the shortcut is unused at equilibrium; adding it does not change the original mean of 95 minutes."
+  ],
+  "applications": [
+    "When studying a congestible network, compare equilibrium flow patterns and total travel cost before and after a structural change rather than assuming that added connections always improve performance.",
+    "Inspect shared bottlenecks and changes in route incentives. In a real network, compare properly calibrated user-equilibrium and system-optimal analyses and consider distributional consequences as well as mean travel time."
+  ],
+  "questions": [
+    "Why is the shortcut individually attractive at 4,000 vehicles per hour even though all travelers would be better off if they used the original routes?",
+    "How do demand or the shortcut's travel time change whether the paradox occurs?",
+    "Which assumptions in the teaching network would need to be reconsidered before applying it to a real road or computing network?"
+  ],
+  "visualizationId": "engineering-braess-paradox"
 }

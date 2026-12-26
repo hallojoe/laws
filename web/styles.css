@@ -408,3 +408,15 @@ h1+p,h2+p,h3+p{margin-top:12px}
 .issue-preview pre{font-size:.875rem}
 @media(max-width:1100px){:root{font-size:15.5px}.nav-link{font-size:.8125rem}}
 @media(max-width:600px){:root{font-size:15px}.field input,.field select,.graph-search input,#contribution-form input,#contribution-form select,#contribution-form textarea,.hero-search input,#library-query{font-size:16px}}
+
+
+/* Supplemental engineering network diagrams use the teaching-model palette. */
+.tech-networks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px;margin:0 0 18px;min-width:0}
+.tech-networks figure{margin:0;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.tech-networks figcaption{display:flex;flex-direction:column;gap:4px;padding:0 2px 6px}
+.tech-networks figcaption strong{font-size:.875rem;color:var(--ink);font-weight:650}
+.tech-networks figcaption span{font-size:.8125rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.tech-networks canvas{display:block;width:100%;height:220px}
+.tech-network-routes{color:var(--text);font-size:.8125rem;line-height:1.55;border-top:1px solid var(--line);padding:9px 2px 0;overflow-wrap:anywhere}
+.tech-network-key{grid-column:1/-1;color:var(--muted);margin:0}
+@media(max-width:500px){.tech-networks figure{padding:9px}.tech-networks canvas{height:208px}}

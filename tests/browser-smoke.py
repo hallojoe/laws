@@ -231,6 +231,39 @@ with sync_playwright() as p:
   if slug in {"abilene-paradox","goodharts-law","campbells-law","carlsons-law","parkinsons-law","senge-law-3-short-term-improvement","senge-law-6-speed-and-delay","the-peter-principle","the-bullwhip-effect","the-experience-curve","theory-of-constraints"}:
    panel.screenshot(path=f"site-screenshots/management/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ # Engineering: the existing six entries were checked in Software/Management;
+ # verify the Engineering filter and the new network supplement separately.
+ engineering=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "engineering" in r["domains"]]
+ assert len(engineering)==7
+ Path("site-screenshots/engineering").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=engineering",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="engineering"
+ page.screenshot(path="site-screenshots/engineering/library.png")
+ page.goto(base+"laws/braess-paradox/",wait_until="networkidle")
+ for heading in ["What it means","Examples","Limitations"]:
+  assert page.get_by_role("heading",name=heading,exact=True).count()==1
+ panel=page.locator('[data-technology-visual="engineering-braess-paradox"]')
+ panel.wait_for()
+ assert panel.locator("[data-network-canvas]").count()==2
+ assert panel.locator("[data-network-cost=before]").inner_text()=="65 min / traveler"
+ assert panel.locator("[data-network-cost=after]").inner_text()=="80 min / traveler"
+ assert "4,000/h" in panel.locator("[data-network-routes=after]").inner_text()
+ for key in ["before","after"]:
+  canvas=panel.locator(f"[data-network-canvas={key}]")
+  assert "vehicles per hour" in canvas.get_attribute("aria-label")
+  assert canvas.evaluate("""c=>{const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data;return a.some((v,i)=>i%4===3&&v>0)}""")
+ assert panel.locator(".tech-chart canvas").get_attribute("aria-label")
+ panel.locator("[data-tech-control=demand]").evaluate("(el) => { el.value = 2000; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+ assert panel.locator("[data-network-cost=before]").inner_text()=="55 min / traveler"
+ assert panel.locator("[data-network-cost=after]").inner_text()=="40 min / traveler"
+ panel.locator("[data-tech-control=demand]").evaluate("(el) => { el.value = 4000; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+ panel.locator("[data-tech-control=shortcut]").evaluate("(el) => { el.value = 45; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+ assert panel.locator("[data-network-cost=after]").inner_text()=="65 min / traveler"
+ panel.locator("[data-tech-control=shortcut]").evaluate("(el) => { el.value = 0; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+ assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"Braess desktop overflow"
+ panel.screenshot(path="site-screenshots/engineering/braess-paradox.png")
+ page.locator("[data-theme-toggle]").click()
+ panel.screenshot(path="site-screenshots/engineering/braess-alternate-theme.png")
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
@@ -267,6 +300,16 @@ with sync_playwright() as p:
   assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
   assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
   panel.screenshot(path=f"site-screenshots/management/mobile-{slug}.png")
+ mobile.goto(base+"laws/braess-paradox/",wait_until="networkidle")
+ panel=mobile.locator('[data-technology-visual="engineering-braess-paradox"]')
+ panel.wait_for()
+ figures=panel.locator(".tech-networks figure")
+ assert figures.count()==2
+ box1,box2=figures.nth(0).bounding_box(),figures.nth(1).bounding_box()
+ assert box2["y"]>=box1["y"]+box1["height"]-1,"Braess diagrams must stack on mobile"
+ assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+ assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"Braess mobile overflow"
+ panel.screenshot(path="site-screenshots/engineering/mobile-braess-paradox.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software and 41 management visualizations, responsive typography, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, and seven engineering visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()
