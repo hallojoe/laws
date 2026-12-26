@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/atwoods-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Atwood's observation is that many applications eventually acquire JavaScript implementations as the browser and JavaScript ecosystem gain capabilities. It is an ecosystem prediction, not a technical requirement.",
+  "mechanism": [
+    "A ubiquitous runtime lowers deployment friction.",
+    "Libraries, developer familiarity and portability encourage migration toward the runtime."
+  ],
+  "examples": [
+    {
+      "title": "Browser editor",
+      "description": "A tool formerly requiring desktop installation becomes available in a browser using web APIs."
+    },
+    {
+      "title": "Server application",
+      "description": "A team implements its web backend in JavaScript to reuse validation logic and skills."
+    }
+  ],
+  "limitations": [
+    "Some workloads are unsuitable for JavaScript or browser constraints.",
+    "The prediction is deliberately broad and has no defined timeframe or statistical guarantee."
+  ],
+  "applications": [
+    "Evaluate ecosystem benefits separately from performance and maintainability."
+  ],
+  "questions": [
+    "What deployment advantage is actually gained by changing languages?"
+  ],
+  "visualizationId": "software-atwoods-law"
 }

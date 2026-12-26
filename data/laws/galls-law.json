@@ -55,5 +55,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gall's principle recommends allowing a complex working system to evolve from a simpler working one. Incremental feedback reveals requirements and integration constraints that are difficult to anticipate in an all-at-once design.",
+  "mechanism": [
+    "Small working systems produce observable feedback.",
+    "Successive changes can be tested before expanding complexity."
+  ],
+  "examples": [
+    {
+      "title": "New marketplace",
+      "description": "A manually operated pilot validates demand before adding automated fulfillment and billing."
+    },
+    {
+      "title": "Data platform",
+      "description": "A single reliable ingestion pipeline establishes contracts before a general-purpose orchestration layer is introduced."
+    }
+  ],
+  "limitations": [
+    "Some safety-critical or infrastructure decisions need extensive up-front analysis.",
+    "Starting small does not guarantee a viable path to a complex architecture."
+  ],
+  "applications": [
+    "Build a working end-to-end slice before adding generality."
+  ],
+  "questions": [
+    "What is the smallest coherent system that demonstrates usefulness?"
+  ],
+  "visualizationId": "software-galls-law"
 }

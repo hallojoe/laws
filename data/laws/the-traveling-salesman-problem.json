@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-traveling-salesman-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The traveling salesman problem asks for a minimum-cost tour visiting each location once and returning to the start. Its decision form asks whether such a tour exists within a specified budget; the general decision problem is NP-complete.",
+  "mechanism": [
+    "Many possible orders of locations grow combinatorially.",
+    "Exact algorithms exploit structure and pruning; heuristic methods trade guarantees for tractability."
+  ],
+  "examples": [
+    {
+      "title": "Delivery route",
+      "description": "A depot and six stops require an efficient circular route under a specified distance matrix."
+    },
+    {
+      "title": "Circuit board",
+      "description": "A drilling machine orders hole visits to reduce travel distance before returning."
+    }
+  ],
+  "limitations": [
+    "The optimization problem is NP-hard, but some special cases admit efficient exact algorithms.",
+    "Routes with time windows, capacity or one-way costs involve different models and assumptions."
+  ],
+  "applications": [
+    "Choose exact, approximate or heuristic methods according to instance size and required guarantees."
+  ],
+  "questions": [
+    "Is a provably optimal route necessary, or is a measured quality bound enough?"
+  ],
+  "formula": {
+    "notation": "(n − 1)!/2",
+    "description": "Distinct tours for n≥3 labeled cities with symmetric distances, fixed starting city and reversed tours identified."
+  },
+  "visualizationId": "software-the-traveling-salesman-problem"
 }

@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fallacies-of-distributed-computing/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The fallacies are recurring mistaken assumptions about networks, including reliability, zero latency, infinite bandwidth, secure communication, unchanged topology, single administration, negligible transport cost and homogeneous networks.",
+  "mechanism": [
+    "Local calls and remote calls have different failure and cost properties.",
+    "Independent services, operators and networks evolve at different rates."
+  ],
+  "examples": [
+    {
+      "title": "Remote lookup",
+      "description": "A service works in testing but stalls when a dependency becomes slow, so callers need timeouts and fallback behavior."
+    },
+    {
+      "title": "Data transfer",
+      "description": "An analytics pipeline assumes remote copies are cheap, then encounters bandwidth and transfer costs."
+    }
+  ],
+  "limitations": [
+    "These are design warnings rather than exhaustive laws.",
+    "Specific infrastructure can provide strong guarantees within stated boundaries, but not every failure can be hidden."
+  ],
+  "applications": [
+    "Make timeout, retry, capacity and ownership assumptions explicit."
+  ],
+  "questions": [
+    "Which network assumption would fail if this dependency moved to another region?"
+  ],
+  "visualizationId": "software-the-fallacies-of-distributed-computing"
 }

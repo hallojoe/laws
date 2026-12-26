@@ -16,9 +16,11 @@
     "trade-offs"
   ],
   "statement": "A shortcut in software design can create extra future costs.",
-  "summary": "The debt metaphor describes how deferred internal quality work may make changes more expensive.",
+  "summary": "Technical debt is a metaphor for future costs created by expedient technical choices or accumulated shortcuts. Shipping now may be rational when the benefit outweighs expected rework, but unmanaged debt can compound.",
   "limitations": [
-    "Not all debt is harmful: a deliberate, time-limited compromise can be appropriate."
+    "Not all debt is harmful: a deliberate, time-limited compromise can be appropriate.",
+    "Not every old system or design trade-off is debt.",
+    "Interest and repayment costs are uncertain and should not be treated as exact financial quantities."
   ],
   "origin": {
     "year": null,
@@ -45,5 +47,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Duplicated or brittle structures make subsequent changes more expensive.",
+    "Limited tests and unclear interfaces increase investigation and regression costs."
+  ],
+  "examples": [
+    {
+      "title": "Temporary adapter",
+      "description": "A release uses a compatibility bridge to meet a deadline; future integrations must support both paths until cleanup."
+    },
+    {
+      "title": "Missing tests",
+      "description": "A core module can still change, but each release requires repeated manual regression checks."
+    }
+  ],
+  "applications": [
+    "Track specific sources of recurring friction and schedule repayment against business value."
+  ],
+  "questions": [
+    "Which shortcut increases the cost of the next change?"
+  ],
+  "visualizationId": "software-technical-debt"
 }

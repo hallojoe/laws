@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/dry/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Don't repeat yourself encourages one authoritative representation of a piece of knowledge, such as a business rule or protocol contract. It is about duplicated intent, not eliminating every similar-looking line of code.",
+  "mechanism": [
+    "Multiple independent copies of one decision can drift when requirements change.",
+    "A shared definition or generated artifact propagates changes consistently."
+  ],
+  "examples": [
+    {
+      "title": "Discount calculation",
+      "description": "A single pricing rule serves both checkout and invoices, avoiding inconsistent totals."
+    },
+    {
+      "title": "API schema",
+      "description": "A shared schema generates compatible client and server types instead of maintaining two hand-written definitions."
+    }
+  ],
+  "limitations": [
+    "Code that looks alike may express different concepts that should evolve separately.",
+    "Premature abstraction can couple unrelated features and increase maintenance cost."
+  ],
+  "applications": [
+    "Search for duplicated business decisions before extracting code."
+  ],
+  "questions": [
+    "Would the same requirement change both copies for the same reason?"
+  ],
+  "visualizationId": "software-dry"
 }

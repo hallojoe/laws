@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Hilbert asked for an algorithm to decide whether any logical statement is valid; in 1936 it was proved impossible.",
+  "statement": "There is no general terminating procedure deciding validity of all first-order logical formulas.",
   "origin": {
     "year": 1928,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-entscheidungsproblem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hilbert's decision problem asked for a general mechanical procedure deciding validity of first-order logical formulas. Church and Turing showed no such total decision procedure exists for the unrestricted problem.",
+  "mechanism": [
+    "First-order logic expresses relationships over unbounded domains.",
+    "Computability reductions reveal that a universal validity-decider would decide an undecidable problem."
+  ],
+  "examples": [
+    {
+      "title": "Propositional formulas",
+      "description": "Finite propositional validity can be decided by truth tables, illustrating a decidable restriction."
+    },
+    {
+      "title": "Theorem search",
+      "description": "A sound proof enumerator may eventually prove a valid first-order sentence yet run indefinitely on some invalid ones."
+    }
+  ],
+  "limitations": [
+    "Undecidability concerns unrestricted first-order validity, not every logical theory or useful proof technique.",
+    "Certain fragments and theories have decision procedures."
+  ],
+  "applications": [
+    "Select decidable fragments where guaranteed termination is important."
+  ],
+  "questions": [
+    "What restriction would turn the desired reasoning task into a decidable one?"
+  ],
+  "visualizationId": "software-the-entscheidungsproblem"
 }

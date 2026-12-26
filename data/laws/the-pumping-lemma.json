@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Every long enough string in a regular language has a middle part you can repeat and still stay in the language.",
+  "statement": "For each regular language, every sufficiently long member has a decomposition with a nonempty repeatable segment near its start, under the lemma's precise conditions.",
   "origin": {
     "year": 1959,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pumping-lemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The pumping lemma for regular languages states that sufficiently long words accepted by a finite automaton have a repeatable nonempty segment near their start. It is commonly used to prove certain languages are not regular.",
+  "mechanism": [
+    "A finite automaton reading a long enough accepted word revisits some state.",
+    "The path between repeated visits can be traversed any number of times without changing acceptance."
+  ],
+  "examples": [
+    {
+      "title": "Regular language",
+      "description": "For words consisting entirely of a's, a loop can be repeated or omitted while preserving membership."
+    },
+    {
+      "title": "Nonregular language",
+      "description": "Words aⁿbⁿ cannot satisfy the lemma: pumping a segment within the initial a's breaks the equality of counts."
+    }
+  ],
+  "limitations": [
+    "The lemma is necessary but not sufficient for regularity.",
+    "A nonregularity proof must handle every permitted decomposition, not just a convenient one."
+  ],
+  "applications": [
+    "Use state repetition to reason about limits of finite automata."
+  ],
+  "questions": [
+    "Which loop could be repeated without leaving the language?"
+  ],
+  "visualizationId": "software-the-pumping-lemma"
 }

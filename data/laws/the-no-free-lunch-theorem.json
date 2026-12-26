@@ -9,7 +9,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Averaged over all possible problems, no algorithm beats any other.",
+  "statement": "Under specified uniform averaging over all objective functions, optimization algorithms have equal average performance.",
   "origin": {
     "year": 1997,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-no-free-lunch-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "No-free-lunch results for optimization show that, under specified averages over all objective functions, gains from one search algorithm on some problems are offset by losses on others. Effective optimization exploits structure in the problem distribution.",
+  "mechanism": [
+    "Without assumptions about objectives, observed evaluations convey no universal information about unseen points.",
+    "Search biases help on compatible problems and hurt on incompatible ones under uniform averaging."
+  ],
+  "examples": [
+    {
+      "title": "Smooth objective",
+      "description": "Gradient-based search is effective when nearby points have related values."
+    },
+    {
+      "title": "Unstructured lookup",
+      "description": "If objective values have no useful relation, a method exploiting smoothness receives no corresponding advantage."
+    }
+  ],
+  "limitations": [
+    "The result depends on the problem class, performance measure and averaging assumptions.",
+    "Real tasks are not uniformly distributed over every mathematically possible objective."
+  ],
+  "applications": [
+    "State assumptions about structure and benchmark against representative tasks."
+  ],
+  "questions": [
+    "What recurring structure gives this algorithm an advantage?"
+  ],
+  "visualizationId": "software-the-no-free-lunch-theorem"
 }

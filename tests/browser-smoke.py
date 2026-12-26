@@ -152,6 +152,48 @@ with sync_playwright() as p:
    assert panel.locator(".tech-diagram-card").count()>=2
   panel.screenshot(path=f"site-screenshots/technology/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ # Software collection: every expanded entry and teaching model renders.
+ assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="16px"
+ software=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "software" in r["domains"]]
+ assert len(software)==73
+ Path("site-screenshots/software").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=software",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="software"
+ page.screenshot(path="site-screenshots/software/library.png")
+ for record in software:
+  slug=record["slug"]
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  if record.get("visualizationId"):
+   panel=page.locator("[data-technology-visual]")
+   panel.wait_for()
+   assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+   controls=panel.locator("[data-tech-control]")
+   if controls.count():
+    assert panel.locator(".tech-metric").count()>=1
+    before=panel.locator(".tech-metrics").inner_text()
+    first=controls.first
+    first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+    first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    canvas=panel.locator(".tech-chart canvas")
+    if canvas.is_visible():
+     page.wait_for_function("""() => { const c=document.querySelector('[data-technology-visual] canvas'); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+     assert canvas.get_attribute("aria-label")
+    else:
+     assert panel.locator(".tech-bar").count()>=1
+   else:
+    assert panel.locator(".tech-diagram-card").count()==3
+  else:
+   panel=page.locator(".experiment")
+   panel.wait_for()
+  if slug in {"brooks-law","amdahls-law","acid","conways-law","fitts-law","the-cap-theorem","the-euclidean-algorithm","the-universal-scalability-law","the-ski-rental-problem","the-flp-impossibility","technical-debt","the-traveling-salesman-problem"}:
+   panel.screenshot(path=f"site-screenshots/software/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ page.set_viewport_size({"width":1000,"height":800})
+ assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
  mobile=browser.new_page(viewport={"width":390,"height":844},device_scale_factor=1,is_mobile=True,has_touch=True)
  mobile.on("pageerror",lambda e: errors.append(str(e)))
@@ -172,6 +214,13 @@ with sync_playwright() as p:
   visual.wait_for()
   assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
   visual.screenshot(path=f"site-screenshots/technology/mobile-{slug}.png")
+ for slug in ["fitts-law","the-cap-theorem","the-universal-scalability-law","the-euclidean-algorithm","technical-debt"]:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=mobile.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  panel.screenshot(path=f"site-screenshots/software/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology visualizations, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology and 73 software visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()

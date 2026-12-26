@@ -3,13 +3,13 @@
   "slug": "the-pacelc-theorem",
   "name": "The PACELC Theorem",
   "aliases": [],
-  "type": "theorem",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "software"
   ],
   "themes": [],
-  "statement": "If a partition occurs, choose availability or consistency; else, choose latency or consistency.",
+  "statement": "PACELC asks how a system balances availability and consistency during partitions, and latency and consistency otherwise.",
   "origin": {
     "year": 2010,
     "yearPrecision": "reported",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-b4c5151a8931243c",
-    "src-d7ec92fed63cce7c"
+    "src-d7ec92fed63cce7c",
+    "src-30f778bc5feb94aa"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pacelc-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "PACELC extends the CAP discussion as an architectural framework: if there is a partition, examine availability versus consistency; else, examine latency versus consistency. It highlights costs of coordination even in normal operation.",
+  "mechanism": [
+    "Synchronous remote coordination can add latency to otherwise healthy operations.",
+    "Asynchronous replication may lower response latency while allowing temporary divergence."
+  ],
+  "examples": [
+    {
+      "title": "Geo-replicated store",
+      "description": "Waiting for a distant replica before acknowledging a write increases response time but strengthens consistency."
+    },
+    {
+      "title": "Regional catalog",
+      "description": "A local replica responds quickly in normal conditions, accepting lag behind remote updates."
+    }
+  ],
+  "limitations": [
+    "PACELC is a design taxonomy, not an identical formal theorem to CAP.",
+    "Trade-offs depend on the precise consistency, latency and availability guarantees and often vary by operation."
+  ],
+  "applications": [
+    "Analyze normal-operation coordination cost as well as partition behavior."
+  ],
+  "questions": [
+    "What consistency do we gain by paying an additional network round trip?"
+  ],
+  "visualizationId": "software-the-pacelc-theorem"
 }

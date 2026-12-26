@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-dining-philosophers-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This classic concurrency puzzle illustrates how processes needing multiple shared resources can deadlock or starve if acquisition is poorly coordinated. The setting is an analogy for resource ownership and scheduling.",
+  "mechanism": [
+    "Each process may hold one resource while waiting for another.",
+    "Circular dependencies can block every participant indefinitely under an unsafe acquisition policy."
+  ],
+  "examples": [
+    {
+      "title": "Database locks",
+      "description": "Transactions lock two records in opposite orders and wait indefinitely for one another."
+    },
+    {
+      "title": "Shared devices",
+      "description": "Workers needing two exclusive devices use a consistent ordering to prevent circular waits."
+    }
+  ],
+  "limitations": [
+    "Avoiding deadlock does not automatically prevent starvation.",
+    "Different solutions rely on fairness, acquisition ordering or centralized coordination."
+  ],
+  "applications": [
+    "Analyze lock order and fairness when tasks need multiple exclusive resources."
+  ],
+  "questions": [
+    "Can resource dependencies form a cycle?"
+  ],
+  "visualizationId": "software-the-dining-philosophers-problem"
 }

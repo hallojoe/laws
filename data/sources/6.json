@@ -945,6 +945,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-6c903f16d7d273b6",
+    "citation": "PostgreSQL 17 documentation: BEGIN — transaction boundaries and isolation controls.",
+    "url": "https://www.postgresql.org/docs/17/sql-begin.html",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6c9b06b19c6cc96b",
     "citation": "Course in General Linguistics, Wikipedia. — arbitrariness as the first principle, signifier and signified, value as difference, and the posthumous compilation.",
     "url": "https://en.wikipedia.org/wiki/Course_in_General_Linguistics",

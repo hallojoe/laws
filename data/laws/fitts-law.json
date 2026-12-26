@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-10cac23d30436deb",
-    "src-103e505acd9dadcc"
+    "src-103e505acd9dadcc",
+    "src-5e32d8a05befacb1"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fitts-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Fitts's law models the time required for a rapid aimed movement as a function of distance and target size. In interfaces, larger or nearer targets generally require less precise motor movement.",
+  "mechanism": [
+    "A smaller target requires more precise endpoint control.",
+    "Distance and target width combine into a logarithmic index of difficulty."
+  ],
+  "examples": [
+    {
+      "title": "Touch controls",
+      "description": "A large primary button is easier to hit than a narrow icon at the same distance."
+    },
+    {
+      "title": "Pointer navigation",
+      "description": "A frequently used toolbar action placed near the current work area lowers modeled movement difficulty."
+    }
+  ],
+  "limitations": [
+    "Coefficients depend on device, task and individual; the model is empirical.",
+    "Visual search, accessibility needs and error costs also influence interaction."
+  ],
+  "applications": [
+    "Adjust frequent controls for reach, size and error tolerance."
+  ],
+  "questions": [
+    "Which high-frequency target demands unnecessary precision?"
+  ],
+  "formula": {
+    "notation": "MT = a + b log₂(1 + D/W)",
+    "description": "Shannon-form model: D is distance, W the target width along the direction of movement; a and b are fitted constants."
+  },
+  "visualizationId": "software-fitts-law"
 }

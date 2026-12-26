@@ -707,6 +707,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f8c0f85fa36b50fc",
+    "citation": "Manning, Raghavan & Schütze, Introduction to Information Retrieval (2008), §5.1.1 — vocabulary-growth model.",
+    "url": "https://nlp.stanford.edu/IR-book/pdf/irbookonlinereading.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f8da08a6c0c60834",
     "citation": "Grice, H. (1975). “Logic and Conversation.” Speech Acts. — the lecture in which the maxims are set out.",
     "url": "https://doi.org/10.1163/9789004368811_003",

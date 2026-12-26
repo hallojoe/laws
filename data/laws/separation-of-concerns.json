@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/separation-of-concerns/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Separation of concerns organizes a system so distinct responsibilities can be understood and changed with limited interference. Boundaries make assumptions and dependencies more explicit.",
+  "mechanism": [
+    "Modular interfaces isolate decisions that change for different reasons.",
+    "Focused components reduce the amount of context needed to test or modify behavior."
+  ],
+  "examples": [
+    {
+      "title": "Web application",
+      "description": "Presentation, domain rules and persistence have defined boundaries, enabling independent tests."
+    },
+    {
+      "title": "Reporting pipeline",
+      "description": "Data extraction and report formatting can evolve separately through a shared contract."
+    }
+  ],
+  "limitations": [
+    "Excessive fragmentation increases interface and coordination costs.",
+    "Cross-cutting concerns such as transactions and security still require system-level reasoning."
+  ],
+  "applications": [
+    "Group responsibilities around coherent changes and explicit interfaces."
+  ],
+  "questions": [
+    "What changes independently, and what actually belongs together?"
+  ],
+  "visualizationId": "software-separation-of-concerns"
 }

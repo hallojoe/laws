@@ -55,7 +55,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hicks-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Hick–Hyman model relates choice reaction time to the information needed to select among possible responses. In simple equal-choice experiments the relation is approximately logarithmic.",
+  "mechanism": [
+    "More alternatives increase uncertainty about the appropriate response.",
+    "Practice, probabilities and organization influence how efficiently a choice is resolved."
+  ],
+  "examples": [
+    {
+      "title": "Command menu",
+      "description": "A short menu of well-labeled frequent actions reduces the choice burden in a routine task."
+    },
+    {
+      "title": "Alarm response",
+      "description": "An operator trained on four clearly distinguished signals may choose a response faster than when faced with sixteen equally plausible signals."
+    }
+  ],
+  "limitations": [
+    "Does not directly predict time spent reading complex content or searching unfamiliar menus.",
+    "User expertise, option probabilities and presentation matter; fewer choices are not automatically better."
+  ],
+  "applications": [
+    "Group choices meaningfully without concealing important actions."
+  ],
+  "questions": [
+    "Is delay caused by selection uncertainty or by finding and understanding the options?"
+  ],
+  "formula": {
+    "notation": "RT = a + b log₂(n + 1)",
+    "description": "One common equal-choice model; n is the choice count, a and b are fitted constants. Other formulations include stimulus probabilities."
+  },
+  "visualizationId": "software-hicks-law"
 }

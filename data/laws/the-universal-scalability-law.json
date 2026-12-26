@@ -56,12 +56,35 @@
     "status": "draft",
     "language": "en"
   },
-  "summary": "A model of relative system capacity accounting for serial contention and pairwise coherency overhead.",
+  "summary": "The universal scalability law models normalized throughput as concurrency grows while contention and coherency costs reduce gains. Depending on estimated parameters, throughput can flatten or eventually decline.",
   "limitations": [
-    "The parameters must be fitted to observed data; the model is not a universal prediction for people."
+    "The parameters must be fitted to observed data; the model is not a universal prediction for people.",
+    "Parameters are empirical fits and need representative measurements.",
+    "The model is not a universal causal diagnosis; other bottlenecks can produce different curve shapes."
   ],
   "formula": {
     "notation": "C(N)=N/[1+α(N−1)+βN(N−1)]",
     "description": "N is the number of load units, α represents contention and β represents coherency cost."
-  }
+  },
+  "mechanism": [
+    "Contention introduces overhead associated with sharing a constrained resource.",
+    "Coherency, synchronization or coordination overhead can grow pairwise with load."
+  ],
+  "examples": [
+    {
+      "title": "Database benchmark",
+      "description": "Additional concurrent clients raise throughput until locks and synchronization dominate."
+    },
+    {
+      "title": "Service pool",
+      "description": "Adding workers eventually yields less benefit as shared-cache and coordination costs increase."
+    }
+  ],
+  "applications": [
+    "Fit observed throughput and test bottleneck hypotheses with profiling."
+  ],
+  "questions": [
+    "At which concurrency does coordination outweigh additional capacity?"
+  ],
+  "visualizationId": "software-the-universal-scalability-law"
 }

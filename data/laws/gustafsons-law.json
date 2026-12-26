@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gustafsons-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gustafson's scaled-speedup model asks how much larger a workload can be completed in roughly the same time as processor count increases. It complements Amdahl's fixed-size question.",
+  "mechanism": [
+    "Assume the serial fraction is measured on the scaled parallel execution.",
+    "Additional processors increase the amount of parallel work done within the fixed time budget."
+  ],
+  "examples": [
+    {
+      "title": "Simulation grid",
+      "description": "More cores support a finer computational grid within the same simulation duration."
+    },
+    {
+      "title": "Batch analysis",
+      "description": "A parallel machine processes more independent records before a daily deadline rather than merely finishing the old batch faster."
+    }
+  ],
+  "limitations": [
+    "Assumes ideal scaling and a stable serial fraction in the scaled run.",
+    "Memory, synchronization, input and algorithmic changes can prevent ideal growth."
+  ],
+  "applications": [
+    "Choose scaled throughput or fixed-workload speedup according to the real objective."
+  ],
+  "questions": [
+    "Is our goal a shorter run or a larger problem?"
+  ],
+  "formula": {
+    "notation": "S(N) = N − α(N − 1)",
+    "description": "N processors; α is the serial fraction measured in the scaled parallel execution."
+  },
+  "visualizationId": "software-gustafsons-law"
 }

@@ -9,7 +9,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Every non-trivial question about what a program does is undecidable.",
+  "statement": "Every nontrivial semantic property of partial computable functions represented by arbitrary programs is undecidable in general.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/rices-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rice's theorem says every nontrivial semantic property of the partial computable function represented by an arbitrary program is undecidable in general. It distinguishes properties of program behavior from properties of program text.",
+  "mechanism": [
+    "A semantic property depends on the function computed, not the program's spelling.",
+    "If a general decider existed for a nontrivial such property, it could solve an undecidable problem by reduction."
+  ],
+  "examples": [
+    {
+      "title": "Always returns zero",
+      "description": "No universal terminating analyzer can correctly decide for every arbitrary program whether its computed partial function is the constant zero function."
+    },
+    {
+      "title": "Computes a given function",
+      "description": "Determining whether arbitrary programs compute exactly the same specified nontrivial behavior is not generally decidable."
+    }
+  ],
+  "limitations": [
+    "The theorem does not rule out decidable syntactic properties or restricted program classes.",
+    "Approximate, conservative and proof-assisted analyses can still be useful."
+  ],
+  "applications": [
+    "Design static analysis with explicit soundness and completeness boundaries."
+  ],
+  "questions": [
+    "Is the desired property semantic and nontrivial over arbitrary programs?"
+  ],
+  "visualizationId": "software-rices-theorem"
 }

@@ -56,5 +56,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lehman's laws describe recurring patterns in the evolution of real-world software, particularly systems that must adapt to changing surroundings. Continued change tends to increase complexity unless active work reduces it.",
+  "mechanism": [
+    "Environment and user needs change, creating pressure for adaptation.",
+    "Repeated modifications can accumulate interacting assumptions and maintenance burden."
+  ],
+  "examples": [
+    {
+      "title": "Payroll software",
+      "description": "Changes in regulations and business practices require ongoing updates even when the original system works correctly."
+    },
+    {
+      "title": "Long-lived platform",
+      "description": "A mature service needs refactoring and maintenance as new features increase the number of dependencies."
+    }
+  ],
+  "limitations": [
+    "The observations were developed for evolving real-world systems, not every kind of program.",
+    "They are empirical generalizations, not mathematically inevitable growth curves."
+  ],
+  "applications": [
+    "Reserve capacity for architecture and maintenance throughout a product's lifetime."
+  ],
+  "questions": [
+    "Which external changes make this system evolve even when features are stable?"
+  ],
+  "visualizationId": "software-the-lehman-laws"
 }

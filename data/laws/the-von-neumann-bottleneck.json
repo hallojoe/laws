@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-von-neumann-bottleneck/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The von Neumann bottleneck describes the performance constraint that arises when a processor must continually exchange instructions and data with memory through limited pathways. Faster arithmetic alone may not improve memory-bound workloads.",
+  "mechanism": [
+    "Data transfer bandwidth and latency constrain the rate at which computation is supplied.",
+    "Locality, caches and data reuse reduce costly memory transfers."
+  ],
+  "examples": [
+    {
+      "title": "Array scanning",
+      "description": "A simple arithmetic operation over a huge array may wait mainly for memory traffic."
+    },
+    {
+      "title": "Matrix multiply",
+      "description": "Processing blocks to reuse cache-resident values can reduce repeated memory access."
+    }
+  ],
+  "limitations": [
+    "Modern architectures have multiple caches, channels and specialized memory structures.",
+    "Whether a workload is memory-bound depends on access patterns, arithmetic intensity and hardware."
+  ],
+  "applications": [
+    "Measure memory traffic and reuse before optimizing arithmetic operations."
+  ],
+  "questions": [
+    "Is the processor limited by computation or by feeding it data?"
+  ],
+  "formula": {
+    "notation": "Throughput ≤ min(P, B × I)",
+    "description": "Simple roofline-style bound: P compute capacity, B effective memory bandwidth, I operations per byte; actual throughput can be lower."
+  },
+  "visualizationId": "software-the-von-neumann-bottleneck"
 }

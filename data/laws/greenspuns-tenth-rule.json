@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/greenspuns-tenth-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Greenspun's satirical rule suggests that complex applications in less expressive environments often reinvent features of more expressive languages, especially interpreters and dynamic configuration. The point is hidden language-design complexity.",
+  "mechanism": [
+    "Growing requirements encourage ad hoc abstractions and mini-languages.",
+    "Unplanned interpreters may lack tooling, validation and coherent semantics."
+  ],
+  "examples": [
+    {
+      "title": "Workflow configuration",
+      "description": "A simple list of actions gradually gains variables, loops and conditionals, effectively becoming a language."
+    },
+    {
+      "title": "Template system",
+      "description": "An improvised string replacement tool acquires nested expressions and scoping rules under pressure from users."
+    }
+  ],
+  "limitations": [
+    "Not every large program reinvents Lisp or a complete language.",
+    "A limited domain-specific language can be an intentional, successful design."
+  ],
+  "applications": [
+    "Recognize interpreter-like features and establish grammar, tests and tooling early."
+  ],
+  "questions": [
+    "Are we accidentally building a programming language?"
+  ],
+  "visualizationId": "software-greenspuns-tenth-rule"
 }

@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-raft-consensus-algorithm/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Raft is a crash-fault consensus algorithm designed around leader election, log replication and safety. It allows replicas to maintain a coherent ordered log under its stated quorum and timing assumptions.",
+  "mechanism": [
+    "A leader proposes log entries and replicates them to followers.",
+    "Election restrictions and majority commitment preserve committed history across leadership changes."
+  ],
+  "examples": [
+    {
+      "title": "Configuration cluster",
+      "description": "A leader replicates a settings update to a majority before treating it as committed under the protocol's rules."
+    },
+    {
+      "title": "Leader loss",
+      "description": "Surviving nodes elect an eligible leader that preserves committed log entries and resumes progress."
+    }
+  ],
+  "limitations": [
+    "Raft is not Byzantine fault tolerant.",
+    "Availability needs a functioning quorum and sufficiently stable communication for elections and replication."
+  ],
+  "applications": [
+    "Use consensus for replicated state machines with explicit operational quorum requirements."
+  ],
+  "questions": [
+    "What prevents a newly elected leader from losing committed data?"
+  ],
+  "visualizationId": "software-the-raft-consensus-algorithm"
 }

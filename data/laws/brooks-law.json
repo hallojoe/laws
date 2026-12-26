@@ -63,21 +63,43 @@
     "status": "draft",
     "language": "en"
   },
-  "summary": "Adding people late in a tightly coupled project can temporarily lower productive capacity as experienced people train newcomers and dependencies multiply.",
+  "summary": "Late staffing can postpone delivery because the remaining work, not the headcount, determines effective progress. New contributors may need guidance while constrained tasks are already on the critical path.",
   "mechanism": [
     "Onboarding consumes time from experienced contributors.",
     "As teams grow, potential pairwise communication channels grow as n(n−1)/2.",
-    "Sequential work cannot be divided arbitrarily."
+    "Sequential work cannot be divided arbitrarily.",
+    "Existing team members divert capacity to onboarding and reviewing new work.",
+    "Dependencies and handoffs can make work indivisible or increase integration effort."
   ],
   "limitations": [
     "Independently partitionable work and targeted specialists may accelerate delivery.",
-    "The potential communication channel count is not actual communication traffic."
+    "The potential communication channel count is not actual communication traffic.",
+    "The observation is a project-management heuristic, not a universal mathematical rule.",
+    "Earlier staffing, experienced hires, modular work and explicit coordination can change the outcome."
   ],
   "examples": [
     {
       "title": "Independent workstream",
       "description": "A delayed team can benefit from a specialist who resolves a separable bottleneck without requiring substantial onboarding."
+    },
+    {
+      "title": "Delayed release",
+      "description": "Adding eight unfamiliar developers just before launch pulls experienced engineers away from testing and coordination."
+    },
+    {
+      "title": "Separable testing",
+      "description": "A specialist independently automates a neglected test suite, potentially shortening a late project's critical path."
     }
   ],
-  "simulationId": "team-communication"
+  "simulationId": "team-communication",
+  "applications": [
+    "Inspect the critical path and onboarding cost before adding staff."
+  ],
+  "questions": [
+    "What independent bottleneck could another person actually remove?"
+  ],
+  "formula": {
+    "notation": "n(n − 1)/2",
+    "description": "Number of possible unordered pairwise communication links in a team of n people, not a delivery-duration equation."
+  }
 }

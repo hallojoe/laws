@@ -9,7 +9,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Over a channel that can lose messages, two honest parties can never be sure they agree.",
+  "statement": "On an unreliable channel, no finite message exchange can guarantee the common knowledge needed for certain coordinated decisions.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -42,7 +42,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-two-generals-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The two-generals problem illustrates why uncertain message delivery prevents two parties from obtaining guaranteed common knowledge through a finite exchange. Each acknowledgment can itself be lost, leaving uncertainty about what the other party knows.",
+  "mechanism": [
+    "Receiving an acknowledgment establishes receipt of a prior message for one participant.",
+    "An additional acknowledgment is needed to establish that the other knows it was received, and its delivery is also uncertain."
+  ],
+  "examples": [
+    {
+      "title": "Disconnected services",
+      "description": "Two services try to agree on a simultaneous action over an unreliable link; a final acknowledgment may never arrive."
+    },
+    {
+      "title": "Replicated commit",
+      "description": "A timeout does not prove whether a remote operation happened, motivating explicit recovery and reconciliation."
+    }
+  ],
+  "limitations": [
+    "Concerns guaranteed coordination under uncertain communication, not every practical agreement protocol.",
+    "Retries, durable state and additional assumptions support useful protocols without guaranteeing common knowledge in this model."
+  ],
+  "applications": [
+    "Design recovery for ambiguous outcomes instead of assuming timeouts imply failure."
+  ],
+  "questions": [
+    "What uncertainty remains after the final acknowledgment?"
+  ],
+  "visualizationId": "software-the-two-generals-problem"
 }

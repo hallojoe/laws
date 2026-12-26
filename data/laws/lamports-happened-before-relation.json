@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lamports-happened-before-relation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lamport's happened-before relation defines a causal partial order among distributed events without requiring synchronized wall clocks. Events ordered locally, linked by a message, or connected transitively can be causally ordered.",
+  "mechanism": [
+    "Local process order and send-before-receive relationships form a directed relation.",
+    "Logical clocks can assign increasing timestamps that respect this order."
+  ],
+  "examples": [
+    {
+      "title": "Message reply",
+      "description": "A server receives a request after its send event; the subsequent reply is causally downstream."
+    },
+    {
+      "title": "Independent updates",
+      "description": "Two unrelated devices update local counters before exchanging messages; neither update necessarily happened before the other in causal order."
+    }
+  ],
+  "limitations": [
+    "A smaller Lamport timestamp does not prove causal precedence.",
+    "Logical clocks do not measure physical elapsed time or identify every concurrent event."
+  ],
+  "applications": [
+    "Use causal metadata when ordering distributed updates or debugging events."
+  ],
+  "questions": [
+    "Which events could have influenced the event under investigation?"
+  ],
+  "visualizationId": "software-lamports-happened-before-relation"
 }

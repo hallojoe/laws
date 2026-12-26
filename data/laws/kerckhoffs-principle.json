@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kerckhoffs-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kerckhoffs's principle states that a cryptographic system should remain secure even if its design is public, with secrecy concentrated in appropriately protected keys. Public scrutiny supports analysis without requiring every implementation detail to be hidden.",
+  "mechanism": [
+    "Separating algorithms from keys makes changing secrets practical.",
+    "Open designs allow independent examination of security assumptions."
+  ],
+  "examples": [
+    {
+      "title": "Encrypted messaging",
+      "description": "Users rely on a vetted public encryption design and protect their private keys rather than hiding the algorithm."
+    },
+    {
+      "title": "Key rotation",
+      "description": "A service replaces a compromised key without redesigning its entire cryptographic protocol."
+    }
+  ],
+  "limitations": [
+    "Public design alone does not establish security; implementations and key management can fail.",
+    "Some metadata and operational secrets still require protection."
+  ],
+  "applications": [
+    "Choose reviewed designs and manage keys throughout their lifetime."
+  ],
+  "questions": [
+    "Could the system remain secure if its protocol specification were published?"
+  ],
+  "visualizationId": "software-kerckhoffs-principle"
 }

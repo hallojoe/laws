@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-church-turing-thesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Church–Turing thesis identifies effectively calculable functions with functions computable by a Turing machine, or equivalent formal models. It connects an informal notion of mechanical computation with mathematical definitions.",
+  "mechanism": [
+    "Different formal systems, including lambda calculus and Turing machines, compute the same class of partial functions.",
+    "An effective procedure has finite rules that can be mechanically followed."
+  ],
+  "examples": [
+    {
+      "title": "Arithmetic algorithm",
+      "description": "Long multiplication can be expressed by a Turing machine or equivalent formal program."
+    },
+    {
+      "title": "General interpreter",
+      "description": "A sufficiently expressive language can emulate a Turing machine, regardless of its surface syntax."
+    }
+  ],
+  "limitations": [
+    "The thesis is not a theorem about an independently formalized notion of effective calculation.",
+    "It does not claim all mathematical questions are computable or that all models are equally efficient."
+  ],
+  "applications": [
+    "Separate what can be computed from how efficiently it can be computed."
+  ],
+  "questions": [
+    "Does the task require a finite effective procedure, or an answer that may not be computable?"
+  ],
+  "visualizationId": "software-the-church-turing-thesis"
 }

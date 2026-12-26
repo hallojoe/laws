@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-euclidean-algorithm/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Euclid's algorithm finds the greatest common divisor of integers by repeatedly replacing a pair with the smaller value and the remainder. The invariant is that the common divisors remain unchanged at every step.",
+  "mechanism": [
+    "If a = qb + r, common divisors of a and b are exactly those of b and r.",
+    "Nonnegative remainders strictly decrease until zero, so the algorithm terminates."
+  ],
+  "examples": [
+    {
+      "title": "Simplifying a fraction",
+      "description": "For 84/126, the greatest common divisor is 42, yielding 2/3."
+    },
+    {
+      "title": "Grouping materials",
+      "description": "Lengths 48 and 18 share a largest integer unit of 6, found using successive remainders."
+    }
+  ],
+  "limitations": [
+    "The basic formulation is for integers, with sign conventions for negative inputs.",
+    "Extensions work in suitable Euclidean domains, not arbitrary algebraic structures."
+  ],
+  "applications": [
+    "Compute greatest common divisors, reduce fractions and support modular arithmetic."
+  ],
+  "questions": [
+    "Why does replacing the larger number with its remainder preserve common divisors?"
+  ],
+  "formula": {
+    "notation": "gcd(a,b) = gcd(b,a mod b)",
+    "description": "For nonnegative integers a and positive b; terminate with gcd(a,0)=a."
+  },
+  "visualizationId": "software-the-euclidean-algorithm"
 }

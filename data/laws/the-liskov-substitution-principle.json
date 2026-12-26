@@ -33,7 +33,8 @@
   "sourceIds": [
     "src-03b1a68288d028e4",
     "src-8494a05c08b73872",
-    "src-a12bed39a1fdc37b"
+    "src-a12bed39a1fdc37b",
+    "src-90353334066996c1"
   ],
   "externalLinks": [
     {
@@ -53,7 +54,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-liskov-substitution-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Liskov substitution principle says a subtype must preserve the observable behavioral guarantees expected of its supertype. A caller relying on the base contract should remain correct when using a subtype.",
+  "mechanism": [
+    "Compatible method signatures alone do not ensure compatible behavior.",
+    "Subtypes must preserve applicable invariants, preconditions and postconditions."
+  ],
+  "examples": [
+    {
+      "title": "Read-only collection",
+      "description": "A type that rejects required mutating operations cannot substitute for a collection contract promising successful mutation."
+    },
+    {
+      "title": "Shape behavior",
+      "description": "A subtype that changes an operation's promised outcome violates client expectations even if the types compile."
+    }
+  ],
+  "limitations": [
+    "Substitution depends on the specified contract, which may legitimately allow exceptions or limitations.",
+    "Runtime tests help but cannot prove every behavioral property of arbitrary code."
+  ],
+  "applications": [
+    "Define explicit contracts and test all implementations against them."
+  ],
+  "questions": [
+    "Can every caller using the base contract continue to behave correctly?"
+  ],
+  "visualizationId": "software-the-liskov-substitution-principle"
 }

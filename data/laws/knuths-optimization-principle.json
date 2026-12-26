@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/knuths-optimization-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Knuth's warning concerns optimizing code before identifying the portions that materially affect the result. Profiling helps avoid trading clarity for gains that scarcely change overall performance.",
+  "mechanism": [
+    "Runtime is often concentrated in a small set of operations.",
+    "Local micro-optimizations may introduce complexity with negligible end-to-end benefit."
+  ],
+  "examples": [
+    {
+      "title": "Web service",
+      "description": "Profiling reveals repeated database queries dominate latency, so consolidating them beats rewriting string helpers."
+    },
+    {
+      "title": "Image processing",
+      "description": "A measured hot loop warrants vectorization after correctness and baseline performance are established."
+    }
+  ],
+  "limitations": [
+    "Algorithmic complexity, latency budgets and resource limits can require early design decisions.",
+    "Representative workloads matter; profiling one scenario can miss another bottleneck."
+  ],
+  "applications": [
+    "Establish a baseline, measure and optimize the dominant cost."
+  ],
+  "questions": [
+    "What percentage of the total runtime could this change actually remove?"
+  ],
+  "visualizationId": "software-knuths-optimization-principle"
 }

@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/jakobs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Jakob's law proposes that people bring expectations from other sites and applications into new interfaces. Familiar patterns can reduce learning demands when they match the task.",
+  "mechanism": [
+    "Users form reusable mental models through repeated interactions.",
+    "Recognizable affordances and conventions support transfer of learned skills."
+  ],
+  "examples": [
+    {
+      "title": "Shopping basket",
+      "description": "A familiar cart icon and checkout flow let returning online shoppers find common functions."
+    },
+    {
+      "title": "Document editor",
+      "description": "Established save, undo and keyboard shortcuts help people operate a new writing tool."
+    }
+  ],
+  "limitations": [
+    "Conventions can be inaccessible, outdated or inappropriate for a new task.",
+    "Novel designs can outperform familiar ones when tested and clearly introduced."
+  ],
+  "applications": [
+    "Use established conventions as a baseline for usability testing."
+  ],
+  "questions": [
+    "Which expectations will a first-time user import?"
+  ],
+  "visualizationId": "software-jakobs-law"
 }

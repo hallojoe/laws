@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "In a fully asynchronous system, no deterministic protocol can guarantee agreement if even one process might crash.",
+  "statement": "In a fully asynchronous message-passing system with even one possible crash, deterministic consensus cannot guarantee termination in every admissible execution.",
   "origin": {
     "year": 1985,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-0be5866c4190e0fe",
-    "src-ffa3138c5705c262"
+    "src-ffa3138c5705c262",
+    "src-e82f09234592e7f7"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-flp-impossibility/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The FLP result shows that deterministic consensus cannot guarantee termination in every admissible execution of a fully asynchronous message-passing system if even one process may crash. It does not say agreement is always impossible.",
+  "mechanism": [
+    "Unbounded delays make a slow process indistinguishable from a crashed one.",
+    "An adversarial schedule can preserve uncertainty about a decision indefinitely."
+  ],
+  "examples": [
+    {
+      "title": "Replica timeout",
+      "description": "A replica cannot know whether an unanswered request is delayed or its sender has stopped."
+    },
+    {
+      "title": "Consensus implementation",
+      "description": "A practical system may maintain safety during disruption and regain progress after the timing conditions improve."
+    }
+  ],
+  "limitations": [
+    "The theorem applies to deterministic consensus under specified asynchronous assumptions.",
+    "Randomization, partial synchrony or failure detectors can change termination guarantees."
+  ],
+  "applications": [
+    "Separate safety from liveness and state timing assumptions."
+  ],
+  "questions": [
+    "Under what conditions is this protocol guaranteed to make progress?"
+  ],
+  "visualizationId": "software-the-flp-impossibility"
 }

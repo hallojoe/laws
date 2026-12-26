@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kiss-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The KISS principle favors the simplest design that meets the actual requirements and constraints. Simplicity reduces the number of interacting assumptions people must understand, test and operate.",
+  "mechanism": [
+    "Fewer unnecessary components and special cases reduce coordination and failure surfaces.",
+    "Clearer structures make changes and recovery easier to reason about."
+  ],
+  "examples": [
+    {
+      "title": "Small internal tool",
+      "description": "A single service and database meet the actual workload without an unnecessary distributed deployment."
+    },
+    {
+      "title": "Validation",
+      "description": "One coherent set of checks replaces several overlapping validation branches."
+    }
+  ],
+  "limitations": [
+    "Simple is not the same as simplistic; essential accessibility, security and correctness still matter.",
+    "A small implementation can hide operational complexity or future migration costs."
+  ],
+  "applications": [
+    "Remove accidental complexity while preserving required guarantees."
+  ],
+  "questions": [
+    "What requirement justifies each additional component?"
+  ],
+  "visualizationId": "software-kiss-principle"
 }

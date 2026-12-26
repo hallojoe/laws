@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bus-factor/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The bus factor is an informal measure of how many key contributors could become unavailable before a project loses essential knowledge or continuity. It highlights concentration rather than judging individuals.",
+  "mechanism": [
+    "Specialized knowledge, permissions and decision history can accumulate with a few people.",
+    "Documentation, pairing and practiced handovers distribute essential capability."
+  ],
+  "examples": [
+    {
+      "title": "Deployment",
+      "description": "Only one engineer can restore production from backup, creating a one-person dependency."
+    },
+    {
+      "title": "Open-source package",
+      "description": "Three maintainers independently understand release procedures, improving continuity if one leaves."
+    }
+  ],
+  "limitations": [
+    "Availability alone cannot capture skill depth, motivation or organizational access.",
+    "A nominal backup owner without practice may not be a genuine substitute."
+  ],
+  "applications": [
+    "Map critical tasks to independent competent owners and rehearse handovers."
+  ],
+  "questions": [
+    "Who can perform this critical task if the usual owner is absent?"
+  ],
+  "visualizationId": "software-the-bus-factor"
 }

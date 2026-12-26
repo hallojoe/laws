@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/codds-twelve-rules/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Codd proposed a relational ideal for database systems: data should be represented through relations and manipulated through a coherent relational language, with integrity and independence from physical storage. His list includes a foundation rule numbered zero.",
+  "mechanism": [
+    "Logical tables and operations abstract physical storage.",
+    "Declarative integrity and data independence reduce reliance on application-specific access paths."
+  ],
+  "examples": [
+    {
+      "title": "Index change",
+      "description": "Adding an index improves physical access without rewriting a query's logical meaning."
+    },
+    {
+      "title": "View update",
+      "description": "A system should support updates for views that are theoretically updatable, rather than forcing callers to manipulate storage structures."
+    }
+  ],
+  "limitations": [
+    "The rules describe a normative ideal, not a theorem that every useful database satisfies.",
+    "Relational features and SQL dialects vary; specialized nonrelational designs can be appropriate."
+  ],
+  "applications": [
+    "Assess database claims against explicit relational capabilities."
+  ],
+  "questions": [
+    "Can the storage layout change without changing application queries?"
+  ],
+  "visualizationId": "software-codds-twelve-rules"
 }

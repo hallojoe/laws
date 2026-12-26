@@ -17,9 +17,11 @@
     "systems-thinking"
   ],
   "statement": "Organizations often reshape change efforts to preserve existing roles and power structures.",
-  "summary": "Larman's experience-based observations suggest that established organizational structures influence behavior and can neutralize reforms.",
+  "summary": "Larman's organizational observations suggest that established structures, roles and incentives can reshape attempts at agile or lean change to preserve the status quo. The collection is a deliberately provocative set of heuristics.",
   "limitations": [
-    "The proposed tendencies are not universal; organization size, incentives and leadership matter."
+    "The proposed tendencies are not universal; organization size, incentives and leadership matter.",
+    "The claims are observations, not universal laws of every organization.",
+    "Continuity may protect legitimate accountability or regulatory requirements."
   ],
   "origin": {
     "year": null,
@@ -46,5 +48,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "Existing power, incentives and specialized roles resist changes that threaten their continuity.",
+    "New terminology can be adopted while decision rights and workflows remain unchanged."
+  ],
+  "examples": [
+    {
+      "title": "Renamed teams",
+      "description": "Departments become squads in name but retain the same approval chain and handoffs."
+    },
+    {
+      "title": "Delivery metrics",
+      "description": "Managers ask teams to be agile while rewarding individual utilization instead of collective outcomes."
+    }
+  ],
+  "applications": [
+    "Examine actual authority, incentives and dependencies rather than labels."
+  ],
+  "questions": [
+    "What concrete decision changed hands after the transformation?"
+  ],
+  "visualizationId": "software-larmans-laws"
 }

@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-second-system-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The second-system effect, described by Brooks, warns that a designer's second major system may become overambitious after the constrained success of the first. Previously deferred ideas can accumulate faster than requirements justify them.",
+  "mechanism": [
+    "Confidence and a backlog of desired features expand scope.",
+    "Multiple new abstractions interact before experience validates them."
+  ],
+  "examples": [
+    {
+      "title": "Platform rewrite",
+      "description": "A small successful service is replaced by a generalized platform for every hypothetical customer need, delaying useful delivery."
+    },
+    {
+      "title": "Framework redesign",
+      "description": "A team adds plugins, custom syntax and configuration options before verifying that anyone needs them."
+    }
+  ],
+  "limitations": [
+    "A second system is not inherently worse; experience can improve design.",
+    "Incremental scope and explicit product constraints can prevent overengineering."
+  ],
+  "applications": [
+    "Require concrete use cases for new generality and deliver in thin slices."
+  ],
+  "questions": [
+    "Which deferred ideas are still worth implementing now?"
+  ],
+  "visualizationId": "software-the-second-system-effect"
 }

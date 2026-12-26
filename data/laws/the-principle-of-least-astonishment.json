@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-least-astonishment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The principle of least astonishment suggests that a system's behavior should align with reasonable expectations set by its interface, conventions and documentation. Predictability reduces error and learning effort.",
+  "mechanism": [
+    "Users infer behavior from familiar names, controls and prior experience.",
+    "Unexpected side effects produce mistakes when mental models diverge from actual behavior."
+  ],
+  "examples": [
+    {
+      "title": "Delete action",
+      "description": "A control labeled archive moves an item out of view rather than permanently deleting it."
+    },
+    {
+      "title": "API getter",
+      "description": "A method named getBalance returns information without silently modifying the account."
+    }
+  ],
+  "limitations": [
+    "Different users may have different expectations.",
+    "Safety, compliance or novel functionality may require surprising behavior, which should be communicated clearly."
+  ],
+  "applications": [
+    "Test expected behavior and make irreversible or unusual consequences explicit."
+  ],
+  "questions": [
+    "What would a reasonable first-time user predict this action does?"
+  ],
+  "visualizationId": "software-the-principle-of-least-astonishment"
 }

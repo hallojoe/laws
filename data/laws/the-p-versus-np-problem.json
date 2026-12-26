@@ -13,7 +13,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "If a solution can be checked quickly, can it also be found quickly? Nobody knows.",
+  "statement": "Does every decision problem with polynomial-time verifiable yes-certificates also have a polynomial-time decision algorithm?",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -53,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-p-versus-np-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "P versus NP asks whether every decision problem whose yes-instances have polynomial-time verifiable certificates also has a polynomial-time decision algorithm. It remains an open problem in complexity theory.",
+  "mechanism": [
+    "P contains decision problems solvable in polynomial time.",
+    "NP contains problems whose yes answers have efficiently verifiable certificates; P is contained in NP."
+  ],
+  "examples": [
+    {
+      "title": "Sudoku-like puzzle",
+      "description": "A completed generalized puzzle can be checked efficiently, even when finding a completion requires substantial search."
+    },
+    {
+      "title": "SAT instance",
+      "description": "A proposed truth assignment is easy to check; no polynomial-time decision algorithm for all SAT instances is known."
+    }
+  ],
+  "limitations": [
+    "NP does not mean non-polynomial; many NP problems are in P.",
+    "Worst-case polynomial complexity does not guarantee practical speed on every input."
+  ],
+  "applications": [
+    "Differentiate verification, solving and practical instance difficulty."
+  ],
+  "questions": [
+    "Can a proposed solution be verified much more easily than it is found?"
+  ],
+  "visualizationId": "software-the-p-versus-np-problem"
 }
