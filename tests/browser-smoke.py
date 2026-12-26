@@ -1,5 +1,6 @@
 from playwright.sync_api import sync_playwright
 import json, os
+from urllib.parse import urlparse, parse_qs
 from pathlib import Path
 Path("site-screenshots").mkdir(exist_ok=True)
 base=os.environ.get("TEST_SITE_URL","http://127.0.0.1:8765/site-dist/")
@@ -64,15 +65,72 @@ with sync_playwright() as p:
  assert page.locator("html").get_attribute("data-theme") in ["light","dark"]
  page.goto(base+"about/",wait_until="networkidle")
  assert page.get_by_role("heading",name="Sources & attribution").count()==1
+ # V1.1: validate drafts without actually submitting issues to GitHub.
+ page.locator(".desktop-nav").get_by_role("link",name="Contribute",exact=True).click()
+ page.locator("#contribution-form").wait_for()
+ assert page.locator("#contribute-type").input_value()=="new"
+ assert page.locator("#contribute-type option").count()==9
+ page.locator("#contribute-name").fill("Example test concept")
+ page.locator("#contribute-proposal").fill("A test draft with & and ø and <script>literal text</script>.")
+ page.locator("#contribute-source").fill("Example source, 2026")
+ page.get_by_role("button",name="Prepare contribution").click()
+ page.locator("#contribution-preview").wait_for()
+ assert page.locator("#contribution-preview pre script").count()==0
+ url=urlparse(page.locator("#contribution-github").get_attribute("href"))
+ assert url.netloc=="github.com" and url.path=="/hallojoe/laws/issues/new"
+ fields=parse_qs(url.query)
+ assert fields["title"][0]=="[Contribution: New concept] Example test concept"
+ assert "<script>literal text</script>" in fields["body"][0]
+ assert "Example source, 2026" in fields["body"][0]
+ assert page.locator("#contribution-github").get_attribute("target")=="_blank"
+ shot("contribute-preview")
+ page.locator("#contribute-proposal").fill("An edited draft")
+ assert page.locator("#contribution-preview").is_hidden()
+ page.goto(base+"laws/brooks-law/",wait_until="networkidle")
+ page.get_by_role("link",name="Suggest a relationship",exact=True).click()
+ assert page.locator("#contribute-type").input_value()=="relationship"
+ assert "Brooks" in page.locator("#contribute-concept").input_value()
+ page.locator("#contribute-target").fill("brooks-law")
+ page.locator("#contribute-proposal").fill("Illustrative proposal, not a real submission.")
+ page.get_by_role("button",name="Prepare contribution").click()
+ assert not page.locator("#error-target").is_hidden()
+ assert page.locator("#contribution-preview").is_hidden()
+ page.locator("#contribute-target").fill("ringelmann-effect")
+ page.locator("#contribute-relation").select_option("analogous_to")
+ page.get_by_role("button",name="Prepare contribution").click()
+ body=parse_qs(urlparse(page.locator("#contribution-github").get_attribute("href")).query)["body"][0]
+ assert "law-035" in body and "ringelmann-effect" in body and "analogous_to" in body
+ page.goto(base+"contribute/?law=brooks-law&type=source",wait_until="networkidle")
+ assert page.locator("#contribute-type").input_value()=="source"
+ assert page.locator("#contribute-source").get_attribute("required") is not None
+ page.locator("#contribute-concept").fill("Unknown concept")
+ page.locator("#contribute-proposal").fill("Source supports this specific claim.")
+ page.locator("#contribute-source").fill("Example citation")
+ page.get_by_role("button",name="Prepare contribution").click()
+ assert not page.locator("#error-concept").is_hidden()
+ page.locator("#contribute-concept").fill("brooks-law")
+ page.locator("#contribute-proposal").fill("界"*2000)
+ page.locator("#contribute-source").fill("ø"*500)
+ page.get_by_role("button",name="Prepare contribution").click()
+ assert "too long" in page.locator("#contribution-preview .notice").inner_text()
+ assert "body" not in parse_qs(urlparse(page.locator("#contribution-github").get_attribute("href")).query)
+ assert page.locator("#contribution-preview pre").inner_text().count("界")==2000
+ page.goto(base+"contribute/",wait_until="networkidle")
+ shot("contribute")
  page.close()
  mobile=browser.new_page(viewport={"width":390,"height":844},device_scale_factor=1,is_mobile=True,has_touch=True)
  mobile.on("pageerror",lambda e: errors.append(str(e)))
- for path,name in [("","mobile-home"),("library/","mobile-library"),("laws/brooks-law/","mobile-detail"),("connections/","mobile-graph")]:
+ for path,name in [("","mobile-home"),("library/","mobile-library"),("laws/brooks-law/","mobile-detail"),("connections/","mobile-graph"),("contribute/","mobile-contribute")]:
   mobile.goto(base+path,wait_until="networkidle")
   mobile.locator(".desktop-nav").wait_for(state="attached")
   assert not mobile.get_by_role("heading",name="Unable to open the collection.").count()
   mobile.screenshot(path=f"site-screenshots/{name}.png")
   assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),name+" overflow"
+ mobile.locator("#contribute-name").fill("Mobile test")
+ mobile.locator("#contribute-proposal").fill("A mobile contribution draft.")
+ mobile.get_by_role("button",name="Prepare contribution").click()
+ assert mobile.locator("#contribution-preview").is_visible()
+ assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"mobile contribution preview overflow"
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, mobile overflow","errors":errors}))
  browser.close()

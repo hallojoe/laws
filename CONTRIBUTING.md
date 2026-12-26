@@ -1,5 +1,22 @@
 # Contributing to the knowledge base
 
+## Propose a contribution (no code required)
+
+1. Search the library and [existing proposals](https://github.com/hallojoe/laws/issues) for the idea and its aliases.
+2. Open the [contribution page](https://hallojoe.github.io/laws/contribute/), or follow **Suggest an improvement**, **Add a source**, or **Suggest a relationship** from a concept page. You can also use the [GitHub issue template](https://github.com/hallojoe/laws/issues/new?template=contribution.md) directly.
+3. Choose a contribution type, explain your proposal, and include sources when available. Choose existing concepts by name or stable ID for changes to the catalog. For relationships, identify both concepts and describe the direction and rationale.
+4. Review the generated issue draft and open it on GitHub. Nothing has been submitted until you sign in and choose **Submit new issue**. Longer drafts can be copied into the GitHub issue body manually. Issues are public; do not include private information.
+5. Discuss the proposal with editors. They may request changes or close duplicate or unsupported proposals. An issue is a suggestion, not approval of a claim or a modification to the catalog.
+
+## Editorial workflow
+
+- **Triage:** Determine whether the issue is in scope, duplicates an existing concept/issue, or needs clarification. Keep the issue open while evidence or an editorial decision is pending.
+- **Review:** Use the checklist below. Check the original source when feasible, distinguish reported attribution from verified attribution, and preserve uncertainty. Relationships need an explicit rationale; an analogy alone is not evidence of causation.
+- **Implement:** An editor or contributor creates a branch and proposed canonical changes. Follow the data rules below; reference the issue in the pull request (e.g. `Closes #<issue number>` only when the change resolves it). The website form never writes to the data or approves a proposal automatically.
+- **Validate and merge:** Run `npm run validate`, `npm test`, `npm run build`, and `npm run build:site`. Review the PR and merge only after the checks and editorial review pass. The Pages workflow publishes changes from `main`.
+
+Version 1.1 deliberately uses GitHub issues rather than a separate contributor database or automated editorial approval. Duplicate and source review remain human responsibilities.
+
 ## Add a concept
 
 1. Search canonical names, aliases and statements for an equivalent concept before creating a new record.
@@ -10,7 +27,7 @@
 6. Assign a new stable source/person/relationship ID by hashing its identity with the `hash` algorithm visible in `scripts/model.mjs`, or choose an unused 16-character hexadecimal suffix and keep it immutable. Put source/relationship entries in the shard matching the first character of that suffix. Reference IDs, never slugs, in graph links and collections.
 7. For new graph edges, select exact semantics, provide a rationale and supporting sources. Do not assert causal influence based solely on analogy. Do not manually duplicate symmetric edges.
 8. Set new/editorially modified material to `draft`; change to `reviewed` or `verified` only after review. Evidence and attribution statuses are independent.
-9. Run `npm run validate`, `npm test`, and `npm run build` before opening a PR. Address alias collision warnings by adding disambiguation or removing incorrect aliases.
+9. Run `npm run validate`, `npm test`, `npm run build`, and `npm run build:site` before opening a PR. Address alias collision warnings by adding disambiguation or removing incorrect aliases.
 
 ## Review checklist
 
