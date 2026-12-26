@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A message from a doubtful source can grow more persuasive over time, once you forget who said it.",
+  "statement": "Under some conditions, a message's persuasive influence may increase over time relative to its immediate impact when source-discounting information is less accessible.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sleeper-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The sleeper effect concerns delayed attitude change after exposure to a message with an initially discounting cue. Evidence depends strongly on experimental conditions; message memory, cue timing and initial attitude are important distinctions.",
+  "mechanism": [
+    "Source credibility or another discounting cue can initially reduce acceptance.",
+    "Memory or accessibility of the cue may change differently from accessibility of message content."
+  ],
+  "examples": [
+    {
+      "title": "Information literacy",
+      "description": "A reader recalls an appealing claim weeks after forgetting that its original source was unreliable, so they check the claim's origin again."
+    },
+    {
+      "title": "Research comparison",
+      "description": "Investigators measure attitudes at multiple intervals and compare message-only and discount-cue conditions."
+    }
+  ],
+  "limitations": [
+    "The effect is conditional and not simply the claim that all low-credibility messages gain influence.",
+    "Changes in attitudes can reflect many new experiences beyond memory of a source."
+  ],
+  "applications": [
+    "Keep provenance with saved claims and periodically verify consequential information."
+  ],
+  "questions": [
+    "Does delayed attitude change differ from simply forgetting the source of a claim?"
+  ],
+  "visualizationId": "psychology-the-sleeper-effect"
 }

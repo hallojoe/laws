@@ -189,6 +189,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f2099ca4fb3cb424",
+    "citation": "Wood, T. and Porter, E. (2019). The Elusive Backfire Effect: Mass Attitudes' Steadfast Factual Adherence. Political Behavior 41, 135–163. Multi-issue experiments.",
+    "url": "https://openurl.ebsco.com/contentitem/gcd%3A134869957?crl=c&id=ebsco%3Agcd%3A134869957&jrnl=01909320&sid=ebsco%3Aplink%3Acrawler-gcd",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f225795711fb3351",
     "citation": "Broido & Clauset, 'Scale-free networks are rare,' Nature Communications 10:411 (2019). — the empirical challenge to the ubiquity of scale-free structure.",
     "url": "https://www.nature.com/articles/s41467-019-08746-5",
@@ -992,6 +999,13 @@
     "url": "https://en.wikipedia.org/wiki/Mean_world_syndrome",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-fdfca98adf48cb4d",
+    "citation": "Malle, B. F. (2006). The actor-observer asymmetry in attribution: A (surprising) meta-analysis. Psychological Bulletin 132, 895–919.",
+    "url": "https://research.clps.brown.edu/SocCogSci/Publications/Pubs/Malle_%282006%29_ActObs_meta.pdf#page=1",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-fdfcd3ccfa2575e6",

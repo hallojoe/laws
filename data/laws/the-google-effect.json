@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We forget facts we believe we can look up, remembering instead where to find them.",
+  "statement": "When people expect information to remain readily accessible, they may remember where to find it rather than all of its content.",
   "origin": {
     "year": 2011,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-google-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Google effect is a proposed digital form of transactive memory, examined in studies of expectations about saved information. External storage can support cognition while shifting what is encoded, but findings do not demonstrate inevitable memory decline from search engines.",
+  "mechanism": [
+    "Expected future access may influence whether people encode content or retrieval locations.",
+    "External tools become part of a distributed system for finding and verifying information."
+  ],
+  "examples": [
+    {
+      "title": "Technical documentation",
+      "description": "A developer remembers the location of a reliable reference rather than every configuration option it contains."
+    },
+    {
+      "title": "Research notes",
+      "description": "A student saves article references and retrieval labels while separately practicing recall of core concepts."
+    }
+  ],
+  "limitations": [
+    "Replication and task generalizability vary; technology use is not uniformly harmful to memory.",
+    "Reliable access and correct source evaluation remain necessary when relying on external storage."
+  ],
+  "applications": [
+    "Choose deliberately which knowledge requires fluent recall and which can be retrieved reliably."
+  ],
+  "questions": [
+    "What difference would loss of access make to performance on a content-dependent task?"
+  ],
+  "visualizationId": "psychology-the-google-effect"
 }

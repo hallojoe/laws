@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The more decisions you make, the worse your later decisions tend to get.",
+  "statement": "Repeated demanding decisions may influence later judgments, but a universal depletion mechanism is not established.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-c1db2e28d227587a",
-    "src-cd9ab48885a61256"
+    "src-cd9ab48885a61256",
+    "src-4a957311fff281fd",
+    "src-20b66ffca9ac71b5"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/decision-fatigue/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Decision fatigue describes possible changes in choice behavior after sustained decision-making. Time pressure, task difficulty, opportunity costs, sleep and motivation may contribute; the popular fixed-reservoir story remains debated.",
+  "mechanism": [
+    "Sustained demanding tasks can change attention, effort and willingness to deliberate.",
+    "Situational factors may produce apparent fatigue effects even without a depleted self-control resource."
+  ],
+  "examples": [
+    {
+      "title": "Design review",
+      "description": "After a long session of detailed choices, a group starts favoring familiar defaults and schedules unresolved matters for later review."
+    },
+    {
+      "title": "Shopping",
+      "description": "A buyer facing many complex comparisons decides to postpone a purchase rather than evaluate another long specification sheet."
+    }
+  ],
+  "limitations": [
+    "Research on ego depletion and decision fatigue is mixed, with heterogeneous methods.",
+    "Order effects can be confounded by scheduling or case difficulty; avoid diagnosing people from timing."
+  ],
+  "applications": [
+    "Reduce avoidable choice burden and evaluate important decisions with consistent criteria."
+  ],
+  "questions": [
+    "How could you separate fatigue from a changing mix of tasks across the day?"
+  ],
+  "visualizationId": "psychology-decision-fatigue"
 }

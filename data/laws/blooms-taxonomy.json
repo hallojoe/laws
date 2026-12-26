@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Learning objectives climb from remembering facts to creating new work, in a ladder of thinking skills.",
+  "statement": "Learning objectives can distinguish remembering, understanding, applying, analyzing, evaluating and creating.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/blooms-taxonomy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bloom's revised taxonomy is a framework for describing cognitive learning goals and aligning assessment with them. It is a planning vocabulary, not a proven universal ladder through which every learner progresses in sequence.",
+  "mechanism": [
+    "Different tasks require different forms of cognitive engagement, even within the same subject.",
+    "Objectives and assessment can be aligned by identifying the performance a learner should demonstrate."
+  ],
+  "examples": [
+    {
+      "title": "Programming lesson",
+      "description": "A learner identifies a loop, explains its behavior, applies it in code and evaluates alternative implementations."
+    },
+    {
+      "title": "History lesson",
+      "description": "Students recall events, compare source interpretations and construct a documented argument from the evidence."
+    }
+  ],
+  "limitations": [
+    "Levels are not always separable or sequential; expert work combines them.",
+    "The taxonomy does not measure intelligence or guarantee learning through higher-order tasks alone."
+  ],
+  "applications": [
+    "Write observable learning outcomes and assess the intended kind of understanding."
+  ],
+  "questions": [
+    "How could a task combine analysis with remembering rather than treating them as separate stages?"
+  ],
+  "visualizationId": "psychology-blooms-taxonomy"
 }

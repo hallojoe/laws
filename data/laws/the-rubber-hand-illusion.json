@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Watch a fake hand stroked in time with your hidden one, and your brain starts to feel the rubber hand is yours.",
+  "statement": "Coherent visual and tactile information can influence a person's report of ownership over an object resembling a body part.",
   "origin": {
     "year": 1998,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rubber-hand-illusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rubber hand illusion demonstrates flexibility in multisensory body representation under controlled conditions. Timing, location, appearance and task expectations affect reports of ownership, position or agency, and those outcomes do not always coincide.",
+  "mechanism": [
+    "Visual, tactile and proprioceptive information contribute to estimates of body position and ownership.",
+    "The system may integrate signals when they appear consistent with a common source."
+  ],
+  "examples": [
+    {
+      "title": "Perception class",
+      "description": "A schematic shows how differently located visual and tactile signals could be interpreted as belonging to one body-related event."
+    },
+    {
+      "title": "Virtual interface",
+      "description": "Researchers study how synchronized visual feedback during ordinary controller movement affects reported embodiment in a simulation."
+    }
+  ],
+  "limitations": [
+    "Subjective ownership and other measures such as perceived position may dissociate.",
+    "The effect varies substantially, and demand characteristics may influence reports; no induction procedure is provided."
+  ],
+  "applications": [
+    "Use multisensory coherence as one consideration when evaluating accessible virtual interfaces."
+  ],
+  "questions": [
+    "Why are ownership reports and position estimates distinct outcomes?"
+  ],
+  "visualizationId": "psychology-the-rubber-hand-illusion"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Healthy people who faked a single symptom were admitted to psychiatric hospitals and diagnosed as mentally ill.",
+  "statement": "Rosenhan's historical report raised questions about psychiatric diagnosis and institutional interpretation, but its documentation and conclusions are disputed.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -31,7 +31,9 @@
   },
   "sourceIds": [
     "src-c6f4acc492fa669a",
-    "src-ee2415bcf579f8c6"
+    "src-ee2415bcf579f8c6",
+    "src-1f78194191adf541",
+    "src-414d9dea92a29f04"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rosenhan-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The 1973 pseudopatient report became influential in debates about psychiatric institutions, diagnostic context and labeling. Subsequent historical investigations have questioned aspects of its underlying records and accounts. It cannot establish the validity of today's diagnostic practices.",
+  "mechanism": [
+    "Institutional expectations may shape interpretation of ambiguous observations.",
+    "Diagnostic judgments require reliable evidence, context, appropriate criteria and opportunities for reassessment."
+  ],
+  "examples": [
+    {
+      "title": "Research history",
+      "description": "A class compares the original report with later scholarly criticisms and considers changes in diagnostic systems and research ethics."
+    },
+    {
+      "title": "Quality assurance",
+      "description": "Researchers study inter-rater agreement and reassessment in contemporary services using consented, appropriately anonymized records."
+    }
+  ],
+  "limitations": [
+    "Historical authenticity and reporting have been challenged; findings should not be treated as settled.",
+    "The historical institutional context differs from contemporary practice and is not a basis for individual medical judgments."
+  ],
+  "applications": [
+    "Teach the importance of independent evidence and ethical, transparent evaluation of diagnostic systems."
+  ],
+  "questions": [
+    "What evidence would be required to test the reliability of a diagnostic process fairly today?"
+  ],
+  "visualizationId": "psychology-the-rosenhan-experiment"
 }

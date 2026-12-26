@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A large change to a scene can go unnoticed if it happens during a blink, cut, or flicker.",
+  "statement": "People can miss substantial changes between views when attention is directed elsewhere or continuity is interrupted.",
   "origin": {
     "year": 1997,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/change-blindness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Change blindness demonstrates that a coherent visual experience does not require detailed representation of every object. Detecting a difference requires encoding relevant details and comparing them across views.",
+  "mechanism": [
+    "A visual interruption can remove the motion transient that normally attracts attention.",
+    "Attention and working memory prioritize some features while other details are not compared."
+  ],
+  "examples": [
+    {
+      "title": "Editing a layout",
+      "description": "Someone comparing two website mockups misses a relocated icon while examining the headline and text hierarchy."
+    },
+    {
+      "title": "Continuity in film",
+      "description": "A viewer follows the conversation and fails to notice that an object changes position between shots."
+    }
+  ],
+  "limitations": [
+    "Detection depends on salience, instructions, viewing time and familiarity.",
+    "Missing a change does not establish that the viewer was unaware of everything else."
+  ],
+  "applications": [
+    "Use explicit comparison views and change logs when details matter."
+  ],
+  "questions": [
+    "Which part of a scene needs attention to reliably detect a change?"
+  ],
+  "visualizationId": "psychology-change-blindness"
 }

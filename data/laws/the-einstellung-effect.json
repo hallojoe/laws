@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Prior problem-solving experience can blind people to simpler solutions, locking them into a familiar but suboptimal method.",
+  "statement": "A familiar successful approach can block recognition of a simpler or better solution to a new problem.",
   "origin": {
     "year": 1942,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-einstellung-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Einstellung describes the mental set formed by prior problem-solving experience. A well-practiced method can guide attention toward expected operations, sometimes persisting even when a shorter solution is available.",
+  "mechanism": [
+    "Prior success makes familiar search paths readily accessible.",
+    "Attention may preferentially sample features that support the habitual method."
+  ],
+  "examples": [
+    {
+      "title": "Spreadsheet work",
+      "description": "An analyst builds a complex nested formula before noticing a built-in operation that directly solves the new task."
+    },
+    {
+      "title": "Puzzle solving",
+      "description": "A solver applies a familiar multi-step method to examples that also admit a much shorter solution."
+    }
+  ],
+  "limitations": [
+    "A familiar strategy is often efficient and not inherently a bias.",
+    "Novel alternatives may be costly, unreliable or require knowledge the solver lacks."
+  ],
+  "applications": [
+    "Pause to restate the goal and compare feasible solution paths, including familiar ones."
+  ],
+  "questions": [
+    "Which features of the new problem make the habitual method unnecessary?"
+  ],
+  "visualizationId": "psychology-the-einstellung-effect"
 }

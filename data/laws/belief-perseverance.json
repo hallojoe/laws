@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People tend to keep holding a belief even after the evidence that originally supported it has been thoroughly discredited.",
+  "statement": "Beliefs may persist after the evidence that originally supported them is discredited.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/belief-perseverance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "An explanation can develop a life of its own once a person has connected it with other beliefs and examples. Removing one source of evidence does not necessarily undo the inferences it generated.",
+  "mechanism": [
+    "People may construct causal explanations that are subsequently recalled independently of their source.",
+    "Identity, prior knowledge and perceived reliability affect whether revisions are accepted."
+  ],
+  "examples": [
+    {
+      "title": "Hiring rumor",
+      "description": "A manager remains suspicious after a claim about a candidate is shown to be false because other neutral actions have acquired a negative interpretation."
+    },
+    {
+      "title": "Investigating a defect",
+      "description": "A team continues blaming a component after tests clear it because their original explanation shaped the investigation."
+    }
+  ],
+  "limitations": [
+    "Persistence varies with the strength of the correction, prior beliefs and available alternatives.",
+    "It is not proof that people never update or that disagreement is irrational."
+  ],
+  "applications": [
+    "Document the original evidence and revisit downstream conclusions after a correction."
+  ],
+  "questions": [
+    "Which conclusions remain supported when the original evidence is removed?"
+  ],
+  "visualizationId": "psychology-belief-perseverance"
 }

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We think everyone noticed our stumble or stain, but far fewer did than we imagine.",
+  "statement": "People sometimes overestimate how much others notice details of their appearance or behavior.",
   "origin": {
     "year": 2000,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-spotlight-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The spotlight effect describes a discrepancy between predicted social attention and observers' reported attention. Since one's own experiences are immediately salient, it can be difficult to estimate what other people noticed while attending to their own concerns.",
+  "mechanism": [
+    "A person's own appearance and actions occupy a prominent place in their attention.",
+    "Observers distribute attention across other people, tasks and environmental information."
+  ],
+  "examples": [
+    {
+      "title": "Meeting moment",
+      "description": "Someone expects many colleagues to remember a minor wording slip, although observers independently report different salient details."
+    },
+    {
+      "title": "Class activity",
+      "description": "Participants estimate how noticeable their harmless clothing detail was and compare the estimate with voluntary observer reports."
+    }
+  ],
+  "limitations": [
+    "Some events are genuinely conspicuous, including harmful conduct, and may be noticed widely.",
+    "The effect does not establish an individual's emotional state or what specific observers think."
+  ],
+  "applications": [
+    "Use respectful communication and evidence rather than assuming either universal attention or universal indifference."
+  ],
+  "questions": [
+    "How could predicted noticing be compared with independently measured reports?"
+  ],
+  "visualizationId": "psychology-the-spotlight-effect"
 }

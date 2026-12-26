@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We judge an experience by its most intense moment and its ending, not its whole.",
+  "statement": "Retrospective evaluations of some experiences can be influenced disproportionately by an intense moment and the ending.",
   "origin": {
     "year": 1993,
     "yearPrecision": "reported",
@@ -45,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-peak-end-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The peak-end rule characterizes particular remembered evaluations, distinct from the total experience over time. Findings also involve recency, duration neglect and task-dependent integration; no universal average of two moments captures every experience.",
+  "mechanism": [
+    "Salient moments and endings can be especially accessible during retrospective judgment.",
+    "Memory summaries may weigh experiences differently from time-integrated momentary ratings."
+  ],
+  "examples": [
+    {
+      "title": "Museum visit",
+      "description": "A memorable exhibition and a confusing exit influence someone's later rating even though most of the visit was pleasant."
+    },
+    {
+      "title": "Software task",
+      "description": "An otherwise smooth workflow ends with an ambiguous confirmation, which stands out in the user's retrospective evaluation."
+    }
+  ],
+  "limitations": [
+    "Effect strength depends on experience, timing, rating question and individual differences.",
+    "Duration and average experience often matter; a toy peak-end calculation is not a prediction."
+  ],
+  "applications": [
+    "Measure moment-by-moment and retrospective experiences separately rather than optimize one at the expense of the other."
+  ],
+  "questions": [
+    "Which two experiences have identical averages but different peak or ending ratings?"
+  ],
+  "formula": {
+    "notation": "M=(peak+end)/2",
+    "description": "Illustrative unweighted peak-end summary, not a universal model of remembered experience."
+  },
+  "visualizationId": "psychology-the-peak-end-rule"
 }

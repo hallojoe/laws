@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Pair a bell with food often enough and the bell alone will make the dog salivate.",
+  "statement": "A cue can acquire a learned response when it reliably predicts another meaningful event.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/classical-conditioning/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Classical or Pavlovian conditioning concerns associations between events, not rewards for intentional actions. Responses depend on how informative the cue is, its history and the context in which learning occurs.",
+  "mechanism": [
+    "A previously neutral stimulus can become a conditioned stimulus through predictive pairing.",
+    "Extinction can reduce a learned response when the predicted event no longer occurs, without necessarily erasing the original association."
+  ],
+  "examples": [
+    {
+      "title": "Notification sound",
+      "description": "A person comes to anticipate a message when hearing a familiar notification tone even before looking at the screen."
+    },
+    {
+      "title": "Coffee shop",
+      "description": "The aroma of a familiar café comes to evoke anticipation of a pleasant routine through repeated associations."
+    }
+  ],
+  "limitations": [
+    "Pairing alone is not always sufficient; contingency and prior associations matter.",
+    "Learned responses may be context-specific and can return after extinction."
+  ],
+  "applications": [
+    "Distinguish learned cues from deliberate action consequences when analyzing habits."
+  ],
+  "questions": [
+    "Why might an extinguished response reappear in a different context?"
+  ],
+  "visualizationId": "psychology-classical-conditioning"
 }

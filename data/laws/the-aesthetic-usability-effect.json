@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People perceive more beautiful designs as easier to use, and forgive their flaws.",
+  "statement": "An attractive interface may be perceived as easier to use even when objective usability is unchanged or differs.",
   "origin": {
     "year": 1995,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aesthetic-usability-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The aesthetic-usability effect draws attention to how visual appeal influences expectations and subjective evaluation. Perceived ease, task completion, errors and accessibility are related but distinct measures that must be assessed separately.",
+  "mechanism": [
+    "Visual coherence can influence initial affect and expectations of quality.",
+    "Positive first impressions may change how people interpret minor friction, while task structure governs actual performance."
+  ],
+  "examples": [
+    {
+      "title": "Dashboard mockups",
+      "description": "Two designs with identical actions receive different ease-of-use ratings after users inspect their visual presentation."
+    },
+    {
+      "title": "Checkout evaluation",
+      "description": "A polished page receives favorable comments even though testers discover that its required form fields are confusing."
+    }
+  ],
+  "limitations": [
+    "Attractive design can genuinely improve clarity, so aesthetic and usability changes may be intertwined.",
+    "Subjective preference is not a substitute for accessibility and completion measures."
+  ],
+  "applications": [
+    "Measure task success and perceived usability separately across representative users."
+  ],
+  "questions": [
+    "What would distinguish visual preference from improved task performance?"
+  ],
+  "visualizationId": "psychology-the-aesthetic-usability-effect"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Personality can be described along five broad dimensions, from openness to conscientiousness to neuroticism.",
+  "statement": "The Big Five describe broad continuous dimensions of personality: openness, conscientiousness, extraversion, agreeableness and neuroticism.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-big-five-personality-traits/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The five-factor model summarizes recurring patterns in personality descriptions and questionnaire responses. Individuals vary along each dimension rather than fitting into five discrete types; facets, situations and development also matter.",
+  "mechanism": [
+    "Lexical and factor-analytic studies identify correlated clusters of trait descriptions.",
+    "Trait scores summarize tendencies across situations rather than determining particular actions."
+  ],
+  "examples": [
+    {
+      "title": "Research survey",
+      "description": "A researcher examines whether self-reported conscientiousness relates to adherence to a study schedule while controlling relevant circumstances."
+    },
+    {
+      "title": "Team discussion",
+      "description": "Colleagues recognize that preferences for solitary work and large-group interaction can vary independently of other personality dimensions."
+    }
+  ],
+  "limitations": [
+    "Measurement and factor structures vary across instruments, languages and populations.",
+    "Traits are not diagnoses or sufficient grounds for predicting any individual's behavior."
+  ],
+  "applications": [
+    "Discuss broad behavioral tendencies without assigning people rigid types or occupational suitability."
+  ],
+  "questions": [
+    "Why can two people with similar extraversion scores behave differently in particular contexts?"
+  ],
+  "visualizationId": "psychology-the-big-five-personality-traits"
 }

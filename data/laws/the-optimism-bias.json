@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We expect good things to happen to us and bad things to happen to other people.",
+  "statement": "People sometimes underestimate unfavorable personal outcomes or overestimate favorable ones relative to a relevant benchmark.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-optimism-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Optimism bias research distinguishes comparative optimism, unrealistic absolute estimates and general positive expectations. Bias requires an appropriate objective or comparative reference and cannot be inferred merely from a hopeful attitude.",
+  "mechanism": [
+    "People may give greater weight to plans, favorable possibilities and perceived control.",
+    "Population averages or inconvenient counterevidence may receive insufficient consideration."
+  ],
+  "examples": [
+    {
+      "title": "Project estimation",
+      "description": "A team assumes its new delivery will avoid common delays despite similar constraints in its historical comparison projects."
+    },
+    {
+      "title": "Forecasting survey",
+      "description": "Participants predict unusually favorable outcomes for themselves, and researchers compare the estimates with relevant actual frequencies."
+    }
+  ],
+  "limitations": [
+    "Optimistic estimates can be accurate when an individual has genuinely different evidence or circumstances.",
+    "Comparative judgments can be distorted by inappropriate reference groups; optimism is not always harmful."
+  ],
+  "applications": [
+    "Use relevant base rates and uncertainty alongside desired outcomes."
+  ],
+  "questions": [
+    "Which benchmark would establish that a positive prediction is unrealistically optimistic?"
+  ],
+  "visualizationId": "psychology-the-optimism-bias"
 }

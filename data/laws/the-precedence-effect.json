@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "When a sound and its echoes arrive close together, we locate it by the first to reach us.",
+  "statement": "When similar sounds arrive with small delays from different directions, spatial perception may be dominated by the earlier arrival.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-precedence-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The precedence effect combines aspects of auditory fusion, localization dominance and reduced echo perception. It helps explain spatial hearing in reverberant environments but depends on stimulus duration, delay, relative level and listening history.",
+  "mechanism": [
+    "Direct and reflected sounds can reach the listener at different times.",
+    "Auditory processing may group arrivals while giving earlier spatial cues greater weight under some conditions."
+  ],
+  "examples": [
+    {
+      "title": "Room acoustics",
+      "description": "A listener often locates a lecturer near the direct sound source although reflections arrive from other surfaces."
+    },
+    {
+      "title": "Audio experiment",
+      "description": "Researchers inspect timing and relative levels of two arrivals in a controlled localization study."
+    }
+  ],
+  "limitations": [
+    "The transition from fusion to distinct echoes is context-dependent, not a fixed millisecond rule.",
+    "A visual timing diagram is not an auditory test or prediction of safe sound levels."
+  ],
+  "applications": [
+    "Consider timing and room reflections when interpreting speech localization or intelligibility."
+  ],
+  "questions": [
+    "What changes in the physical arrivals when the reflected path becomes longer?"
+  ],
+  "formula": {
+    "notation": "Δt = Δd/c",
+    "description": "Arrival delay from path-length difference Δd and assumed sound speed c; not a perceptual threshold."
+  },
+  "visualizationId": "psychology-the-precedence-effect"
 }

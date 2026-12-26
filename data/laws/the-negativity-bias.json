@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Bad events, emotions, and news hit us harder than equally strong good ones.",
+  "statement": "Negative information may receive more attention or have greater influence than comparable positive information in some contexts.",
   "origin": {
     "year": 2001,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-negativity-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Negativity bias describes asymmetries across attention, memory, judgment and evaluation. The direction and size vary by task, prior expectations and relative diagnosticity; not all negative events dominate positive ones.",
+  "mechanism": [
+    "Threatening or unexpected information can receive processing priority.",
+    "Negative evidence may be treated as especially diagnostic when people evaluate trust or failure."
+  ],
+  "examples": [
+    {
+      "title": "Feedback review",
+      "description": "A writer remembers one criticism more clearly than several favorable comments and checks all feedback against the revision goals."
+    },
+    {
+      "title": "Maintenance report",
+      "description": "A conspicuous failure receives attention while successful operations remain less memorable until rates are compared."
+    }
+  ],
+  "limitations": [
+    "Negative information may legitimately be more consequential or diagnostic in some decisions.",
+    "Effects vary by age, task and type of stimulus; no fixed positive-to-negative ratio follows."
+  ],
+  "applications": [
+    "Consider complete records and the relevance of each item rather than rely on memorability."
+  ],
+  "questions": [
+    "Are positive and negative observations equally common, important and informative in this context?"
+  ],
+  "visualizationId": "psychology-the-negativity-bias"
 }

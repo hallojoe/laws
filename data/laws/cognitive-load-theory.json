@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Because working memory is tiny, teaching should avoid overloading it so knowledge can take root.",
+  "statement": "Instruction is more effective when demands fit learners' limited working-memory resources and growing knowledge.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cognitive-load-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cognitive load theory distinguishes complexity arising from learning content and unnecessary load from presentation. Familiar schemas in long-term memory can change how demanding the same task feels to learners with different expertise.",
+  "mechanism": [
+    "Interacting elements compete for limited attention while being processed together.",
+    "Worked examples and integrated representations can reduce unnecessary search for novices."
+  ],
+  "examples": [
+    {
+      "title": "Geometry",
+      "description": "A diagram with labels beside the relevant angles avoids repeatedly searching between an illustration and separate instructions."
+    },
+    {
+      "title": "Programming",
+      "description": "A beginner studies a small worked function before independently solving a similar task with additional requirements."
+    }
+  ],
+  "limitations": [
+    "Load measurements and subdivisions of load are debated; there is no universal numerical capacity.",
+    "Support that helps beginners may become redundant for experts; difficulty can also promote learning."
+  ],
+  "applications": [
+    "Align scaffolding with prior knowledge and remove distracting presentation demands."
+  ],
+  "questions": [
+    "When would an initially helpful worked example become unnecessary?"
+  ],
+  "visualizationId": "psychology-cognitive-load-theory"
 }

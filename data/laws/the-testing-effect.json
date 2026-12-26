@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Retrieving a fact from memory fixes it better than reading it again.",
+  "statement": "Retrieving information from memory can strengthen later retention more effectively than simply restudying it under many conditions.",
   "origin": {
     "year": 2006,
     "yearPrecision": "reported",
@@ -32,7 +32,8 @@
   "sourceIds": [
     "src-7ca198ff497b2cb9",
     "src-78d813d8148e6166",
-    "src-d74fc5727faae0c4"
+    "src-d74fc5727faae0c4",
+    "src-ad1f32f580f0e375"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-testing-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The testing effect, or retrieval-practice effect, concerns learning from attempting to recall knowledge. It is not limited to formal examinations: low-stakes practice with corrective feedback and appropriate difficulty can improve delayed performance.",
+  "mechanism": [
+    "Retrieval reconstructs and practices accessing information using relevant cues.",
+    "Feedback can correct errors and support additional learning after an attempt."
+  ],
+  "examples": [
+    {
+      "title": "Vocabulary study",
+      "description": "A learner tries to recall definitions before checking an accurate answer, then reviews items they did not retrieve successfully."
+    },
+    {
+      "title": "Professional training",
+      "description": "Participants answer practice questions about a documented process and verify their responses before applying the process later."
+    }
+  ],
+  "limitations": [
+    "Benefits depend on prior learning, successful retrieval, feedback and retention goals.",
+    "High-stakes evaluation has additional consequences; repeated unsupported errors need correction."
+  ],
+  "applications": [
+    "Include low-stakes recall opportunities with feedback and measure delayed understanding."
+  ],
+  "questions": [
+    "Why can difficult retrieval feel less fluent than rereading while still supporting later recall?"
+  ],
+  "visualizationId": "psychology-the-testing-effect"
 }

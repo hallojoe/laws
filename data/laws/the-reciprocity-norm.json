@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Give someone a favour, even an unasked one, and they feel an obligation to give one back.",
+  "statement": "People across many settings recognize obligations or expectations of responding to assistance, benefits or concessions.",
   "origin": {
     "year": 1960,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-reciprocity-norm/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Reciprocity is a family of social norms and interaction patterns involving returning benefits or responding in kind. Expectations depend on relationships, institutions and culture; voluntary giving should not create an automatic entitlement to a return.",
+  "mechanism": [
+    "Repeated exchanges can support cooperation when participants expect mutual contribution.",
+    "Social meanings of gifts and assistance may influence perceived obligations."
+  ],
+  "examples": [
+    {
+      "title": "Community project",
+      "description": "Neighbors voluntarily share tools and later offer assistance as opportunities arise within an ongoing relationship."
+    },
+    {
+      "title": "Consumer awareness",
+      "description": "A person offered an unsolicited gift checks whether a subsequent proposal has independent value rather than treating the gift as a debt."
+    }
+  ],
+  "limitations": [
+    "Norms differ across settings, and reciprocity is not always equitable or freely chosen.",
+    "An unsolicited benefit does not establish consent, legal obligation or entitlement to another favor."
+  ],
+  "applications": [
+    "Maintain clear boundaries and transparent, voluntary exchange practices."
+  ],
+  "questions": [
+    "How can people distinguish an appreciated gift from an agreed reciprocal obligation?"
+  ],
+  "visualizationId": "psychology-the-reciprocity-norm"
 }

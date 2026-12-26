@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Add a third option no one picks, and it pushes the choice toward its neighbour.",
+  "statement": "Adding an asymmetrically dominated alternative can sometimes shift preferences between two existing options.",
   "origin": {
     "year": 1982,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-decoy-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The attraction or decoy effect challenges simple models in which the choice share of an option is independent of irrelevant alternatives. It is most naturally understood by comparing trade-offs across attributes, not as a guaranteed technique for changing purchases.",
+  "mechanism": [
+    "A third option can change the relative comparison structure of a choice set.",
+    "A dominated option provides a salient comparison on the chosen attributes without necessarily changing objective features."
+  ],
+  "examples": [
+    {
+      "title": "Plan comparison",
+      "description": "A consumer reviewing a set of fictional subscriptions notices one plan costs more while offering fewer included features than another."
+    },
+    {
+      "title": "Decision audit",
+      "description": "An analyst compares preferences when the same two products are presented alone and with a clearly inferior option."
+    }
+  ],
+  "limitations": [
+    "Effects vary with design, presentation, preferences and laboratory versus market context.",
+    "An apparently dominated option may differ on omitted personally relevant attributes."
+  ],
+  "applications": [
+    "Compare options using explicit personal criteria and notice whether an added alternative changes the evaluation of unchanged options."
+  ],
+  "questions": [
+    "Which alternatives, if any, are strictly worse on all displayed attributes?"
+  ],
+  "visualizationId": "psychology-the-decoy-effect"
 }

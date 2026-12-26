@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Rows of offset dark and light tiles make the perfectly straight lines between them look sloped.",
+  "statement": "Parallel horizontal mortar lines can appear tilted when alternating light and dark tiles are arranged in offset rows.",
   "origin": {
     "year": 1979,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cafe-wall-illusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The café wall illusion is a geometrical brightness-context effect in which precisely parallel boundaries can create a compelling impression of converging or diverging lines. Tile offset, luminance, mortar width and viewing scale affect its strength.",
+  "mechanism": [
+    "Local contrast near displaced tile boundaries influences the visual organization of edges.",
+    "The integration of local edge signals can bias apparent global orientation."
+  ],
+  "examples": [
+    {
+      "title": "Tile pattern",
+      "description": "Alternating offset rectangles in a decorative wall appear to produce slanted grout lines despite their horizontal construction."
+    },
+    {
+      "title": "Graphic design",
+      "description": "A designer overlays reference guides on a patterned layout to verify that apparently angled rows are parallel."
+    }
+  ],
+  "limitations": [
+    "The effect depends on contrast and geometry and can be weak or absent for some viewers.",
+    "The diagram illustrates the stimulus, not the magnitude of an individual's perception."
+  ],
+  "applications": [
+    "Use straight reference guides when judging alignment in highly patterned graphics."
+  ],
+  "questions": [
+    "What changes visually when the row offset is set to zero?"
+  ],
+  "visualizationId": "psychology-the-cafe-wall-illusion"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Children who watched an adult attack an inflatable doll went on to attack it the same way themselves.",
+  "statement": "Bandura's historical studies showed that children's observed models can influence their subsequent behavior in experimental settings.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bobo-doll-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Bobo doll research contributed to social learning theory by examining whether children reproduced behaviors they had observed. It does not show that watching any particular content inevitably produces real-world aggression.",
+  "mechanism": [
+    "Observation can provide information about available behaviors without direct personal reinforcement.",
+    "Attention, memory, expectations and situational opportunities influence whether behavior is reproduced."
+  ],
+  "examples": [
+    {
+      "title": "Learning a craft",
+      "description": "A child watches an adult demonstrate a harmless construction task and later reproduces its sequence with similar materials."
+    },
+    {
+      "title": "Classroom routines",
+      "description": "Students observe peers returning shared supplies and may adopt the same routine when the context supports it."
+    }
+  ],
+  "limitations": [
+    "Short-term laboratory imitation differs from long-term real-world behavior.",
+    "Historical study methods and ethical expectations differ from contemporary standards."
+  ],
+  "applications": [
+    "Provide constructive role models and teach reflection rather than infer inevitable outcomes from exposure."
+  ],
+  "questions": [
+    "What would distinguish short-term copying from enduring learning in a different setting?"
+  ],
+  "visualizationId": "psychology-the-bobo-doll-experiment"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A small chamber with a lever and a food dispenser lets an animal's behavior be shaped and measured by its consequences.",
+  "statement": "The operant chamber is an experimental apparatus for measuring how behavior changes under controlled contingencies.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-skinner-box/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Skinner's laboratory apparatus allowed systematic study of response rates and reinforcement schedules. It is historically important to learning research, but a chamber simplifies behavior considerably and modern research must follow applicable animal-welfare standards.",
+  "mechanism": [
+    "Controlled response and outcome measurements make contingencies observable.",
+    "Comparing schedules can reveal patterns of responding under different experimental arrangements."
+  ],
+  "examples": [
+    {
+      "title": "Research history",
+      "description": "A class studies published response-rate graphs and distinguishes measurement from the apparatus used to obtain it."
+    },
+    {
+      "title": "Software-learning analogy",
+      "description": "A harmless educational simulator displays abstract response events and feedback, helping learners distinguish timing from response count."
+    }
+  ],
+  "limitations": [
+    "Animal laboratory findings do not directly explain all human learning or motivation.",
+    "This page provides conceptual explanation only, not a construction or animal-experiment protocol."
+  ],
+  "applications": [
+    "Interpret published learning data alongside the limits and ethics of experimental control."
+  ],
+  "questions": [
+    "Why is a precise measurement of a response not sufficient to generalize to complex everyday behavior?"
+  ],
+  "visualizationId": "psychology-the-skinner-box"
 }

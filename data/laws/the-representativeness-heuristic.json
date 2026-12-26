@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People judge the probability of something by how closely it resembles a typical example, ignoring actual base rates.",
+  "statement": "People may estimate category membership or probability by similarity to a prototype rather than by relevant statistical evidence.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-representativeness-heuristic/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Representativeness can support fast classification when similarity is informative, but may neglect priors, sample size or the independence of events. Resemblance is distinct from probability, particularly when categories differ substantially in prevalence.",
+  "mechanism": [
+    "Salient similarities make a category readily available as an explanation.",
+    "Base rates and variability may be underweighted when a case matches a familiar pattern."
+  ],
+  "examples": [
+    {
+      "title": "Document classification",
+      "description": "A message resembles a rare category of urgent requests, but its actual probability also depends on the prevalence of similar ordinary messages."
+    },
+    {
+      "title": "Quality sampling",
+      "description": "An inspector expects a small random sample to resemble the full production distribution more closely than sampling variation supports."
+    }
+  ],
+  "limitations": [
+    "Prototype similarity can be valid predictive evidence when calibrated against observed outcomes.",
+    "The heuristic does not establish stereotypes or justify treating group membership as individual proof."
+  ],
+  "applications": [
+    "Combine relevant similarity evidence with base rates and uncertainty."
+  ],
+  "questions": [
+    "How would category probability change if the prototype match stayed the same but prevalence changed?"
+  ],
+  "visualizationId": "psychology-the-representativeness-heuristic"
 }

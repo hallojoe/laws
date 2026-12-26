@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Making something safer leads people to behave more riskily, offsetting part of the gain.",
+  "statement": "Changes in perceived protection can sometimes be accompanied by changes in behavior that offset part of a safety benefit.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/peltzman-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Peltzman effect is a risk-compensation hypothesis associated with safety regulation and incentives. It suggests that perceived reductions in personal risk may influence choices, but net safety effects must be measured rather than assumed away.",
+  "mechanism": [
+    "Protective measures can affect perceived costs and benefits of an activity.",
+    "Behavior, exposure and underlying protection can change simultaneously, affecting observed outcomes."
+  ],
+  "examples": [
+    {
+      "title": "Workplace policy",
+      "description": "An organization evaluates whether a newly introduced safeguard changes how staff interpret procedures, while retaining safety requirements."
+    },
+    {
+      "title": "Product evaluation",
+      "description": "A researcher compares incident rates and usage frequency before and after a protective design change, accounting for reporting changes."
+    }
+  ],
+  "limitations": [
+    "Evidence varies substantially across protections and contexts; complete offset is not a general result.",
+    "Confounding and exposure changes can distort comparisons; never use the hypothesis to skip protection."
+  ],
+  "applications": [
+    "Assess safety measures with exposure-adjusted outcomes and retain appropriate precautions."
+  ],
+  "questions": [
+    "What information is needed to distinguish changed exposure from changed risk per exposure?"
+  ],
+  "visualizationId": "psychology-peltzman-effect"
 }

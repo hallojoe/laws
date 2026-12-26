@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The same choice, described as a gain or a loss, draws opposite decisions.",
+  "statement": "Mathematically equivalent descriptions can evoke different choices or judgments depending on how outcomes are presented.",
   "origin": {
     "year": 1981,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-framing-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Framing research distinguishes risky-choice, attribute and goal framing. A gain or loss representation can affect attention and perceived meaning even when objective quantities are equivalent; interpretation of context can also contribute.",
+  "mechanism": [
+    "Different wording makes particular aspects of an outcome salient.",
+    "Reference points and pragmatic implications may change how people represent equivalent options."
+  ],
+  "examples": [
+    {
+      "title": "Service reliability",
+      "description": "A 95% successful completion rate and a 5% failure rate describe the same set of jobs but may evoke different impressions."
+    },
+    {
+      "title": "Project reporting",
+      "description": "A report stating that 60 tasks are complete rather than that 40 remain can alter the perceived progress despite the same totals."
+    }
+  ],
+  "limitations": [
+    "Equivalent numbers do not always imply identical pragmatic meaning; wording may signal different concerns.",
+    "Framing effects vary by domain, comprehension and decision conditions."
+  ],
+  "applications": [
+    "Display complementary frames together to support an informed comparison."
+  ],
+  "questions": [
+    "Are the two descriptions mathematically equivalent, and do they imply the same relevant context?"
+  ],
+  "visualizationId": "psychology-the-framing-effect"
 }

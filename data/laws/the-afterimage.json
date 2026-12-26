@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Stare at a colour, look away, and a ghost of it lingers in the opposite hue.",
+  "statement": "A visual sensation can persist briefly after a stimulus is removed because of adaptation and subsequent visual processing.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-afterimage/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Afterimages may preserve or reverse aspects of an earlier stimulus, including its apparent colors. Their appearance depends on exposure, recovery, retinal and post-retinal mechanisms, and the surface subsequently viewed.",
+  "mechanism": [
+    "Sensory adaptation changes responses to sustained patterns of light.",
+    "After the stimulus is removed, an altered balance of responses can produce a residual percept."
+  ],
+  "examples": [
+    {
+      "title": "Ordinary lighting",
+      "description": "After looking away from a normally illuminated window, a person may briefly notice a residual pattern against a neutral wall."
+    },
+    {
+      "title": "Visual experiment",
+      "description": "Researchers compare descriptions of residual color sensations using controlled, ethically approved stimuli and exposure limits."
+    }
+  ],
+  "limitations": [
+    "Afterimages are variable and not explained by a single simple fatigue mechanism.",
+    "This entry is explanatory, not an instruction to stare at lights or a vision-health test."
+  ],
+  "applications": [
+    "Use static descriptions to distinguish the removed stimulus from its residual percept."
+  ],
+  "questions": [
+    "Why may an afterimage differ in color from the stimulus that preceded it?"
+  ],
+  "visualizationId": "psychology-the-afterimage"
 }

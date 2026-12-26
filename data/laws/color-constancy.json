@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A red apple looks red in sunlight, shade, or lamplight, though the light it reflects differs wildly.",
+  "statement": "Perceived surface color can remain relatively stable as illumination changes, although the compensation is incomplete.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/color-constancy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The visual system uses contextual information about likely illumination and surrounding surfaces to interpret light reaching the eye. The same object can reflect different spectra in daylight and shade yet retain a familiar appearance.",
+  "mechanism": [
+    "Retinal signals depend jointly on surface reflectance and the spectrum of illumination.",
+    "Context, adaptation and inferred lighting help separate material from illumination."
+  ],
+  "examples": [
+    {
+      "title": "White paper",
+      "description": "A sheet appears broadly white outdoors and under indoor yellowish lighting despite differences in reflected light."
+    },
+    {
+      "title": "Photographing fabric",
+      "description": "A shirt looks different in two camera images unless exposure and white balance account for the illumination."
+    }
+  ],
+  "limitations": [
+    "Color constancy is partial and depends on available contextual cues.",
+    "Screen simulations cannot reproduce all real lighting conditions or assess color vision."
+  ],
+  "applications": [
+    "Use consistent lighting and reference samples when comparing product colors."
+  ],
+  "questions": [
+    "Why does a gray surface in different contexts not necessarily look like the same gray?"
+  ],
+  "visualizationId": "psychology-color-constancy"
 }

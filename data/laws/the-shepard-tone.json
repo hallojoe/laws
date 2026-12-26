@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A tone that seems to rise forever yet never actually gets any higher.",
+  "statement": "A Shepard tone is a complex tone whose pitch-class structure can create the impression of continuously rising or falling pitch when sequenced.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-shepard-tone/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Shepard-tone illusion uses octave-separated components with changing relative amplitudes. Repeating pitch classes within a smoothly weighted frequency range can suggest endless movement although the spectral pattern cycles. This entry provides a silent mathematical illustration.",
+  "mechanism": [
+    "Octave-related components share pitch class while differing in physical frequency.",
+    "Amplitude weighting can shift emphasis between registers while preserving continuity of pitch-class motion."
+  ],
+  "examples": [
+    {
+      "title": "Acoustics lecture",
+      "description": "A silent spectrum depicts octave-spaced components and how their relative prominence changes across a cycle."
+    },
+    {
+      "title": "Pitch perception",
+      "description": "A teacher compares a finite repeating pitch-class index with the subjective description of continuous pitch movement."
+    }
+  ],
+  "limitations": [
+    "The illusion depends on spectral envelopes, sequence and listening conditions.",
+    "The frequency model is not a musical passage, audio generator or hearing assessment."
+  ],
+  "applications": [
+    "Distinguish pitch class from absolute frequency using silent spectral diagrams."
+  ],
+  "questions": [
+    "Why can a repeating pitch-class sequence give the impression of motion in one direction?"
+  ],
+  "formula": {
+    "notation": "fₖ = f₀·2ᵏ",
+    "description": "Octave-spaced components of a harmonic pitch class; relative amplitudes vary in Shepard constructions."
+  },
+  "visualizationId": "psychology-the-shepard-tone"
 }

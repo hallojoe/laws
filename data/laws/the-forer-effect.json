@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Vague descriptions that fit almost anyone feel uncannily personal.",
+  "statement": "People may perceive broad, generally applicable personality descriptions as highly specific to themselves.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-forer-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Forer's demonstration, also called the Barnum effect, showed that generic feedback can be accepted as individualized. Perceived accuracy is not equivalent to demonstrated predictive validity; vague positive and mixed statements may fit many people.",
+  "mechanism": [
+    "People selectively connect general statements to memorable personal experiences.",
+    "Ambiguous wording and apparent personalization can obscure how broadly descriptions apply."
+  ],
+  "examples": [
+    {
+      "title": "Personality quiz",
+      "description": "Several users recognize themselves in the same broad feedback despite receiving identical descriptions after different answers."
+    },
+    {
+      "title": "Career profile",
+      "description": "A generic description of liking recognition but sometimes needing solitude seems personal to people with very different work histories."
+    }
+  ],
+  "limitations": [
+    "Shared characteristics can genuinely apply to many people without making a test valid.",
+    "Not everyone accepts vague feedback, and some standardized assessments have stronger evidence."
+  ],
+  "applications": [
+    "Check whether descriptions discriminate among respondents and predict specified outcomes."
+  ],
+  "questions": [
+    "Would the same description seem accurate if given to a randomly selected person?"
+  ],
+  "visualizationId": "psychology-the-forer-effect"
 }

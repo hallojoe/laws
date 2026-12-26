@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The claim that correcting a falsehood makes people believe it more, which mostly does not hold.",
+  "statement": "A factual correction can occasionally increase belief in a misconception, but general backfire is not well supported.",
   "origin": {
     "year": 2010,
     "yearPrecision": "reported",
@@ -24,7 +24,8 @@
   "sourceIds": [
     "src-7ec2345b59152bf1",
     "src-dce6c634088c6b7e",
-    "src-0b729a7bcb54d1ed"
+    "src-0b729a7bcb54d1ed",
+    "src-f2099ca4fb3cb424"
   ],
   "externalLinks": [
     {
@@ -44,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-backfire-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The backfire hypothesis predicts increased endorsement of a false claim after correction. Larger follow-up studies often find that corrections improve factual accuracy across groups, even if they do not change attitudes or eliminate every false belief.",
+  "mechanism": [
+    "Identity and source trust can affect how a correction is interpreted.",
+    "A correction may change factual belief separately from broader preferences or identity commitments."
+  ],
+  "examples": [
+    {
+      "title": "Corrected statistic",
+      "description": "A report supplies a verified replacement for an incorrect figure; readers can accept the new value while retaining their policy preference."
+    },
+    {
+      "title": "Organizational rumor",
+      "description": "A team shares a clear factual correction and checks understanding rather than presuming dissent means the correction failed."
+    }
+  ],
+  "limitations": [
+    "Backfire is not the same as continued influence of misinformation or incomplete attitude change.",
+    "Generalizing rare effects can discourage beneficial corrections; empirical estimates vary."
+  ],
+  "applications": [
+    "Provide accurate, clearly sourced corrections and assess factual understanding independently."
+  ],
+  "questions": [
+    "How would you distinguish backfire from a correction that improved belief only slightly?"
+  ],
+  "visualizationId": "psychology-the-backfire-effect"
 }

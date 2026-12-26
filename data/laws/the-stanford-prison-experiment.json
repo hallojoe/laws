@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Students playing guards turned cruel in a mock prison, in a study now largely discredited.",
+  "statement": "The Stanford prison study is a controversial historical case about institutional roles and research ethics, not proof that roles inevitably cause cruelty.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-607e0531e15d47b3",
-    "src-1238e92f72220705"
+    "src-1238e92f72220705",
+    "src-e59fb3bdc71ad287"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stanford-prison-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The study was widely presented as demonstrating spontaneous role-driven behavior. Archival investigations have documented serious problems with researcher involvement, expectations, selective reporting and scientific controls, alongside major ethical concerns.",
+  "mechanism": [
+    "Institutional roles, expectations and power can influence behavior, but the original study cannot isolate their effects.",
+    "Researcher directions and participants' interpretations provide alternative explanations to spontaneous role conformity."
+  ],
+  "examples": [
+    {
+      "title": "Methods seminar",
+      "description": "Students compare the original narrative with archival critiques and identify missing control conditions without reenacting the study."
+    },
+    {
+      "title": "Organizational ethics",
+      "description": "A workplace evaluates accountability, clear boundaries and independent oversight rather than assuming a role determines a person's conduct."
+    }
+  ],
+  "limitations": [
+    "The design, reporting and participant treatment raise substantial validity and ethical concerns.",
+    "No universal conclusions about human nature or explanations of real-world atrocities follow from it."
+  ],
+  "applications": [
+    "Teach contested scientific evidence and the importance of independent oversight and participant protection."
+  ],
+  "questions": [
+    "How do demand characteristics undermine a claim that responses arose without investigator influence?"
+  ],
+  "visualizationId": "psychology-the-stanford-prison-experiment"
 }

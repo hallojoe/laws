@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Children's thinking develops through four distinct stages, each a new way of understanding the world.",
+  "statement": "Piaget described qualitative changes in children's reasoning through interaction with their environment.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/piagets-stages-of-cognitive-development/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theory distinguishes sensorimotor, preoperational, concrete-operational and formal-operational modes of thinking. Contemporary developmental research finds more variability and earlier competencies than a rigid age-linked stage theory would predict.",
+  "mechanism": [
+    "Children actively organize experiences into schemas and revise them when expectations fail.",
+    "Task wording, knowledge and social support can influence the reasoning a child demonstrates."
+  ],
+  "examples": [
+    {
+      "title": "Object exploration",
+      "description": "A young child discovers how displacement changes where a toy can be found through repeated interaction."
+    },
+    {
+      "title": "Comparing quantities",
+      "description": "A learner reasons about equal amounts presented in differently shaped containers when the task and language are familiar."
+    }
+  ],
+  "limitations": [
+    "Age ranges are approximate and performance varies across tasks and cultural settings.",
+    "The stages are not clinical benchmarks or a justification for withholding learning opportunities."
+  ],
+  "applications": [
+    "Choose age-appropriate tasks and observe reasoning with support rather than infer a fixed stage."
+  ],
+  "questions": [
+    "How could simplifying task language reveal competence the original task concealed?"
+  ],
+  "visualizationId": "psychology-piagets-stages-of-cognitive-development"
 }

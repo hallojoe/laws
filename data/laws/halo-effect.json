@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "One good impression bleeds into judgements of unrelated qualities.",
+  "statement": "A positive overall impression can spill over into judgments of separate attributes without adequate evidence.",
   "origin": {
     "year": 1920,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/halo-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Halo effects occur when evaluations of one salient quality influence ratings of other qualities. The pattern can arise from common impressions, implicit trait associations or difficulty separating correlated attributes.",
+  "mechanism": [
+    "An overall favorable impression may serve as a shortcut when judging uncertain features.",
+    "Ambiguous evidence can be interpreted consistently with that initial impression."
+  ],
+  "examples": [
+    {
+      "title": "Hiring",
+      "description": "An interviewer rates a polished speaker highly on technical competence before reviewing the work sample."
+    },
+    {
+      "title": "Product assessment",
+      "description": "Attractive packaging makes a customer expect good durability despite little information about construction quality."
+    }
+  ],
+  "limitations": [
+    "Attributes may genuinely correlate, so a shared impression is not always a mistaken inference.",
+    "Effects vary by rating method, context and which quality is salient."
+  ],
+  "applications": [
+    "Assess distinct criteria independently with evidence anchored to each criterion."
+  ],
+  "questions": [
+    "How could blind work-sample scoring reduce spillover from presentation style?"
+  ],
+  "visualizationId": "psychology-halo-effect"
 }

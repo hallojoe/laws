@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Expecting a harmless treatment to hurt you can make it produce real, unpleasant symptoms.",
+  "statement": "Negative expectations and contextual cues can contribute to unpleasant experiences or reported adverse outcomes without excluding other causes.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nocebo-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Nocebo research investigates how expectation, learning and social context affect experiences such as discomfort or reported symptoms. An expectation-related contribution is not evidence that an experience is imaginary, nor can it establish the cause of an individual's symptoms.",
+  "mechanism": [
+    "Expectations and prior learning can influence attention, interpretation and physiological responses.",
+    "Contextual information may affect symptom reporting alongside actual treatment or environmental effects."
+  ],
+  "examples": [
+    {
+      "title": "Research education",
+      "description": "A class compares blinded study groups and discusses how adverse experiences can occur under multiple conditions."
+    },
+    {
+      "title": "Communication study",
+      "description": "Researchers examine whether different accurate descriptions influence expectations while preserving informed consent and access to appropriate care."
+    }
+  ],
+  "limitations": [
+    "Nocebo responses are heterogeneous and do not rule out medical or environmental causes.",
+    "The concept is not a diagnosis or a reason to dismiss symptoms or withhold risk information."
+  ],
+  "applications": [
+    "Use balanced, accurate, non-alarming communication and respect reported experiences."
+  ],
+  "questions": [
+    "Why must adverse event reports be evaluated independently of an expectation-related hypothesis?"
+  ],
+  "visualizationId": "psychology-the-nocebo-effect"
 }

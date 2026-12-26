@@ -13,7 +13,7 @@
     "uncertainty",
     "planning"
   ],
-  "statement": "We underestimate how long things will take, even knowing how long they took last time.",
+  "statement": "People can underestimate the time or resources needed for a future task despite evidence of past overruns.",
   "origin": {
     "year": 1979,
     "yearPrecision": "reported",
@@ -55,5 +55,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Planning fallacy research concerns optimistic forecasts, especially when attention focuses on an envisioned sequence of future actions rather than historical distributions of comparable outcomes. Incentives and deliberate strategic misrepresentation are separate possible causes.",
+  "mechanism": [
+    "The inside view emphasizes intended steps and may overlook common interruptions or rework.",
+    "The outside view compares the forecast with actual outcomes of sufficiently similar tasks."
+  ],
+  "examples": [
+    {
+      "title": "Renovation estimate",
+      "description": "A household compares its planned work sequence with records from similar renovations, which include waiting and rework time."
+    },
+    {
+      "title": "Software delivery",
+      "description": "A team estimates a release from task breakdowns, then examines completed projects with comparable scope and dependencies."
+    }
+  ],
+  "limitations": [
+    "Past cases must be relevant; changes in process can justify different expectations.",
+    "Forecast error alone does not establish psychological optimism; scope changes and incentives also matter."
+  ],
+  "applications": [
+    "Combine internal task estimates with relevant reference-class distributions and communicate uncertainty."
+  ],
+  "questions": [
+    "How does a comparable-project median differ from the current plan's point estimate?"
+  ],
+  "visualizationId": "psychology-the-planning-fallacy"
 }

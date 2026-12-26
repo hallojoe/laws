@@ -13,7 +13,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Repeat a claim often enough and it starts to feel true, whether or not it is.",
+  "statement": "Repeated statements can feel more credible than novel statements even when repetition provides no independent evidence.",
   "origin": {
     "year": 1977,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-illusory-truth-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Illusory truth research examines how familiarity affects truth judgments. Processing fluency can contribute to perceived plausibility, and source memory may fade while the statement remains familiar; actual knowledge and correction matter.",
+  "mechanism": [
+    "Repetition can make processing a statement feel easier.",
+    "People may mistakenly attribute fluency to truth rather than to prior exposure."
+  ],
+  "examples": [
+    {
+      "title": "Repeated claim",
+      "description": "An inaccurate office rumor appears in multiple messages copied from the same source and begins to feel well established."
+    },
+    {
+      "title": "Study materials",
+      "description": "A reader encounters the same trivia claim in different compilations but discovers they all rely on an unverified origin."
+    }
+  ],
+  "limitations": [
+    "Repetition is not the same as independent corroboration; knowledge and warnings affect responses.",
+    "Familiarity does not guarantee endorsement and unfamiliar claims can be accurate."
+  ],
+  "applications": [
+    "Trace claims to original evidence and distinguish repetition from independent confirmation."
+  ],
+  "questions": [
+    "Would multiple appearances count as separate evidence if they all came from the same source?"
+  ],
+  "visualizationId": "psychology-the-illusory-truth-effect"
 }

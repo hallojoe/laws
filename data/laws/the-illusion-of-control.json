@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People systematically overestimate their ability to control events that are actually determined by chance.",
+  "statement": "People can sometimes overestimate their ability to influence outcomes governed largely or entirely by chance.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-illusion-of-control/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The illusion of control concerns perceived contingency between actions and results. Personal involvement, choice and successful coincidences may encourage causal interpretations even when the generating process is independent of the action.",
+  "mechanism": [
+    "Coincidental success after an action can feel causally informative.",
+    "Familiarity or active involvement can change perceived influence without changing objective contingency."
+  ],
+  "examples": [
+    {
+      "title": "Random simulation",
+      "description": "A learner selects a label before an independent software draw and observes that doing so cannot affect its distribution."
+    },
+    {
+      "title": "Equipment testing",
+      "description": "An operator suspects a particular harmless routine improves output until randomized records show similar results with and without it."
+    }
+  ],
+  "limitations": [
+    "Real tasks frequently contain both skill and chance; perceived control is not always illusory.",
+    "The absence of detectable association in a small sample does not establish zero influence."
+  ],
+  "applications": [
+    "Compare outcomes across controlled conditions and distinguish actual control from coincidence."
+  ],
+  "questions": [
+    "What change in outcome probability would establish that an action has influence?"
+  ],
+  "visualizationId": "psychology-the-illusion-of-control"
 }

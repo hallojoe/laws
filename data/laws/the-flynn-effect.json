@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Measured IQ scores rose steadily across the twentieth century, about three points a decade.",
+  "statement": "Average scores on some intelligence tests rose across successive cohorts in many twentieth-century populations, with differing trends more recently.",
   "origin": {
     "year": 1994,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-flynn-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Flynn effect concerns changes in test performance over generations, not an increase in individual intelligence with age. Changes in schooling, environment, test familiarity, health and other factors have been proposed, and trends differ across tests and populations.",
+  "mechanism": [
+    "Environmental and educational changes may affect skills tapped by particular tests.",
+    "Renorming tests changes how raw performance is translated into age-relative standardized scores."
+  ],
+  "examples": [
+    {
+      "title": "Test revision",
+      "description": "A historical cohort and a later cohort complete comparable reasoning items, showing changes in raw performance on those items."
+    },
+    {
+      "title": "School research",
+      "description": "Researchers compare cohort trends across verbal and abstract tasks rather than assuming equal changes in every ability."
+    }
+  ],
+  "limitations": [
+    "Some populations exhibit plateaus or reversals; there is no universal rate of increase.",
+    "Score changes do not identify their causes or establish changes in every aspect of cognition."
+  ],
+  "applications": [
+    "Use contemporary appropriate norms and interpret cohort comparisons with measurement context."
+  ],
+  "questions": [
+    "Why is a change in raw test performance different from a change in age-normed scores?"
+  ],
+  "visualizationId": "psychology-the-flynn-effect"
 }

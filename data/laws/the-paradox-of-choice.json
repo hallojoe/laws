@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Some choice is good, but too many options can paralyze and dissatisfy rather than liberate.",
+  "statement": "Larger choice sets can sometimes make decisions more difficult or less satisfying, but more options are not inherently harmful.",
   "origin": {
     "year": 2004,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-choice/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Choice overload research studies how option count interacts with complexity, preference clarity, time and decision goals. Additional alternatives can provide valuable opportunities, and meta-analytic findings emphasize heterogeneous effects rather than a universal optimum number.",
+  "mechanism": [
+    "More complex comparisons can increase search demands when preferences are uncertain.",
+    "Unselected alternatives may become salient during regret or post-choice reflection."
+  ],
+  "examples": [
+    {
+      "title": "Product selection",
+      "description": "A shopper comparing many similar devices benefits from category filters and clearly defined criteria rather than browsing every option."
+    },
+    {
+      "title": "Course enrollment",
+      "description": "A student with a clear specialization values a wide range of courses, while an undecided student may benefit from structured guidance."
+    }
+  ],
+  "limitations": [
+    "Evidence for a general main effect of choice-set size is mixed.",
+    "Reducing choice indiscriminately can remove important alternatives and limit autonomy."
+  ],
+  "applications": [
+    "Organize options meaningfully while preserving access to relevant alternatives."
+  ],
+  "questions": [
+    "When might additional choices help instead of burden a decision maker?"
+  ],
+  "visualizationId": "psychology-the-paradox-of-choice"
 }

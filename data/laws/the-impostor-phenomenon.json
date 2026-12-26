@@ -13,7 +13,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People who are demonstrably competent can persistently believe their success is a fraud they have not yet been found out for.",
+  "statement": "People may feel undeserving of demonstrated achievements and fear being exposed as less capable than others believe.",
   "origin": {
     "year": 1978,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-impostor-phenomenon/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The impostor phenomenon describes experiences of discounting accomplishments and attributing success to chance, effort or misleading impressions. It is not a formal diagnosis and may be influenced by contextual exclusion, evaluation practices and cultural expectations.",
+  "mechanism": [
+    "Achievements may be attributed externally while setbacks are interpreted as evidence of incapability.",
+    "Unclear standards or unsupportive environments can amplify uncertainty about belonging."
+  ],
+  "examples": [
+    {
+      "title": "New role",
+      "description": "A qualified employee interprets positive work evaluations as mere luck while treating ordinary mistakes as unusually revealing."
+    },
+    {
+      "title": "Academic setting",
+      "description": "A student who meets published assessment criteria still doubts whether they belong among peers and benefits from clearer performance feedback."
+    }
+  ],
+  "limitations": [
+    "Self-report measures vary and the term does not establish a clinical condition.",
+    "Structural bias and real skill gaps should not be dismissed as simply individual perception."
+  ],
+  "applications": [
+    "Use transparent expectations, fair opportunities and specific evidence-based feedback."
+  ],
+  "questions": [
+    "What evidence would distinguish accurate appraisal of skill from systematic discounting of achievement?"
+  ],
+  "visualizationId": "psychology-the-impostor-phenomenon"
 }

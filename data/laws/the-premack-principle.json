@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A more-probable, preferred behavior can reinforce a less-probable one, so access to the favored activity is made contingent on the lesser.",
+  "statement": "Under some contingencies, access to a more probable activity can reinforce a less probable activity.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-premack-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Premack's principle relates reinforcement to the relative probabilities of activities in a specified baseline context. It shifts attention from fixed reward objects toward observed activity preferences, without implying that preferences remain the same across people or situations.",
+  "mechanism": [
+    "A baseline comparison establishes relative frequencies or preferences for activities.",
+    "Making access contingent can alter behavior under some conditions, depending on deprivation and opportunities."
+  ],
+  "examples": [
+    {
+      "title": "Self-directed study",
+      "description": "A learner voluntarily chooses to take a preferred drawing break after completing a short agreed learning task."
+    },
+    {
+      "title": "Behavioral research",
+      "description": "Investigators compare activity frequencies before and during a clearly explained contingent-access arrangement."
+    }
+  ],
+  "limitations": [
+    "Preferences vary over time, and response deprivation can complicate baseline predictions.",
+    "The principle does not justify restricting basic needs, coercing participation or making access conditional on compliance."
+  ],
+  "applications": [
+    "Use freely chosen activity planning and evaluate actual outcomes rather than assume universal rewards."
+  ],
+  "questions": [
+    "What could change the relative probability of two activities between contexts?"
+  ],
+  "visualizationId": "psychology-the-premack-principle"
 }

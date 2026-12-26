@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Two equal lines look unequal when tipped with arrow fins: the one with outward fins seems longer.",
+  "statement": "Equal line segments can appear unequal when their endpoints have differently oriented arrow-like fins.",
   "origin": {
     "year": 1889,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mueller-lyer-illusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Müller-Lyer illusion demonstrates how surrounding geometry affects perceived line length. Accounts involving context, endpoint integration and depth interpretation have been proposed; no single explanation covers every variant or observer.",
+  "mechanism": [
+    "Endpoint configurations influence the perceived positions or extent of a central segment.",
+    "Prior experience and geometrical context may affect interpretation of the overall shape."
+  ],
+  "examples": [
+    {
+      "title": "Diagram reading",
+      "description": "Two equal connectors in a technical drawing appear different in length because their endpoints use different fin orientations."
+    },
+    {
+      "title": "Perception class",
+      "description": "A learner reveals aligned reference lines to compare the apparent lengths with their measured pixel lengths."
+    }
+  ],
+  "limitations": [
+    "Strength varies across stimulus forms, viewing conditions and observers.",
+    "Depth-cue explanations are not a complete account, and the demonstration is not a vision assessment."
+  ],
+  "applications": [
+    "Use coordinate measurements rather than apparent length when precise alignment matters."
+  ],
+  "questions": [
+    "What remains equal when the endpoint fins point in different directions?"
+  ],
+  "visualizationId": "psychology-the-mueller-lyer-illusion"
 }

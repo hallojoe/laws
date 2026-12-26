@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Judging a case on its specifics while ignoring how common it is to begin with.",
+  "statement": "Judgments can become misleading when background prevalence is ignored in favor of a striking description or signal.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-base-rate-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Base-rate neglect occurs when evidence about a specific case is interpreted without the relevant prior frequency. Bayes' rule combines prior odds and diagnostic evidence; whether a judgment is mistaken depends on the information and reference class.",
+  "mechanism": [
+    "A salient case description can dominate a less vivid statistical prior.",
+    "False positives may outnumber true positives when the target is uncommon even with a fairly accurate signal."
+  ],
+  "examples": [
+    {
+      "title": "Quality inspection",
+      "description": "A rare defect flagged by an imperfect classifier requires verification because many flags may arise from nondefective items."
+    },
+    {
+      "title": "Document routing",
+      "description": "A keyword appears common among urgent requests, but its predictive value also depends on how frequent urgent requests are overall."
+    }
+  ],
+  "limitations": [
+    "Base rates must be relevant and appropriately measured; changed populations invalidate old estimates.",
+    "A Bayesian benchmark requires assumptions about conditional likelihoods and uncertainty."
+  ],
+  "applications": [
+    "Express conditional probabilities in natural frequencies and identify the correct denominator."
+  ],
+  "questions": [
+    "How does a lower base rate change the proportion of alerts that are true cases?"
+  ],
+  "formula": {
+    "notation": "P(A given B)=P(B given A)P(A)/P(B)",
+    "description": "Bayes' rule combines an appropriate prior and conditional evidence."
+  },
+  "visualizationId": "psychology-the-base-rate-fallacy"
 }

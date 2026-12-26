@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "There is a range of tasks a learner cannot yet do alone but can do with guidance, where learning best happens.",
+  "statement": "The zone of proximal development describes tasks a learner can accomplish with appropriate guidance but not yet independently.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-zone-of-proximal-development/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Vygotsky's concept emphasizes social interaction and the relation between current independent performance and emerging capability. It is often associated with scaffolding, which is a later instructional concept rather than the original term itself.",
+  "mechanism": [
+    "Support can make task processes or strategies accessible before they are independently mastered.",
+    "Gradually adjusted guidance can help reveal and develop emerging capability."
+  ],
+  "examples": [
+    {
+      "title": "Mathematics lesson",
+      "description": "A learner solves a problem with carefully chosen hints, then attempts related problems with less assistance."
+    },
+    {
+      "title": "Practical training",
+      "description": "A novice follows a demonstrated process with feedback before undertaking increasingly independent practice."
+    }
+  ],
+  "limitations": [
+    "A zone is not a fixed numerical ability range or universal difficulty level.",
+    "Effective support varies with learner, relationship, task and prior knowledge."
+  ],
+  "applications": [
+    "Adapt guidance according to demonstrated progress and check independent understanding."
+  ],
+  "questions": [
+    "What evidence shows that assistance supports later independent performance rather than only task completion?"
+  ],
+  "visualizationId": "psychology-the-zone-of-proximal-development"
 }

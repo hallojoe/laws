@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People want a thing more when it is rare or slipping out of reach.",
+  "statement": "Limited availability can influence perceived value or urgency, but a scarce option is not necessarily valuable or suitable.",
   "origin": {
     "year": 1984,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-scarcity-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Scarcity research examines responses to perceived limits in supply, time or access. Scarcity can convey information about demand or constraints, yet actual utility, alternatives and the credibility of availability claims remain separate considerations.",
+  "mechanism": [
+    "Limited availability can increase attention to the possibility of losing an opportunity.",
+    "Scarcity may be interpreted as evidence of demand, even if other explanations account for it."
+  ],
+  "examples": [
+    {
+      "title": "Ticket selection",
+      "description": "A buyer sees that available seats are limited and compares the remaining options against their actual needs rather than assuming quality."
+    },
+    {
+      "title": "Supply review",
+      "description": "A procurement team investigates whether an unavailable component reflects genuine demand, a production disruption or a reporting issue."
+    }
+  ],
+  "limitations": [
+    "Scarcity may reduce usefulness or willingness to choose when access is unreliable.",
+    "Artificial urgency and unverifiable claims can mislead; scarcity does not establish merit."
+  ],
+  "applications": [
+    "Verify availability claims and independently assess value, need and alternatives before committing."
+  ],
+  "questions": [
+    "What evidence would distinguish high demand from limited supply for unrelated reasons?"
+  ],
+  "visualizationId": "psychology-the-scarcity-principle"
 }

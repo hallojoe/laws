@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People disproportionately prefer keeping their current state of affairs over switching to an alternative, even a better one.",
+  "statement": "People may disproportionately favor an existing option when presented with alternatives, partly because change carries perceived or actual costs.",
   "origin": {
     "year": 1988,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/status-quo-bias/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Status-quo bias describes preference for current arrangements beyond what their attributes alone would predict. Inertia, switching costs, uncertainty, default interpretation and reference-dependent value can all contribute.",
+  "mechanism": [
+    "Existing choices may require less effort and uncertainty than evaluating new options.",
+    "A familiar arrangement can become a reference point against which alternatives are compared."
+  ],
+  "examples": [
+    {
+      "title": "Settings review",
+      "description": "A user keeps an old notification configuration even though newer options might better fit their current preferences."
+    },
+    {
+      "title": "Process selection",
+      "description": "A team continues a familiar reporting process while evaluating the costs and potential benefits of migration."
+    }
+  ],
+  "limitations": [
+    "Remaining with an option may be rational when switching costs or uncertainty are substantial.",
+    "Default effects and status-quo effects overlap but are not identical."
+  ],
+  "applications": [
+    "Evaluate current and alternative arrangements against the same criteria and include transition costs."
+  ],
+  "questions": [
+    "How would preferences change if neither option were described as the current one?"
+  ],
+  "visualizationId": "psychology-status-quo-bias"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The same pair of ambiguous tones rises for some listeners and falls for others, depending on where they grew up.",
+  "statement": "Listeners can disagree about the direction of pitch movement in particular ambiguous octave-complex tone pairs.",
   "origin": {
     "year": 1986,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tritone-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Diana Deutsch's tritone paradox uses octave-related tone complexes separated by half an octave in pitch class. Listeners can interpret the relation as rising or falling, with individual and linguistic associations reported; the effect is not a universal direction judgment.",
+  "mechanism": [
+    "Octave-related components create ambiguity about absolute register.",
+    "The interpretation of pitch-class relationships can differ with perceptual organization and experience."
+  ],
+  "examples": [
+    {
+      "title": "Silent acoustics diagram",
+      "description": "A graph places two pitch classes six semitones apart on a cyclic scale, where both directions span the same interval."
+    },
+    {
+      "title": "Perception research",
+      "description": "Investigators compare reported ascending or descending judgments for standardized ambiguous stimuli across participants."
+    }
+  ],
+  "limitations": [
+    "Results depend on stimulus construction, listening conditions and individuals; language associations are not deterministic.",
+    "A visual circle describes structural ambiguity but does not reproduce or assess the auditory percept."
+  ],
+  "applications": [
+    "Use cyclic diagrams to explain why an interval can have two directional interpretations."
+  ],
+  "questions": [
+    "Why do opposite directions span the same distance for classes separated by half a cycle?"
+  ],
+  "visualizationId": "psychology-the-tritone-paradox"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The same colour looks different against different surroundings, shifting toward the opposite of its neighbour.",
+  "statement": "Identical colors or shades can appear different when placed against different surrounding colors or luminances.",
   "origin": {
     "year": 1839,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/simultaneous-contrast/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Simultaneous contrast demonstrates contextual modulation of perception: the local visual environment influences the appearance of a target even when its physical display value is held constant. The exact experience depends on geometry, adaptation and viewing conditions.",
+  "mechanism": [
+    "Spatial comparison and visual processing emphasize relationships between nearby regions.",
+    "Context and inferred lighting can alter appearance without altering the central stimulus."
+  ],
+  "examples": [
+    {
+      "title": "Interface palette",
+      "description": "An identical gray icon looks lighter on a dark panel than on a bright panel although both have the same encoded value."
+    },
+    {
+      "title": "Print layout",
+      "description": "Two samples of the same ink appear different when surrounded by contrasting backgrounds in a design proof."
+    }
+  ],
+  "limitations": [
+    "Magnitude varies with display, viewing conditions and individual perception.",
+    "Contrast ratios and accessibility must be computed or tested rather than inferred from the illusion."
+  ],
+  "applications": [
+    "Compare colors on common backgrounds and check encoded contrast independently."
+  ],
+  "questions": [
+    "What happens when the surrounding difference is removed while the center stays fixed?"
+  ],
+  "visualizationId": "psychology-simultaneous-contrast"
 }

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "An observer's own unconscious cues can lead a subject (human or animal) to produce responses the observer subtly expects.",
+  "statement": "Unintentional cues from an observer can produce apparently impressive responses without the underlying ability being tested.",
   "origin": {
     "year": 1907,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-clever-hans-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Clever Hans famously appeared to solve arithmetic tasks, but careful experiments showed sensitivity to subtle cues from people who knew the answer. The principle matters wherever an examiner's expectations could leak information to a participant.",
+  "mechanism": [
+    "Changes in posture, expression or timing can serve as unintended cues.",
+    "Responses may exploit valid environmental information rather than the ability hypothesized by investigators."
+  ],
+  "examples": [
+    {
+      "title": "Animal cognition",
+      "description": "Researchers compare responses when a handler knows an answer and when neither the handler nor scorer knows it."
+    },
+    {
+      "title": "Assessment design",
+      "description": "A tutor's facial expressions inadvertently indicate which answer is correct during a multiple-choice exercise."
+    }
+  ],
+  "limitations": [
+    "Cue sensitivity is itself a legitimate ability and not evidence of intentional deception.",
+    "Blinding reduces some cues but does not eliminate all alternative explanations."
+  ],
+  "applications": [
+    "Use blinded evaluation and independent outcomes when testing a claimed capability."
+  ],
+  "questions": [
+    "What should happen if the examiner does not know the correct answer?"
+  ],
+  "visualizationId": "psychology-the-clever-hans-effect"
 }

@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A figure that looks almost but not quite human tips from endearing into deeply unsettling.",
+  "statement": "For some humanlike representations, increasing human resemblance can coincide with reduced comfort or affinity before highly convincing realism.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-uncanny-valley/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mori's uncanny valley hypothesis describes a possible nonmonotonic relationship between human likeness and affective response. Mismatches among appearance, motion and expectations may contribute, but not every stimulus series or audience exhibits the hypothesized valley.",
+  "mechanism": [
+    "Humanlike features create expectations about biological appearance and behavior.",
+    "Inconsistent cues or perceptual ambiguity can affect reported comfort and interpretation."
+  ],
+  "examples": [
+    {
+      "title": "Digital avatar",
+      "description": "An evaluator compares responses to stylized and highly realistic avatars with inconsistent facial movement, using the same assessment criteria."
+    },
+    {
+      "title": "Interface assistant",
+      "description": "A team tests whether different character designs are approachable for users rather than assuming greater realism improves acceptance."
+    }
+  ],
+  "limitations": [
+    "Evidence varies with stimulus dimension, task and individual or cultural differences.",
+    "The familiar valley curve is a hypothesis, not a universal quantified function or judgment about real people."
+  ],
+  "applications": [
+    "Evaluate specific representations with diverse users, including comfort and accessibility."
+  ],
+  "questions": [
+    "What changes besides human likeness might account for a drop in reported affinity?"
+  ],
+  "visualizationId": "psychology-the-uncanny-valley"
 }

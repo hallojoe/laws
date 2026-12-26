@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Fully absorbed in a task that matches your skill, you lose yourself and time seems to vanish.",
+  "statement": "Flow describes episodes of absorbed, rewarding engagement in an activity, often involving manageable challenges and clear feedback.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-flow-state/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Csikszentmihalyi's flow concept describes a subjective state of deep engagement, reduced self-conscious distraction and altered time experience. Skill-challenge fit is a common proposed condition, not a sufficient equation or a productivity guarantee.",
+  "mechanism": [
+    "Clear goals and informative feedback can organize attention around ongoing activity.",
+    "A manageable yet meaningful challenge can support sustained engagement when resources and interests align."
+  ],
+  "examples": [
+    {
+      "title": "Woodworking",
+      "description": "A skilled hobbyist becomes absorbed in shaping a joint while continuously adjusting to tactile and visual feedback."
+    },
+    {
+      "title": "Programming task",
+      "description": "A developer reports deep focus while solving a well-scoped problem with clear test results and few interruptions."
+    }
+  ],
+  "limitations": [
+    "Flow is measured largely through self-report and does not necessarily mean high objective performance.",
+    "People can experience engagement under many challenge levels; unsuitable demands need not be tolerated to seek flow."
+  ],
+  "applications": [
+    "Design optional focus periods with meaningful goals and supportive feedback."
+  ],
+  "questions": [
+    "How could a researcher distinguish reported absorption from task performance?"
+  ],
+  "visualizationId": "psychology-the-flow-state"
 }

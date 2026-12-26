@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Unsure what to do, people copy the crowd, trusting that others must know better.",
+  "statement": "In uncertainty, people may treat others' behavior as information about what is appropriate, useful or likely true.",
   "origin": {
     "year": 1984,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/social-proof/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Social proof describes informational and normative social influence. Observing others can provide useful signals, but popularity can also reflect imitation, shared constraints or distorted samples rather than independent evidence.",
+  "mechanism": [
+    "Others' choices may be interpreted as evidence about unfamiliar alternatives.",
+    "Expectations about group norms can influence behavior independently of private judgment."
+  ],
+  "examples": [
+    {
+      "title": "Restaurant queue",
+      "description": "A visitor interprets a long queue as a possible signal of quality but checks whether it reflects location or limited capacity."
+    },
+    {
+      "title": "Software selection",
+      "description": "A team considers widespread use as one clue about ecosystem support while evaluating security and fit independently."
+    }
+  ],
+  "limitations": [
+    "Popularity does not establish accuracy, safety or suitability.",
+    "Ratings, samples and observed behavior may not be independent or representative."
+  ],
+  "applications": [
+    "Treat social signals as one input and seek independent evidence for consequential choices."
+  ],
+  "questions": [
+    "When might many apparently agreeing people be relying on the same initial source?"
+  ],
+  "visualizationId": "psychology-social-proof"
 }

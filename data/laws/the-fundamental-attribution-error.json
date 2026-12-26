@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We blame others' behaviour on their character and our own on the circumstances.",
+  "statement": "Observers may give disproportionate weight to personal dispositions and insufficient weight to situational constraints when explaining behavior.",
   "origin": {
     "year": 1977,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-attribution-error/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The fundamental attribution error, related to correspondence bias, describes a tendency in certain social judgments to infer stable traits from behavior despite external constraints. Cultural norms and the structure of the judgment affect the pattern.",
+  "mechanism": [
+    "Behavior is salient, while constraints may be hidden or require effort to infer.",
+    "Initial trait inferences may not be sufficiently revised when contextual information becomes available."
+  ],
+  "examples": [
+    {
+      "title": "Customer service",
+      "description": "An irritated reply is attributed to a rude employee before the observer learns about an unusually constrained and confusing service process."
+    },
+    {
+      "title": "Team review",
+      "description": "A delayed submission looks careless until reviewers discover an upstream approval was unavailable."
+    }
+  ],
+  "limitations": [
+    "Trait inferences may be justified when repeated evidence across situations supports them.",
+    "Cultural and task differences complicate any claim of a universal attribution error."
+  ],
+  "applications": [
+    "Investigate contextual constraints before drawing enduring conclusions about a person's character."
+  ],
+  "questions": [
+    "What additional observations would support a stable trait rather than a situational explanation?"
+  ],
+  "visualizationId": "psychology-the-fundamental-attribution-error"
 }

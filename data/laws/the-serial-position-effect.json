@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We remember the first and last items on a list best, the middle worst.",
+  "statement": "Recall of a list can vary with item position, often favoring early and late items under particular testing conditions.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-serial-position-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The serial-position curve commonly shows primacy and recency advantages in free recall. Rehearsal, distinctiveness, temporal context and the delay before testing affect the shape; different tasks can produce different patterns.",
+  "mechanism": [
+    "Early items can receive distinctive processing or more opportunity for rehearsal.",
+    "Recent items may have greater accessibility due to temporal context, especially during immediate recall."
+  ],
+  "examples": [
+    {
+      "title": "Word list",
+      "description": "A class examines hypothetical recall patterns for a sequence of unrelated words tested immediately versus after an interval."
+    },
+    {
+      "title": "Agenda review",
+      "description": "A participant remembers early and late discussion topics more readily than some middle items, prompting use of written records."
+    }
+  ],
+  "limitations": [
+    "The characteristic U-shaped curve depends on task, list length, interference and delay.",
+    "A schematic curve is not a forecast of personal memory or a universal ordering rule."
+  ],
+  "applications": [
+    "Use supporting records and spaced retrieval rather than rely on list position alone."
+  ],
+  "questions": [
+    "How might a filled delay before recall affect the relative accessibility of recent items?"
+  ],
+  "visualizationId": "psychology-the-serial-position-effect"
 }

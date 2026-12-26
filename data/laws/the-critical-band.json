@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The ear hears in overlapping frequency bands; tones sharing a band interfere, tones in different bands do not.",
+  "statement": "Auditory frequency selectivity means frequency components near one another can interact strongly within overlapping auditory filters.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-critical-band/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The critical-band concept developed from masking and loudness experiments. It models frequency resolution using filters whose effective bandwidth changes with center frequency, rather than sharply bounded, identical bins along the spectrum.",
+  "mechanism": [
+    "The auditory periphery separates sound energy across overlapping frequency-selective channels.",
+    "A nearby masker may interfere more strongly with a target than a sufficiently separated component, depending on level and bandwidth."
+  ],
+  "examples": [
+    {
+      "title": "Audio engineering",
+      "description": "A mixing engineer inspects how overlapping instrument frequency regions can obscure details without assuming a fixed universal boundary."
+    },
+    {
+      "title": "Laboratory measurement",
+      "description": "Researchers vary the separation of controlled test and masking signals to estimate auditory filter characteristics."
+    }
+  ],
+  "limitations": [
+    "Filter widths depend on frequency, method, level and listeners.",
+    "Illustrations are not personalized hearing measurements and cannot establish audibility from frequency alone."
+  ],
+  "applications": [
+    "Use frequency-domain diagrams to understand potential overlap alongside listening evaluation under safe conditions."
+  ],
+  "questions": [
+    "How does changing the distance between components affect their modeled filter overlap?"
+  ],
+  "visualizationId": "psychology-the-critical-band"
 }

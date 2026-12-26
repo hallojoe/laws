@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Spin a black-and-white patterned disc and most people see phantom colours that are not there.",
+  "statement": "Rotating achromatic patterns can evoke perceived colors even though the printed pattern contains no colored pigment.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-benham-top/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Benham's top illustrates subjective colors arising from temporal visual processing of alternating light and dark patterns. Apparent hues depend on rotation properties, visual adaptation and individual differences; the entry uses only static explanation.",
+  "mechanism": [
+    "Temporal response differences across visual pathways may contribute to perceived hue.",
+    "Spatial pattern and temporal order affect how luminance changes are processed."
+  ],
+  "examples": [
+    {
+      "title": "Historical toy",
+      "description": "Descriptions of a black-and-white patterned disk show how reported colors depend on viewing conditions despite the absence of colored sections."
+    },
+    {
+      "title": "Vision research",
+      "description": "Researchers study chromatic reports elicited by achromatic time-varying stimuli under controlled conditions."
+    }
+  ],
+  "limitations": [
+    "Explanations are more complex than simple cone response delays.",
+    "Flashing and spinning stimuli can cause discomfort; this page deliberately does not animate or require viewing them."
+  ],
+  "applications": [
+    "Use static diagrams and existing observations to teach the distinction between pigment and perceived color."
+  ],
+  "questions": [
+    "Why is the presence of perceived color not proof of physically colored ink?"
+  ],
+  "visualizationId": "psychology-the-benham-top"
 }

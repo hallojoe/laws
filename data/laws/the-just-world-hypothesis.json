@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "People need to believe the world is fair, so they decide victims must deserve their fate.",
+  "statement": "People may prefer to believe outcomes are generally deserved, which can distort judgments about victims and beneficiaries.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-just-world-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Just-world beliefs concern perceived fairness and predictability of outcomes. They can support a sense of order, but when confronted with arbitrary harm, some interpretations shift responsibility onto affected people rather than examining circumstances.",
+  "mechanism": [
+    "Belief in predictable fairness may help maintain expectations about the world.",
+    "When outcomes conflict with that belief, people may reinterpret circumstances or the affected person's responsibility."
+  ],
+  "examples": [
+    {
+      "title": "Workplace restructuring",
+      "description": "An observer assumes a dismissed worker must have performed poorly before learning that an entire department was eliminated."
+    },
+    {
+      "title": "Unequal opportunity",
+      "description": "People infer that different outcomes reflect effort without reviewing access to training and resources."
+    }
+  ],
+  "limitations": [
+    "Beliefs about justice vary and may motivate efforts to correct actual injustice.",
+    "A harmful outcome is not evidence that the affected person deserved it."
+  ],
+  "applications": [
+    "Distinguish documented causes from assumptions about deservingness and consider structural constraints."
+  ],
+  "questions": [
+    "Which factors outside an individual's control contributed to the observed outcome?"
+  ],
+  "visualizationId": "psychology-the-just-world-hypothesis"
 }

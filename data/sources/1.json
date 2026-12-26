@@ -385,6 +385,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-154035578d326f96",
+    "citation": "A Statistical Explanation of the Dunning–Kruger Effect (2022). Statistical alternative account; does not establish that all calibration differences are artifacts.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992690/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-156592ca2de3e440",
     "citation": "Le Chatelier's principle, Wikipedia. — the statement, the 1884/1887 origin, and the inert-gas exception.",
     "url": "https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle",
@@ -495,6 +502,13 @@
     "url": "https://doi.org/10.2307/3002000",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-16b935089f137e89",
+    "citation": "Lindenfors, P., Wartel, A. and Lind, J. (2021). 'Dunbar's number' deconstructed. Biology Letters 17, 20210158. Reanalysis shows high uncertainty in fixed numerical extrapolations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33947220/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-16cd2c7a47998760",
@@ -1153,6 +1167,13 @@
     "url": "https://doi.org/10.5479/sil.52126.39088015628399",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1f78194191adf541",
+    "citation": "Cummins, I. (2017). Rereading Rosenhan. Illness, Crisis & Loss. Historical context and interpretation.",
+    "url": "https://journals.sagepub.com/doi/10.1177/1054137317690377",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-1f971ab7460f31fd",

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Holding clashing beliefs feels uncomfortable, so we change one to ease the tension.",
+  "statement": "Inconsistency between important beliefs, commitments and actions can create discomfort and motivate adjustment.",
   "origin": {
     "year": 1957,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cognitive-dissonance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Dissonance theory proposes that people seek coherence among consequential cognitions. They may change behavior, revise an interpretation or reduce the significance of a conflict rather than always choosing the most accurate explanation.",
+  "mechanism": [
+    "A discrepancy becomes salient when actions conflict with meaningful commitments.",
+    "People can reduce discomfort through behavior change, reinterpretation or justification."
+  ],
+  "examples": [
+    {
+      "title": "Sustainable commuting",
+      "description": "A person who values sustainability notices a conflict with frequent car journeys and reviews feasible transportation choices."
+    },
+    {
+      "title": "Product decision",
+      "description": "After choosing between similar laptops, a buyer emphasizes the strengths of the chosen model to reconcile lingering doubts."
+    }
+  ],
+  "limitations": [
+    "Not every inconsistency causes discomfort or rationalization.",
+    "Alternative accounts such as self-perception may explain some study results; cultural and situational conditions matter."
+  ],
+  "applications": [
+    "Create space to revise decisions without requiring people to defend their self-image."
+  ],
+  "questions": [
+    "What evidence would distinguish a genuine preference change from post-decision justification?"
+  ],
+  "visualizationId": "psychology-cognitive-dissonance"
 }

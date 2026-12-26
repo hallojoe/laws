@@ -6,7 +6,7 @@ A structured, extensible catalog of named laws, principles, effects, paradoxes, 
 
 ## Website v1.1
 
-The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology, software, management, engineering, planning, statistics and economics collections.
+The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology, software, management, engineering, planning, statistics, economics and psychology collections.
 
 Build and serve the site locally with Node.js 22+:
 
@@ -16,6 +16,10 @@ npm run serve:site
 ```
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Psychology collection enrichment
+
+All 151 Psychology-tagged concepts include expanded explanations, mechanisms, practical examples, limitations, applications and reflective questions. Seven cross-listed entries retain existing content; 144 receive new material. Forty-six interactive teaching models and 98 conceptual diagrams cover memory, attention, motivation, reasoning, social influence, development and perception. Compare equal-length optical illusions, contextual brightness, Bayesian natural frequencies, hypothetical calibration, psychophysical functions, practice schedules and silent spectral diagrams. Interactive numbers are hypothetical or exact arithmetic under stated assumptions, never measured psychological effect sizes or personal assessments. Historical studies include ethical and methodological limitations; contested theories and replication findings are distinguished from established phenomena. No flashing, auditory induction or diagnostic tests are provided. Original identifiers, relations, provenance and source records are retained; new editorial content remains draft for independent review.
 
 ### Economics collection enrichment
 

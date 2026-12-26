@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "A shocking, consequential event can imprint a vivid, confidently held memory of the moment one learned of it, though not necessarily an accurate one.",
+  "statement": "Emotionally significant news can produce vivid, confident memories of learning about it without preserving every detail accurately.",
   "origin": {
     "year": 1977,
     "yearPrecision": "reported",
@@ -44,7 +44,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/flashbulb-memory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Flashbulb memories concern the circumstances in which someone learned surprising or important news. Emotional importance and rehearsal can strengthen vividness while remembered dates, locations or other details still change over time.",
+  "mechanism": [
+    "Arousal and significance can prioritize encoding of some features.",
+    "Repeated storytelling can reinforce confidence while reconstructing details from later information."
+  ],
+  "examples": [
+    {
+      "title": "Personal milestone",
+      "description": "A graduate vividly remembers receiving important news but photographs reveal a different location than the one recalled."
+    },
+    {
+      "title": "Public announcement",
+      "description": "Two friends confidently remember where they first heard the same major announcement yet disagree with their old messages."
+    }
+  ],
+  "limitations": [
+    "Vividness and confidence do not guarantee accuracy.",
+    "Memory for the event itself and its reception circumstances are distinct; emotional effects vary."
+  ],
+  "applications": [
+    "Treat contemporaneous records as valuable corroboration even for deeply memorable events."
+  ],
+  "questions": [
+    "How could a longitudinal study compare memory confidence with consistency over time?"
+  ],
+  "visualizationId": "psychology-flashbulb-memory"
 }

@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Losses hurt more than equivalent gains please.",
+  "statement": "In some decisions, changes framed as losses have greater influence than equivalent gains relative to a reference point.",
   "origin": {
     "year": 1979,
     "yearPrecision": "reported",
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/loss-aversion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Prospect theory represents gains and losses around a reference point with potentially different subjective weights. Loss aversion is context-dependent and distinct from general risk aversion, which can occur without reference-dependent valuation.",
+  "mechanism": [
+    "Reference points determine whether an outcome is coded as a gain or loss.",
+    "A steeper modeled loss branch can change the relative valuation of mixed outcomes."
+  ],
+  "examples": [
+    {
+      "title": "Budget change",
+      "description": "A team reacts more strongly to losing ten allocated project hours than to receiving ten additional hours, despite similar scheduling implications."
+    },
+    {
+      "title": "Trade-off",
+      "description": "A shopper may value relinquishing a familiar feature differently from acquiring the same feature in a replacement product."
+    }
+  ],
+  "limitations": [
+    "Loss aversion is sensitive to task, reference point and measurement; a fixed multiplier is not universal.",
+    "Loss avoidance can be rational under constraints and should not automatically be labeled bias."
+  ],
+  "applications": [
+    "Explicitly compare gains, losses and reference points when evaluating alternatives."
+  ],
+  "questions": [
+    "Would the same choice be described differently if the reference point changed?"
+  ],
+  "formula": {
+    "notation": "v(x) = x for x ≥ 0; λx for x < 0",
+    "description": "Illustrative piecewise-linear reference-dependent valuation with assumed λ ≥ 1."
+  },
+  "visualizationId": "psychology-loss-aversion"
 }

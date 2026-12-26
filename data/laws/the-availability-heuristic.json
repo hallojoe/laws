@@ -9,7 +9,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "We judge how likely something is by how easily examples come to mind.",
+  "statement": "People may estimate frequency or probability from how readily relevant examples come to mind.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-availability-heuristic/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Availability is an inferential shortcut that can reflect useful experience but becomes misleading if memorability, recency or media exposure diverges from actual base rates. Retrieval ease and retrieved content can both matter.",
+  "mechanism": [
+    "Vivid or recently encountered examples are often more accessible in memory.",
+    "People may use retrieval accessibility as a surrogate for statistical frequency."
+  ],
+  "examples": [
+    {
+      "title": "Service interruptions",
+      "description": "A memorable outage leads a user to expect frequent failures even when the service history shows otherwise."
+    },
+    {
+      "title": "Product defects",
+      "description": "An analyst's inbox contains highly visible complaints about one item, but shipment-adjusted records tell a different story."
+    }
+  ],
+  "limitations": [
+    "Recall can be informative when exposure is representative.",
+    "Frequency perception can also be shaped by knowledge and sampling, not simply vividness."
+  ],
+  "applications": [
+    "Use comparable counts and denominators when estimating likelihood."
+  ],
+  "questions": [
+    "Is the sample of remembered events representative of all opportunities for the event?"
+  ],
+  "visualizationId": "psychology-the-availability-heuristic"
 }

@@ -13,7 +13,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Remove the bass note itself and the ear still hears its pitch, inferred from the overtones.",
+  "statement": "A harmonic complex can evoke a pitch corresponding to a fundamental frequency that is absent from its physical spectrum.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-missing-fundamental/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Missing fundamental perception shows that pitch is not a simple reading of the lowest present frequency. Relationships among harmonic components and their shared periodicity can support a pitch percept associated with an absent fundamental, with listener and stimulus variation.",
+  "mechanism": [
+    "Harmonic frequencies can share a common underlying repetition period.",
+    "Auditory processing can use spectral and temporal relationships to infer pitch."
+  ],
+  "examples": [
+    {
+      "title": "Small loudspeaker",
+      "description": "A device reproduces upper harmonics from a sound better than its lowest component, yet listeners may still report a corresponding low pitch."
+    },
+    {
+      "title": "Acoustics class",
+      "description": "Students inspect a schematic spectrum containing multiples of 100 Hz but no component at 100 Hz."
+    }
+  ],
+  "limitations": [
+    "Perceived pitch depends on harmonic structure, relative levels and listener conditions.",
+    "The spectrum alone is not a personalized hearing test; the demonstration is silent."
+  ],
+  "applications": [
+    "Use spectral diagrams to distinguish physical components from perceptual pitch."
+  ],
+  "questions": [
+    "Which common spacing remains when the lowest harmonic is removed?"
+  ],
+  "formula": {
+    "notation": "fₙ = nf₀",
+    "description": "Components at integer multiples of f₀ can retain their common spacing even if n=1 is absent."
+  },
+  "visualizationId": "psychology-the-missing-fundamental"
 }

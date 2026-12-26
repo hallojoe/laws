@@ -12,7 +12,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "Persuasion travels one of two roads: careful thought about the argument, or a quick reaction to surface cues.",
+  "statement": "Persuasion can depend on the degree of thoughtful consideration of a message as well as cues associated with its presentation.",
   "origin": {
     "year": 1986,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-elaboration-likelihood-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The elaboration likelihood model describes a continuum of information processing influenced by motivation and ability. Its central and peripheral routes are idealized endpoints, not fixed categories of people or mutually exclusive mechanisms.",
+  "mechanism": [
+    "When motivation and ability permit, people can examine argument quality and evidence closely.",
+    "Other cues may shape evaluations, attention or even the extent of deliberation."
+  ],
+  "examples": [
+    {
+      "title": "Scientific claim",
+      "description": "A reader examines study methods and uncertainty when deciding whether a claim is well supported."
+    },
+    {
+      "title": "Consumer choice",
+      "description": "Someone initially notices a familiar endorsement but later compares evidence and product characteristics before deciding."
+    }
+  ],
+  "limitations": [
+    "Cues can serve as substantive evidence in some contexts and incidental signals in others.",
+    "Processing depth and attitude persistence are not directly observable from presentation alone."
+  ],
+  "applications": [
+    "Make claims transparent and support independent scrutiny rather than relying on incidental influence cues."
+  ],
+  "questions": [
+    "When could source expertise be an argument-relevant consideration rather than a peripheral cue?"
+  ],
+  "visualizationId": "psychology-the-elaboration-likelihood-model"
 }

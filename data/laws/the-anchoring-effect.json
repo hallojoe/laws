@@ -11,7 +11,7 @@
     "psychology"
   ],
   "themes": [],
-  "statement": "The first number you hear drags your estimate toward it, even when it's irrelevant.",
+  "statement": "An initially encountered number or estimate can influence subsequent judgments even when its relevance is limited.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-anchoring-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Anchoring involves shifts toward an initial reference in estimation or choice. Numeric anchors may affect adjustment, selective accessibility of consistent information or interpretation of the question; different paradigms support different accounts.",
+  "mechanism": [
+    "An initial value can make nearby possibilities more accessible.",
+    "Subsequent adjustment may be incomplete or depend on the perceived meaning of the supplied value."
+  ],
+  "examples": [
+    {
+      "title": "Project estimate",
+      "description": "A first informal claim about a project's duration influences later discussion before participants develop independent estimates."
+    },
+    {
+      "title": "Used equipment",
+      "description": "A listed price shapes a buyer's initial comparison even though recent transactions offer a better reference."
+    }
+  ],
+  "limitations": [
+    "Anchors can contain informative evidence, so influence is not inherently bias.",
+    "Mechanisms and sizes vary; expertise can help but does not guarantee immunity."
+  ],
+  "applications": [
+    "Collect independent estimates and relevant comparison data before pooling judgments."
+  ],
+  "questions": [
+    "What would a fair estimate look like if the first number had never been shown?"
+  ],
+  "visualizationId": "psychology-the-anchoring-effect"
 }
