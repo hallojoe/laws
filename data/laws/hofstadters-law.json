@@ -59,6 +59,30 @@
     "language": "en"
   },
   "limitations": [
-    "A humorous observation about estimation, not a mathematical guarantee of delay."
-  ]
+    "A humorous observation about estimation, not a mathematical guarantee of delay.",
+    "The aphorism is not a quantified forecasting model or an inevitable outcome.",
+    "Reference-class forecasts, uncertainty ranges and incremental delivery can improve estimates."
+  ],
+  "summary": "Hofstadter's recursive observation captures how forecasts can remain optimistic even after planners explicitly allow for previous underestimation. Projects with unresolved complexity repeatedly expose unknown work.",
+  "mechanism": [
+    "Unanticipated dependencies and rework emerge during execution.",
+    "Planners can underestimate the uncertainty of their own corrections."
+  ],
+  "examples": [
+    {
+      "title": "Migration estimate",
+      "description": "A two-week migration receives an extra week, then uncovers undocumented data transformations and testing needs."
+    },
+    {
+      "title": "Writing project",
+      "description": "An author budgets for drafting overruns but discovers that source verification takes longer than expected."
+    }
+  ],
+  "applications": [
+    "Compare estimates with actual durations from comparable work."
+  ],
+  "questions": [
+    "What kind of surprise has the current contingency not accounted for?"
+  ],
+  "visualizationId": "software-hofstadters-law"
 }

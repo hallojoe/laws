@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/worse-is-better/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Worse is better is a software design philosophy contrasting simplicity of implementation with more comprehensive correctness, consistency and completeness. A smaller implementable design can spread, improve and become an ecosystem before a more ambitious alternative is ready.",
+  "mechanism": [
+    "Lower implementation and adoption costs can encourage early use.",
+    "A larger user community supplies feedback, tooling and incremental improvements."
+  ],
+  "examples": [
+    {
+      "title": "Portable tool",
+      "description": "A compact utility with a modest feature set is adopted widely because it is easy to port and use."
+    },
+    {
+      "title": "Protocol ecosystem",
+      "description": "A small initial specification attracts multiple implementations that later extend its functionality."
+    }
+  ],
+  "limitations": [
+    "Popularity is not proof of quality, and insufficient correctness can create serious harm.",
+    "The philosophy involves trade-offs, not an instruction to deliberately produce bad software."
+  ],
+  "applications": [
+    "Make adoption, implementation simplicity and essential guarantees explicit trade-offs."
+  ],
+  "questions": [
+    "Which missing feature is genuinely safe to defer, and which guarantee is essential?"
+  ],
+  "visualizationId": "software-worse-is-better"
 }

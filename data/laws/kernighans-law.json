@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kernighans-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kernighan's debugging observation warns that code written at the limit of one's cleverness may be harder to understand and repair than it was to create. Readability leaves cognitive capacity for investigation.",
+  "mechanism": [
+    "Dense control flow makes possible states difficult to trace.",
+    "Clear names, invariants and tests help reconstruct the program's intention."
+  ],
+  "examples": [
+    {
+      "title": "Compact expression",
+      "description": "A dense one-line transformation is split into named stages so intermediate errors are easier to locate."
+    },
+    {
+      "title": "Concurrent code",
+      "description": "Documented synchronization invariants and simple ownership make a rare race easier to reproduce and reason about."
+    }
+  ],
+  "limitations": [
+    "This is a heuristic about maintainability, not an exact comparison of mental ability.",
+    "Some essential algorithms require complexity; good explanations and tools can make them manageable."
+  ],
+  "applications": [
+    "Prefer clarity and inspectability over unnecessary compression."
+  ],
+  "questions": [
+    "Could another developer explain the failure path without the original author's help?"
+  ],
+  "visualizationId": "software-kernighans-law"
 }

@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Keep a computer's response under about four-tenths of a second and productivity leaps.",
+  "statement": "Rapid meaningful feedback can support a continuous work rhythm; the often-cited 400 ms threshold is a historical guideline.",
   "origin": {
     "year": 1982,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doherty-threshold/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Doherty threshold is a historical human-computer interaction guideline suggesting that sufficiently fast feedback, often summarized as around 400 milliseconds, supports a continuous work rhythm. Its purpose is responsive interaction, not a sharp biological boundary.",
+  "mechanism": [
+    "Long waits interrupt feedback loops and can shift attention away from the task.",
+    "Immediate visible acknowledgment can preserve orientation while slower work completes."
+  ],
+  "examples": [
+    {
+      "title": "Search suggestions",
+      "description": "Relevant results or clear progress appear quickly as a person types."
+    },
+    {
+      "title": "Document upload",
+      "description": "The interface acknowledges selection immediately and provides progress during a longer upload."
+    }
+  ],
+  "limitations": [
+    "The often-cited time is a historical guideline, not a universal productivity threshold.",
+    "Task complexity, expectations, accessibility and feedback quality influence perceived responsiveness."
+  ],
+  "applications": [
+    "Measure time until meaningful feedback, not only backend duration."
+  ],
+  "questions": [
+    "What can the interface acknowledge immediately while work proceeds?"
+  ],
+  "visualizationId": "software-the-doherty-threshold"
 }

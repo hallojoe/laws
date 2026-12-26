@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-single-responsibility-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The single responsibility principle recommends grouping software responsibilities around a coherent reason for change, often expressed as one actor or stakeholder responsibility. It concerns change cohesion rather than counting methods.",
+  "mechanism": [
+    "Different stakeholders may request unrelated changes at different rates.",
+    "Combining those concerns makes changes risk interfering with one another."
+  ],
+  "examples": [
+    {
+      "title": "Invoice logic",
+      "description": "A module calculating invoice totals evolves independently from a module formatting a PDF invoice."
+    },
+    {
+      "title": "User repository",
+      "description": "Persistence behavior changes with storage requirements, while account eligibility changes with product policy."
+    }
+  ],
+  "limitations": [
+    "A responsibility is a judgment about cohesion, not an exact size limit.",
+    "Over-splitting related responsibilities creates unnecessary coordination and indirection."
+  ],
+  "applications": [
+    "Identify reasons for change and group closely related decisions."
+  ],
+  "questions": [
+    "Which independent stakeholder decisions could force this module to change?"
+  ],
+  "visualizationId": "software-the-single-responsibility-principle"
 }

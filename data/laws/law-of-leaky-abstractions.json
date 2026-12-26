@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/law-of-leaky-abstractions/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "An abstraction simplifies a lower-level system but cannot completely hide every property relevant to its users. Behavior such as latency, resource limits or failures may reappear above the abstraction boundary.",
+  "mechanism": [
+    "Interfaces omit implementation details for usability.",
+    "Exceptional states and cost differences expose details that affect correctness or performance."
+  ],
+  "examples": [
+    {
+      "title": "Remote object",
+      "description": "A network-backed object resembles a local call until timeouts and retries affect behavior."
+    },
+    {
+      "title": "Database ORM",
+      "description": "A simple object loop triggers many individual queries, revealing the hidden access cost."
+    }
+  ],
+  "limitations": [
+    "Good abstractions still provide large benefits and can intentionally expose critical constraints.",
+    "Not every underlying detail matters to every caller."
+  ],
+  "applications": [
+    "Document resource, consistency and failure semantics at abstraction boundaries."
+  ],
+  "questions": [
+    "Which hidden detail could change correctness or cost?"
+  ],
+  "visualizationId": "software-law-of-leaky-abstractions"
 }

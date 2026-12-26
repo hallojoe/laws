@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Not knowing how long you'll keep skiing, rent until the rentals equal the purchase price, then buy.",
+  "statement": "When usage duration is unknown, rent until reaching a purchase-cost threshold, then buy if continued use is needed in the classical fixed-cost model.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-89f6b59422e34c16",
-    "src-187b142fbbdb9a09"
+    "src-187b142fbbdb9a09",
+    "src-56e67a1faa17311d"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ski-rental-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The ski-rental problem models a rent-or-buy decision when future duration is unknown. A classic deterministic online strategy rents until the cumulative rental cost reaches the purchase threshold, then buys if continued use is needed.",
+  "mechanism": [
+    "Renting avoids a large up-front cost for short durations.",
+    "Buying caps future cost, while delaying purchase can pay both rental and acquisition costs."
+  ],
+  "examples": [
+    {
+      "title": "Ski equipment",
+      "description": "With rent 10 per day and purchase 100, a threshold strategy avoids immediate purchase for brief trips."
+    },
+    {
+      "title": "Compute capacity",
+      "description": "For a simplified usage commitment, compare ongoing rental costs with a fixed purchase price when demand duration is unknown."
+    }
+  ],
+  "limitations": [
+    "Classical competitive guarantees assume fixed costs and no resale, financing, maintenance or uncertain prices.",
+    "Predicted duration, switching costs and randomized strategies can change optimal decisions."
+  ],
+  "applications": [
+    "Compare a threshold strategy with hindsight-optimal cost under clear assumptions."
+  ],
+  "questions": [
+    "At what accumulated rental cost does committing become reasonable?"
+  ],
+  "formula": {
+    "notation": "Threshold ≈ B/r",
+    "description": "Purchase price B divided by per-period rent r. Discrete and continuous versions differ in exact timing and competitive bounds."
+  },
+  "visualizationId": "software-the-ski-rental-problem"
 }

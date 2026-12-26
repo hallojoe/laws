@@ -60,5 +60,30 @@
     "status": "draft",
     "language": "en"
   },
-  "summary": "Designs often mirror the communication boundaries of the teams that create them."
+  "summary": "Conway's law observes that communication patterns in an organization tend to shape the interfaces and boundaries of the systems it builds. Architecture and team structure can reinforce one another over time.",
+  "mechanism": [
+    "Frequent communication makes tightly coupled decisions easier inside a group than between groups.",
+    "Organizational ownership and incentives shape integration boundaries."
+  ],
+  "examples": [
+    {
+      "title": "Separate frontend/backend teams",
+      "description": "A feature split across departments requires a formal API handoff, reflecting the communication boundary."
+    },
+    {
+      "title": "Product teams",
+      "description": "Cross-functional teams owning an entire feature can choose interfaces aligned with customer workflows."
+    }
+  ],
+  "limitations": [
+    "Team structure influences architecture rather than determining it absolutely.",
+    "Shared platforms, effective cross-team coordination and deliberate architecture can overcome existing boundaries."
+  ],
+  "applications": [
+    "Compare desired service boundaries with team ownership and communication."
+  ],
+  "questions": [
+    "Which architectural dependency requires a repeated organizational handoff?"
+  ],
+  "visualizationId": "software-conways-law"
 }

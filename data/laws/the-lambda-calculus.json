@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lambda-calculus/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lambda calculus is a small formal system for describing computation through variables, function abstraction and application. Untyped lambda calculus is computationally equivalent to Turing machines.",
+  "mechanism": [
+    "Functions can be represented as expressions with bound variables.",
+    "Beta reduction substitutes an argument into a function body, respecting variable scope."
+  ],
+  "examples": [
+    {
+      "title": "Function application",
+      "description": "Applying λx.x to a value returns that value: substitute the supplied argument for the bound occurrence of x in the body."
+    },
+    {
+      "title": "Higher-order operation",
+      "description": "A function taking another function can express reusable transformations such as applying it twice."
+    }
+  ],
+  "limitations": [
+    "Untyped lambda expressions need not normalize; evaluation strategy matters.",
+    "Typed variants have different expressive power and termination properties."
+  ],
+  "applications": [
+    "Understand function composition, lexical scoping and computation semantics."
+  ],
+  "questions": [
+    "Which variables are bound, and which are free in the expression?"
+  ],
+  "visualizationId": "software-the-lambda-calculus"
 }

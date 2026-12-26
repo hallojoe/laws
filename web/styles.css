@@ -1,5 +1,6 @@
 :root {
   color-scheme: light;
+  font-size:16px; /* desktop reading base */
   --bg:#f8f6ef;--surface:#fffdf8;--surface-2:#efede4;--ink:#203b33;--text:#34473f;--muted:#66746d;--line:#deded3;
   --green:#245344;--green-2:#356955;--accent:#bb8b52;--accent-ink:#8f5d2d;--warm:#f0e2c7;--shadow:0 10px 38px #203b330b;
   --sans:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:Georgia,"Times New Roman",serif;
@@ -9,7 +10,7 @@
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#141d1b;--surface:#1d2925;--surface-2:#25332d;--ink:#f0eee3;--text:#d9ded5;--muted:#a6b4aa;--line:#394940;--green:#9dc9ae;--green-2:#b2d8be;--accent:#d8af76;--accent-ink:#e0b583;--warm:#423a2b;--shadow:0 8px 32px #0002}}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);min-width:320px}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 var(--sans);min-width:320px}
 a{color:inherit;text-decoration:none}
 button,input,select{font:inherit}
 button,select{cursor:pointer}
@@ -394,3 +395,16 @@ h1+p,h2+p,h3+p{margin-top:12px}
 @media(max-width:850px){.tech-diagram{grid-template-columns:1fr}}
 @media(max-width:500px){.tech-chart{padding:9px 4px 8px}.tech-chart canvas{height:238px}.tech-metric{padding:11px}.tech-visual{padding:18px}.tech-diagram-card{padding:12px}}
 @media(prefers-reduced-motion:reduce){.tech-bar-track>span{transition:none}}
+
+/* Responsive typography: reading text uses the 16px desktop root.
+   Compact UI remains subordinate, with comfortable form controls on touch devices. */
+.small,.text-link,.breadcrumb,.notice,.meta-list dd,.relation-item small,.footer-links,.footer-inner p{font-size:.875rem}
+.law-card p,.collection-body p,.domain-tile strong,.tech-diagram-card p,.contribution-steps p,.contribution-guidelines{font-size:.9375rem}
+.field label,.stat-label,.tech-control label,.contribution-submit>small{font-size:.8125rem}
+.button,.field select,.field input,.graph-search input,.pagination button{font-size:.875rem}
+.button.small-button,.results-bar select,.collection-footer,.law-card .card-foot,.domain-tile small,.stat small{font-size:.8125rem}
+.nav-link{font-size:.875rem}
+.tech-metric .stat-label,.tech-legend{font-size:.8125rem}
+.issue-preview pre{font-size:.875rem}
+@media(max-width:1100px){:root{font-size:15.5px}.nav-link{font-size:.8125rem}}
+@media(max-width:600px){:root{font-size:15px}.field input,.field select,.graph-search input,#contribution-form input,#contribution-form select,#contribution-form textarea,.hero-search input,#library-query{font-size:16px}}

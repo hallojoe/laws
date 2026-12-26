@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-end-to-end-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The end-to-end principle argues that functions requiring knowledge of application-level semantics are often best guaranteed at the endpoints. Lower layers may still provide partial support for performance or reliability.",
+  "mechanism": [
+    "Intermediate layers cannot always verify that the application achieved its intended result.",
+    "Endpoint checks can validate the actual object or transaction the user cares about."
+  ],
+  "examples": [
+    {
+      "title": "File transfer",
+      "description": "Link-level error checks help transport, but the receiving application verifies the complete file against an expected digest."
+    },
+    {
+      "title": "Payment submission",
+      "description": "Reliable message delivery alone cannot ensure a charge occurred exactly once; application identifiers and reconciliation protect the transaction."
+    }
+  ],
+  "limitations": [
+    "It is an architectural argument, not a prohibition on lower-layer reliability or security.",
+    "Performance, policy and shared infrastructure may justify intermediary functions."
+  ],
+  "applications": [
+    "Place correctness checks at the boundary that understands success."
+  ],
+  "questions": [
+    "Which layer can actually verify the user's intended outcome?"
+  ],
+  "visualizationId": "software-the-end-to-end-principle"
 }

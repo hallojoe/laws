@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-14d997487452027a",
-    "src-d5c1a36b5c269221"
+    "src-d5c1a36b5c269221",
+    "src-f8c0f85fa36b50fc"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/heaps-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Heaps's law models the growth of distinct vocabulary as a text collection grows. Typically, adding more tokens yields new terms at a diminishing rate; the parameters are fitted to a particular corpus.",
+  "mechanism": [
+    "Common words recur frequently, while rare words appear as text accumulates.",
+    "A sublinear power law approximates vocabulary growth over a suitable range."
+  ],
+  "examples": [
+    {
+      "title": "Search index",
+      "description": "A larger news archive adds fewer new distinct words per thousand tokens than its initial sample."
+    },
+    {
+      "title": "Language corpus",
+      "description": "A mixed-domain collection may grow vocabulary faster than a tightly focused manual collection."
+    }
+  ],
+  "limitations": [
+    "Parameters depend on language, tokenization and corpus composition.",
+    "The empirical power law need not hold for tiny samples, finite vocabularies or extrapolation."
+  ],
+  "applications": [
+    "Estimate dictionary size and index growth using observed corpus data."
+  ],
+  "questions": [
+    "How does changing tokenization affect the fitted growth curve?"
+  ],
+  "formula": {
+    "notation": "V(N) = K N^β",
+    "description": "V is estimated distinct vocabulary, N total tokens; K and β are fitted to the corpus, typically with β between 0 and 1."
+  },
+  "visualizationId": "software-heaps-law"
 }

@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kolmogorov-complexity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kolmogorov complexity measures the length of the shortest program on a fixed universal description system that produces a particular finite object. It formalizes information as description length rather than observed frequency.",
+  "mechanism": [
+    "Regular structures admit short algorithmic descriptions.",
+    "Universality makes alternative reference languages differ by at most an additive constant in the usual model."
+  ],
+  "examples": [
+    {
+      "title": "Repeated sequence",
+      "description": "A thousand repetitions of 01 can be described by a short loop rather than listing every bit."
+    },
+    {
+      "title": "Irregular string",
+      "description": "A string without a substantially shorter effective description has high complexity relative to its length."
+    }
+  ],
+  "limitations": [
+    "Exact Kolmogorov complexity is not computable in general.",
+    "Finite values depend on the chosen description system; practical compressors provide upper bounds, not exact answers."
+  ],
+  "applications": [
+    "Use description length as a conceptual guide to compression and model selection."
+  ],
+  "questions": [
+    "What regularity allows a shorter description?"
+  ],
+  "visualizationId": "software-kolmogorov-complexity"
 }

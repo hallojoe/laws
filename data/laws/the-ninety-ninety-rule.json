@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ninety-ninety-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This humorous software aphorism highlights that finishing the last apparent fraction of a project can demand disproportionate time because integration, refinement and release work are underestimated.",
+  "mechanism": [
+    "Visible feature implementation makes progress seem more complete than it is.",
+    "Testing, deployment, compatibility and edge cases reveal hidden remaining work."
+  ],
+  "examples": [
+    {
+      "title": "Prototype",
+      "description": "A feature demonstration appears nearly complete but still lacks validation, accessibility and recovery paths."
+    },
+    {
+      "title": "Release",
+      "description": "The code is written, yet integration failures and deployment readiness take another substantial iteration."
+    }
+  ],
+  "limitations": [
+    "The two ninety-percent figures are a joke, not measured percentages or literal estimates.",
+    "Clear definitions of done and incremental integration can reduce late surprises."
+  ],
+  "applications": [
+    "Measure completion using working, tested and releasable outcomes."
+  ],
+  "questions": [
+    "What necessary work is absent from the current percentage-complete estimate?"
+  ],
+  "visualizationId": "software-the-ninety-ninety-rule"
 }

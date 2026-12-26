@@ -6,7 +6,7 @@ A structured, extensible catalog of named laws, principles, effects, paradoxes, 
 
 ## Website v1.1
 
-The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and a fully expanded technology collection.
+The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology and software collections.
 
 Build and serve the site locally with Node.js 22+:
 
@@ -16,6 +16,10 @@ npm run serve:site
 ```
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Software collection enrichment
+
+All 73 concepts tagged Software now include substantive editorial-draft explanations, mechanisms, at least two contextual examples, limitations, practical applications and reflection questions. The two existing experiments (Brooks and Amdahl) remain; 14 new interactive models and 57 original conceptual illustrations are registered in `web/software-visuals.mjs` and rendered using the shared teaching-visual component. Model assumptions are explicit; the visualizations are not evidence of empirical effects. Original references and provenance remain intact, and new supporting citations are added selectively. The website reading base is 16px on desktop, 15.5px at widths up to 1100px, and 15px at widths up to 600px; small-screen form input text remains 16px.
 
 ### Technology collection enrichment
 

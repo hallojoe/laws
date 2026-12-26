@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Given two groups ranking each other, you can always pair them so no two would rather abandon their partners for each other.",
+  "statement": "Under the classical two-sided preference model, a stable matching exists with no mutually preferred blocking pair.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stable-marriage-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Stable matching seeks a pairing between two groups with preferences such that no unmatched pair would both prefer each other to their assigned partners. Deferred acceptance is a constructive solution under the classical assumptions.",
+  "mechanism": [
+    "Proposers approach their preferred acceptable partners in order.",
+    "Receivers tentatively retain their preferred proposal and reject worse ones until the process ends."
+  ],
+  "examples": [
+    {
+      "title": "Intern placements",
+      "description": "Applicants and placements rank one another; a stable match rules out mutually preferred blocking pairs in the model."
+    },
+    {
+      "title": "Toy matching",
+      "description": "If A prefers Y to X and Y prefers A to its current match, A and Y form a blocking pair."
+    }
+  ],
+  "limitations": [
+    "Stable does not mean maximum total satisfaction or equal outcomes.",
+    "The classical algorithm is proposer-optimal among stable matchings, under its preference assumptions; real markets can have richer constraints."
+  ],
+  "applications": [
+    "Model preferences and eligibility explicitly when allocating bilateral matches."
+  ],
+  "questions": [
+    "Does any unmatched pair mutually prefer one another?"
+  ],
+  "visualizationId": "software-the-stable-marriage-problem"
 }

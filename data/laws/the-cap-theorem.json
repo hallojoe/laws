@@ -11,7 +11,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "When the network splits, a distributed store must choose between staying consistent and staying available.",
+  "statement": "During a network partition, a distributed system cannot guarantee both linearizable consistency and availability for every request to a nonfailed node.",
   "origin": {
     "year": 2002,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cap-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The CAP theorem formalizes a distributed-system trade-off: during a network partition, a system cannot simultaneously guarantee linearizable consistency and availability as formally defined. It is not a permanent choose-any-two menu.",
+  "mechanism": [
+    "When replicas cannot exchange messages, they cannot know whether a remote write has completed.",
+    "Waiting can preserve a single consistent history, while answering independently can violate it."
+  ],
+  "examples": [
+    {
+      "title": "Inventory replicas",
+      "description": "Two disconnected warehouses cannot both guarantee the same immediately consistent stock state while answering all requests."
+    },
+    {
+      "title": "Read-only partition",
+      "description": "A replica may reject reads it cannot safely serve rather than expose potentially stale data."
+    }
+  ],
+  "limitations": [
+    "Consistency here means atomic consistency (linearizability), not every notion of correctness.",
+    "Availability is a formal guarantee for requests to nonfailed nodes; real systems can make operation-specific choices."
+  ],
+  "applications": [
+    "Specify behavior for each operation during a partition."
+  ],
+  "questions": [
+    "Would this operation rather wait or risk divergent state?"
+  ],
+  "visualizationId": "software-the-cap-theorem"
 }

@@ -18,9 +18,11 @@
     "problem-solving"
   ],
   "statement": "A problem that appears technical may have important human causes.",
-  "summary": "Diagnosing a situation requires attention to communication, incentives, expectations and stakeholders, not only technical details.",
+  "summary": "Weinberg's consulting maxim highlights that apparently technical problems often have important human causes, such as incentives, roles, expectations and communication. A technical fix may fail when it leaves the underlying organizational dynamics unchanged.",
   "limitations": [
-    "Some problems really are predominantly technical; the saying is a heuristic."
+    "Some problems really are predominantly technical; the saying is a heuristic.",
+    "Human causes must be investigated rather than assumed; some problems really are predominantly technical.",
+    "The maxim is a diagnostic heuristic, not a proof of universal human causation."
   ],
   "origin": {
     "year": 1985,
@@ -48,5 +50,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "People respond to incentives, decision rights and responsibilities that shape technical behavior.",
+    "Unclear ownership and mismatched expectations can repeatedly generate defects even after tooling changes."
+  ],
+  "examples": [
+    {
+      "title": "Slow release",
+      "description": "Replacing a build tool does not solve weeks of delay if reviewers have no assigned responsibility and conflicting priorities."
+    },
+    {
+      "title": "Repeated incident",
+      "description": "A service's recurring failures reflect unclear handover and training as well as a fragile technical implementation."
+    }
+  ],
+  "applications": [
+    "Investigate the technical mechanism alongside ownership, expectations and incentives."
+  ],
+  "questions": [
+    "Which human or organizational condition allows this problem to recur?"
+  ],
+  "visualizationId": "software-weinbergs-second-law-of-consulting"
 }

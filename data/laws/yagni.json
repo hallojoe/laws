@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/yagni/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "You aren't gonna need it discourages implementing speculative functionality before a concrete requirement exists. Deferral preserves feedback and avoids maintaining code that might never deliver value.",
+  "mechanism": [
+    "Predictions about future use can be wrong, making speculative work wasteful.",
+    "Unused abstractions still require testing, maintenance and compatibility decisions."
+  ],
+  "examples": [
+    {
+      "title": "Plugin system",
+      "description": "A team supports one proven integration before implementing a universal extension framework nobody has requested."
+    },
+    {
+      "title": "Configuration",
+      "description": "A service uses one clear deployment configuration instead of building a general rules engine for hypothetical cases."
+    }
+  ],
+  "limitations": [
+    "Prudent preparation for known constraints, safety and costly irreversible decisions is still necessary.",
+    "Deferral is valuable only if later change remains reasonably affordable."
+  ],
+  "applications": [
+    "Build current needs cleanly and revisit generalization when evidence arrives."
+  ],
+  "questions": [
+    "What actual requirement justifies implementing this capability now?"
+  ],
+  "visualizationId": "software-yagni"
 }

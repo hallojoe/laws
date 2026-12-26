@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wirths-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wirth's observation is that software's resource demands can increase quickly enough to consume gains from faster hardware. Feature growth, abstraction layers and larger workloads can make perceived performance improve less than hardware specifications suggest.",
+  "mechanism": [
+    "Added features and generality can increase instructions, memory and startup work.",
+    "Hardware improvements can weaken incentives to remove inefficient paths."
+  ],
+  "examples": [
+    {
+      "title": "Desktop application",
+      "description": "A new computer runs an updated application no faster because startup now loads many more services."
+    },
+    {
+      "title": "Web product",
+      "description": "A faster device still feels slow when increased script execution and network requirements delay interaction."
+    }
+  ],
+  "limitations": [
+    "It is a provocative historical observation, not a universal rate law.",
+    "Software may also become much faster through better algorithms, engineering or reduced workloads."
+  ],
+  "applications": [
+    "Measure user-perceived performance and resource growth across versions."
+  ],
+  "questions": [
+    "What portion of hardware improvement has been consumed by added work?"
+  ],
+  "visualizationId": "software-wirths-law"
 }

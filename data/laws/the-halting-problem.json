@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-halting-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The halting problem asks whether an arbitrary program eventually stops on a specified input. No general algorithm can always terminate and answer correctly for every program-input pair.",
+  "mechanism": [
+    "Programs can encode computations of arbitrary complexity.",
+    "Self-reference constructs a contradiction from a hypothetical universal halting decider."
+  ],
+  "examples": [
+    {
+      "title": "Finite loop",
+      "description": "A simple loop counting to ten is easy to prove terminating: an integer counter increases on each iteration until its fixed bound."
+    },
+    {
+      "title": "General analyzer",
+      "description": "A tool that promises to classify termination of every possible program without uncertainty cannot fulfill that promise."
+    }
+  ],
+  "limitations": [
+    "Many individual programs and restricted languages have provable termination.",
+    "Timeouts and static analyses are useful but cannot solve the unrestricted problem exactly."
+  ],
+  "applications": [
+    "Use termination proofs or bounded execution where guarantees are needed."
+  ],
+  "questions": [
+    "Are we solving a restricted case or claiming a universal decider?"
+  ],
+  "visualizationId": "software-the-halting-problem"
 }

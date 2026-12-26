@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Boolean satisfiability is NP-complete, so every problem whose answer is easy to check reduces to it.",
+  "statement": "Boolean satisfiability is NP-complete: every decision problem in NP polynomial-time reduces to SAT.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-2a11d09712d2a6f9",
-    "src-957b2914a62f9d92"
+    "src-957b2914a62f9d92",
+    "src-2868eddc084874a0"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cook-levin-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Cook–Levin theorem establishes that Boolean satisfiability is NP-complete. Every decision problem in NP can be transformed into a SAT instance in polynomial time, making SAT a central representative of verifiable-search complexity.",
+  "mechanism": [
+    "A polynomial-time nondeterministic computation can be encoded as Boolean constraints.",
+    "A satisfying assignment certifies a valid accepting computation."
+  ],
+  "examples": [
+    {
+      "title": "Scheduling",
+      "description": "Encode assignments and constraints as Boolean variables; a satisfying assignment yields a valid schedule for an appropriately modeled decision problem."
+    },
+    {
+      "title": "Logic circuit",
+      "description": "Checking whether a circuit has an input making its output true becomes a satisfiability problem."
+    }
+  ],
+  "limitations": [
+    "NP-completeness does not prove that polynomial-time algorithms are impossible.",
+    "A reduction can add substantial overhead; practical SAT solvers often succeed on structured instances."
+  ],
+  "applications": [
+    "Recognize NP-complete search problems and consider SAT encodings."
+  ],
+  "questions": [
+    "Which choices and verification conditions can be expressed as Boolean constraints?"
+  ],
+  "visualizationId": "software-the-cook-levin-theorem"
 }

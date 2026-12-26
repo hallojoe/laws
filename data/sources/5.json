@@ -469,6 +469,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-56e67a1faa17311d",
+    "citation": "Carnegie Mellon University, 15-850 lecture notes (2020), The Ski Rental Problem: Rent or Buy?",
+    "url": "https://www.cs.cmu.edu/~15850/notes/cmu850-f20.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-56fa0f349b024aea",
     "citation": "Mendelian inheritance, Wikipedia. — the laws of segregation, independent assortment, and dominance, and their extensions and exceptions.",
     "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance",
@@ -929,6 +936,13 @@
     "url": "https://www.chesterton.org/taking-a-fence-down/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-5e32d8a05befacb1",
+    "citation": "MacKenzie, I. S. (1992). Fitts' Law as a Research and Design Tool in Human-Computer Interaction. Human–Computer Interaction 7(1).",
+    "url": "https://www.yorku.ca/mack/hci1992.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-5ec807b96ecf5aef",

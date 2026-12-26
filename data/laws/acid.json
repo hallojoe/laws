@@ -9,7 +9,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "ACID is the set of atomicity, consistency, isolation, and durability properties that guarantee database transactions remain valid despite errors or failures.",
+  "statement": "ACID describes four transaction properties: atomicity, consistency, isolation and durability, under stated implementation and failure assumptions.",
   "origin": {
     "year": 1983,
     "yearPrecision": "reported",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-5d74b176124beeb4",
-    "src-94ce475eaa2bbbf4"
+    "src-94ce475eaa2bbbf4",
+    "src-6c903f16d7d273b6"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/acid/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "ACID groups four transaction guarantees: all-or-nothing effects, preservation of declared invariants, appropriate isolation from concurrent work, and persistence after commit. It helps programmers reason about a transaction as a unit rather than individual writes.",
+  "mechanism": [
+    "Atomicity groups dependent writes and rolls back incomplete transactions.",
+    "Concurrency control and recovery protocols isolate transactions and preserve committed changes."
+  ],
+  "examples": [
+    {
+      "title": "Bank transfer",
+      "description": "The debit and credit commit together or both are undone; a constraint can prevent a negative balance."
+    },
+    {
+      "title": "Inventory",
+      "description": "Two buyers competing for the last item require suitable isolation or locking so they cannot both reserve it."
+    }
+  ],
+  "limitations": [
+    "Consistency depends on correctly specified constraints and application logic.",
+    "Isolation levels differ; durability depends on storage and failure assumptions."
+  ],
+  "applications": [
+    "Choose isolation and recovery guarantees explicitly for each workflow."
+  ],
+  "questions": [
+    "Which invariant would break if a transaction stopped midway?"
+  ],
+  "visualizationId": "software-acid"
 }

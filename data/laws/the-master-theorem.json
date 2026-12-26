@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-1787a4643b4cc842",
-    "src-aa4610b95a3ee0b3"
+    "src-aa4610b95a3ee0b3",
+    "src-8baa0616ac5cff8b"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-master-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The master theorem provides asymptotic bounds for many recurrences of the form T(n)=aT(n/b)+f(n), common in divide-and-conquer algorithms. It compares recursion growth with the work done outside recursive calls.",
+  "mechanism": [
+    "Subproblem count and shrinkage determine the recursion-tree growth rate n",
+    "(log_b a).",
+    "Comparing f(n) against that rate gives standard asymptotic cases under their conditions."
+  ],
+  "examples": [
+    {
+      "title": "Merge sort",
+      "description": "T(n)=2T(n/2)+Θ(n) yields Θ(n log n), since each of log n levels performs linear total work."
+    },
+    {
+      "title": "Binary search",
+      "description": "T(n)=T(n/2)+Θ(1) yields Θ(log n), since work is constant at each level."
+    }
+  ],
+  "limitations": [
+    "Requires the recurrence structure and relevant growth and regularity conditions.",
+    "Unequal subproblem sizes or functions outside the standard cases may require other methods."
+  ],
+  "applications": [
+    "Analyze divide-and-conquer costs using a recursion tree before applying the theorem."
+  ],
+  "questions": [
+    "Does the recurrence actually match the theorem's hypotheses?"
+  ],
+  "formula": {
+    "notation": "T(n) = aT(n/b) + f(n)",
+    "description": "Compare f(n) to n^(log_b a), with the regularity and growth hypotheses of the relevant case."
+  },
+  "visualizationId": "software-the-master-theorem"
 }

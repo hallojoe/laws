@@ -12,7 +12,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "Give a computer strictly more time and it can solve strictly more problems.",
+  "statement": "Under suitable time-constructibility and growth-separation conditions, a larger time bound permits decision problems that cannot be solved within a smaller bound.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-time-hierarchy-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Time hierarchy theorems show that sufficiently larger time bounds allow some decision problems to be solved that cannot be solved within smaller bounds, under appropriate time-constructibility and separation assumptions.",
+  "mechanism": [
+    "Simulation and diagonalization produce a language differing from all machines within the smaller bound.",
+    "The larger time budget accommodates the overhead of that construction."
+  ],
+  "examples": [
+    {
+      "title": "Complexity classes",
+      "description": "A standard deterministic result implies that quadratic and sufficiently larger polynomial time classes are genuinely separated in the relevant model."
+    },
+    {
+      "title": "Algorithm budget",
+      "description": "A larger asymptotic time limit can expand what a computation can decide, rather than merely speeding up an existing computation."
+    }
+  ],
+  "limitations": [
+    "The theorem requires suitable constructible bounds and adequate growth separation, not any tiny increase.",
+    "It does not prove P≠NP or classify a chosen practical problem."
+  ],
+  "applications": [
+    "Distinguish hierarchy results about classes from lower bounds for specific problems."
+  ],
+  "questions": [
+    "What simulation overhead is allowed by the larger bound?"
+  ],
+  "visualizationId": "software-the-time-hierarchy-theorem"
 }

@@ -45,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/byzantine-fault-tolerance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Byzantine fault tolerance concerns distributed protocols that maintain specified guarantees despite participants behaving arbitrarily, including sending contradictory messages. Unlike crash faults, faulty participants may appear active and inconsistent.",
+  "mechanism": [
+    "Voting and intersecting quorums prevent conflicting decisions under a fault bound.",
+    "Authentication and communication assumptions determine which agreement protocols are possible."
+  ],
+  "examples": [
+    {
+      "title": "Replicated ledger",
+      "description": "Correct replicas compare proposals and accept a decision only when the protocol's quorum requirement is satisfied."
+    },
+    {
+      "title": "Sensor network",
+      "description": "A controller uses a fault-tolerant agreement protocol when one node reports incompatible readings to different peers."
+    }
+  ],
+  "limitations": [
+    "The familiar 3f+1 bound belongs to particular Byzantine agreement models, not every possible protocol.",
+    "Safety and liveness depend on timing, authentication and fault assumptions."
+  ],
+  "applications": [
+    "Document fault models, quorum sizes and recovery assumptions."
+  ],
+  "questions": [
+    "How many nodes may disagree before the guarantee disappears?"
+  ],
+  "formula": {
+    "notation": "n = 3f + 1; q = 2f + 1",
+    "description": "Common BFT quorum configuration tolerating f arbitrary faults under appropriate protocol and failure assumptions; intersection at least f+1."
+  },
+  "visualizationId": "software-byzantine-fault-tolerance"
 }

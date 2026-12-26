@@ -58,12 +58,34 @@
     "status": "draft",
     "language": "en"
   },
-  "summary": "The unaccelerated portion of a fixed workload constrains the speedup achievable by parallelization.",
+  "summary": "Amdahl's law bounds the speedup of a fixed workload when only part of its execution can be accelerated. The unchanged fraction eventually dominates total runtime, even as the accelerated part becomes extremely fast.",
   "limitations": [
-    "Assumes a fixed workload and ideal parallel acceleration with no additional overhead."
+    "Assumes a fixed workload and ideal parallel acceleration with no additional overhead.",
+    "Assumes a fixed workload and ideal parallelization; overhead can lower speedup.",
+    "Scaled workloads can exhibit different behavior, as in Gustafson's law."
   ],
   "formula": {
     "notation": "S(N)=1/[(1−P)+P/N]",
     "description": "P is the parallelizable fraction of the original execution time and N is the number of processors."
-  }
+  },
+  "mechanism": [
+    "Split baseline execution time into serial and parallelizable fractions.",
+    "Divide only the parallelizable time by the number of ideal processors."
+  ],
+  "examples": [
+    {
+      "title": "Video rendering",
+      "description": "If 90% of a job parallelizes perfectly, ten processors reduce normalized runtime to 0.19, about 5.26 times faster."
+    },
+    {
+      "title": "Database query",
+      "description": "Making a scan ten times faster barely helps when most of the query time is spent waiting on an unchanged network call."
+    }
+  ],
+  "applications": [
+    "Profile total wall-clock time before adding cores."
+  ],
+  "questions": [
+    "Which remaining serial stage now dominates?"
+  ]
 }

@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/zawinskis-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Zawinski's humorous law suggests that programs often grow in scope until they acquire functions far from their original purpose, famously illustrated by email. It reflects pressure toward feature convergence rather than an inevitable endpoint.",
+  "mechanism": [
+    "Successful products attract feature requests that broaden their purpose.",
+    "Competitive and integration pressures encourage existing tools to absorb adjacent workflows."
+  ],
+  "examples": [
+    {
+      "title": "Editor expansion",
+      "description": "A text editor gains collaboration, messaging and task management until its original editing workflow is only one part of the product."
+    },
+    {
+      "title": "Project dashboard",
+      "description": "A simple status board adds document editing and communication features as users request an all-in-one workspace."
+    }
+  ],
+  "limitations": [
+    "Not every tool expands; focused products can be successful through interoperability.",
+    "The email example is satirical, not a literal requirement or measurable prediction."
+  ],
+  "applications": [
+    "Evaluate feature requests against product purpose and integration alternatives."
+  ],
+  "questions": [
+    "Would this adjacent feature work better through an integration?"
+  ],
+  "visualizationId": "software-zawinskis-law"
 }

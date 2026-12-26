@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-turing-machine/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A Turing machine is a formal model of computation using a tape of symbols, a movable head, finite control states and transition rules. It characterizes what can be computed mechanically rather than how real computers are physically built.",
+  "mechanism": [
+    "Each step reads and writes a symbol, changes state and moves the head according to a finite rule.",
+    "Potentially unbounded tape supplies memory for arbitrarily large finite computations."
+  ],
+  "examples": [
+    {
+      "title": "Unary increment",
+      "description": "A simple machine scans past a string of tally marks and writes another mark."
+    },
+    {
+      "title": "Universal simulation",
+      "description": "A universal Turing machine can interpret an encoded machine together with its input."
+    }
+  ],
+  "limitations": [
+    "The tape and runtime are idealizations; real hardware has finite resources.",
+    "Equivalent computational models can have very different efficiency and programming convenience."
+  ],
+  "applications": [
+    "Reason from precise computation rules when studying decidability and complexity."
+  ],
+  "questions": [
+    "What information must reside on the tape versus in finite control?"
+  ],
+  "visualizationId": "software-the-turing-machine"
 }

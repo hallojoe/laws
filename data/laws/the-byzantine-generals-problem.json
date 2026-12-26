@@ -9,7 +9,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "A system can reach agreement despite traitors only if fewer than a third of its members are faithless.",
+  "statement": "Under the classical oral-message assumptions, Byzantine agreement is possible precisely when more than two-thirds of participants are correct.",
   "origin": {
     "year": 1982,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-byzantine-generals-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This thought experiment expresses the difficulty of distributed agreement when some participants can communicate contradictory information. Correct participants must reach a consistent decision despite faulty peers within a specified model.",
+  "mechanism": [
+    "A faulty participant may report different values to different peers.",
+    "Agreement requires enough redundant information and suitable assumptions about messages and faults."
+  ],
+  "examples": [
+    {
+      "title": "Replicated configuration",
+      "description": "One faulty server sends two different values; correct servers need a protocol preventing conflicting accepted decisions."
+    },
+    {
+      "title": "Sensor reports",
+      "description": "Several controllers compare reports and apply a fault model before agreeing on a shared reading."
+    }
+  ],
+  "limitations": [
+    "Specific impossibility and solvability bounds depend on timing and authentication assumptions.",
+    "The classic oral-message model needs more than two-thirds correct participants; signed messages change the result."
+  ],
+  "applications": [
+    "Distinguish arbitrary faults from processes that merely stop responding."
+  ],
+  "questions": [
+    "Can correct replicas agree when a faulty peer tells each a different story?"
+  ],
+  "visualizationId": "software-the-byzantine-generals-problem"
 }

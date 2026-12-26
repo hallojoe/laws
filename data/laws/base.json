@@ -9,7 +9,7 @@
     "software"
   ],
   "themes": [],
-  "statement": "BASE trades ACID's strict consistency for a basically-available, soft-state system that becomes consistent only eventually.",
+  "statement": "BASE emphasizes basic availability, soft state and eventual consistency when immediate global agreement is not required.",
   "origin": {
     "year": 2008,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/base/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "BASE describes a distributed-data design style emphasizing basic availability, evolving soft state, and eventual convergence rather than immediate global agreement. It is useful when temporary divergence is acceptable.",
+  "mechanism": [
+    "Replicas acknowledge some operations without synchronizing every copy.",
+    "Asynchronous propagation and conflict handling reconcile changes after disruptions."
+  ],
+  "examples": [
+    {
+      "title": "Product likes",
+      "description": "A like appears immediately at one replica and eventually updates totals elsewhere."
+    },
+    {
+      "title": "Catalog cache",
+      "description": "A shopper briefly sees an older description until a refreshed item arrives."
+    }
+  ],
+  "limitations": [
+    "Convergence assumes updates can propagate and conflicts are resolved; it need not have a fixed deadline.",
+    "BASE is not the opposite of every ACID guarantee; systems can combine transactional and eventual components."
+  ],
+  "applications": [
+    "Identify which data may be stale and which invariants require stronger guarantees."
+  ],
+  "questions": [
+    "What should a user see while replicas disagree?"
+  ],
+  "visualizationId": "software-base"
 }

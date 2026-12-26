@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/linuss-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Linus's law proposes that a broad group of capable reviewers can make defects easier to discover and diagnose. Diversity of environments, expertise and perspectives expands the set of scenarios tested.",
+  "mechanism": [
+    "Independent reviewers challenge assumptions and observe different failures.",
+    "Public, reproducible reports and responsive maintainers help turn discovery into fixes."
+  ],
+  "examples": [
+    {
+      "title": "Open-source library",
+      "description": "Users on different operating systems expose a portability defect missed by the core team."
+    },
+    {
+      "title": "Code review",
+      "description": "A specialist recognizes a concurrency flaw while another reviewer spots an accessibility regression."
+    }
+  ],
+  "limitations": [
+    "Many passive observers do not guarantee useful review.",
+    "Subtle defects may require deep expertise, tooling, incentives and maintainership."
+  ],
+  "applications": [
+    "Create reproducible tests and make reviews actionable."
+  ],
+  "questions": [
+    "Which missing perspective would most improve defect detection?"
+  ],
+  "visualizationId": "software-linuss-law"
 }

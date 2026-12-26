@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hyrums-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hyrum's law describes the risk that, with enough users, observable behavior beyond a documented interface becomes an unofficial dependency. A compatible change may therefore break real callers.",
+  "mechanism": [
+    "Consumers notice behavior such as ordering, timing and error handling.",
+    "A large caller population raises the chance that somebody relies on an undocumented detail."
+  ],
+  "examples": [
+    {
+      "title": "API list order",
+      "description": "Clients implicitly depend on alphabetical ordering even though an endpoint promises no particular order."
+    },
+    {
+      "title": "Error text",
+      "description": "A script parses a message intended for humans, and a harmless rewording breaks the automation."
+    }
+  ],
+  "limitations": [
+    "Not every observable behavior will actually be depended on.",
+    "Controlled consumers, explicit contracts, telemetry and compatibility boundaries can reduce risk."
+  ],
+  "applications": [
+    "Measure real dependency patterns before changing public behavior."
+  ],
+  "questions": [
+    "Which undocumented behavior would consumers notice immediately?"
+  ],
+  "visualizationId": "software-hyrums-law"
 }

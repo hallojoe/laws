@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/paxos/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Paxos is a family of consensus protocols that lets participants agree on a value despite certain crash failures and message delays. Its safety relies on intersecting majorities and carefully numbered proposals.",
+  "mechanism": [
+    "A proposer learns prior accepted values from a quorum before proposing safely.",
+    "Quorum intersection preserves an already chosen value across later proposals."
+  ],
+  "examples": [
+    {
+      "title": "Configuration store",
+      "description": "Replicas choose one version of a configuration even when requests arrive concurrently."
+    },
+    {
+      "title": "Leader failover",
+      "description": "A new proposer learns quorum state before attempting another proposal, avoiding contradiction of a chosen value."
+    }
+  ],
+  "limitations": [
+    "Classic Paxos handles crash faults rather than arbitrary Byzantine behavior.",
+    "Safety does not guarantee liveness under indefinite delay or perpetual proposer contention."
+  ],
+  "applications": [
+    "Use proven implementations and explicitly model quorum failure."
+  ],
+  "questions": [
+    "How can a subsequent proposer learn what an earlier quorum accepted?"
+  ],
+  "visualizationId": "software-paxos"
 }

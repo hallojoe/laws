@@ -53,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-demeter/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Law of Demeter recommends limiting an object's knowledge of other objects' internal structure. Instead of navigating a long chain of collaborators, a caller works through nearby objects or well-defined interfaces.",
+  "mechanism": [
+    "Deep navigation couples a caller to several implementation details.",
+    "Delegating intent to the responsible object can preserve internal flexibility."
+  ],
+  "examples": [
+    {
+      "title": "Order checkout",
+      "description": "Ask an order for its shipping destination rather than traverse customer, address book and default address internals."
+    },
+    {
+      "title": "Document rendering",
+      "description": "A document exposes its title instead of forcing the renderer to understand its metadata storage."
+    }
+  ],
+  "limitations": [
+    "A chain of fluent calls is not necessarily a violation; context and exposed contracts matter.",
+    "Excessive forwarding methods can add indirection without real decoupling."
+  ],
+  "applications": [
+    "Look for chains crossing ownership boundaries and expose meaningful operations."
+  ],
+  "questions": [
+    "Which internal structure would have to remain unchanged for this call to work?"
+  ],
+  "visualizationId": "software-the-law-of-demeter"
 }
