@@ -9,7 +9,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Widely publicized suicides, especially of celebrities, are followed by a measurable spike in copycat suicides using similar methods.",
+  "statement": "The Werther effect describes evidence of associations between certain kinds of prominent suicide reporting and subsequent suicide outcomes at population level; responsible communication can reduce risks.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a12d1edc93ef760e",
-    "src-09e7d4d36424a76d"
+    "src-09e7d4d36424a76d",
+    "src-fb2627e62f7c65ea",
+    "src-57833789318f3b9f"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-werther-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Named for a historical literary association, the concept is examined through population-level time-series research. Systematic reviews indicate that reporting style and prominence matter, while other types of reporting can support prevention, hope and help-seeking. Public-health guidance emphasizes careful, non-sensational reporting and information about support. Outcomes cannot be attributed to a single story or predicted for an individual.",
+  "mechanism": [
+    "Media coverage may interact with identification, social norms and existing vulnerability, but individual causes are complex.",
+    "Repeated or sensational portrayals can create concerning patterns of exposure.",
+    "Responsible reporting can emphasize recovery, prevention and access to support without sensationalizing individual deaths."
+  ],
+  "examples": [
+    {
+      "title": "Editorial review",
+      "description": "A newsroom reviews a sensitive article for accuracy, respectful language, non-sensational framing and information about obtaining support, following established professional guidance."
+    },
+    {
+      "title": "Population research",
+      "description": "A researcher compares aggregate trends across appropriately defined periods while accounting for seasonality, baseline changes and other events. The analysis does not identify individual causes."
+    }
+  ],
+  "limitations": [
+    "Population associations do not provide an individual risk prediction, a deterministic causal pathway or justification for stigmatizing people experiencing distress.",
+    "Studies vary by context and design; reporting on recovery and support can differ substantially from harmful portrayals."
+  ],
+  "applications": [
+    "Use established public-health guidance for responsible, prevention-oriented media reporting and avoid unnecessary detail or dramatization."
+  ],
+  "questions": [
+    "How can a newsroom discuss a serious public-health issue while foregrounding prevention, support and dignity?"
+  ],
+  "visualizationId": "media-the-werther-effect"
 }

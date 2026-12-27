@@ -5,13 +5,13 @@
   "aliases": [
     "Godwin's rule of Nazi analogies"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "As an online discussion grows longer, the probability of a comparison to Hitler or the Nazis approaches one.",
+  "statement": "Godwin's law is an internet-era aphorism suggesting that as online discussions become longer, a comparison involving Nazi Germany or Adolf Hitler becomes increasingly likely.",
   "origin": {
     "year": 1990,
     "yearPrecision": "reported",
@@ -24,14 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-c590ced95a7b6d13",
     "src-bf8dd7649d8dc562",
-    "src-3b499328b18136ba"
+    "src-3b499328b18136ba",
+    "src-5843d1953737fb1a"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/godwins-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mike Godwin introduced the statement as a counter-meme about poorly considered comparisons to Nazism or Hitler in early internet discussions. It draws attention to escalation and rote analogies, not a mathematical theorem about all conversations. The historical comparison itself may be relevant or irrelevant depending on evidence and context.",
+  "mechanism": [
+    "Longer discussions create more opportunities for repetitive or escalating rhetoric.",
+    "Strong analogies can substitute emotional association for a careful comparison.",
+    "Norms, moderation, participants and subject matter influence the actual likelihood."
+  ],
+  "examples": [
+    {
+      "title": "A toy repeated-event model",
+      "description": "If an abstract rhetorical event has a constant independent 5% chance in each fictional comment, its chance of occurring at least once in 20 comments is about 64.2%. This is mathematical illustration only."
+    },
+    {
+      "title": "A legitimate comparison",
+      "description": "A historical discussion may appropriately compare two documented institutions using primary evidence. The mere presence of a comparison does not show that an argument was lost or invalid."
+    }
+  ],
+  "limitations": [
+    "No universal per-comment probability, independence assumption or empirical convergence to one is established.",
+    "Historical comparisons can be necessary and well founded; automatic dismissal can obscure relevant context."
+  ],
+  "applications": [
+    "Evaluate whether an analogy identifies specific relevant similarities and differences rather than treating it as an automatic verdict."
+  ],
+  "questions": [
+    "What evidence would make a historical analogy informative rather than merely inflammatory?"
+  ],
+  "formula": {
+    "notation": "P(at least one event) = 1 − (1 − p)ⁿ",
+    "description": "Only for a fictional constant independent event probability p across n opportunities; not an estimated frequency of historical comparisons."
+  },
+  "visualizationId": "media-godwins-law"
 }

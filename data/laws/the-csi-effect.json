@@ -9,7 +9,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Watching forensic-science TV dramas is claimed to raise jurors' expectations for scientific evidence, though empirical support for this is weak and contested.",
+  "statement": "The CSI effect is the debated suggestion that forensic-science entertainment can shape expectations about evidence in criminal trials, including how viewers interpret the absence or presence of scientific evidence.",
   "origin": {
     "year": 2004,
     "yearPrecision": "reported",
@@ -17,13 +17,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-211fda9cb67b32da",
-    "src-2fc7f0610866b2c3"
+    "src-2fc7f0610866b2c3",
+    "src-7cf6db9ac6c452b1"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-csi-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The term arose from concern that dramatized portrayals of forensic technology create unrealistic expectations. Studies distinguish expectations for scientific evidence from changes in actual judgments; some find associations with expectations but weak or inconsistent evidence about verdicts. The effect is not a settled universal rule of judicial behavior.",
+  "mechanism": [
+    "Entertainment may compress time and uncertainty involved in interpreting scientific evidence.",
+    "Viewers may carry expectations about available technology into unfamiliar settings.",
+    "Actual reasoning also depends on evidence quality, instructions, prior beliefs and the particulars of the case."
+  ],
+  "examples": [
+    {
+      "title": "A fictional research vignette",
+      "description": "Participants read an invented dispute involving a damaged object. Some expect a scientific laboratory report, while others think the contemporaneous records already matter. Researchers measure expectations separately from judgments."
+    },
+    {
+      "title": "A conceptual distinction",
+      "description": "A viewer expects forensic evidence to be available but does not automatically believe that its absence determines a decision. The two responses are logically and empirically distinct."
+    }
+  ],
+  "limitations": [
+    "Survey expectations and hypothetical judgments do not necessarily represent real deliberation or actual outcomes.",
+    "Research findings differ across samples, cases and operational definitions; the concept is not advice about evidence or legal strategy."
+  ],
+  "applications": [
+    "Promote accurate public understanding of the capabilities, limitations and uncertainty of scientific evidence."
+  ],
+  "questions": [
+    "How would research distinguish a preference for evidence from a changed decision when the same evidence is absent?"
+  ],
+  "visualizationId": "media-the-csi-effect"
 }

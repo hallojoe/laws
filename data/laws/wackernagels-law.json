@@ -6,13 +6,13 @@
     "The second-position rule",
     "Wackernagel clitics"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Unstressed little words lean on the first word of a clause and settle into second position.",
+  "statement": "Wackernagel's law describes the historical tendency of certain weak or unstressed clitics in a number of early Indo-European languages to occur in an early, often second, position in a clause.",
   "origin": {
     "year": 1892,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-6804734ab356a344",
-    "src-fd9bcfcbfedd10ad"
+    "src-fd9bcfcbfedd10ad",
+    "src-a6321b0e158ed627",
+    "src-b5ea8e53819e90d3"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wackernagels-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Jacob Wackernagel's 1892 work examined the distribution of such elements in ancient languages. Second position can mean after a first word, prosodic unit or syntactic constituent, depending on the language and analysis. The pattern concerns clitic and clause structure rather than a universal rule that every unstressed word comes second.",
+  "mechanism": [
+    "Clitics depend on a host for prosodic support and may have special placement rules.",
+    "Syntactic and prosodic structure can determine what counts as the initial unit.",
+    "Different orders of clitic clusters, clause types and historical developments can modify the pattern."
+  ],
+  "examples": [
+    {
+      "title": "A schematic word-host order",
+      "description": "In a fictional system with a clitic C, a clause beginning with word A can appear A–C–B–D. The clitic follows the first host in this simple illustration."
+    },
+    {
+      "title": "A constituent-host order",
+      "description": "If the first unit is a two-word phrase A B, another system may order A–B–C–D. The clitic follows the first phrase rather than literally occupying the second word slot."
+    }
+  ],
+  "limitations": [
+    "The law is not universal across all Indo-European languages, all clitics or all clause types.",
+    "The interpretation of second position depends on linguistic evidence and competing prosodic and syntactic analyses."
+  ],
+  "applications": [
+    "Compare actual clitic placements by clause type and host structure rather than counting written words alone."
+  ],
+  "questions": [
+    "What evidence would distinguish a second-word rule from a second-constituent rule?"
+  ],
+  "visualizationId": "media-wackernagels-law"
 }

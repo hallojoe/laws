@@ -6,13 +6,13 @@
     "Two-step flow theory",
     "Opinion-leader model"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Media ideas reach most people not directly but through opinion leaders who pass them on.",
+  "statement": "The two-step flow model proposes that media information sometimes reaches people through interpersonal interpretation by influential contacts rather than only through direct media exposure.",
   "origin": {
     "year": 1955,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f764f9e723d314f9",
-    "src-ffddd75b6ee5677d"
+    "src-ffddd75b6ee5677d",
+    "src-291ad8f8d161c0dc",
+    "src-f4afe7941771eba8"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-two-step-flow/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Research by Lazarsfeld, Katz and colleagues challenged simple uniform mass-media effects by highlighting opinion leaders in everyday networks. Information can travel from a medium to a contact and then to others, while later models allow direct, multistep, reciprocal and overlapping routes. Influence is topic-specific rather than a permanent rank of individuals.",
+  "mechanism": [
+    "Some contacts attend to particular sources and discuss information with others.",
+    "Interpersonal interpretation can add context, criticism or distortion.",
+    "Communication networks allow multiple routes, repeat exposure and feedback."
+  ],
+  "examples": [
+    {
+      "title": "A fictional neighborhood bulletin",
+      "description": "A local announcement reaches two community coordinators who each share it with three different people. Six further people receive it in one step if the recipient sets do not overlap."
+    },
+    {
+      "title": "An overlapping network",
+      "description": "Two coordinators discuss the same announcement with one shared friend; counting both conversations as distinct new recipients overstates unique reach. The friend may also have read the original announcement."
+    }
+  ],
+  "limitations": [
+    "Actual communication often has more than two steps and can flow in several directions.",
+    "Reach is not equivalent to agreement, persuasion or accurate transmission; the importance of intermediaries varies by topic and setting."
+  ],
+  "applications": [
+    "Map direct and interpersonal communication routes while avoiding double-counting and measuring interpretation separately."
+  ],
+  "questions": [
+    "What changes when the same person hears information from two different contacts?"
+  ],
+  "formula": {
+    "notation": "Unique second-step reach = size of union of recipient sets",
+    "description": "A network-counting identity, not a model of social influence."
+  },
+  "visualizationId": "media-the-two-step-flow"
 }

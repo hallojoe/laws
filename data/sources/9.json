@@ -350,6 +350,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-94806493c43b6067",
+    "citation": "International Communication Association (2013). In Memoriam: Osmo Wiio. Biographical context for the communication aphorisms.",
+    "url": "https://icahdq.wordpress.com/2013/05/01/in-memoriam-osmo-wiio/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-948641397f04e243",
     "citation": "Kirchhoff, G. (1860). “Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen der Körper für Wärme und Licht.” Annalen der Physik, vol. 185. — the paper relating emissive and absorptive power.",
     "url": "https://doi.org/10.1002/andp.18601850205",
@@ -700,6 +707,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-9851a48bb22542e6",
+    "citation": "Ward Cunningham (2015). Not Cunningham's Law. Archived recorded statement disputing the attributed wording.",
+    "url": "https://ghostarchive.org/varchive/fclyQt6R5Dc",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-985ed29e956eca6c",
     "citation": "Postel, J. (ed.) (1981). RFC 793: Transmission Control Protocol, §2.10. — the Robustness Principle, verbatim.",
     "url": "https://www.rfc-editor.org/rfc/rfc793.txt",
@@ -1001,6 +1015,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-9c844068bbac76a9",
+    "citation": "Mathematical foundations of complex tonality (2023). Journal of Mathematics and Music. Just intonation and mathematical relationships among intervals; cultural qualifications.",
+    "url": "https://doi.org/10.1080/17459737.2023.2228546",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-9c999de9379975e7",
     "citation": "Fundamental theorem of arithmetic, Wikipedia. — the statement, the two-part proof, Euclid's groundwork, Gauss's uniqueness proof, and the non-unique-factorization counterexample.",
     "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic",
@@ -1083,6 +1104,13 @@
     "url": "https://iep.utm.edu/panpsych/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-9dd2ecb2f78c5c27",
+    "citation": "Dibble, J. L., Hartmann, T., and Rosaen, S. F. (2016). Parasocial Interaction and Parasocial Relationship: Conceptual Clarification and a Critical Assessment of Measures. Human Communication Research 42, 21–44.",
+    "url": "https://doi.org/10.1111/hcre.12063",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9dd3cf07bfcabc89",

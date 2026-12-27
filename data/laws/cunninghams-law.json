@@ -3,13 +3,13 @@
   "slug": "cunninghams-law",
   "name": "Cunningham's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "The best way to get the right answer on the internet is not to ask a question; it's to post the wrong answer.",
+  "statement": "People in some online communities may be more motivated to correct a specific mistaken statement than to answer a broad unanswered question.",
   "origin": {
     "year": 2010,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-3b226515c80ce123",
     "src-7b57ccbf2bdf4001",
-    "src-148225b3910518c9"
+    "src-148225b3910518c9",
+    "src-c9080b6cf2682f68",
+    "src-9851a48bb22542e6"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cunninghams-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Named after Ward Cunningham by others, this internet aphorism describes a possible incentive asymmetry in collaborative discussion. A concrete proposal gives readers something identifiable to inspect or improve. It is not a recommendation to knowingly spread misinformation, and Cunningham has disputed the wording attributed to him.",
+  "mechanism": [
+    "Specific assertions provide a clear target for correction or refinement.",
+    "People may find offering a correction easier than constructing a complete answer from scratch.",
+    "Community norms and moderation determine whether corrections are constructive and accurate."
+  ],
+  "examples": [
+    {
+      "title": "A transparent draft",
+      "description": "A maintainer posts a labeled tentative explanation with uncertainty about a configuration option. A knowledgeable contributor identifies the missing condition and supplies a source."
+    },
+    {
+      "title": "A precise question",
+      "description": "A new contributor asks about a documented error message and includes a short reproducible example. The community provides a direct answer without any fabricated claim."
+    }
+  ],
+  "limitations": [
+    "False statements can mislead readers, damage trust and remain uncorrected; deliberate misinformation is not a sound collaboration strategy.",
+    "Corrections themselves can be wrong, hostile or unrepresentative; the pattern is an informal observation, not an established behavioral law."
+  ],
+  "applications": [
+    "Share clearly labeled provisional work and ask focused questions that make constructive verification easy."
+  ],
+  "questions": [
+    "How could a question invite specific feedback without pretending an uncertain answer is factual?"
+  ],
+  "visualizationId": "media-cunninghams-law"
 }

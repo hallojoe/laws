@@ -7,13 +7,13 @@
     "The power of three",
     "Omne trium perfectum"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Things grouped in threes are more satisfying, memorable, and persuasive than other numbers.",
+  "statement": "The rule of three is a rhetorical and compositional convention of grouping ideas or elements in threes, sometimes aiding structure, rhythm or memorability in particular contexts.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "mixed",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-5cb8f3d15fb6f1fb",
-    "src-8dce5563850f58a9"
+    "src-8dce5563850f58a9",
+    "src-3b31c799ce09bd49"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rule-of-three/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Speakers, writers and designers use three-part patterns to provide a beginning, development and completion or to establish a pattern with variation. Some studies of persuasion find context-dependent effects of three claims, but neither a fixed cognitive preference for three nor universal persuasion superiority follows. The appropriate number depends on the information and objective.",
+  "mechanism": [
+    "A small group of related elements provides a readily recognizable structure.",
+    "The third element can complete or vary a repeated pattern.",
+    "Coherence, relevance and the audience's available attention matter more than mechanically targeting a count."
+  ],
+  "examples": [
+    {
+      "title": "A presentation outline",
+      "description": "A status update uses three meaningful parts: what changed, what remains, and what decision is needed. The structure helps because it matches the reader's task, not because three is magical."
+    },
+    {
+      "title": "A counterexample",
+      "description": "A safety checklist requires five independent conditions. Removing two to imitate a rhetorical pattern would make the checklist less complete and less useful."
+    }
+  ],
+  "limitations": [
+    "Research findings about specific persuasion tasks do not demonstrate a universal preference for groups of three.",
+    "Information completeness and user needs may require fewer or more elements; no group size guarantees recall or persuasion."
+  ],
+  "applications": [
+    "Test whether a three-part structure clarifies a message without dropping important information."
+  ],
+  "questions": [
+    "When should completeness outweigh the appeal of a neat rhetorical grouping?"
+  ],
+  "visualizationId": "media-the-rule-of-three"
 }

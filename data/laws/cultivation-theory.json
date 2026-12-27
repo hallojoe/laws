@@ -6,13 +6,13 @@
     "Cultivation analysis",
     "Gerbner's cultivation theory"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "The more television you watch, the more your sense of reality drifts toward the world as television shows it.",
+  "statement": "Cultivation theory investigates whether repeated, long-term exposure to recurring media representations contributes to audiences' beliefs about social reality.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-d77227ecc850c88a",
-    "src-c5610186de32ee6c"
+    "src-c5610186de32ee6c",
+    "src-872fd5698a5b829e",
+    "src-fe1158dd32b27758"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cultivation-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "George Gerbner's research program considered how media institutions produce recurring portrayals, how those patterns are distributed and how audiences perceive the world. The hypothesis focuses on cumulative exposure rather than one message causing immediate behavior. Research finds associations that vary across populations, measures and media environments.",
+  "mechanism": [
+    "Repeated portrayals can make particular patterns available as perceived norms.",
+    "People may use media narratives alongside personal experience and social information when estimating reality.",
+    "Media choices and beliefs can influence one another; both may reflect prior characteristics."
+  ],
+  "examples": [
+    {
+      "title": "A recurring workplace portrayal",
+      "description": "A series repeatedly presents managers as highly competitive. Viewers may come to see competition as commonplace, but a study must compare exposure, prior beliefs and other sources of knowledge."
+    },
+    {
+      "title": "A comparison study",
+      "description": "Researchers survey viewers with different histories of watching a genre and measure their beliefs about it. A relationship would motivate investigation of selection and other confounds, not prove causation."
+    }
+  ],
+  "limitations": [
+    "Exposure duration alone does not specify content, attention or interpretation.",
+    "Correlational findings can reflect self-selection or common causes; longitudinal and experimental evidence also has scope limitations."
+  ],
+  "applications": [
+    "Study recurring representation and audience perceptions as distinct measurements over time."
+  ],
+  "questions": [
+    "What would help distinguish the influence of prior beliefs on viewing choices from the reverse relationship?"
+  ],
+  "visualizationId": "media-cultivation-theory"
 }

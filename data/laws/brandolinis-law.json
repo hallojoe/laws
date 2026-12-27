@@ -5,13 +5,13 @@
   "aliases": [
     "The bullshit asymmetry principle"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "The amount of energy needed to refute bullshit is an order of magnitude bigger than that needed to produce it.",
+  "statement": "Refuting a misleading or unsupported claim can require substantially more effort than producing it, especially when verification involves multiple independent claims.",
   "origin": {
     "year": 2013,
     "yearPrecision": "reported",
@@ -24,14 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-7dc77c723ded7e70",
     "src-df75875b52d61705",
-    "src-8a54e80bede52681"
+    "src-8a54e80bede52681",
+    "src-2a2eab9c45585e25"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/brandolinis-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Often called the bullshit asymmetry principle, Alberto Brandolini's aphorism describes an imbalance in the resources needed to assert and substantiate or correct claims. A brief statement may contain several separate errors requiring checking, contextual explanation and evidence. The famous order-of-magnitude wording is rhetorical rather than a measured universal constant.",
+  "mechanism": [
+    "Assertions are inexpensive to generate, while verification may require records, methods and context.",
+    "Multiple unsupported claims can increase the amount of work disproportionately.",
+    "Corrections also have to reach audiences and remain clear without sacrificing accuracy."
+  ],
+  "examples": [
+    {
+      "title": "A toy evidence audit",
+      "description": "A claim takes two minutes to write; checking three distinct assertions takes six minutes each. The 18-minute check consumes nine times the writing time in this invented example."
+    },
+    {
+      "title": "A simple counterexample",
+      "description": "A claim that a particular document has six pages is corrected by opening its five-page PDF. Here the correction may take less effort than composing the original claim."
+    }
+  ],
+  "limitations": [
+    "The ratio depends on complexity, available evidence and the standard of verification; tenfold is not an empirically established constant.",
+    "Some corrections are trivial and some well-supported claims take extensive preparation; the aphorism does not establish which side is right."
+  ],
+  "applications": [
+    "Budget review time by verifiable claims and prioritize corrections according to relevance and evidence."
+  ],
+  "questions": [
+    "Which kinds of evidence would reduce the cost of checking an assertion?"
+  ],
+  "formula": {
+    "notation": "Review-to-assertion time ratio = total review time / assertion time",
+    "description": "Illustrative resource comparison, not a quantitative law or an estimate of misinformation prevalence."
+  },
+  "visualizationId": "media-brandolinis-law"
 }

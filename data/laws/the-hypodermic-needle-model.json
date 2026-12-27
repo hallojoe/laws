@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "The old idea that media messages inject powerful, uniform effects straight into a passive audience.",
+  "statement": "The hypodermic needle model is a stylized historical account of direct, strong and uniform media influence on a largely passive audience.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "disputed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-a089f273cf08ea65",
-    "src-0f999548368195fe"
+    "src-0f999548368195fe",
+    "src-291ad8f8d161c0dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hypodermic-needle-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Also called the magic bullet model, the term is often used retrospectively to contrast early strong-effects assumptions with later research on active audiences, interpersonal networks and selective exposure. Historians caution that the model is sometimes constructed as a simplified foil rather than a single formal theory universally accepted by early researchers.",
+  "mechanism": [
+    "The stylized model assumes a message produces a relatively uniform response across receivers.",
+    "Later approaches examine interpretation, prior beliefs, social ties and competing messages.",
+    "Strong effects in particular settings are possible without assuming all audiences respond identically."
+  ],
+  "examples": [
+    {
+      "title": "A fictional uniform prediction",
+      "description": "A simplified model predicts that every reader of an announcement will interpret it identically. Actual readers may have different background knowledge and misunderstand different details."
+    },
+    {
+      "title": "An audience comparison",
+      "description": "A study finds that some participants accept a message, some question it and others ignore it. That variability is not captured by a model that assumes identical direct effects."
+    }
+  ],
+  "limitations": [
+    "The model is not a validated general law of persuasion; it neglects audience agency, context and feedback.",
+    "Its portrayal as a single dominant early theory is historically contested."
+  ],
+  "applications": [
+    "Use the model as a historical contrast when designing better questions about audience interpretation."
+  ],
+  "questions": [
+    "What assumptions would be necessary for a genuinely uniform response across a diverse audience?"
+  ],
+  "visualizationId": "media-the-hypodermic-needle-model"
 }

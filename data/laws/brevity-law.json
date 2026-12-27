@@ -6,13 +6,13 @@
     "Zipf's law of abbreviation",
     "The law of abbreviation"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "The more often a word is used, the shorter it tends to be.",
+  "statement": "Across many vocabularies, more frequently used words tend to be shorter on average; this statistical association is often called Zipf's law of abbreviation.",
   "origin": {
     "year": 1935,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-940e70685778e11e",
-    "src-06f83104117a9cd6"
+    "src-06f83104117a9cd6",
+    "src-33771d7418f2e708",
+    "src-6eb2331c57057564",
+    "src-a62a69351701a663"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/brevity-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Frequent forms occur in many contexts, so even small reductions in their length can reduce aggregate production and processing costs. Word length can be measured in sounds, letters or other units and varies with the language and corpus. Information-theoretic work finds that contextual predictability also matters, so frequency alone does not determine length.",
+  "mechanism": [
+    "Repeated use creates opportunities for economical expression and shortening.",
+    "Contextual predictability can permit short forms to be distinguished reliably.",
+    "Language history, morphology and functional distinctions constrain individual word forms."
+  ],
+  "examples": [
+    {
+      "title": "A fictional vocabulary",
+      "description": "Suppose three words occur 100, 50 and 10 times and contain two, four and six letters respectively. The average token length is 2.875 letters, even though the unweighted type mean is four."
+    },
+    {
+      "title": "A counterexample in use",
+      "description": "A frequently used technical word may remain long because its components carry important distinctions. The word can violate the tendency without disproving a corpus-level relationship."
+    }
+  ],
+  "limitations": [
+    "Results depend on corpus composition, tokenization, frequency measurement and length units.",
+    "A negative average association is not a deterministic rule; shortening has other causes and information content is not simply frequency."
+  ],
+  "applications": [
+    "Compare frequency and length distributions across corpora using the same units and sampling procedures."
+  ],
+  "questions": [
+    "How would repeated occurrences of a single common long word change the token-weighted mean?"
+  ],
+  "formula": {
+    "notation": "Mean token length = Σ(fᵢℓᵢ)/Σfᵢ",
+    "description": "Frequency-weighted length in a specified corpus; does not establish a universal regression slope."
+  },
+  "visualizationId": "media-brevity-law"
 }

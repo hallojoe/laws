@@ -6,13 +6,13 @@
     "Noelle-Neumann's spiral",
     "The silence spiral"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Fearing isolation, people who sense they hold the minority view fall silent, making the majority seem even larger.",
+  "statement": "The spiral of silence is a theory that perceived lack of support for an opinion may reduce willingness to express it publicly, potentially changing the apparent climate of opinion.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-114dbe50442d6076",
-    "src-eb5536bd40384ccb"
+    "src-eb5536bd40384ccb",
+    "src-193e9312be3ff25f"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-spiral-of-silence/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Elisabeth Noelle-Neumann proposed that fear of isolation and perceptions of majority views can interact with public expression. If some people speak while others remain silent, the visible distribution may diverge from privately held views and feed back into future perceptions. Research supports context-dependent associations, not an inevitable spiral.",
+  "mechanism": [
+    "Perceived opinion support and social context can influence willingness to speak.",
+    "Public expression can differ from privately held beliefs.",
+    "Visible expression can feed back into others' perception of available support."
+  ],
+  "examples": [
+    {
+      "title": "A fictional meeting",
+      "description": "Of 100 people, 50 privately prefer each of two proposals. If 40 supporters of A and ten of B express their view, A accounts for 80% of expressed preferences despite only 50% private support."
+    },
+    {
+      "title": "A changed expression environment",
+      "description": "In a confidential poll of the same hypothetical group, all 100 register their preferences and the resulting split is equal. The different visible distributions need not reflect changes in beliefs."
+    }
+  ],
+  "limitations": [
+    "Willingness to speak depends on issue, perceived risk, community, personality and opportunities; people may also express minority opinions actively.",
+    "Expression counts do not estimate private opinions without assumptions; this toy is not a prediction of actual group behavior."
+  ],
+  "applications": [
+    "Provide accessible and appropriate ways to collect perspectives without confusing silence with agreement."
+  ],
+  "questions": [
+    "How might the visibly expressed distribution differ from the privately held one?"
+  ],
+  "formula": {
+    "notation": "Expressed A share = A speakers / (A speakers + B speakers)",
+    "description": "Illustrative count ratio given fictional speaking fractions; not an estimated social effect."
+  },
+  "visualizationId": "media-the-spiral-of-silence"
 }

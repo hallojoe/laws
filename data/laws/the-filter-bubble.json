@@ -6,13 +6,13 @@
     "Filter bubbles",
     "Algorithmic isolation"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Algorithms feed you what you already agree with, quietly walling you off from views you would dislike.",
+  "statement": "The filter bubble hypothesis suggests that personalization and selection of online information can reduce exposure to alternative viewpoints, potentially narrowing the diversity of information encountered.",
   "origin": {
     "year": 2011,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-f83c41e60f78f334",
-    "src-ce8eba1b121b6c11"
+    "src-ce8eba1b121b6c11",
+    "src-a4497b5096084b54",
+    "src-177c4c3edca5c5b7"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-filter-bubble/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The term popularized by Eli Pariser emphasizes filtering through ranking and personalization. Actual information exposure results from a combination of available sources, algorithms, users' choices, social networks and offline media. Research finds heterogeneous results; some people encounter diverse news online, and not every personalized feed creates isolation or polarization.",
+  "mechanism": [
+    "Ranking changes the visibility and ordering of available items.",
+    "Users and their social connections influence what content is available and selected.",
+    "Exposure, attention, belief change and polarization are distinct outcomes."
+  ],
+  "examples": [
+    {
+      "title": "A fictional feed comparison",
+      "description": "A feed contains eight items from one viewpoint and two from a different one; a second feed contains five from each. The observed diversity differs, but the toy counts do not identify why ranking changed."
+    },
+    {
+      "title": "User choice",
+      "description": "Two people see identical lists of articles but choose different items to read. The exposure pattern can differ even without personalized ranking."
+    }
+  ],
+  "limitations": [
+    "Diversity depends on viewpoint classification, source reliability, topic and measured exposure; balanced counts are not a guarantee of accuracy.",
+    "Observational data may conflate user choice and platform effects; research does not support universal isolation or polarization."
+  ],
+  "applications": [
+    "Examine information diversity and source quality while distinguishing availability from attention and actual belief."
+  ],
+  "questions": [
+    "What evidence would show that personalization caused a narrower selection rather than merely reflecting user choices?"
+  ],
+  "formula": {
+    "notation": "Different-view share = different-view items / total items",
+    "description": "Describes an illustrative two-category sample, not a validated diversity or polarization metric."
+  },
+  "visualizationId": "media-the-filter-bubble"
 }

@@ -9,7 +9,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Trying to suppress information is often what makes it spread.",
+  "statement": "The Streisand effect describes cases in which an attempt to restrict information draws additional public attention to the very material being restricted.",
   "origin": {
     "year": 2005,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-c73b1964a7b6183a",
     "src-4ced9a3aa1d34f10",
-    "src-40f416a5666deae7"
+    "src-40f416a5666deae7",
+    "src-ff3adc7b831e6686"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/streisand-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The name refers to a widely discussed episode involving a photograph and subsequent publicity. Communication researchers examine censorship backfire as a conditional outcome: the attempted restriction can itself become a newsworthy story, prompting further attention. This does not imply that every privacy request or removal attempt increases exposure.",
+  "mechanism": [
+    "An attempted restriction can become a separate subject of public interest.",
+    "New coverage may introduce previously unaware audiences to the existence of the material.",
+    "Audience response depends on prior visibility, newsworthiness, circumstances and perceived legitimacy."
+  ],
+  "examples": [
+    {
+      "title": "A fictional audience count",
+      "description": "An obscure document has 40 readers. A later story about a dispute is seen by a further 120 distinct readers, giving 160 total in this deliberately invented scenario; the arithmetic is not an effect estimate."
+    },
+    {
+      "title": "A contrasting outcome",
+      "description": "A platform removes a duplicated confidential file promptly and no further distribution is observed. That outcome illustrates why removal does not inevitably amplify visibility."
+    }
+  ],
+  "limitations": [
+    "Observed attention can change for unrelated reasons, and the counterfactual without the restriction may be unknown.",
+    "Legitimate privacy, safeguarding and legal obligations are distinct from predictions of attention; this is not guidance for bypassing removals or spreading private information."
+  ],
+  "applications": [
+    "Analyze changes in attention while respecting privacy and avoiding unnecessary republication."
+  ],
+  "questions": [
+    "How could one measure renewed attention without redistributing the underlying information?"
+  ],
+  "formula": {
+    "notation": "Combined distinct audience = original audience + additional nonoverlapping audience",
+    "description": "Illustrative counting identity, not a causal model for backfire."
+  },
+  "visualizationId": "media-streisand-effect"
 }

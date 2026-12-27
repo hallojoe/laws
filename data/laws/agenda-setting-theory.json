@@ -6,13 +6,13 @@
     "Agenda setting",
     "The agenda-setting function"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "The news may not tell you what to think, but it is stunningly good at telling you what to think about.",
+  "statement": "Agenda-setting research examines how the relative prominence and repetition of media coverage can influence which issues audiences regard as important, rather than necessarily determining their opinions.",
   "origin": {
     "year": 1972,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8ee049e604f7b8dc",
-    "src-fbbe895ceeaa8176"
+    "src-fbbe895ceeaa8176",
+    "src-df596964d5c24555"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/agenda-setting-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "McCombs and Shaw's 1972 study compared election coverage with voters' issue priorities. The central claim concerns issue salience: selecting, repeating and positioning a topic can make it more cognitively available. Later work distinguishes issue and attribute salience, while also examining how audience concerns, institutions and events shape media attention.",
+  "mechanism": [
+    "Prominence and repetition can make some issues easier to recall.",
+    "Media topics compete for a limited amount of audience attention.",
+    "Public concerns, source agendas and external events can simultaneously shape coverage and audience priorities."
+  ],
+  "examples": [
+    {
+      "title": "A fictional local bulletin",
+      "description": "A bulletin devotes six of ten stories to transport and two each to housing and parks. Transport occupies 60% of this example's coverage, but whether viewers regard it as most important must be measured separately."
+    },
+    {
+      "title": "A sudden event",
+      "description": "After a severe storm, sustained coverage of infrastructure may coincide with increased public concern. Both the actual disruption and its coverage could contribute to the change."
+    }
+  ],
+  "limitations": [
+    "Coverage shares are observable descriptions, not predicted opinion shares or causal effect sizes.",
+    "Effects vary by prior interest, source selection, interpersonal discussion, time window and issue; experimental or longitudinal designs help distinguish competing causal explanations."
+  ],
+  "applications": [
+    "Compare media agendas and audience surveys over time, including possible common causes."
+  ],
+  "questions": [
+    "Does the prominence of an issue in a news feed tell you anything about the merits of the competing positions?"
+  ],
+  "formula": {
+    "notation": "Coverage share = stories on issue / all coded stories",
+    "description": "A descriptive proportion for a defined sample of stories, not a formula for the size of an agenda-setting effect."
+  },
+  "visualizationId": "media-agenda-setting-theory"
 }

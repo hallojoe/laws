@@ -3,13 +3,13 @@
   "slug": "muphrys-law",
   "name": "Muphry's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Any criticism of someone's writing will itself contain an error.",
+  "statement": "Muphry's law is an editorial joke that a criticism of someone else's writing or proofreading may itself contain a mistake.",
   "origin": {
     "year": 1992,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
@@ -48,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/muphrys-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "John Bangsund described this self-referential variant of Murphy's law in an editors' newsletter in 1992. Reviewing another person's error does not eliminate the limitations of one's own attention, typographical accuracy or knowledge. The misspelled name intentionally reflects the joke, while the practical lesson is to apply the same editorial standards to corrections.",
+  "mechanism": [
+    "Attention to one text may leave errors in a newly composed response unnoticed.",
+    "Overconfidence in a correction can reduce the inclination to check it.",
+    "Editorial standards are more credible when applied consistently to one's own work."
+  ],
+  "examples": [
+    {
+      "title": "A fictional email",
+      "description": "An editor complains that a colleague omitted punctuation but overlooks a duplicated word in the corrective email. The response could benefit from the same proofreading procedure as the original."
+    },
+    {
+      "title": "A successful review",
+      "description": "A constructive correction includes the passage, rationale and style guide reference and is proofread before being sent. No mistake is inevitable."
+    }
+  ],
+  "limitations": [
+    "This is humorous folklore, not a measured probability or claim that all criticism is incorrect.",
+    "An incidental error in a critique does not automatically invalidate the substantive correction."
+  ],
+  "applications": [
+    "Proofread corrections and offer specific, respectful evidence rather than judging the writer."
+  ],
+  "questions": [
+    "How can an editor acknowledge their own fallibility while still enforcing useful standards?"
+  ],
+  "visualizationId": "media-muphrys-law"
 }

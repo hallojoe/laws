@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Between about 1400 and 1700 English long vowels all rose, which is why the spelling no longer matches the sound.",
+  "statement": "The Great Vowel Shift describes a series of historical changes in English long-vowel pronunciation during the late Middle English and early Modern English periods, with substantial regional and chronological variation.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9cf2051403484612",
-    "src-a7f5079e4b8b4ae0"
+    "src-a7f5079e4b8b4ae0",
+    "src-dd7f820b3b68cbd7"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-great-vowel-shift/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Several long vowels changed their quality, including raising of some mid vowels and diphthongization of certain high vowels. Spelling conventions and printing developed across this period and did not uniformly track pronunciation. The shift helps explain some modern spelling–sound mismatches, but other sound changes, borrowings and spelling histories also contribute.",
+  "mechanism": [
+    "Vowel changes occurred across a system of contrasts, with some chain-like relationships.",
+    "Changes spread unevenly through regions, social groups and lexical sets.",
+    "Writing traditions can preserve older forms even as pronunciation changes."
+  ],
+  "examples": [
+    {
+      "title": "A schematic high vowel",
+      "description": "The historical long vowel in words such as time followed a path toward a diphthong in many English varieties. Exact intermediate stages and modern realizations vary by dialect."
+    },
+    {
+      "title": "A schematic mid vowel",
+      "description": "Certain Middle English long mid vowels in words like meet raised toward high vowel sounds. The surviving spelling reflects a complex historical path rather than a modern phonetic transcription."
+    }
+  ],
+  "limitations": [
+    "Not every vowel simply rose: diphthongization and other changes matter, and not all varieties followed identical trajectories.",
+    "Approximate dates and pathways are reconstructed from evidence; spelling alone does not determine historical pronunciation."
+  ],
+  "applications": [
+    "Use historical spelling, rhyme evidence and comparative dialect data to understand systematic sound change."
+  ],
+  "questions": [
+    "Why can two words with similar spellings have different modern vowel pronunciations?"
+  ],
+  "visualizationId": "media-the-great-vowel-shift"
 }

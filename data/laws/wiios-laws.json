@@ -3,13 +3,13 @@
   "slug": "wiios-laws",
   "name": "Wiio's Laws",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Communication usually fails, except by accident.",
+  "statement": "Wiio's laws are humorous observations about the many ways human communication can fail through ambiguity, mismatched assumptions, noise and interpretation.",
   "origin": {
     "year": 1978,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-fd2f362e2da98ae4",
-    "src-e52eb18836545612"
+    "src-e52eb18836545612",
+    "src-94806493c43b6067"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wiios-laws/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Finnish communication scholar Osmo Wiio summarized communication difficulties in intentionally pessimistic aphorisms. The practical lesson is that transmission of words does not guarantee shared understanding. Feedback, plain language, appropriate context and opportunities for clarification can improve communication without making every interaction infallible.",
+  "mechanism": [
+    "Encoding and decoding depend on the participants' assumptions, terminology and context.",
+    "Communication channels can omit, distort or delay relevant information.",
+    "Feedback can reveal mismatches between intended and interpreted meaning."
+  ],
+  "examples": [
+    {
+      "title": "A fictional work message",
+      "description": "A team member writes that a document is due next Friday. Recipients interpret that phrase as two different calendar dates. Adding the explicit date and time resolves much of the ambiguity."
+    },
+    {
+      "title": "A confirmation loop",
+      "description": "A colleague summarizes a request in their own words, and the sender notices a missing condition. The brief clarification helps prevent a misunderstanding before work begins."
+    }
+  ],
+  "limitations": [
+    "The aphorisms do not establish that most communication fails or supply a quantified success rate.",
+    "Some misunderstandings arise from conflicting objectives rather than noise; clarity and feedback cannot guarantee agreement."
+  ],
+  "applications": [
+    "Use clear reference points, shared definitions and confirmation when misunderstandings would have consequences."
+  ],
+  "questions": [
+    "How can feedback distinguish successful message delivery from successful understanding?"
+  ],
+  "visualizationId": "media-wiios-laws"
 }

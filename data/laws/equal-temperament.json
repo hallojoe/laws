@@ -13,7 +13,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Split the octave into twelve identical steps and every key sounds equally, imperfectly, in tune.",
+  "statement": "In twelve-tone equal temperament, an octave is divided into twelve equal steps on a logarithmic frequency scale, making each semitone the same frequency ratio.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3e4686565fe55ad8",
-    "src-a7d4e38bf5456b3d"
+    "src-a7d4e38bf5456b3d",
+    "src-0360192313c5101b",
+    "src-9c844068bbac76a9"
   ],
   "externalLinks": [
     {
@@ -47,7 +49,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/equal-temperament/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Each step multiplies frequency by the twelfth root of two, so twelve steps double the frequency exactly. The arrangement permits consistent transposition between keys on fixed-pitch instruments; most intervals differ slightly from simple integer-ratio tunings. Equal temperament is not the only possible tuning system or the only division of an octave.",
+  "mechanism": [
+    "Equal frequency ratios create equal increments in logarithmic pitch units.",
+    "The octave remains an exact doubling, while most other simple ratios are approximated.",
+    "Transposing a pattern preserves its interval sizes in the same temperament."
+  ],
+  "examples": [
+    {
+      "title": "An octave calculation",
+      "description": "Beginning at an illustrative 220 Hz, twelve equal semitones give 440 Hz, and one semitone gives about 233.08 Hz. The step size is equal in cents, not in Hz."
+    },
+    {
+      "title": "A fifth comparison",
+      "description": "Seven equal steps give a ratio of about 1.4983 or 700 cents, while 3:2 is approximately 701.96 cents. The equal-tempered fifth is about 1.96 cents narrower."
+    }
+  ],
+  "limitations": [
+    "The twelve-step system is a convention, not a unique physical division of an octave.",
+    "Real instruments can deviate through inharmonicity, tuning practice or expressive intonation; this describes ideal frequency ratios only."
+  ],
+  "applications": [
+    "Understand transposition and tuning discrepancies through silent interval calculations."
+  ],
+  "questions": [
+    "Why are semitones equal on a logarithmic scale but unequal in absolute hertz?"
+  ],
+  "formula": {
+    "notation": "fₙ = f₀ × 2^(n/12); cents = 1200 log₂(f₂/f₁)",
+    "description": "Ideal twelve-tone equal temperament and logarithmic interval measurement."
+  },
+  "visualizationId": "media-equal-temperament"
 }

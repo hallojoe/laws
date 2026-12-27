@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Compare related languages for regular sound correspondences, and you can prove common descent and rebuild their lost ancestor.",
+  "statement": "The comparative method uses systematic correspondences among related languages to infer historical sound changes, probable cognates and features of a reconstructed ancestor.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-fbe630a805df469e",
-    "src-2543f2e58eb4a427"
+    "src-2543f2e58eb4a427",
+    "src-cbedeef395880915",
+    "src-1e38d6b420e0f3ab",
+    "src-1b539a0ca13d78e7"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-comparative-method/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Historical linguists identify recurring correspondences in probable inherited vocabulary and grammatical structures, infer plausible ancestral forms, then test whether the same changes account for multiple examples. An asterisk conventionally marks a reconstructed form, not a directly attested word. Shared ancestry is supported by patterned evidence rather than superficial similarity alone.",
+  "mechanism": [
+    "Regular correspondences across independent cognate sets are stronger evidence than isolated resemblance.",
+    "Direction and conditioning of changes help reconstruct ancestral sounds and forms.",
+    "Borrowing, analogy, semantic change and chance resemblance must be distinguished from inheritance."
+  ],
+  "examples": [
+    {
+      "title": "A fictional correspondence set",
+      "description": "Language A has pak and pan while related language B has fak and fan for corresponding inherited meanings. Repeated initial p-to-f correspondence suggests a historical relation, subject to further evidence."
+    },
+    {
+      "title": "Testing a reconstruction",
+      "description": "A third related variety preserves initial p in comparable terms; that evidence supports one possible reconstruction. Additional correspondences may instead favor a different ancestral consonant."
+    }
+  ],
+  "limitations": [
+    "Reconstruction is inferential and not uniquely determined by a few examples; some ancestral features may be unrecoverable.",
+    "Borrowing, extinct intermediate varieties and incomplete records complicate family trees and reconstruction."
+  ],
+  "applications": [
+    "Compare matched meaning sets, sound correspondences and irregular shared innovations rather than simply matching spellings."
+  ],
+  "questions": [
+    "What would distinguish inherited similarity from a word borrowed between languages?"
+  ],
+  "visualizationId": "media-the-comparative-method"
 }

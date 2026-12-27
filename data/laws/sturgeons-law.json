@@ -5,13 +5,13 @@
   "aliases": [
     "Sturgeon's Revelation"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Ninety percent of everything is crap.",
+  "statement": "Sturgeon's law, more precisely Sturgeon's revelation, is the humorous observation that a large share of any broad category of creative work may be mediocre by a given standard.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-a5d87c87d87a2f35",
-    "src-a14fdd7b3231aecd"
+    "src-a14fdd7b3231aecd",
+    "src-20d3f57f230178ba"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sturgeons-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Science-fiction author Theodore Sturgeon used the observation to challenge criticism of a genre based on its weaker examples. The famous 90% is a rhetorical figure, not an objective statistical estimate. The useful idea is to compare standards fairly and recognize that quality distributions vary within categories.",
+  "mechanism": [
+    "A large and heterogeneous collection can include work of very different quality.",
+    "Selective exposure to weak examples can create an unfair impression of an entire genre.",
+    "Evaluations depend on criteria, intended audience and sampling."
+  ],
+  "examples": [
+    {
+      "title": "A reading list",
+      "description": "A critic samples only the least carefully edited stories in a genre and compares them with prize-winning works in another. A fair comparison would apply comparable sampling and evaluation criteria."
+    },
+    {
+      "title": "A fictional anthology",
+      "description": "Two reviewers agree on eight exceptional stories out of a hundred but disagree about many others because they prize different qualities. A fixed percentage cannot substitute for explicit criteria."
+    }
+  ],
+  "limitations": [
+    "No universal 90% proportion or objective quality threshold has been established.",
+    "Audience preferences, domain, sampling and changing standards make quality distributions context dependent."
+  ],
+  "applications": [
+    "Choose representative comparisons and clearly specified evaluation criteria before generalizing about a collection."
+  ],
+  "questions": [
+    "What would count as quality in the particular collection you are examining?"
+  ],
+  "visualizationId": "media-sturgeons-law"
 }

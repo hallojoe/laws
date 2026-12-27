@@ -3,13 +3,13 @@
   "slug": "diffusion-of-innovations",
   "name": "Diffusion of Innovations",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "New ideas and technologies spread through a social system over time via distinct adopter categories, from innovators to laggards.",
+  "statement": "Diffusion of innovations describes how adoption of a new practice, idea or technology spreads over time through communication, social networks and institutional settings.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -17,13 +17,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-f3710fd91ae429e3",
-    "src-ee01d4c057dc636a"
+    "src-ee01d4c057dc636a",
+    "src-4f679e48f75a2d95"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/diffusion-of-innovations/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Everett Rogers organized adoption by relative timing, characteristics of the innovation, available communication channels and the decision process. His conventional adopter categories partition an idealized adoption-time distribution. A cumulative curve can rise slowly, then rapidly, then slowly again as adoption approaches saturation, but adoption is not guaranteed or uniform.",
+  "mechanism": [
+    "Perceived advantage, compatibility, complexity, trialability and visibility influence adoption decisions.",
+    "Information travels through interpersonal and organizational networks as well as mass communication.",
+    "Resources, infrastructure and policy can create barriers even when an innovation is attractive."
+  ],
+  "examples": [
+    {
+      "title": "An ideal category partition",
+      "description": "For 1,000 eventual adopters, Rogers' conventional proportions give 25 innovators, 135 early adopters, 340 in each majority and 160 later adopters. These are schematic category counts, not measured market shares."
+    },
+    {
+      "title": "A community tool",
+      "description": "A public library pilots a new catalog system with a few staff, expands after feedback and later offers training to more users. People who prefer the old system may have good reasons not to switch."
+    }
+  ],
+  "limitations": [
+    "The timing categories are descriptive relative to a particular population and innovation, not fixed personality types.",
+    "A bell-shaped distribution or an S-curve is not inevitable; adoption may stall, reverse or be blocked by unequal access."
+  ],
+  "applications": [
+    "Compare adoption barriers, access and observed cumulative participation rather than stereotyping later adopters."
+  ],
+  "questions": [
+    "Which barriers might matter even if a new technology offers a clear advantage?"
+  ],
+  "formula": {
+    "notation": "Category count = eventual adopters × conventional category share",
+    "description": "Uses the standard illustrative proportions 2.5%, 13.5%, 34%, 34%, 16%; not a forecast of eventual adoption."
+  },
+  "visualizationId": "media-diffusion-of-innovations"
 }

@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "As more information floods a society, the educated absorb it faster, so the knowledge gap widens rather than closes.",
+  "statement": "The knowledge-gap hypothesis proposes that when information expands in a social system, groups with greater information-related resources may acquire it faster, widening some knowledge differences.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9523c09bb56e6229",
-    "src-13f6ff21caa870d3"
+    "src-13f6ff21caa870d3",
+    "src-48d4234dd9205545"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-knowledge-gap-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Tichenor, Donohue and Olien examined differential accumulation of knowledge as mass-media information increases. The proposed mechanisms include prior knowledge, available time, literacy, access and social networks. Both groups may gain knowledge while their difference grows, but motivation, accessible communication and targeted support can sometimes narrow a gap.",
+  "mechanism": [
+    "Access, prior knowledge and opportunities to discuss information can differ across groups.",
+    "New information can build on what a person already understands.",
+    "Interventions and different rates of acquisition can change the size or direction of a gap."
+  ],
+  "examples": [
+    {
+      "title": "A fictional learning comparison",
+      "description": "Two groups start at 30 and 50 points on the same invented assessment. After a period of information availability they gain 10 and 20 points respectively; both improve and the gap grows from 20 to 30 points."
+    },
+    {
+      "title": "A narrowing example",
+      "description": "A program provides accessible explanations and practice for the less-informed group. Hypothetically its score rises by 25 while the other rises by ten, decreasing an initial gap of 20 to five points."
+    }
+  ],
+  "limitations": [
+    "Education is not a fixed measure of ability; differences reflect contexts, access and many other resources.",
+    "Knowledge gaps can widen, narrow or remain stable depending on the subject and interventions; these are not forecasts of group ability."
+  ],
+  "applications": [
+    "Evaluate who can access and understand information, using comparable pre/post measures and inclusive support."
+  ],
+  "questions": [
+    "How could both groups learn more while the difference between them still widens?"
+  ],
+  "formula": {
+    "notation": "Gap after = (B₀ + ΔB) − (A₀ + ΔA)",
+    "description": "Descriptive arithmetic for two hypothetical groups on a common scale; not a causal model."
+  },
+  "visualizationId": "media-the-knowledge-gap-hypothesis"
 }

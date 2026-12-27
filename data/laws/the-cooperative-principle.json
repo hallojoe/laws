@@ -11,7 +11,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "We assume our conversational partner is cooperating, and from that assumption we infer what they really mean.",
+  "statement": "Grice's cooperative principle describes how conversational participants often interpret utterances in light of presumed relevance, informativeness, truthfulness and clarity appropriate to the exchange.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -19,13 +19,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-59c637e9296ed5bf",
-    "src-d1ba5ac5e1720d03"
+    "src-d1ba5ac5e1720d03",
+    "src-3a17979f5932eb45"
   ],
   "externalLinks": [
     {
@@ -45,7 +46,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cooperative-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Grice used conversational maxims of quantity, quality, relation and manner to explain implicatures: meanings that listeners infer beyond the literal sentence. An apparently incomplete or indirect answer can be intelligible because the listener assumes it contributes to the current purpose. The account is pragmatic, not a moral obligation or a claim that speakers are always truthful.",
+  "mechanism": [
+    "Listeners combine literal meaning with contextual knowledge and expectations about the conversation.",
+    "An apparent departure from a maxim can invite an inference about why the speaker chose that form.",
+    "Implicatures can often be canceled by additional context, unlike many literal entailments."
+  ],
+  "examples": [
+    {
+      "title": "An indirect answer",
+      "description": "Asked whether a café is open, a friend replies that the lights are off. The listener may infer it is closed, though that conclusion is not entailed by the sentence."
+    },
+    {
+      "title": "Canceling an inference",
+      "description": "Someone says that some guests arrived, then clarifies that in fact all arrived. The usual inference that not all arrived is cancelable without a literal contradiction."
+    }
+  ],
+  "limitations": [
+    "Conversational conventions differ across cultures and situations; cooperation can involve humor, politeness or differing goals.",
+    "An inference may be indeterminate or mistaken; maxims do not guarantee intent or truth."
+  ],
+  "applications": [
+    "Separate literal content from inferred implications and ask clarifying questions when the stakes are high."
+  ],
+  "questions": [
+    "Which part of an indirect answer is asserted and which part depends on contextual inference?"
+  ],
+  "visualizationId": "media-the-cooperative-principle"
 }

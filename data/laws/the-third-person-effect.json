@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "People think persuasive media sway everyone else far more than they sway themselves.",
+  "statement": "The third-person effect describes a tendency for people to estimate that media messages influence other people more than themselves, especially for messages perceived as undesirable.",
   "origin": {
     "year": 1983,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-c86978a7ea2a4865",
-    "src-b0fd3ae277e9b424"
+    "src-b0fd3ae277e9b424",
+    "src-f3b8008168381d8d"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-third-person-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "W. Phillips Davison distinguished perceived influence on self and others and possible consequences of these perceptions for behavior. The perception gap can exist even when actual measured effects are equal, different or absent. Context, desirability of influence, group identity and question framing affect the magnitude or direction of the gap.",
+  "mechanism": [
+    "People may regard themselves as more discerning or resistant than an imagined audience.",
+    "The assumed characteristics of comparison groups influence judgments of susceptibility.",
+    "Perceived media influence may inform preferences about responses to media, regardless of actual influence."
+  ],
+  "examples": [
+    {
+      "title": "A hypothetical survey",
+      "description": "A reader gives an advertisement an influence rating of two for themselves and six for others on a fictional ten-point scale. The perception gap is four points, without measuring actual changes in behavior."
+    },
+    {
+      "title": "A reversed pattern",
+      "description": "A person expects a constructive public-information message to help themselves more than strangers. The direction of a self–other perception gap can differ according to the message and audience."
+    }
+  ],
+  "limitations": [
+    "Self-reported perceived influence is not the same as actual measured influence or an individual's vulnerability.",
+    "Question wording, comparison groups and valence matter, and a positive gap is not universal."
+  ],
+  "applications": [
+    "Measure self-perception and perceived effects on others independently from observed effects."
+  ],
+  "questions": [
+    "How could a study compare perceived susceptibility with actual outcomes without assuming they coincide?"
+  ],
+  "formula": {
+    "notation": "Perception gap = estimated influence on others − estimated influence on self",
+    "description": "Difference of ratings on the same defined scale, not a causal or behavioral effect size."
+  },
+  "visualizationId": "media-the-third-person-effect"
 }

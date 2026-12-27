@@ -9,7 +9,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Real-time global news coverage of crises can pressure policymakers to act, especially on humanitarian intervention, though its power is disputed.",
+  "statement": "The CNN effect is a debated hypothesis that rapid, widespread news coverage can alter the timing, salience or content of foreign-policy decisions under some conditions.",
   "origin": {
     "year": 1991,
     "yearPrecision": "reported",
@@ -17,13 +17,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-6f62a4305657a8b6",
-    "src-d9a744be14eb6770"
+    "src-d9a744be14eb6770",
+    "src-df596964d5c24555",
+    "src-f9bfee7767385b8c"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cnn-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Research on real-time international news distinguishes media influence on public attention, pressure on policymakers and the actual policy decision. Coverage can interact with institutional preferences and uncertainty; governments also shape news access and framing. A causal analysis needs to distinguish media pressure from the severity of the event, existing plans and other actors.",
+  "mechanism": [
+    "Sustained coverage can bring a distant event onto a public or institutional agenda.",
+    "Decision-makers may face increased visibility and demands to explain their choices.",
+    "Media and policy agendas can influence each other, especially when policy is unsettled."
+  ],
+  "examples": [
+    {
+      "title": "A fictional disaster response",
+      "description": "Intense reporting of floods coincides with public discussion of international assistance. Researchers would compare prior aid planning, damage information and institutional decisions before attributing a change to coverage."
+    },
+    {
+      "title": "A stable policy",
+      "description": "Extensive reporting draws attention to a longstanding policy debate, yet officials continue an already scheduled program. Increased salience need not entail a policy reversal."
+    }
+  ],
+  "limitations": [
+    "Media influence varies by policy uncertainty, national context, issue and institutional constraints.",
+    "Coverage and policy may respond to common events; the term does not supply a universal causal effect, nor a prediction of intervention."
+  ],
+  "applications": [
+    "Examine timelines and independent records to separate attention, agenda-setting and policy decisions."
+  ],
+  "questions": [
+    "What would establish that a policy changed because of coverage rather than because of the underlying event?"
+  ],
+  "visualizationId": "media-the-cnn-effect"
 }

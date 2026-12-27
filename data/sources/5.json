@@ -560,6 +560,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-57833789318f3b9f",
+    "citation": "Niederkrotenthaler, T. et al. (2020). Association between suicide reporting in the media and suicide: systematic review and meta-analysis. BMJ 368, m575. Aggregate associations and limitations.",
+    "url": "https://www.bmj.com/content/368/bmj.m575.full",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-579e6a36b16bcf08",
     "citation": "Freedman and Fraser, Compliance without pressure: The foot-in-the-door technique, Journal of Personality and Social Psychology (1966). — the original demonstration of the effect.",
     "url": "https://psycnet.apa.org/record/1967-00344-001",
@@ -634,6 +641,13 @@
     "citation": "Gilbert, S. F. Developmental Biology. Comparative Embryology. Historical von Baer generalizations and embryological comparisons.",
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK9974/",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-5843d1953737fb1a",
+    "citation": "Godwin, M. (1994). Meme, Counter-meme. Wired. Author's account of the origins of the internet aphorism.",
+    "url": "https://www.wired.com/1994/10/godwin-if-2/",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {

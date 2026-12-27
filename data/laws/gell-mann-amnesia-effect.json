@@ -3,13 +3,13 @@
   "slug": "gell-mann-amnesia-effect",
   "name": "The Gell-Mann Amnesia Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "You spot a newspaper's errors on subjects you know, then trust it on subjects you don't.",
+  "statement": "The Gell-Mann amnesia effect is an informal observation that readers may notice inaccuracies in coverage of familiar subjects yet fail to apply the same skepticism to unfamiliar topics from the same source.",
   "origin": {
     "year": 2002,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-2ef7259a2c907e0c",
-    "src-0d3af61897a64fe6"
+    "src-0d3af61897a64fe6",
+    "src-af8e1cba05f43645"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gell-mann-amnesia-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Writer Michael Crichton used the phrase in a talk to describe uneven evaluation of media accuracy. Expertise helps reveal errors that a non-expert cannot readily detect; however, knowledge of one reporting error does not determine the accuracy of unrelated reporters or stories. The observation is a prompt for calibrated trust, not a validated psychological effect size.",
+  "mechanism": [
+    "Prior expertise makes some factual and contextual errors easier to recognize.",
+    "Readers may rely more on a familiar source's authority when they lack domain knowledge.",
+    "Different topics, journalists and editorial processes may have different error patterns."
+  ],
+  "examples": [
+    {
+      "title": "A familiar report",
+      "description": "A gardener recognizes a report that confuses two unrelated plant species, then reads an unfamiliar engineering story from the same publication. Checking that story's sources is more useful than automatically accepting or rejecting it."
+    },
+    {
+      "title": "An independent source check",
+      "description": "A reader verifies an unfamiliar claim against the underlying report and another credible independent source. This transfers a verification practice rather than a blanket belief about the outlet."
+    }
+  ],
+  "limitations": [
+    "The label is an anecdotal heuristic rather than a standardized or independently established bias measure.",
+    "One detected error neither proves an entire outlet unreliable nor validates the remaining stories."
+  ],
+  "applications": [
+    "Calibrate confidence by evidence, author expertise and correction history rather than brand alone."
+  ],
+  "questions": [
+    "How would you distinguish a systematic reporting problem from an isolated mistake?"
+  ],
+  "visualizationId": "media-gell-mann-amnesia-effect"
 }

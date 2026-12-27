@@ -413,6 +413,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-a4497b5096084b54",
+    "citation": "Bakshy, E., Messing, S., and Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. Science. Distinguishes ranking, network availability and selection.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25953820/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-a45434205d320116",
     "citation": "\"Overconfidence effect.\" Wikipedia — the three-way distinction between overestimation, overplacement and overprecision, and the Adams & Adams (1960), Oskamp (1965), Svenson (1981), Kruger (1999), Taylor & Brown (1988) and Gigerenzer (1993) findings cited here.",
     "url": "https://en.wikipedia.org/wiki/Overconfidence_effect",
@@ -567,10 +574,24 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-a62a69351701a663",
+    "citation": "Bentz, C. and Ferrer-i-Cancho, R. (2016). Zipf's law of abbreviation as a language universal. Conference proceedings, cross-language corpus analysis.",
+    "url": "https://hdl.handle.net/2117/178845",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-a62dfdb1f08142e9",
     "citation": "Stanford Encyclopedia of Philosophy. Fine-Tuning (Summer 2026 archive). Distinctions between sensitivity, probability and interpretations.",
     "url": "https://plato.stanford.edu/archives/sum2026/entries/fine-tuning/",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-a6321b0e158ed627",
+    "citation": "Second-position is first-position: Wackernagel’s Law and the role of clausal conjunction. Fresno State-hosted research paper, revisiting second-position clitic analysis and prosody.",
+    "url": "https://zimmer.fresnostate.edu/~chrisg/index_files/SecondPosition.pdf",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {
@@ -656,6 +677,13 @@
     "url": "https://iep.utm.edu/john-austin/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-a732618cca81814c",
+    "citation": "Pullum, G. K. and Scholz, B. C. (2002). Empirical assessment of stimulus poverty arguments. The Linguistic Review. Critique of input-gap premises.",
+    "url": "https://ling.ed.ac.uk/~gpullum/bcscholz/Assessment.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-a748f13e5b700b9c",
@@ -1370,6 +1398,13 @@
     "url": "https://en.wikipedia.org/wiki/Rashomon_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-af8e1cba05f43645",
+    "citation": "Golliher, D. Gell-Mann Amnesia. Discussion of Michael Crichton's 2002 speech and its anecdotal observation.",
+    "url": "https://www.algernonproject.com/p/gell-mann-amnesia",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-afa0fb07a070d181",

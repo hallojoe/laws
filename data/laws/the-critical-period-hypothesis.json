@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "There is a window in early life when language is learned effortlessly, and it narrows with age.",
+  "statement": "Critical- and sensitive-period hypotheses propose that age-related developmental changes influence the ease or eventual attainment of aspects of language acquisition, without implying adults cannot learn languages.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-5705ec394f617e83",
-    "src-edf510488ce154e2"
+    "src-edf510488ce154e2",
+    "src-6d759c1f5659528f"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-critical-period-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Evidence spans first-language acquisition, second-language learning, several linguistic domains and diverse learning environments. Some studies find age-related changes in ultimate grammatical or pronunciation attainment; exact trajectories and causes are disputed. Access to usable language, exposure, motivation, education and opportunities to practice are central, and the term critical period can imply a sharper boundary than the evidence supports for some outcomes.",
+  "mechanism": [
+    "Developmental changes may influence mechanisms supporting language acquisition.",
+    "Sustained accessible input and communicative interaction provide opportunities for learning.",
+    "Age of onset covaries with many contextual and experiential factors."
+  ],
+  "examples": [
+    {
+      "title": "An adult learner",
+      "description": "An adult studying a second language becomes proficient enough to work and converse comfortably. This is compatible with average age-related differences in particular outcomes, not a counterexample to all developmental hypotheses."
+    },
+    {
+      "title": "A research comparison",
+      "description": "Researchers compare learners with different ages of first exposure while accounting for amount of experience, use and educational environment. Such a comparison must distinguish age at exposure from age when tested."
+    }
+  ],
+  "limitations": [
+    "There is no single empirically established cutoff for all language skills, languages and learners.",
+    "Observational age patterns do not establish fixed capacity or a personal prognosis; learning remains possible across the lifespan."
+  ],
+  "applications": [
+    "Design inclusive language-learning opportunities throughout life and assess different language outcomes separately."
+  ],
+  "questions": [
+    "Why can age at first exposure and total years of practice be difficult to disentangle?"
+  ],
+  "visualizationId": "media-the-critical-period-hypothesis"
 }
