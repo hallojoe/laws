@@ -4,12 +4,12 @@
   "name": "Sievers's Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "linguistics"
   ],
   "themes": [],
-  "statement": "In Proto-Indo-European, the glides *y and *w were syllabic (*iy, *uw) after a heavy syllable but non-syllabic after a light syllable.",
+  "statement": "Sievers's Law describes a historically observed relation between syllable weight and glide versus vowel-plus-glide alternation, particularly for inherited y-like sounds in Germanic and Vedic Sanskrit.",
   "origin": {
     "year": 1878,
     "yearPrecision": "reported",
@@ -22,13 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1eb5f9fc8135f6da",
-    "src-5c1c4e674b6dab95"
+    "src-5c1c4e674b6dab95",
+    "src-1aef82fecbbd92eb",
+    "src-4b58b6195801c4b3",
+    "src-835f269145a7c883"
   ],
   "externalLinks": [
     {
@@ -48,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sieverss-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The well-known contrast concerns forms where a non-syllabic i-like sound, written *j or *y in reconstruction, occurs before a vowel. After a heavier preceding sequence a syllabic i may appear, conventionally written *ij or *iy, while after a lighter sequence a glide often occurs without that extra vowel. Syllable weight refers to a phonological property of vowel length and syllable structure, not the physical weight of a letter. Researchers agree that historical alternations exist, but debate their exact conditioning, interpretation, extension to other sounds, and whether the pattern is inherited from Proto-Indo-European.",
+  "mechanism": [
+    "Compare corresponding suffix forms after preceding light and heavy structures in a particular language.",
+    "Under the simplified account, a light preceding structure favors the glide form and a heavy structure favors a vowel-plus-glide form or its later reflex.",
+    "Historical spelling, inflection, metrics and other sound changes provide evidence for syllabification; later outcomes are not literal records of the intermediate reconstruction."
+  ],
+  "examples": [
+    {
+      "title": "Gothic genitives",
+      "description": "Gothic harjis, of an army, contrasts with hairdeis, of a herdsman. The former preserves the glide spelling -jis after a light stem, while the latter shows the historically different -eis outcome after a heavy stem. These are attested forms, not invented Proto-Indo-European spellings."
+    },
+    {
+      "title": "Vedic Sanskrit forms",
+      "description": "Vedic avya-, from sheep, and martiya-, human, illustrate the contrast often discussed for the inherited y-like suffix: a glide after the lighter stem versus a vowel-plus-glide after the heavier stem. The examples use conventional simplified transliteration; metrical evidence matters to the analysis."
+    }
+  ],
+  "limitations": [
+    "The light/heavy distinction has language-specific definitions, and the exact scope of the alternation, its possible converse and the role of phonotactics versus prosody remain debated.",
+    "The extension to w-like sounds and a single Proto-Indo-European origin should not be treated as conclusively established; spelling alone cannot establish ancient syllabicity."
+  ],
+  "applications": [
+    "Compare related inflected forms and verse evidence to explore how syllable structure can influence sound patterns and how scholars assess reconstructed rules."
+  ],
+  "questions": [
+    "How could a difference in poetic meter or syllable structure help distinguish a glide from a syllabic vowel in an ancient text?"
+  ],
+  "formula": {
+    "notation": "Light + *j versus heavy + *ij",
+    "description": "Schematic of the frequently discussed contrast, not an unconditional transformation or claim of inheritance for all Indo-European languages."
+  },
+  "visualizationId": "linguistics-sieverss-law"
 }

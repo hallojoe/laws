@@ -1574,8 +1574,8 @@
     "id": "rel-0efb5687b30ba26d",
     "from": "law-1174",
     "to": "law-554",
-    "type": "near_equivalent_to",
-    "reviewStatus": "imported",
+    "type": "analogous_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "dahls-law",
@@ -1583,7 +1583,12 @@
         "kind": "near-twin"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-9962352f1339cedc",
+      "src-c7d4aa948259a4dd",
+      "src-efa5d6119b05c568"
+    ],
+    "rationale": "Both involve dissimilation, but Dahl’s Law concerns voicing in particular Eastern Bantu languages whereas Grassmann’s Law concerns aspiration in Ancient Greek and Sanskrit. They are analogous, not equivalent."
   },
   {
     "id": "rel-0f1a19de7dc89f34",

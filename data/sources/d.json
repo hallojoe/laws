@@ -35,6 +35,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d0fb472bf2ab038b",
+    "citation": "Navarro, Anaí et al. Gĩkũyũ sketch grammar, Rice University field methods project, §1.5.1. Language-specific velar stop and fricative alternation.",
+    "url": "https://www.ruf.rice.edu/~reng/kik/sketch.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d0fe373b554e7e65",
     "citation": "Joel Spolsky, \"The Law of Leaky Abstractions,\" Joel on Software (2002). — the statement, the saves-working-not-learning corollary, and the worked examples.",
     "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",

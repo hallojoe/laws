@@ -553,6 +553,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c7d4aa948259a4dd",
+    "citation": "Mwita, Chacha (2008). UCLA doctoral dissertation on Kuria; §2.1.4.1, Dahl’s Law, and examples (7)–(8). Kuria prefix alternation and voicing contexts.",
+    "url": "https://linguistics.ucla.edu/general/dissertations/MwitaChachaDissertationUCLA2008.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c7d525babf24a35c",
     "citation": "Dive Into Systems. Performance Basics: Amdahl's Law.",
     "url": "https://diveintosystems.org/book/C14-SharedMemory/performance_basics.html",
@@ -774,6 +781,13 @@
     "citation": "Physiology, Cardiac Output. NCBI Bookshelf (StatPearls). Fick mass-balance relationship for oxygen content and flow.",
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK470455/",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-cb5382e19dc33af6",
+    "citation": "Keyser, S. J. and Calabrese, A. On the Peripatetic Behavior of Aspiration in Sanskrit Roots. In Wondering at the Natural Fecundity of Things. Grassmann’s and Bartholomae’s laws and Sanskrit alternations.",
+    "url": "https://roa.rutgers.edu/article/view/857.html",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {

@@ -894,6 +894,36 @@ with sync_playwright() as p:
    assert panel.locator(".tech-diagram-card").count()==3
   panel.screenshot(path=f"site-screenshots/law/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ linguistics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "linguistics" in r["domains"]]
+ assert len(linguistics)==6
+ Path("site-screenshots/linguistics").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=linguistics",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="linguistics"
+ page.screenshot(path="site-screenshots/linguistics/library.png")
+ for record in linguistics:
+  slug=record["slug"]
+  assert (record.get("visualizationId") or "").startswith("linguistics-"),slug
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  panel=page.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+  controls=panel.locator("[data-tech-control]")
+  assert controls.count()==1,slug
+  canvas=panel.locator("[data-linguistics-canvas]")
+  canvas.wait_for()
+  before=panel.locator(".tech-metrics").inner_text()
+  old_alt=canvas.get_attribute("aria-label")
+  assert old_alt,slug+" missing accessible canvas description"
+  controls.first.evaluate("(el) => { el.value = el.max; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+  assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+  assert canvas.get_attribute("aria-label")!=old_alt,slug+" accessible description did not update"
+  page.wait_for_function("""() => { const c=document.querySelector('[data-linguistics-canvas]'); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+  controls.first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+  panel.screenshot(path=f"site-screenshots/linguistics/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
@@ -1108,6 +1138,16 @@ with sync_playwright() as p:
   if canvas.is_visible():
    assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390,slug+" mobile canvas"
   panel.screenshot(path=f"site-screenshots/law/mobile-{slug}.png")
+ for slug in ['bartholomaes-law', 'dahls-law', 'grassmanns-law', 'grimms-law', 'sieverss-law', 'verners-law']:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=mobile.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  canvas=panel.locator("[data-linguistics-canvas]")
+  canvas.wait_for()
+  assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390,slug+" mobile canvas"
+  panel.screenshot(path=f"site-screenshots/linguistics/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, 53 mathematics, 129 physics, 55 chemistry, 79 biology, 29 medicine, 24 earth science, 36 astronomy, 47 new media, and 11 law visualizations, responsive typography, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, 53 mathematics, 129 physics, 55 chemistry, 79 biology, 29 medicine, 24 earth science, 36 astronomy, 47 new media, 11 law, and 6 linguistics visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()

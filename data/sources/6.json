@@ -525,6 +525,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-661433442c11c261",
+    "citation": "University of Texas at Austin, Linguistics Research Center. Gothic Online, Lesson 6, §6.1: Rules Characterizing Germanic: Grimm’s and Verner’s Laws. Correspondences and cognates.",
+    "url": "https://lrc.la.utexas.edu/eieol/gotol/20",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6623e1dafc338cac",
     "citation": "Hebb, D. (2005). “The Organization of Behavior.” — the book stating the learning rule; this is the modern reissue of the 1949 edition.",
     "url": "https://doi.org/10.4324/9781410612403",
@@ -1090,6 +1097,13 @@
     "url": "https://doi.org/10.1287/opre.9.3.383",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6d263bbb03d06bde",
+    "citation": "Mayrhofer, M. (1988). Bartholomae’s Law. Encyclopaedia Iranica. Vedic stop-cluster examples, Iranian reflexes and analogical developments.",
+    "url": "https://www.iranicaonline.org/articles/bartholomaes-law-the-name-given-to-a-rule-of-phonetic-assimilation-in-the-indo-iranian-and-probably-also-the-proto-indo-eu/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6d3f44f1fe775477",

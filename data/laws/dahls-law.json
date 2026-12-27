@@ -4,12 +4,12 @@
   "name": "Dahl's Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "linguistics"
   ],
   "themes": [],
-  "statement": "In some Northeast Bantu languages, a voiceless stop became voiced when the next syllable also began with a voiceless stop (dissimilation).",
+  "statement": "Dahl's Law describes conditioned voicing dissimilation in a number of Eastern Bantu languages: an earlier eligible voiceless consonant becomes voiced in the environment of a following voiceless consonant.",
   "origin": {
     "year": 1903,
     "yearPrecision": "reported",
@@ -22,13 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-487a5aaa61a468a8",
-    "src-bb1d64e56a7610cb"
+    "src-bb1d64e56a7610cb",
+    "src-9962352f1339cedc",
+    "src-c7d4aa948259a4dd",
+    "src-d0fb472bf2ab038b"
   ],
   "externalLinks": [
     {
@@ -48,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/dahls-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The pattern has both historical and synchronic manifestations; in some languages it survives as a historical trace, while in others it produces alternations in living speech. In Kuria, for example, certain velar consonants of noun-class prefixes alternate according to the consonant that begins the following stem. An initial k in an eligible prefix can appear as ɣ, a voiced velar fricative, before a voiceless consonant. Dissimilation makes two sounds less alike in a particular feature, here voicing, rather than making them more similar. This is analogous to but distinct from the aspiration dissimilation described by Grassmann's Law.",
+  "mechanism": [
+    "A particular language defines the eligible prefix or consonant and the following voiceless trigger.",
+    "In the Kuria example the first eligible voiceless velar changes to a voiced realization before the trigger, while the trigger itself is not changed by the rule.",
+    "Contrasting prefixes before voiced and voiceless stems reveal the conditioning environment, subject to language-specific restrictions."
+  ],
+  "examples": [
+    {
+      "title": "Kuria: prefix before a voiceless stem",
+      "description": "Mwita's description of Kuria gives /a-ka-seese/ → aɣa-seese, a small dog. The stem begins with voiceless s, and the prefix's k becomes voiced ɣ. Tone and detailed phonetic transcription are omitted here; doubled vowel notation is retained."
+    },
+    {
+      "title": "Kuria: prefix before a voiced stem",
+      "description": "In the same description, /a-ka-meeri/ → aka-meeri, a small ship. The voiced m at the start of the stem does not trigger the exhibited k-to-ɣ change. Comparing these two class-12 prefix forms isolates the context."
+    }
+  ],
+  "limitations": [
+    "The targets, triggering consonants, intervening material, domains and present-day productivity differ among Eastern Bantu languages. The Kuria rule cannot simply be applied to all Bantu languages.",
+    "Some morphological environments block the process even in Kuria; the example is not a full grammar or an exhaustive historical reconstruction."
+  ],
+  "applications": [
+    "Recognize conditioned allomorphy in language documentation and distinguish dissimilation from assimilation when comparing consonant patterns."
+  ],
+  "questions": [
+    "What would happen to the usefulness of the rule if the prefix alternation were independent of the following stem consonant?"
+  ],
+  "formula": {
+    "notation": "k → ɣ / __ V C[−voice]",
+    "description": "Simplified Kuria case: an eligible k becomes voiced ɣ before a vowel V and a voiceless consonant C, in the relevant morphological domain."
+  },
+  "visualizationId": "linguistics-dahls-law"
 }

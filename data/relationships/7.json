@@ -224,7 +224,7 @@
     "from": "law-258",
     "to": "law-373",
     "type": "related_to",
-    "reviewStatus": "imported",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "grimms-law",
@@ -237,7 +237,11 @@
         "kind": "kindred"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-a23928eed58823a8",
+      "src-661433442c11c261"
+    ],
+    "rationale": "Verner’s Law accounts for a conditioned voicing pattern that qualifies the traditional statement of Grimm’s Law; the earlier accent and surrounding sounds are essential."
   },
   {
     "id": "rel-72037b512d45dd57",

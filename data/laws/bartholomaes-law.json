@@ -4,12 +4,12 @@
   "name": "Bartholomae's Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "linguistics"
   ],
   "themes": [],
-  "statement": "In Indo-Iranian, an obstruent cluster containing a voiced aspirate became voiced and aspirated throughout, with aspiration surfacing on the last stop.",
+  "statement": "In early Indo-Iranian, a voiced aspirated stop followed by a voiceless obstruent could yield a voiced cluster, with aspiration conventionally represented on the following stop in Vedic Sanskrit.",
   "origin": {
     "year": 1883,
     "yearPrecision": "reported",
@@ -22,13 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2a64b4f0764764da",
-    "src-0901aa68ccda225a"
+    "src-0901aa68ccda225a",
+    "src-cb5382e19dc33af6",
+    "src-6d263bbb03d06bde",
+    "src-5193989a7fc114fa"
   ],
   "externalLinks": [
     {
@@ -48,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bartholomaes-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bartholomae's Law describes a conditioned correspondence in consonant clusters, especially at boundaries between a root and a suffix. The traditional account of the Vedic evidence treats a voiced aspirated stop as conditioning the voicing of the next stop and relocating aspiration to the end of the cluster. Voicing refers to vocal-fold vibration; aspiration is a breathy or audible release associated with a consonant. Iranian languages retain different reflexes because subsequent sound changes obscured the original aspirated contrast, and some forms were remodeled by analogy. The correspondence is documented, while alternative historical accounts of the exact aspiration mechanism remain under discussion.",
+  "mechanism": [
+    "A root-final voiced aspirate and a following voiceless obstruent provide the conditioning environment in the traditional account.",
+    "The adjacent stops become voiced in the familiar Sanskrit stop-cluster pattern; the written aspirate is at the end of the cluster.",
+    "Subsequent phonological changes and analogy explain why later Indo-Iranian outcomes need not look identical."
+  ],
+  "examples": [
+    {
+      "title": "Vedic Sanskrit buddhá-",
+      "description": "The root meaning wake or become aware combines with the participial ending -tá-. In a simplified derivation, *budh-tá- becomes buddhá-; the dh + t cluster corresponds to d + dh. Other changes, including Grassmann's Law, are omitted from this step."
+    },
+    {
+      "title": "Vedic Sanskrit dabdhá-",
+      "description": "The root dabh- combines with -tá-. The traditional analysis gives *dabh-tá- → dabdhá-, with b + dh replacing bh + t. The two examples show the same conditioned outcome for different positions of articulation."
+    }
+  ],
+  "limitations": [
+    "The displayed stop-cluster rule is a conventional account of a particular historical pattern, not a universal rule for every obstruent, and cases involving s are more complex.",
+    "Iranian mergers, later analogy and competing reconstructions affect how the development is understood; a written Sanskrit digraph is not direct acoustic evidence of ancient articulation."
+  ],
+  "applications": [
+    "Compare Vedic participles with related root forms and use regular cluster correspondences to reason about historical reconstruction."
+  ],
+  "questions": [
+    "Why is a repeated root-plus-suffix pattern stronger evidence for a sound rule than one isolated resemblance between words?"
+  ],
+  "formula": {
+    "notation": "DʰT → DDʰ",
+    "description": "Conventional Vedic stop-cluster notation: D denotes a voiced stop, T a voiceless stop and ʰ aspiration. The arrow shows the traditional analysis, not a universally applicable articulatory mechanism."
+  },
+  "visualizationId": "linguistics-bartholomaes-law"
 }

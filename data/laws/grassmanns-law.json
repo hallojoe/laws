@@ -7,12 +7,12 @@
     "Grassmann's aspirate law"
   ],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "linguistics"
   ],
   "themes": [],
-  "statement": "When two aspirated consonants fall in successive syllables, the first one loses its aspiration.",
+  "statement": "In the historically attested aspiration-dissimilation patterns of Ancient Greek and Sanskrit, the earlier of two separated aspirated consonants in an eligible environment loses its aspiration.",
   "origin": {
     "year": 1863,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ff0f89d931954dff",
-    "src-a5d43cfa2cbfdfd8"
+    "src-a5d43cfa2cbfdfd8",
+    "src-efa5d6119b05c568",
+    "src-cb5382e19dc33af6"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/grassmanns-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Grassmann's Law accounts for alternations that otherwise look inconsistent in related roots and reduplicated forms. Aspiration is a phonetic feature associated with a breathy or audible release; in the traditional transliterations of Greek and Sanskrit, th and dh represent aspirated stops rather than two independent consonants. In Greek, reduplication supplies particularly clear examples because a repeated aspirated consonant appears unaspirated in the reduplicating syllable. Sanskrit root alternations supply another kind of evidence. The two languages differ in phonological details and the environments of the rule; the parallel process does not imply that every language has it.",
+  "mechanism": [
+    "Two eligible, nonadjacent aspirates in the relevant word or morphological domain create the dissimilation environment.",
+    "The earlier aspirated consonant appears without aspiration, while the later one retains aspiration in the traditional account.",
+    "If the later aspirate is absent or neutralized by another rule, the earlier aspirate may surface instead, depending on the language and form."
+  ],
+  "examples": [
+    {
+      "title": "Ancient Greek títhēmi",
+      "description": "The reduplicated form meaning I place illustrates a reconstructed *thí-thēmi becoming tí-thēmi. The first aspirated t becomes plain t, while the aspirate in the root remains. The asterisk denotes an analytical input."
+    },
+    {
+      "title": "Sanskrit bodhati and bhotsyati",
+      "description": "The root often represented analytically as /bhaudh/ has a present form bodhati, with aspiration on the second stop, and a future form bhotsyati, with aspiration on the first. The comparison illustrates interaction with other sound rules, not a single-step conversion between the two whole words."
+    }
+  ],
+  "limitations": [
+    "Ancient Greek and Sanskrit differ in which consonants and morphological contexts permit the alternation; the simple two-aspirate diagram omits these restrictions.",
+    "The exact historical chronology and competing synchronic analyses vary; present-day pronunciation of a transliteration is not evidence that the rule still operates."
+  ],
+  "applications": [
+    "Use systematic aspiration alternations to compare related forms and distinguish dissimilation from assimilation, including the distinct voicing process in Dahl's Law."
+  ],
+  "questions": [
+    "Why might an earlier aspirate reappear in a different form of the same root when the later aspiration is absent?"
+  ],
+  "formula": {
+    "notation": "Cʰ … Cʰ → C … Cʰ",
+    "description": "Simplified eligible dissimilation schematic: C denotes a stop and ʰ denotes aspiration; the dots stand for intervening material within the appropriate domain."
+  },
+  "visualizationId": "linguistics-grassmanns-law"
 }
