@@ -3,13 +3,13 @@
   "slug": "walthers-law",
   "name": "Walther's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "earth-science"
   ],
   "themes": [],
-  "statement": "Facies that occur in conformable vertical succession must have formed in laterally adjacent depositional environments.",
+  "statement": "In a conformable sedimentary succession, vertically adjoining facies can represent depositional environments that were laterally adjacent as those environments migrated over time.",
   "origin": {
     "year": 1894,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ed24c52d011b0693",
-    "src-5d3ea687a4e7a3a5"
+    "src-5d3ea687a4e7a3a5",
+    "src-7dd0045079ca2861"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/walthers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Johannes Walther's principle connects the spatial organization of sedimentary environments with the succession deposited at a fixed location. For example, a migrating shoreline changes which environment occupies a site, leaving a stack of facies. The inference requires conformable succession and should use sedimentary features, fossils and geometry rather than rock type alone.",
+  "mechanism": [
+    "Different environments deposit characteristic combinations of sediment, structures and biological traces, termed facies.",
+    "If environments move laterally while deposition continues, successive deposits at a fixed site record that migration.",
+    "Erosional surfaces and gaps can juxtapose deposits from nonadjacent environments, breaking the simple inference."
+  ],
+  "examples": [
+    {
+      "title": "Transgressing shoreline",
+      "description": "At one location a gradual landward migration of coastal environments can produce beach sand overlain by shallow-marine sediment and then offshore mud, assuming deposition remains conformable."
+    },
+    {
+      "title": "Prograding shoreline",
+      "description": "Seaward migration of depositional belts can leave offshore mud below nearshore sand, recording a shallowing-upward succession. Sediment supply, subsidence and relative sea level all affect the migration."
+    }
+  ],
+  "limitations": [
+    "The principle requires a conformable relationship; unconformities, abrupt changes or substantial hiatuses can invalidate the adjacency inference.",
+    "A vertical facies pattern may have several causes and is not by itself proof of a global sea-level change."
+  ],
+  "applications": [
+    "Reconstruct depositional geography from sedimentary columns and cross-sections, including basin evolution."
+  ],
+  "questions": [
+    "What evidence would show that two adjoining layers are separated by an erosional gap rather than a migrated facies boundary?"
+  ],
+  "visualizationId": "earth-science-walthers-law"
 }

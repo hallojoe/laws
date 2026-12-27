@@ -3,13 +3,13 @@
   "slug": "the-fujita-scale",
   "name": "The Fujita Scale",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "earth-science"
   ],
   "themes": [],
-  "statement": "The Fujita scale rates tornado intensity from F0 to F5 by the severity of damage a tornado inflicts, not by directly measured wind speed.",
+  "statement": "The original Fujita scale classified tornado intensity through damage; the Enhanced Fujita scale is a separate updated damage-based scheme that estimates wind-speed ranges using standardized indicators.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9b1b1ffe564f5a30",
-    "src-77a48382e040054c"
+    "src-77a48382e040054c",
+    "src-9cc32e9fd3e922ae"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fujita-scale/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Tornado winds are difficult to measure directly in many events. Tetsuya Fujita's original F scale used damage descriptions to infer intensity. The United States adopted the Enhanced Fujita (EF) scale in 2007, improving the relationship between damage, construction and estimated peak winds. Ratings are expert inferences from available evidence, not measurements of wind at all points in a tornado.",
+  "mechanism": [
+    "A damage indicator identifies an affected structure or vegetation type; a degree of damage records the observed effect.",
+    "Construction details and context inform a range of plausible wind speeds for the indicator.",
+    "Surveyors combine credible evidence across locations rather than translating a photograph directly into a precise wind speed."
+  ],
+  "examples": [
+    {
+      "title": "Two buildings",
+      "description": "Similar winds can damage a poorly anchored building more severely than a well-constructed one. A professional survey considers construction and anchorage instead of assigning the same intensity from appearance alone."
+    },
+    {
+      "title": "Sparse indicators",
+      "description": "A strong tornado crossing a largely empty field may leave little suitable evidence to establish its peak wind. A damage-based rating can be constrained by what it encountered rather than by the strongest winds it contained."
+    }
+  ],
+  "limitations": [
+    "Original F and enhanced EF estimates are not interchangeable wind-speed tables; different countries use different schemes.",
+    "Survey quality, debris, building quality and absence of suitable indicators limit estimates; a rating does not guide immediate protective action."
+  ],
+  "applications": [
+    "Understand historical tornado catalogs and interpret the distinction between observed damage, estimated wind speed and measured wind."
+  ],
+  "questions": [
+    "How might the absence of structures influence the comparison of ratings between two tornadoes?"
+  ],
+  "visualizationId": "earth-science-the-fujita-scale"
 }

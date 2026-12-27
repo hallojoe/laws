@@ -3,13 +3,13 @@
   "slug": "stenos-laws",
   "name": "Steno's Laws of Stratigraphy",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "earth-science"
   ],
   "themes": [],
-  "statement": "Steno held that sedimentary layers form horizontally, extend continuously outward, and stack with the oldest at the bottom and youngest on top.",
+  "statement": "Superposition, approximate original horizontality and lateral continuity provide initial rules for reasoning about sedimentary strata before their later deformation or removal.",
   "origin": {
     "year": 1669,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6f9cc3afb70758d1",
-    "src-9a4635eca0f58b4a"
+    "src-9a4635eca0f58b4a",
+    "src-0730689dd433a06f",
+    "src-b3e2cfd5030b3c4e"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/stenos-laws/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Nicolaus Steno's seventeenth-century reasoning linked physical layers with an ordered history. Undisturbed deposits accumulate with younger above older, beds typically begin nearly horizontal at broad scales, and a bed can originally extend laterally until it pinches out, grades into another facies or meets a boundary. These three ideas help unravel erosion, folding and faulting rather than assuming rocks remain in their original positions.",
+  "mechanism": [
+    "Successive deposition creates a relative time order in an upright sequence.",
+    "Depositional surfaces form according to local basin geometry and gravity, commonly nearly horizontal at bed scale.",
+    "Later incision or deformation can separate exposures of originally continuous or correlated beds."
+  ],
+  "examples": [
+    {
+      "title": "Valley between outcrops",
+      "description": "Matching sediment layers on opposite sides of a narrow valley may once have been connected. Consistent bed properties and other markers strengthen the inference that erosion intervened."
+    },
+    {
+      "title": "Tilting after deposition",
+      "description": "A sequence of formerly gentle-bedded strata that now dips steeply may indicate later tectonic deformation. Cross-bedding and sedimentary structures help decide original orientation rather than treating every slope as tectonic."
+    }
+  ],
+  "limitations": [
+    "Dunes, reefs and sloping depositional surfaces are not originally horizontal everywhere.",
+    "Facies can pinch out or grade laterally; erosion, faulting and overturning require extra evidence before correlation."
+  ],
+  "applications": [
+    "Build a relative geological history from outcrops, cross-sections and sedimentary structures."
+  ],
+  "questions": [
+    "Which of the three principles is tested by a tilted bed? Which is tested by a missing connection across a valley?"
+  ],
+  "visualizationId": "earth-science-stenos-laws"
 }

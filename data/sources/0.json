@@ -224,6 +224,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-03eb34badf02b6e5",
+    "citation": "Beck, H. E. et al. (2023). High-resolution (1 km) Köppen-Geiger maps for 1901–2099 based on constrained CMIP6 projections. Scientific Data 10, 724. Classification thresholds and uncertainty.",
+    "url": "https://doi.org/10.1038/s41597-023-02549-6",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-041462bfc0a04db5",
     "citation": "Fermat's little theorem, Wikipedia. — the congruence, the Fermat 1640 and Euler 1736 history, and the Carmichael-number caveat.",
     "url": "https://en.wikipedia.org/wiki/Fermat%27s_little_theorem",
@@ -735,6 +742,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-0abd04ba0ecae1da",
+    "citation": "No Significant Effect of Coulomb Stress on the Gutenberg-Richter Law after the Landers Earthquake (2020). Explanation of magnitude-frequency distributions and catalog cutoffs.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7031507/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-0abe7a9fe65a48d1",
     "citation": "The review \"Breaking the limit: Super-Eddington accretion onto black holes and neutron stars\" (arXiv:1903.06844), defining the limit as the point where outward radiation force equals gravity — supports the definition and numerical scaling.",
     "url": "https://arxiv.org/abs/1903.06844",
@@ -845,6 +859,13 @@
     "url": "https://en.wikipedia.org/wiki/Solow%E2%80%93Swan_model",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-0c2ff595c7a505b4",
+    "citation": "NOAA National Ocean Service. What is the global ocean conveyor belt? Temperature, salinity, surface winds, upwelling and mixing.",
+    "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-0c4f0e616e6892a3",

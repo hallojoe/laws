@@ -13,7 +13,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "The same natural processes at work today have always shaped the Earth: the present is the key to the past.",
+  "statement": "Geologists interpret ancient evidence using consistent natural laws and studied processes, while allowing past rates, environments and catastrophic events to differ from the present.",
   "origin": {
     "year": 1832,
     "yearPrecision": "reported",
@@ -26,13 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-53700ff56b2b55a3",
-    "src-b60dadb6480b42f0"
+    "src-b60dadb6480b42f0",
+    "src-d8cd21e688230803"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-uniformitarian-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Uniformitarian reasoning made long geological histories scientifically testable by linking preserved evidence with observable mechanisms. Associated with Hutton and Lyell, its modern methodological form is often called actualism: physical laws and causal processes are applied to past conditions without assuming today's conditions or slow rates always prevailed. Ancient impacts, immense floods and major eruptions are compatible with this reasoning.",
+  "mechanism": [
+    "Observable processes link characteristic deposits, textures and structures to possible mechanisms.",
+    "Natural laws provide a common framework for interpreting past and present processes under different boundary conditions.",
+    "Independent dates, spatial patterns and multiple lines of evidence help choose between competing explanations."
+  ],
+  "examples": [
+    {
+      "title": "Ancient ripple marks",
+      "description": "Modern water and wind can produce characteristic sediment ripples. Comparing shape, internal layering and grain properties can help infer the processes that formed similar structures preserved in sandstone."
+    },
+    {
+      "title": "Impact evidence",
+      "description": "A crater, distinctive shocked minerals and associated deposits can be interpreted using physical evidence of impact processes, even though the event is geologically brief and unlike everyday sedimentation."
+    }
+  ],
+  "limitations": [
+    "Past atmospheres, ecosystems and tectonic configurations may have no close modern analog.",
+    "Different processes can produce similar structures; uniformity of physical laws is not uniformity of rates or a prohibition on catastrophe."
+  ],
+  "applications": [
+    "Use modern processes and independent evidence to reconstruct events at geological timescales."
+  ],
+  "questions": [
+    "How would you distinguish features formed gradually from similar-looking features produced in a single sudden event?"
+  ],
+  "visualizationId": "earth-science-the-uniformitarian-principle"
 }

@@ -6,13 +6,13 @@
     "Snowball Earth hypothesis",
     "Cryogenian glaciation"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "earth-science"
   ],
   "themes": [],
-  "statement": "At times in the deep past, ice may have spread from the poles all the way to the equator, freezing the whole planet.",
+  "statement": "Cryogenian geological evidence supports exceptionally extensive glaciation reaching low latitudes, possibly including near-global ocean ice cover in some intervals.",
   "origin": {
     "year": 1992,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-0b9e212dbcbc917b",
-    "src-16cd2ed0690efe66"
+    "src-16cd2ed0690efe66",
+    "src-f8d0b7799e820d2b",
+    "src-252589090e3f6aad"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/snowball-earth/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Snowball Earth hypothesis addresses extraordinary glacial episodes, particularly the Sturtian and Marinoan during the Cryogenian. Glacial deposits at reconstructed tropical latitudes, geochemical signals and dates support very extensive ice. The extent of open ocean, ice dynamics and routes to biological survival remain active research questions; a perfectly frozen ocean surface is not directly observed.",
+  "mechanism": [
+    "As ice expands, greater reflectivity can reduce absorbed solar energy and reinforce cooling.",
+    "Changes in weathering, volcanically supplied carbon dioxide and other feedbacks can affect entry into and recovery from intense glaciation.",
+    "Paleomagnetic measurements, sediment indicators and radiometric ages constrain when and where glaciation occurred."
+  ],
+  "examples": [
+    {
+      "title": "Low-latitude deposits",
+      "description": "Glacial debris preserved in old rocks can be interpreted together with estimates of their ancient magnetic latitude. Finding glacial indicators near the former equator is evidence for unusual glaciation, not proof of ice over every ocean basin."
+    },
+    {
+      "title": "An albedo illustration",
+      "description": "If a surface changes from an idealized reflectivity of 0.25 to 0.65, the fraction of a fixed incoming flux it absorbs falls from 75% to 35%. This illustrates a positive feedback, not a reconstruction of Cryogenian temperature."
+    }
+  ],
+  "limitations": [
+    "Evidence for tropical glaciation is stronger than evidence for the exact spatial completeness of ocean ice.",
+    "Climate models differ in cloud, ice, dust, ocean and carbon-cycle assumptions; biological refuges and recovery timing remain debated."
+  ],
+  "applications": [
+    "Combine ancient climate proxies and physical models to test extreme Earth-system states."
+  ],
+  "questions": [
+    "What kind of observation could distinguish widespread land ice from completely ice-covered oceans?"
+  ],
+  "formula": {
+    "notation": "F absorbed = (1 − A) F incoming",
+    "description": "Reflectivity A is between zero and one; absorbed shortwave flux for an ideal fixed incident flux, excluding longwave radiation and other feedbacks."
+  },
+  "visualizationId": "earth-science-snowball-earth"
 }

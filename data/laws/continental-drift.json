@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "The continents were once joined and have since drifted apart across the face of the Earth.",
+  "statement": "Continents have changed their relative positions over geological time as part of moving lithospheric plates; the historical drift hypothesis preceded modern plate tectonics.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -25,14 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-38203dd9f5e75c6f",
     "src-727144a80d106bca",
-    "src-41d9c1a00eb6b1ee"
+    "src-41d9c1a00eb6b1ee",
+    "src-1c01d544dcda5f74",
+    "src-6a5aa7da9ba1efea"
   ],
   "externalLinks": [
     {
@@ -52,7 +54,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/continental-drift/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Alfred Wegener assembled evidence that now-separated continents had once been connected, including fossil distributions, correlated geological belts and traces of earlier climates. His proposal lacked a satisfactory mechanism at the time. Ocean-floor mapping, paleomagnetism and seafloor spreading subsequently supported plate tectonics, which explains motion of both land and oceanic lithosphere.",
+  "mechanism": [
+    "Matching fossils and geological structures across ocean basins become coherent when appropriately reconstructed.",
+    "New ocean floor at spreading ridges and recycling at subduction zones accommodate relative plate motion.",
+    "Magnetic anomalies and radiometric ages preserve independent records of ocean-basin development."
+  ],
+  "examples": [
+    {
+      "title": "Gondwana evidence",
+      "description": "Permian fossil floras occur across several southern continents today. Reuniting the fragments helps explain their distribution, alongside evidence from rock ages and ancient glacial deposits."
+    },
+    {
+      "title": "Atlantic separation",
+      "description": "Matching magnetic bands and increasing age of oceanic crust away from the Mid-Atlantic Ridge provide evidence that ocean floor formed as the Atlantic widened, not simply that continents floated through existing oceanic crust."
+    }
+  ],
+  "limitations": [
+    "The fit of present shorelines alone is weak evidence because erosion, deposition and sea level modify coastlines.",
+    "Reconstructions are less constrained where old ocean floor has been subducted; continental blocks can deform and rotate."
+  ],
+  "applications": [
+    "Use multiple independent datasets to reconstruct past continents and understand the geography of ancient ecosystems."
+  ],
+  "questions": [
+    "Why was evidence from the ocean floor decisive in explaining continental motion?"
+  ],
+  "visualizationId": "earth-science-continental-drift"
 }

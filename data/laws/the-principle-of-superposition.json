@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "In undisturbed layered rock, each bed is younger than the one below and older than the one above.",
+  "statement": "In an upright, undisturbed sequence of successive surface deposits, each newly deposited bed is younger than the one beneath it.",
   "origin": {
     "year": 1669,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a17071297812b19f",
-    "src-0730689dd433a06f"
+    "src-0730689dd433a06f",
+    "src-b3e2cfd5030b3c4e"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-superposition/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Superposition establishes relative order rather than numerical age. Sediment, volcanic ash and successive lava flows can accumulate as layers and preserve a chronological sequence. A geologist checks whether later tectonic rotation or faulting has reversed or repeated the original order, and whether erosion or nondeposition has erased time between remaining beds.",
+  "mechanism": [
+    "A new surface deposit accumulates on material already present, so its depositional event is later.",
+    "The stratigraphic order persists unless modified by deformation, erosion, intrusion or other disturbance.",
+    "Primary structures and cross-cutting relations help determine whether the present geometry preserves original order."
+  ],
+  "examples": [
+    {
+      "title": "An undisturbed exposure",
+      "description": "Mudstone overlain by sandstone and then volcanic ash records the deposition of mud before sand and ash. Dating the ash can provide additional chronological information beyond ordering."
+    },
+    {
+      "title": "Overturned beds",
+      "description": "In a tightly folded mountain belt, beds may have turned upside down. Graded bedding or other younging indicators can show that the geometric top is actually older than the geometric bottom."
+    }
+  ],
+  "limitations": [
+    "An unconformity can omit substantial time, so adjacent beds need not have similar ages.",
+    "This rule refers to depositional ages, not necessarily the age of mineral grains or fossils inside the layers, and fails if the sequence is overturned."
+  ],
+  "applications": [
+    "Establish relative chronology before combining stratigraphic, structural and isotopic evidence."
+  ],
+  "questions": [
+    "Why might an ancient mineral grain be found in a sedimentary bed deposited much later?"
+  ],
+  "visualizationId": "earth-science-the-principle-of-superposition"
 }

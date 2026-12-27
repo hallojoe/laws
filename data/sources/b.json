@@ -203,6 +203,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b3e2cfd5030b3c4e",
+    "citation": "U.S. National Park Service. Fundamental Geologic Principles. Relative age dating and lateral continuity.",
+    "url": "https://www.nps.gov/subjects/geology/fundamental-geologic-principles.htm",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b3edfc268463de10",
     "citation": "Sweller, J. (1994). \"Cognitive load theory, learning difficulty, and instructional design.\" Learning and Instruction 4(4), 295-312.",
     "url": "https://doi.org/10.1016/0959-4752(94)90003-5",
@@ -588,6 +595,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b8db8981c08c2cf6",
+    "citation": "U.S. Geological Survey. At what depth do earthquakes occur? What is the significance of the depth? Subduction cross-sections and Wadati–Benioff zones.",
+    "url": "https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b8ef80f7edefbea1",
     "citation": "Bliss and Lomo, 'Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path,' Journal of Physiology 232 (1973): 331-356. — the first demonstration.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/4727084/",
@@ -705,6 +719,13 @@
     "url": "https://www.britannica.com/science/Michelson-Morley-experiment",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bafb8d83157e1205",
+    "citation": "NASA Science. Milankovitch (Orbital) Cycles and Their Role in Earth's Climate. Orbital geometry, seasonal insolation and glacial pacing.",
+    "url": "https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-bb0bf6d92786f2db",

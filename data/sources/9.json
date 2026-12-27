@@ -504,6 +504,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-95d5389043ba2f02",
+    "citation": "NOAA JetStream. Global Atmospheric Circulations. Circulation cells, seasonal heating and pressure bands.",
+    "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-95dd23413aa1f373",
     "citation": "Nash equilibrium, Wikipedia. — the best-response definition, the existence theorem, the examples, and the non-uniqueness and inefficiency caveats.",
     "url": "https://en.wikipedia.org/wiki/Nash_equilibrium",
@@ -572,6 +579,13 @@
     "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-966ea4a53a0e9323",
+    "citation": "Earle, S. (2019). Physical Geology, 2nd edition, §3.3 Crystallization of Magma. Bowen's branches and evolving melt composition.",
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/3-3-crystallization-of-magma/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9673c2616ed94a4f",
@@ -985,6 +999,20 @@
     "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-9cb63da922a83b40",
+    "citation": "Utsu, T., Ogata, Y. and Matsu'ura, R. S. (1995). The centenary of the Omori formula for a decay law of aftershock activity. Journal of Physics of the Earth 43, 1–33.",
+    "url": "https://www.jstage.jst.go.jp/article/jpe1952/43/1/43_1_1/_article",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-9cc32e9fd3e922ae",
+    "citation": "NOAA National Weather Service. About EF Tornado Scale. Enhanced Fujita scale, damage indicators, degree of damage, estimated winds and 2007 adoption.",
+    "url": "https://www.weather.gov/mob/aboutEFScale",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9cd25141f69e302f",

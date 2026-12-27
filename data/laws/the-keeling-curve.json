@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "A rising, saw-toothed record of atmospheric carbon dioxide, measured continuously since 1958.",
+  "statement": "Atmospheric carbon dioxide measurements initiated at Mauna Loa in 1958 show a long-term concentration rise with a pronounced annual seasonal cycle.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ca3265c984718663",
-    "src-a13d350033e72bb6"
+    "src-a13d350033e72bb6",
+    "src-1e9e370ef6cf033d",
+    "src-7af4a7c3b5ff6292",
+    "src-52a4ee78d5432a72"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-keeling-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Charles David Keeling pioneered precisely calibrated atmospheric CO₂ measurements at Mauna Loa. The record's rising baseline reflects net accumulation in the atmosphere, principally from human fossil-fuel combustion and land-use change, while seasonal vegetation uptake and release produce a recurring cycle. Concentration in parts per million is distinct from emission rate, and multiple monitoring sites help characterize the global atmosphere.",
+  "mechanism": [
+    "Atmospheric carbon rises when net sources exceed removal by oceans and land.",
+    "Northern Hemisphere vegetation strongly affects the observed seasonal cycle: growing-season uptake and respiration alter atmospheric concentration.",
+    "Calibration, quality control and background-air selection allow measurements from different periods to be compared."
+  ],
+  "examples": [
+    {
+      "title": "Seasonal versus secular change",
+      "description": "The Mauna Loa record can decline for part of a year as northern vegetation takes up carbon, even though its annual mean rises over decades. A seasonal decline does not imply the long-term trend has reversed."
+    },
+    {
+      "title": "Historical annual averages",
+      "description": "In NOAA’s published historical educational dataset, Mauna Loa averaged 315.98 ppm in 1959 and 414.24 ppm in 2020, an increase of 98.26 ppm. Annual values suppress the seasonal oscillation. For a separate synthetic example, an illustration with a 2 ppm/year baseline rise and 3 ppm seasonal amplitude has a 6 ppm peak-to-trough annual oscillation around its baseline; it is not measured Mauna Loa data. The official Scripps record provides the observations."
+    }
+  ],
+  "limitations": [
+    "A site measures atmospheric concentration rather than an individual emission source or the global total flux directly.",
+    "Seasonal timing, amplitude and year-to-year growth vary; monitoring disruptions and data selection must be handled transparently."
+  ],
+  "applications": [
+    "Explore real observations through the Scripps and NOAA archives and differentiate seasonal variability from a long-term trend."
+  ],
+  "questions": [
+    "How could annual averages help compare years without confusing a seasonal trough with a reversal?"
+  ],
+  "formula": {
+    "notation": "C(t) = C₀ + gt + A cos(2πt)",
+    "description": "Synthetic trend-plus-season illustration in ppm; t in years, g in ppm/year and A the amplitude. It is not a fit to observations or a forecast."
+  },
+  "visualizationId": "earth-science-the-keeling-curve"
 }

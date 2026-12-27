@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Life and its environment form one self-regulating system that keeps the Earth fit for life.",
+  "statement": "Gaia proposes that interactions between life and the physical Earth may generate planetary-scale feedback and, in stronger versions, regulation of conditions favorable to life.",
   "origin": {
     "year": 1979,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-11f6f4470c6daa1d",
-    "src-f07ddf8d141a0cd7"
+    "src-f07ddf8d141a0cd7",
+    "src-3400c81c92b4ba48",
+    "src-ce385cf2cde2c1ea"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gaia-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "James Lovelock and Lynn Margulis helped draw attention to the tight coupling of organisms, air, water and rocks. Biological contributions to biogeochemical cycles are well established. The stronger proposal that living systems generally maintain a favorable planetary state is a separate, debated hypothesis. Feedbacks can be stabilizing or destabilizing, and evolutionary selection need not optimize a planet.",
+  "mechanism": [
+    "Organisms exchange carbon, nutrients, gases and energy with their environments.",
+    "Changed environments affect organism survival and activity, closing possible feedback loops.",
+    "A negative feedback may counter a disturbance; positive feedback can instead amplify change. Neither requires intention."
+  ],
+  "examples": [
+    {
+      "title": "A coupled carbon cycle",
+      "description": "Plants and microbes exchange carbon dioxide with atmosphere and soils, while temperature and moisture influence their activity. The sign and size of the net feedback depend on the system and conditions."
+    },
+    {
+      "title": "Oxygen as a counterexample to universal benefit",
+      "description": "Photosynthetic oxygen production transformed Earth's atmosphere. Oxygen enabled later aerobic life but was toxic to many anaerobic organisms, illustrating why planetary conditions are not universally optimized for every organism."
+    }
+  ],
+  "limitations": [
+    "Feedback and regulation must be demonstrated at the relevant spatial and temporal scale, not inferred merely from coupling.",
+    "Purposive or universal claims about Earth acting for life are not established and can be hard to test."
+  ],
+  "applications": [
+    "Use testable feedback hypotheses to integrate ecology, geochemistry and climate without mistaking metaphor for mechanism."
+  ],
+  "questions": [
+    "What data would demonstrate that a biological feedback genuinely opposes a planetary perturbation?"
+  ],
+  "visualizationId": "earth-science-the-gaia-hypothesis"
 }

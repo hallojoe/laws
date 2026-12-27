@@ -3,13 +3,13 @@
   "slug": "the-koppen-climate-classification",
   "name": "The Köppen Climate Classification",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "earth-science"
   ],
   "themes": [],
-  "statement": "The Köppen system sorts the world's climates into five main letter-coded groups based on annual and seasonal patterns of temperature and precipitation.",
+  "statement": "The Köppen–Geiger classification groups climates by threshold rules applied to long-term monthly temperature and precipitation, including seasonality and dryness.",
   "origin": {
     "year": 1884,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-387d89078bbd173d",
-    "src-00341c1550fb5183"
+    "src-00341c1550fb5183",
+    "src-03eb34badf02b6e5"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-koppen-climate-classification/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Originally motivated by climate–vegetation relationships, the scheme defines five broad classes: A tropical, B arid, C temperate, D continental or cold, and E polar. Further letters describe rainfall seasonality and temperature patterns. Different versions may use slightly different thresholds, and classifications depend on the reference period, data and resolution.",
+  "mechanism": [
+    "Monthly climatic normals are summarized into quantities such as warmest and coldest months and yearly precipitation.",
+    "The dryness criterion depends on temperature and how precipitation is distributed through the year; dry B climates have priority before most thermal classifications.",
+    "Further temperature and precipitation tests subdivide major classes into distinct seasonal climate types."
+  ],
+  "examples": [
+    {
+      "title": "Two warm climates",
+      "description": "A location warm throughout the year with sustained abundant rainfall may be tropical rainforest (Af), while an equally warm location with extremely low annual rainfall may be hot desert (BWh). Warmth alone cannot distinguish them."
+    },
+    {
+      "title": "Contrasting seasonal profiles",
+      "description": "A cool rainy marine climate and a cold-winter continental interior can have similar summer temperatures but different coldest-month means. The Köppen classification captures this distinction using climatic normals."
+    }
+  ],
+  "limitations": [
+    "Small changes near thresholds or different reference periods can change the label despite gradual physical changes.",
+    "A class cannot capture microclimates, extremes, soils, elevation effects or the full range of regional ecosystems."
+  ],
+  "applications": [
+    "Compare broad climate patterns, interpret climate maps and explore changes between climatological reference periods."
+  ],
+  "questions": [
+    "Why might two locations with the same annual precipitation receive different climate classes?"
+  ],
+  "visualizationId": "earth-science-the-koppen-climate-classification"
 }

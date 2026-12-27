@@ -9,7 +9,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Earthquake frequency and magnitude follow log₁₀N = a − bM, where N is the number of quakes of magnitude ≥ M in a region.",
+  "statement": "Within a fitted earthquake catalog, cumulative frequency often follows log₁₀ N(M ≥ m) = a − bm over an appropriate magnitude range.",
   "origin": {
     "year": 1944,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-13e3ce064511b078",
-    "src-57fba5d7d8a32b21"
+    "src-57fba5d7d8a32b21",
+    "src-0abd04ba0ecae1da",
+    "src-2cffe7c2ecc8257b"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gutenberg-richter-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The magnitude–frequency relation describes the predominance of smaller earthquakes over larger ones. The intercept a relates to the amount of activity in the specified region and interval; the positive slope parameter b controls the relative abundance of events at different magnitude thresholds. Logarithmic counts convert the exponential relationship into a straight line, which helps compare catalogs and evaluate fit.",
+  "mechanism": [
+    "Faulting occurs across a range of rupture sizes and produces a broad distribution of seismic magnitudes.",
+    "Increasing a threshold by Δm multiplies the expected cumulative count by 10",
+    "(−bΔm).",
+    "Catalog completeness above a lower magnitude threshold and a suitable fitted range are essential for meaningful parameter estimates."
+  ],
+  "examples": [
+    {
+      "title": "One magnitude unit",
+      "description": "If a toy catalog has 1,000 expected events at magnitude 2 or greater and b = 1, it has 100 expected events at magnitude 3 or greater in the same model interval."
+    },
+    {
+      "title": "Comparing slopes",
+      "description": "Two hypothetical catalogs start with 1,000 events at magnitude 2 or greater. One has b = 0.8 and the other b = 1.2. The former has relatively more events above higher thresholds, conditional on the fitted relation."
+    }
+  ],
+  "limitations": [
+    "Incomplete detection biases the small-event end, and finite physical fault systems and rare large events can deviate from the extrapolated line.",
+    "Parameters vary across regions, time and catalog methods; the equation does not predict the next earthquake or a location's hazard."
+  ],
+  "applications": [
+    "Explore statistical seismology and compare earthquake catalogs while accounting for completeness and uncertainty."
+  ],
+  "questions": [
+    "Why does a straight line on a log-count plot represent a multiplicative rather than additive fall in frequency?"
+  ],
+  "formula": {
+    "notation": "N(≥m) = N(≥m₀) 10^(−b(m−m₀))",
+    "description": "Cumulative expected count in the same modeled region and time, above reference magnitude m₀; b is a fitted slope."
+  },
+  "visualizationId": "earth-science-the-gutenberg-richter-law"
 }

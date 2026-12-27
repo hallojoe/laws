@@ -854,6 +854,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-6a5aa7da9ba1efea",
+    "citation": "U.S. Geological Survey. Plate Tectonics, educational resources. Wegener's fossil evidence and reconstructing Gondwana.",
+    "url": "https://www.usgs.gov/educational-resources/plate-tectonics",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6a7a16a422a4f6a2",
     "citation": "Rooney, P. (3 October 2002). \"Microsoft's CEO: 80-20 Rule Applies To Bugs, Not Just Features.\" CRN. — the source of Ballmer's 80/20 and 1%/50% bug figures.",
     "url": "https://www.crn.com/news/security/18821726/microsofts-ceo-80-20-rule-applies-to-bugs-not-just-features",
@@ -1272,6 +1279,13 @@
     "url": "https://link.springer.com/article/10.1007/BF02409636",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6fbd425cc75b1d09",
+    "citation": "NOAA. Understanding El Niño & ENSO. Irregular phases, trade winds and regional teleconnections.",
+    "url": "https://noaa.gov/understanding-el-nino",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6fd7a612d75d6108",

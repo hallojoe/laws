@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "The tropical Pacific swings every few years between a warm El Nino and a cool La Nina, reshaping weather worldwide.",
+  "statement": "ENSO is a coupled tropical Pacific ocean–atmosphere pattern of irregular warm El Niño, cool La Niña and neutral phases that alters weather probabilities around the world.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -25,14 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-606f973b07eaaacd",
     "src-d534b72248c5196c",
-    "src-562f075211167f6c"
+    "src-562f075211167f6c",
+    "src-c228759dafb613ce",
+    "src-6fbd425cc75b1d09"
   ],
   "externalLinks": [
     {
@@ -52,7 +54,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-el-nino-southern-oscillation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Equatorial Pacific trade winds, surface temperatures, the thermocline and tropical rainfall influence one another. El Niño commonly features weaker trades and warmer central or eastern equatorial waters; La Niña commonly has stronger trades and cooler waters there. Changes in tropical heating can shift large-scale atmospheric circulation and change regional seasonal probabilities far from the Pacific.",
+  "mechanism": [
+    "Under typical conditions easterly trades favor westward warm-water displacement and eastern upwelling.",
+    "During warm-phase development weaker winds and altered thermal gradients can reinforce eastward warming; cool-phase dynamics tend toward the reverse pattern.",
+    "Displaced convection and rainfall affect atmospheric waves and jet streams, producing teleconnections."
+  ],
+  "examples": [
+    {
+      "title": "Contrasting tropical conditions",
+      "description": "An ideal El Niño schematic has weaker easterly wind arrows and a flatter east–west thermocline than the neutral case. The La Niña diagram has stronger trades and a steeper thermocline."
+    },
+    {
+      "title": "Seasonal probability shift",
+      "description": "During some El Niño winters, parts of the southern United States tend to be wetter than usual. The pattern is probabilistic: local weather depends on other drivers and varies from event to event."
+    }
+  ],
+  "limitations": [
+    "The oscillation is irregular, with different spatial patterns and event strengths; no exact periodic calendar follows.",
+    "No ENSO phase alone determines an individual storm, rainfall total or regional hazard forecast."
+  ],
+  "applications": [
+    "Interpret climate variability and seasonal climate outlooks using observed ocean and atmosphere indicators together."
+  ],
+  "questions": [
+    "Why is a warm sea-surface anomaly alone not enough to establish a coupled ENSO event?"
+  ],
+  "visualizationId": "earth-science-the-el-nino-southern-oscillation"
 }

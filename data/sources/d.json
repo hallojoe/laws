@@ -602,6 +602,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d8cd21e688230803",
+    "citation": "U.S. National Park Service. Geologic Principles—Uniformitarianism. Hutton and Lyell, observable mechanisms and geological time.",
+    "url": "https://www.nps.gov/articles/geologic-principles-uniformitarianism.htm",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d91df2779ec9ff31",
     "citation": "Wikipedia's article on Baldwin's rules, classifying closures by ring size, exo/endo, and tet/trig/dig geometry with preferred attack angles — supports the statement, mechanism, and examples.",
     "url": "https://en.wikipedia.org/wiki/Baldwin%27s_rules",

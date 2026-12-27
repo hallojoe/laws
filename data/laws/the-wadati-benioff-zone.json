@@ -9,7 +9,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Subduction earthquakes align along a planar, dipping zone marking the downgoing slab, from the surface to about 670 km depth.",
+  "statement": "Many subduction zones contain an inclined band of earthquake hypocenters associated with the descending lithospheric slab, sometimes extending to nearly 700 km depth.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-31b1777b8edb9edd",
-    "src-7d74e4f8767a60a6"
+    "src-7d74e4f8767a60a6",
+    "src-b8db8981c08c2cf6",
+    "src-16f0b7c487fdf493"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-wadati-benioff-zone/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Plotting earthquake locations and focal depths in cross-section can reveal the geometry of a subducting plate invisible directly at depth. Shallow events include those on the plate interface and within plates; deeper intermediate and deep-focus events occur within cold descending slabs. The dipping seismicity band is an important observation supporting subduction and does not imply that all of a slab is seismically active.",
+  "mechanism": [
+    "A relatively cold slab retains physical conditions distinct from the surrounding mantle as it descends.",
+    "Deformation, dehydration-related processes and mechanisms of deep seismic failure vary with depth and setting.",
+    "Locating earthquakes in three dimensions provides a sampled trace of the slab's seismically active portions."
+  ],
+  "examples": [
+    {
+      "title": "An ideal dipping band",
+      "description": "In a planar geometric illustration with dip 30° from horizontal, moving 200 km horizontally inland corresponds to 115 km depth along the line. Real hypocenters scatter around complex surfaces."
+    },
+    {
+      "title": "Comparing slab geometries",
+      "description": "Earthquake cross-sections beneath different volcanic arcs may show relatively shallow or steeply dipping patterns. Seismicity observations can be combined with imaging to constrain the slab where earthquakes are sparse."
+    }
+  ],
+  "limitations": [
+    "Earthquake hypocenter errors, aseismic regions, slab curvature and multiple seismic layers complicate interpretation.",
+    "The geometric line is not a complete fault surface and cannot establish individual earthquake timing, magnitude or surface risk."
+  ],
+  "applications": [
+    "Map subduction geometry and integrate seismicity with other geophysical constraints."
+  ],
+  "questions": [
+    "Why does a gap in earthquake hypocenters not necessarily imply that the slab ends at that depth?"
+  ],
+  "formula": {
+    "notation": "z = x tan θ",
+    "description": "Ideal planar cross-section with horizontal distance x from trench, dip θ measured from horizontal and depth z positive downward; not a slab model for any real region."
+  },
+  "visualizationId": "earth-science-the-wadati-benioff-zone"
 }
