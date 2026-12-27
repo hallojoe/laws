@@ -1,26 +1,27 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {ASTRONOMY_VISUALS} from "../web/astronomy-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
-const {data}=await verify(), entries=data.laws.filter(l=>l.domains.includes("astronomy"));
+const {data}=await verify(), entries=firstPassRecords(data).filter(l=>l.domains.includes("astronomy"));
 const compute=(slug,v={})=>computeTechnologyVisualization("astronomy-"+slug,v);
 const value=(slug,v={},j=0)=>compute(slug,v).metrics[j].value;
 const numerical=(slug,v={},j=0)=>parseFloat(value(slug,v,j).replaceAll(",",""));
 const close=(a,b,tol=.005)=>assert.ok(Math.abs(a-b)<=tol,a+" != "+b);
 test("all 36 Astronomy concepts are individually enriched and sourced",()=>{
  assert.equal(entries.length,36);
- assert.equal(Object.keys(ASTRONOMY_VISUALS).length,36);
- assert.equal(Object.values(ASTRONOMY_VISUALS).filter(m=>m.kind==="interactive").length,31);
- assert.equal(Object.values(ASTRONOMY_VISUALS).filter(m=>m.kind==="conceptual").length,5);
- assert.deepEqual(Object.keys(ASTRONOMY_VISUALS).sort(),entries.map(l=>l.visualizationId).sort());
+ assert.equal(Object.keys(firstPassRegistry(ASTRONOMY_VISUALS,entries)).length,36);
+ assert.equal(Object.values(firstPassRegistry(ASTRONOMY_VISUALS,entries)).filter(m=>m.kind==="interactive").length,31);
+ assert.equal(Object.values(firstPassRegistry(ASTRONOMY_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,5);
+ assert.deepEqual(Object.keys(firstPassRegistry(ASTRONOMY_VISUALS,entries)).sort(),entries.map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);
-  assert.ok(l.examples.length===2&&l.examples.every(e=>e.description.length>=60),l.slug);
+  assert.ok(l.examples.length>=2&&l.examples.every(e=>e.description.length>=60),l.slug);
   assert.ok(l.limitations.length>=2&&l.applications.length&&l.questions.length,l.slug);
   assert.ok(l.sourceIds.length>=2,l.slug);
-  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(l.editorial.status),l.slug);
   assert.equal(l.visualizationId,"astronomy-"+l.slug);
   assert.ok(getTechnologyVisualization(l.visualizationId)&&technologyVisualizationMarkup(l.visualizationId).includes("data-technology-visual"),l.slug);
  }

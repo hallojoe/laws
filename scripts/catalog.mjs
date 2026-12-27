@@ -1,6 +1,7 @@
 import { readFile, readdir, mkdir, writeFile } from "node:fs/promises";
 import { join, dirname, basename, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
 import { model } from "./model.mjs";
 import { schemaErrors, schemaForPath } from "./schema.mjs";
 
@@ -34,19 +35,46 @@ export async function readCatalog(root=ROOT) {
   const grouped=(prefix)=>[...values.entries()].filter(([path])=>path.startsWith(prefix)).map(([,v])=>v);
   return {schemaVersion:manifest.schemaVersion,provenance:manifest.provenance,laws:grouped("data/laws/"),sources:grouped("data/sources/").flat(),relationships:grouped("data/relationships/").flat(),people:values.get("data/people.json"),domains:values.get("data/domains.json"),themes:values.get("data/themes.json"),collections:values.get("data/collections.json")};
 }
+// SHA-256 of the original Law Tome import; protects against changing both copies together.
+export const ORIGINAL_SNAPSHOT_SHA256="a3095736c5b06a726e68b25c9da7cd61568dc9f484f9af3487e86f26a4b4e237";
 export async function readLegacy(root=ROOT){
   const imported=await readFile(join(root,"imports/law-tome-original.json"));
   const compatibility=await readFile(join(root,"data/laws.json"));
   if(!imported.equals(compatibility))throw Error("Legacy compatibility snapshot differs from the original.");
+  if(createHash("sha256").update(imported).digest("hex")!==ORIGINAL_SNAPSHOT_SHA256)throw Error("Original import snapshot checksum differs.");
   return JSON.parse(imported.toString("utf8"));
 }
+// The live catalog is editable. Preserve the immutable imported provenance and
+// evidence, not the original wording, classification, or attribution decisions.
 export function importedIdentityErrors(data,legacy){
   const records = new Map(data.laws.map(l=>[l.id,l]));
+  const sourceMap = new Map(data.sources.map(s=>[s.id,s]));
+  const formerSlugs = new Map(legacy.laws.map(l=>[l.slug,"law-"+l.no]));
+  const originalIds = new Set(formerSlugs.values());
   const errors=[];
+  if(data.provenance.legacyCount!==legacy.laws.length)errors.push("Original import count differs in manifest");
+  for(const [key,value] of Object.entries({name:legacy.meta.name,license:legacy.meta.license,licenseUrl:legacy.meta.licenseUrl,attribution:legacy.meta.attribution,generated:legacy.meta.generated,datasetId:"law-tome-2026-08-06",snapshot:"imports/law-tome-original.json",legacyCompatibilityPath:"data/laws.json",upstream:"https://www.conyso.com/lawtome/"})){
+    if(data.provenance[key]!==value)errors.push("Original manifest provenance changed: "+key);
+  }
   for(const l of legacy.laws){
     const r=records.get("law-"+l.no);
-    if(!r||r.provenance.kind!=="imported"||r.provenance.legacyNumber!==l.no)errors.push("Original identity absent: "+l.slug);
+    if(!r||r.provenance.kind!=="imported"){errors.push("Original identity absent: "+l.slug);continue;}
+    const fields={datasetId:data.provenance.datasetId,legacyNumber:l.no,legacyCategory:l.category,legacyReliability:l.reliability,legacyNamedAfter:l.namedAfter,legacySameAs:l.sameAs,legacyUrl:l.url,originalPermalink:"https://www.conyso.com/"+l.url};
+    for(const [key,value] of Object.entries(fields))if(r.provenance[key]!==value)errors.push("Original provenance changed: "+l.slug+" ("+key+")");
+    if(r.evidence.legacyClassification!==l.reliability)errors.push("Original reliability label changed: "+l.slug);
+    for(const s of l.sources){
+      if(!r.sourceIds.some(id=>{const x=sourceMap.get(id);return x&&x.citation===s.text&&x.url===s.url&&x.type===s.type;}))
+        errors.push("Original source evidence lost: "+l.slug+" ("+s.text+")");
+    }
   }
+  for(const r of data.laws)if(r.provenance.kind==="imported"&&!originalIds.has(r.id))errors.push("Unexpected imported identity: "+r.id);
+  const old=legacy.laws.flatMap(l=>l.related.map(e=>JSON.stringify([l.slug,e.slug,e.kind]))).sort();
+  const retained=data.relationships.flatMap(e=>e.legacyEdges.map(x=>{
+    const from=formerSlugs.get(x.fromSlug),to=formerSlugs.get(x.toSlug);
+    if(!from||!to||!((e.from===from&&e.to===to)||(e.from===to&&e.to===from)))errors.push("Original edge evidence attached to different endpoints: "+e.id);
+    return JSON.stringify([x.fromSlug,x.toSlug,x.kind]);
+  })).sort();
+  if(JSON.stringify(old)!==JSON.stringify(retained))errors.push("Original directed relationship evidence changed or lost");
   return errors;
 }
 export async function verify(root=ROOT){

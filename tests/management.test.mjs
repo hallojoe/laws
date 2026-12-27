@@ -1,15 +1,16 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {MANAGEMENT_VISUALS} from "../web/management-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("management"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("management"));
 const get=(slug,v)=>computeTechnologyVisualization("management-"+slug,v);
 test("all 41 Management concepts have complete editorial draft teaching content and a visual",()=>{
  assert.equal(entries.length,41);
- assert.equal(Object.keys(MANAGEMENT_VISUALS).length,35);
- assert.equal(Object.values(MANAGEMENT_VISUALS).filter(v=>v.kind==="interactive").length,14);
+ assert.equal(Object.keys(firstPassRegistry(MANAGEMENT_VISUALS,entries)).length,35);
+ assert.equal(Object.values(firstPassRegistry(MANAGEMENT_VISUALS,entries)).filter(v=>v.kind==="interactive").length,14);
  assert.equal(entries.filter(l=>l.visualizationId?.startsWith("management-")).length,35);
  assert.equal(entries.filter(l=>l.slug.startsWith("senge-law-")).length,11);
  assert.deepEqual(entries.filter(l=>!l.visualizationId?.startsWith("management-")).map(l=>l.slug).sort(),["brooks-law","conways-law","hofstadters-law","larmans-laws","technical-debt","weinbergs-second-law-of-consulting"]);

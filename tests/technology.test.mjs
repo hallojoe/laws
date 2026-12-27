@@ -1,16 +1,17 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { verify } from "../scripts/catalog.mjs";
 import { TECHNOLOGY_VISUALS, computeTechnologyVisualization, getTechnologyVisualization, technologyVisualizationMarkup } from "../web/technology-visuals.mjs";
 
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("technology")&&l.visualizationId?.startsWith("technology-"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("technology")&&l.visualizationId?.startsWith("technology-"));
 const id=slug=>"technology-"+slug;
 const get=(slug,params)=>computeTechnologyVisualization(id(slug),params);
 
 test("each of the 24 curated technology entries has substantive, drafted teaching material and a distinct visual",()=>{
   assert.equal(entries.length,24);
-  assert.equal(Object.keys(TECHNOLOGY_VISUALS).length,entries.length);
+  assert.equal(Object.keys(firstPassRegistry(TECHNOLOGY_VISUALS,entries)).length,entries.length);
   assert.equal(new Set(entries.map(l=>l.visualizationId)).size,entries.length);
   for(const l of entries){
     assert.ok(l.summary.length>=120,l.slug);

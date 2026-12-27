@@ -15,6 +15,12 @@ jobs:
       - run: npm run validate
       - run: npm test
       - run: npm run build
+      - name: Produce editorial audit
+        run: node scripts/editorial-audit.mjs --json > dist/editorial-audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-audit
+          path: dist/editorial-audit.json
       - run: npm run build:site
       - uses: actions/upload-artifact@v4
         with:

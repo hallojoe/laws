@@ -1,29 +1,30 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {MEDIA_VISUALS} from "../web/media-visuals.mjs";
 import {ADOPTER_SHARES} from "../web/media-models.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
-const {data}=await verify(), entries=data.laws.filter(l=>l.domains.includes("media"));
+const {data}=await verify(), entries=firstPassRecords(data).filter(l=>l.domains.includes("media"));
 const compute=(slug,v={})=>computeTechnologyVisualization("media-"+slug,v);
 const value=(slug,v={},j=0)=>compute(slug,v).metrics[j].value;
 const numerical=(slug,v={},j=0)=>parseFloat(value(slug,v,j).replaceAll(",",""));
 const close=(a,b,tol=.005)=>assert.ok(Math.abs(a-b)<=tol,a+" != "+b);
 test("all 49 Media concepts are enriched; 47 newly enriched concepts have unique visuals",()=>{
  assert.equal(entries.length,49);
- assert.equal(Object.keys(MEDIA_VISUALS).length,47);
- assert.equal(Object.values(MEDIA_VISUALS).filter(m=>m.kind==="interactive").length,20);
- assert.equal(Object.values(MEDIA_VISUALS).filter(m=>m.kind==="conceptual").length,27);
+ assert.equal(Object.keys(firstPassRegistry(MEDIA_VISUALS,entries)).length,47);
+ assert.equal(Object.values(firstPassRegistry(MEDIA_VISUALS,entries)).filter(m=>m.kind==="interactive").length,20);
+ assert.equal(Object.values(firstPassRegistry(MEDIA_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,27);
  const crosslisted={"danths-law":"logic-danths-law","knolls-law-of-media-accuracy":"psychology-knolls-law-of-media-accuracy"};
- assert.deepEqual(Object.keys(MEDIA_VISUALS).sort(),entries.filter(l=>!crosslisted[l.slug]).map(l=>l.visualizationId).sort());
+ assert.deepEqual(Object.keys(firstPassRegistry(MEDIA_VISUALS,entries)).sort(),entries.filter(l=>!crosslisted[l.slug]).map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);
   assert.ok(l.examples.length>=2,l.slug);
-  if(!crosslisted[l.slug])assert.ok(l.examples.length===2&&l.examples.every(e=>e.description.length>=60),l.slug);
+  if(!crosslisted[l.slug])assert.ok(l.examples.length>=2&&l.examples.every(e=>e.description.length>=60),l.slug);
   assert.ok(l.limitations.length>=2&&l.applications.length&&l.questions.length,l.slug);
   assert.ok(l.sourceIds.length >= (crosslisted[l.slug]?1:2),l.slug);
-  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(l.editorial.status),l.slug);
   assert.equal(l.visualizationId,crosslisted[l.slug]??"media-"+l.slug);
   assert.ok(getTechnologyVisualization(l.visualizationId)&&technologyVisualizationMarkup(l.visualizationId).includes("data-technology-visual"),l.slug);
  }

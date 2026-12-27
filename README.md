@@ -115,13 +115,9 @@ GitHub sign-in is required to actually submit an issue. Submissions are public a
 
 The included GitHub Pages workflow builds and deploys the static site after changes reach `main`. In **Settings → Pages**, choose **GitHub Actions** as the publishing source; if necessary, manually run the **Deploy website to GitHub Pages** workflow. The default project URL is https://hallojoe.github.io/laws/ (or your configured custom domain). Relative asset paths support project subdirectories. CI runs catalog checks, website unit tests, a Chromium smoke test at desktop and mobile viewport sizes, and uploads a static preview and screenshots.
 
-## Starting release
+## First enrichment milestone and ongoing review
 
-- 1,116 original Law Tome concepts retained; 30 new concepts, including eleven separately identified Senge systems-thinking principles.
-- 24 imported concepts enriched with themes, domains, aliases, context, limitations, or relationships.
-- All 2,167 original directed relationships preserved as provenance; symmetric links are normalized into one relationship where possible.
-- 2,515 reference records, 642 attribution labels, 1,687 normalized graph relationships, 21 domains, 43 themes, and 6 curated collections.
-- Imported assertions and editorial drafts are explicitly marked. Source classification is not independent confirmation of a claim.
+At the end of the first enrichment pass: 1,116 original concepts and 30 original additions, with 1,146 complete teaching entries across 21 disciplines, 2,294 examples, 2,878 source records and 1,687 relationships (all 2,167 original directed edges retained as provenance). This describes content coverage, not an independent review of every claim. Use the live audit for current review progress and source counts.
 
 ## Source of truth
 
@@ -140,7 +136,7 @@ The included GitHub Pages workflow builds and deploys the static site after chan
 | `schemas/` | JSON Schema 2020-12 contracts for the record and registry files |
 | `scripts/`, `tests/` | Dependency-free Node.js tooling |
 
-The two original snapshots point to the same immutable Git blob. Keep them byte-identical. An imported law uses `law-<original number>` (including leading zeros); newly authored concepts use `law-ext-<initial slug>`. IDs must never change when names or slugs are corrected. If a slug is changed, rename the file, update relevant external redirects, and keep the ID.
+The two original snapshots must remain byte-identical and match the original SHA-256 checksum. Live validation also checks original IDs, immutable provenance, the inherited reliability label, original source evidence and the full set of original directed relationship records (including their endpoints). Canonical wording, classification, attribution, relationship semantics and reviewed statuses may be corrected without changing the snapshots. An imported law uses `law-<original number>` (including leading zeros); newly authored concepts use `law-ext-<initial slug>`. IDs must never change when names or slugs are corrected. If a slug is changed, rename the file, update relevant external redirects, and keep the ID.
 
 ## Validate and build
 
@@ -162,13 +158,29 @@ npm run migrate -- --out migration-preview
 
 Use a new empty directory path (the command refuses to overwrite an existing directory). Future editorial changes belong in canonical files, not the migration seed.
 
+## Editorial audit and review queue
+
+Run the offline audit to plan the next review batch:
+
+```sh
+npm run audit
+npm run audit -- --domain economics --limit 25
+npm run --silent audit -- --json > dist/editorial-audit.json
+```
+
+The report is deterministic and generated from canonical data. It lists coverage, evidence and editorial statuses, inherited-only and Wikipedia-only reference coverage, inferred types, untagged themes, shared source URLs, and relationship review needs. Discipline totals include cross-listed concepts, so do not sum them to obtain a global total. P1 prioritizes coverage gaps, Wikipedia-only/no linked reference, or higher-stakes evidence and inherited-reference review (medicine/law); P2 identifies unresolved evidence classification or inherited citations; P3 is remaining editorial, type or theme work. These are **triage rules**, not evidence grades. A shared URL may legitimately support multiple separate citations; no automatic deduplication or promotion to reviewed/verified is performed. The tool does not open or verify external URLs and cannot confirm the truth of a claim. A lack of a primary source, reported attribution, or theme need not be an error.
+
+CI publishes the complete JSON report as the `editorial-audit` workflow artifact. The original enrichment regression suites are scoped to the first-pass stable IDs; new entries also receive general content/visual tests and desktop/mobile smoke coverage. Reviewed and verified imports remain counted as enriched. See [CONTRIBUTING.md](CONTRIBUTING.md) for the actual review procedure.
+
+The first focused source improvement adds a 2023 review of the Monro–Kellie doctrine and a qualification about cranial adaptation over time without changing the original citations or promoting its editorial status.
+
 ## How to explore
 
-A concept can have multiple domains and themes; `type` describes what kind of concept it is. Imported types are title-derived suggestions (`typeStatus: inferred`), not confirmed classifications. Imported reliability labels are retained as `evidence.legacyClassification`, separately from the independently reviewable evidence and attribution statuses. The `legal-authority` evidence type distinguishes legal doctrines grounded in legal authority from empirical research or mathematical proof. An established legal doctrine is established within its stated scope, not universally applicable. Unknown is preferable to guessed.
+Cards and detail headers display current evidence status and editorial status separately; the inherited reliability label is retained explicitly in the metadata and the legacy filter. A concept can have multiple domains and themes; `type` describes what kind of concept it is. Imported types are title-derived suggestions (`typeStatus: inferred`), not confirmed classifications. Imported reliability labels are retained as `evidence.legacyClassification`, separately from the independently reviewable evidence and attribution statuses. The `legal-authority` evidence type distinguishes legal doctrines grounded in legal authority from empirical research or mathematical proof. An established legal doctrine is established within its stated scope, not universally applicable. Unknown is preferable to guessed.
 
 Relationship direction is defined as **from concept -> to concept**. `related_to`, `tension_with`, `near_equivalent_to`, `opposes`, `complements`, `contradicts`, and `analogous_to` are symmetric; store a single edge ordered lexically by endpoint ID. Other types are directional. Original `cause` and `consequence` survive as `legacy_cause` and `legacy_consequence` until their semantics are reviewed. Every imported edge remains in `legacyEdges` (including its original direction). New relationships have a rationale and source IDs, but remain draft interpretations until reviewed. A relationship may bridge domains without implying causal or historical influence.
 
-The catalog has a simulation reference for Brooks's Law, intended as a future UI integration. No website or simulation runtime is included. See [CONTRIBUTING.md](CONTRIBUTING.md) and [ATTRIBUTION.md](ATTRIBUTION.md).
+The static website includes dedicated Brooks’s Law and Amdahl’s Law experiments plus interactive and conceptual teaching models. The models are explanatory; they are not simulations of every real-world condition. See [CONTRIBUTING.md](CONTRIBUTING.md) and [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## Licensing
 

@@ -1,29 +1,30 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {SOCIOLOGY_VISUALS} from "../web/sociology-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("sociology"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("sociology"));
 const compute=(slug,values)=>computeTechnologyVisualization("sociology-"+slug,values);
 const values=(slug,inputs={})=>compute(slug,inputs).metrics.map(m=>m.value);
 test("all 50 Sociology concepts have complete editorial material and relevant teaching visuals",()=>{
  assert.equal(entries.length,50);
  const newEntries=entries.filter(l=>l.visualizationId?.startsWith("sociology-"));
  assert.equal(newEntries.length,33);
- assert.deepEqual(Object.keys(SOCIOLOGY_VISUALS).sort(),newEntries.map(l=>l.visualizationId).sort());
+ assert.deepEqual(Object.keys(firstPassRegistry(SOCIOLOGY_VISUALS,entries)).sort(),newEntries.map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);
   assert.ok(l.examples.length>=2&&l.examples.every(e=>e.description.length>=60),l.slug);
   assert.ok(l.limitations.length>=2&&l.applications.length&&l.questions.length,l.slug);
   assert.ok(l.sourceIds.length>=1,l.slug);
-  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(l.editorial.status),l.slug);
   assert.ok(getTechnologyVisualization(l.visualizationId),l.slug);
   assert.ok(technologyVisualizationMarkup(l.visualizationId).includes("data-technology-visual"),l.slug);
  }
- assert.equal(Object.values(SOCIOLOGY_VISUALS).filter(m=>m.kind==="interactive").length,12);
- assert.equal(Object.values(SOCIOLOGY_VISUALS).filter(m=>m.kind==="conceptual").length,21);
+ assert.equal(Object.values(firstPassRegistry(SOCIOLOGY_VISUALS,entries)).filter(m=>m.kind==="interactive").length,12);
+ assert.equal(Object.values(firstPassRegistry(SOCIOLOGY_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,21);
 });
 test("Sociology teaching models verify voting counterexamples, network invariants and conditional arithmetic",()=>{
  // Each voter retains the A/B comparison but Borda reverses its social ranking.

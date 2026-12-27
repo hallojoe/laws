@@ -186,6 +186,8 @@ h1+p,h2+p,h3+p{margin-top:12px}
 .law-card h3 a:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
 .law-card p{color:var(--text);font-size:13px;line-height:1.56;margin:0 0 14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .law-card .card-foot{display:flex;gap:9px;justify-content:space-between;align-items:center;margin-top:auto;font-size:11px;color:var(--muted)}
+.law-card .card-status{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.law-card .card-foot .text-link{flex-shrink:0}
 .save-button{border:0;background:transparent;color:var(--muted);padding:7px 8px;min-width:32px;min-height:32px;border-radius:7px;font-size:18px;line-height:1}
 .save-button:hover{color:var(--green);background:var(--surface-2)}
 .save-button[aria-pressed=true]{color:var(--accent-ink);background:var(--warm)}
