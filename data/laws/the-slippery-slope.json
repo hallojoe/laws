@@ -6,13 +6,13 @@
     "Slippery slope argument",
     "The thin end of the wedge"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Claim one small step must lead, unstoppably, to some disastrous end, without showing why.",
+  "statement": "A slippery-slope argument becomes fallacious when it predicts a chain of increasingly serious consequences without adequate support for the links or without considering barriers and alternatives.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-cc0c1ebd9d95abb3",
-    "src-e81c4ba8c2f90096"
+    "src-e81c4ba8c2f90096",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-slippery-slope/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Not all chain-consequence arguments are defective. A causal slope can be supported by evidence about mechanisms, incentives or probabilities; a logical or conceptual slope may challenge the consistency of a proposed boundary. The fallacy is presenting a speculative path as unavoidable when relevant transitions and stopping conditions have not been established.",
+  "mechanism": [
+    "An initial step is connected to multiple proposed downstream steps.",
+    "Uncertain conditional transitions are treated as inevitable, or plausible constraints and reversibility are ignored."
+  ],
+  "examples": [
+    {
+      "title": "Office arrangement",
+      "description": "Someone objects to allowing one flexible desk arrangement because it will inevitably end all shared working space. The transitions need evidence about policy, demand and safeguards."
+    },
+    {
+      "title": "Archive policy",
+      "description": "A librarian argues that discarding one obsolete duplicate necessitates discarding every rare edition. Independently stated preservation criteria can prevent that inference."
+    }
+  ],
+  "limitations": [
+    "Some cumulative risks are real and warrant careful attention even when their probability is not one.",
+    "Link probabilities may be dependent or poorly known; a numerical chain model must use properly specified conditional probabilities.",
+    "Moral or legal boundary arguments are not always modeled by causal probabilities."
+  ],
+  "applications": [
+    "List each proposed transition, evidence for it, relevant conditions and opportunities to interrupt or reverse the process."
+  ],
+  "questions": [
+    "Which link in the chain is least supported, and what would prevent it from occurring?"
+  ],
+  "formula": {
+    "notation": "P(A₁∧…∧Aₙ given A₀) = ∏ P(Aᵢ given A₀,…,Aᵢ₋₁)",
+    "description": "Chain rule under positive conditioning probabilities for a stipulated sequence; no independence assumption is required when the whole history is conditioned on."
+  },
+  "visualizationId": "logic-the-slippery-slope"
 }

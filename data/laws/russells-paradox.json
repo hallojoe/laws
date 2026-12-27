@@ -12,7 +12,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "The set of all sets that do not contain themselves both must and cannot contain itself.",
+  "statement": "Unrestricted set comprehension yields a contradiction when applied to the proposed set of all sets that are not members of themselves.",
   "origin": {
     "year": 1901,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6519ae754424ee8f",
-    "src-a82fdd658e2f27e7"
+    "src-a82fdd658e2f27e7",
+    "src-d495dc10bad1c3cc"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/russells-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Russell's paradox exposes a problem in treating every definable collection as a set. Suppose R contains exactly the sets x for which x is not in x. Substituting R for x yields R in R if and only if R is not in R. Under classical logic neither membership assignment is consistent with the defining rule. Modern axiomatic set theories restrict set formation; type-theoretic approaches regulate self-application.",
+  "mechanism": [
+    "An unrestricted formation principle permits a set defined by any predicate, including non-self-membership.",
+    "Applying the predicate to the constructed set itself produces opposite membership requirements."
+  ],
+  "examples": [
+    {
+      "title": "Catalogue analogue",
+      "description": "Imagine a collection of all catalogues that do not list themselves. Asking whether the collection lists itself produces incompatible demands if it must count as a catalogue of the same kind."
+    },
+    {
+      "title": "Restricted sets",
+      "description": "In axiomatic set theory a separation rule may select elements from an already given set satisfying a property. It does not grant the universal set of all sets needed by Russell's unrestricted construction."
+    }
+  ],
+  "limitations": [
+    "The paradox does not show that every use of self-reference or every set theory is inconsistent.",
+    "A catalogue analogy illustrates the structure only when the relevant membership and self-application assumptions are preserved."
+  ],
+  "applications": [
+    "When designing a formal collection rule, specify the universe, types and allowed comprehension operations."
+  ],
+  "questions": [
+    "What formation principle grants the existence of R, and how can restrictions block that step?"
+  ],
+  "formula": {
+    "notation": "R = {x : x ∉ x}; R ∈ R ⇔ R ∉ R",
+    "description": "Assuming unrestricted comprehension permits R, substitution yields an inconsistent membership condition in classical logic."
+  },
+  "visualizationId": "logic-russells-paradox"
 }

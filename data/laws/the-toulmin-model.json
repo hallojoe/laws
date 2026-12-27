@@ -13,7 +13,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "A real argument breaks into a claim, the grounds for it, and the warrant that links them.",
+  "statement": "Toulmin's model analyzes practical arguments using a claim, supporting grounds, a linking warrant, and often backing, a qualifier and a rebuttal or exception.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -32,7 +32,8 @@
   },
   "sourceIds": [
     "src-8908853e03f43798",
-    "src-925aa8724a4b8ffc"
+    "src-925aa8724a4b8ffc",
+    "src-3efc680c3384fff6"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-toulmin-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Stephen Toulmin's framework draws attention to how everyday and field-specific arguments justify conclusions beyond simple deductive form. Grounds supply reasons, the warrant explains why they count toward the claim, backing supports the warrant, qualifiers indicate its force, and rebuttal conditions identify exceptions. Missing components can reveal where an argument needs further support.",
+  "mechanism": [
+    "Evidence or grounds are connected to the conclusion by a warrant that may be implicit.",
+    "Backing, qualifiers and rebuttal conditions make the warrant's reliability, scope and defeasibility explicit."
+  ],
+  "examples": [
+    {
+      "title": "Room availability",
+      "description": "A calendar shows a room free at 10 and a policy permits booking unreserved rooms; the room is probably available. An unrecorded maintenance closure is an exception, while the published booking policy supports the warrant."
+    },
+    {
+      "title": "Prototype review",
+      "description": "A prototype completed three relevant tests. A claim of readiness for a limited pilot depends on a warrant that those tests cover pilot requirements, with supporting test criteria and a qualifier excluding untested environments."
+    }
+  ],
+  "limitations": [
+    "Not every argument requires six explicitly separate parts, and some arguments are deductive or rely on multiple linked claims.",
+    "Classifying components does not prove that the evidence is credible or that the warrant is sound."
+  ],
+  "applications": [
+    "Map the grounds-to-claim bridge and write the strongest relevant rebuttal condition before deciding how confidently to state the claim."
+  ],
+  "questions": [
+    "Which warrant connects these grounds to the claim, and what backing or exception would change its force?"
+  ],
+  "visualizationId": "logic-the-toulmin-model"
 }

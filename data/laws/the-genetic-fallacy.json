@@ -7,12 +7,12 @@
     "The fallacy of virtue"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Judge a claim by where it came from rather than by whether it is actually true.",
+  "statement": "The genetic fallacy accepts or rejects a claim on the basis of its origin alone when that origin is not decisive evidence of its truth or merits.",
   "origin": {
     "year": 1934,
     "yearPrecision": "reported",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-454cd17fb113d4e5",
-    "src-e3236eddc248a1a3"
+    "src-e3236eddc248a1a3",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-genetic-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "An idea's historical, social or individual source can provide useful context; it can also inform reliability when the claim rests on testimony. The error arises when that origin is used to settle the validity, truth or value of the proposition without addressing relevant current evidence or reasoning.",
+  "mechanism": [
+    "An account of origin is substituted for an evaluation of the content.",
+    "A connection between origin and truth is presumed even when the claim has independently checkable support."
+  ],
+  "examples": [
+    {
+      "title": "Mathematical identity",
+      "description": "A learner rejects a correct identity because it was first taught through a discredited textbook. Direct algebraic verification is independent of the textbook's other errors."
+    },
+    {
+      "title": "Technological origin",
+      "description": "A feature developed for a different industry is dismissed as unsuitable solely because of that origin. Its behavior under the present requirements is the relevant question."
+    }
+  ],
+  "limitations": [
+    "Provenance is often essential when assessing the authenticity of a document, the quality of a dataset or the credibility of testimony.",
+    "Historical origins can matter to ethical and interpretive questions when the origin itself is part of the relevant claim."
+  ],
+  "applications": [
+    "Trace provenance, then distinguish source-dependent evidence from independently testable properties."
+  ],
+  "questions": [
+    "If the same proposition were offered from a different source, would its evidence or reasoning change?"
+  ],
+  "visualizationId": "logic-the-genetic-fallacy"
 }

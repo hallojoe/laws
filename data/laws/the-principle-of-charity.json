@@ -12,7 +12,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "Interpret others by assuming their statements are rational and true, taking the strongest reading available.",
+  "statement": "Interpret an interlocutor's words and reasoning in a coherent, reasonable way that remains faithful to what they actually said and the available context.",
   "origin": {
     "year": 1959,
     "yearPrecision": "reported",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-b98235c216ffdcf0",
-    "src-7a659a0f4fa33f65"
+    "src-7a659a0f4fa33f65",
+    "src-5e645988d325726e",
+    "src-3efc680c3384fff6"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-charity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The principle of charity has different uses in philosophy of language and practical argument analysis. In interpretation, assumptions of intelligibility and substantial agreement can help determine what someone means. In constructive debate, avoiding gratuitously weak interpretations helps focus on real differences. Charity does not require endorsing a proposition or silently replacing it with a different one.",
+  "mechanism": [
+    "Ambiguous language permits multiple interpretations with different coherence and commitments.",
+    "The interpreter favors a reasonable, context-supported interpretation, checking it with the speaker where possible."
+  ],
+  "examples": [
+    {
+      "title": "Planning comment",
+      "description": "A colleague says a deadline is impossible. In context they may mean impossible with the currently allocated staff and scope, not logically impossible under any circumstance. Clarifying the intended reading makes the dispute more productive."
+    },
+    {
+      "title": "Reading a theory",
+      "description": "A term in an older philosophical essay appears inconsistent when read using its modern everyday meaning. The author's definitions and contemporary usage suggest a more coherent interpretation."
+    }
+  ],
+  "limitations": [
+    "Overly generous reconstruction can conceal genuine errors or attribute views the author does not hold.",
+    "Different interpretive objectives can favor accuracy, historical fidelity or constructive dialogue over the strongest possible argument."
+  ],
+  "applications": [
+    "Ask a speaker whether a plausible, precise restatement captures their view before criticizing it."
+  ],
+  "questions": [
+    "Which interpretation best fits both the words and the context without quietly improving the claim beyond recognition?"
+  ],
+  "visualizationId": "logic-the-principle-of-charity"
 }

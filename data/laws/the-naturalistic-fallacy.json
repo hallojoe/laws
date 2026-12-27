@@ -7,12 +7,12 @@
     "The open question argument"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "You cannot define good as any natural property; that goodness just is pleasure or the like is a fallacy.",
+  "statement": "In G. E. Moore's metaethics, the naturalistic fallacy is identifying goodness by definition with another property, such as pleasure, when Moore argued that goodness is not analytically reducible to that property.",
   "origin": {
     "year": 1903,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-307e0c6820d1bd32",
-    "src-78e4935906967c37"
+    "src-78e4935906967c37",
+    "src-b648427d4863c0fe"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-naturalistic-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Moore's open-question argument asks whether it remains intelligible to ask if something with a proposed natural property really is good. He took the openness of such a question to count against a definitional identification. This is a contested metaethical argument, distinct from the appeal to nature and the logical issue of deriving normative conclusions from purely descriptive premises.",
+  "mechanism": [
+    "A proposed analysis equates moral goodness with some other property.",
+    "The open-question challenge distinguishes understanding the proposed property from settling whether it is good."
+  ],
+  "examples": [
+    {
+      "title": "Pleasure and value",
+      "description": "A speaker proposes that good simply means pleasant. Another asks whether a particular pleasant experience is good, challenging whether the two concepts have the same meaning."
+    },
+    {
+      "title": "Desirability as definition",
+      "description": "A theorist identifies goodness with what is desired. Asking whether the desired thing is actually good tests the proposed conceptual identity rather than denying every connection between desire and value."
+    }
+  ],
+  "limitations": [
+    "Contemporary naturalist theories may defend synthetic property identities rather than analytic definitions, and Moore's argument is widely disputed.",
+    "The objection does not show that facts about well-being, preferences or other natural properties are irrelevant to moral evaluation."
+  ],
+  "applications": [
+    "Distinguish definitional, metaphysical and evidential claims when evaluating a proposed theory of value."
+  ],
+  "questions": [
+    "Is the claim that two words mean the same thing, refer to the same property, or are merely reliably related?"
+  ],
+  "visualizationId": "logic-the-naturalistic-fallacy"
 }

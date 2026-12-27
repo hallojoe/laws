@@ -11,7 +11,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "One grain isn't a heap, and adding one never makes a heap, yet heaps exist.",
+  "statement": "The sorites paradox arises when apparently negligible changes are assumed never to alter the application of a vague predicate, yet repeated changes connect clear negative and positive cases.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sorites-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Consider the predicate is a heap. One grain is stipulated not to be a heap and adding one grain may seem too small a change to turn a non-heap into a heap. Applying this tolerance premise repeatedly conflicts with clear large heaps. Philosophical responses include sharp but unknowable boundaries, supervaluation approaches, degrees of truth and contextual accounts; operational thresholds can aid measurement without resolving vagueness itself.",
+  "mechanism": [
+    "A vague predicate has clear cases and borderline cases along a gradation.",
+    "An unrestricted tolerance assumption is iterated from a clear case to its opposite, yielding incompatible endpoint judgments."
+  ],
+  "examples": [
+    {
+      "title": "Grain collection",
+      "description": "With one grain there is no ordinary heap, while a large pile clearly counts as one. Asking at which increment the word begins to apply makes the boundary problem visible."
+    },
+    {
+      "title": "Color gradient",
+      "description": "A smooth transition from blue to green contains neighboring shades with barely detectable differences. Treating every neighboring pair as necessarily having the same color label conflicts with the distinct endpoints."
+    }
+  ],
+  "limitations": [
+    "A fixed reporting cutoff solves a practical classification task without establishing a uniquely correct ordinary-language boundary.",
+    "Not all gradual changes involve vague predicates, and philosophical theories need not reject the same premise of the paradox."
+  ],
+  "applications": [
+    "For practical classification, specify a transparent threshold or uncertainty band; for conceptual analysis, distinguish it from the semantics of the vague word."
+  ],
+  "questions": [
+    "Which premise must a proposed account of vagueness reject or reinterpret to avoid the contradiction?"
+  ],
+  "formula": {
+    "notation": "¬H(1), ∀n(¬H(n) → ¬H(n+1)) ⇒ ¬H(N)",
+    "description": "For a positive integer N and classical iteration from the stated base case, unrestricted tolerance yields non-heap classification at every finite step."
+  },
+  "visualizationId": "logic-the-sorites-paradox"
 }

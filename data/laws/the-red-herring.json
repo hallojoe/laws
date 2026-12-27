@@ -6,13 +6,13 @@
     "Ignoratio elenchi",
     "The diversion fallacy"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Throw in something irrelevant to distract from the real question rather than answer it.",
+  "statement": "A red herring redirects an argument toward an issue that is not relevant to resolving the stated question.",
   "origin": {
     "year": 1807,
     "yearPrecision": "reported",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-d501f65b2172eae5",
-    "src-7758dd084152f50e"
+    "src-7758dd084152f50e",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-red-herring/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A distraction may be emotionally salient, factually correct or worth discussing in its own right. It becomes a red herring when its introduction replaces rather than advances consideration of the disputed proposition. Relevance is context-sensitive and depends on how the proposed reason bears on the conclusion.",
+  "mechanism": [
+    "Attention shifts from the contested claim to another issue.",
+    "The new topic fails to supply a meaningful premise or answer to the original question, leaving the objection unresolved."
+  ],
+  "examples": [
+    {
+      "title": "Budget meeting",
+      "description": "Asked whether a quoted expense was authorized, a presenter discusses how attractive the organization's logo is. The attractiveness may be real but does not answer the authorization question."
+    },
+    {
+      "title": "Code review",
+      "description": "A developer is asked whether a function returns the correct result on empty input and responds by discussing indentation elsewhere. Style may matter separately; it does not settle the specified behavior."
+    }
+  ],
+  "limitations": [
+    "A topic that initially seems peripheral may reveal a relevant assumption or competing priority.",
+    "Not every digression is a deliberate tactic; productive discussion may require broadening the question with an explicit reason."
+  ],
+  "applications": [
+    "Write down the disputed question and ask how each new topic affects a premise, outcome or relevant constraint."
+  ],
+  "questions": [
+    "If the new point were established, would it change the answer to the original question?"
+  ],
+  "visualizationId": "logic-the-red-herring"
 }

@@ -3,13 +3,13 @@
   "slug": "the-gish-gallop",
   "name": "The Gish Gallop",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "The Gish gallop overwhelms an opponent with a rapid barrage of arguments, regardless of merit, so none can be rebutted in time.",
+  "statement": "A Gish gallop overloads a discussion with more assertions than can be adequately examined in the available time, so quantity can substitute for evidential quality.",
   "origin": {
     "year": 1994,
     "yearPrecision": "reported",
@@ -28,7 +28,8 @@
   },
   "sourceIds": [
     "src-532d12101c49cf42",
-    "src-3abfa698906ca8ae"
+    "src-3abfa698906ca8ae",
+    "src-3efc680c3384fff6"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gish-gallop/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The term grew out of criticism of debate tactics involving a rapid succession of claims. A response may take longer than the original assertion because verification requires definitions, sources and context. This creates an asymmetry of attention; the number of unaddressed claims is not evidence that they are sound.",
+  "mechanism": [
+    "Many distinct claims compete for a limited examination budget.",
+    "A proper response often requires more time per claim than making the assertion, allowing unexamined claims to accumulate."
+  ],
+  "examples": [
+    {
+      "title": "Panel discussion",
+      "description": "One speaker raises twelve unrelated technical objections in a three-minute turn. The other cannot check each source on the spot, so the moderator selects one substantive claim for scrutiny."
+    },
+    {
+      "title": "Written review",
+      "description": "A long report lists many alleged errors but gives little detail about each. The reviewer groups duplicate assertions and requests reproducible evidence for the important ones instead of treating the count as proof."
+    }
+  ],
+  "limitations": [
+    "A dense presentation with well-documented arguments is not automatically a gallop.",
+    "The label does not determine the truth of any individual assertion or prove an intention to mislead; time pressure can also affect legitimate discussions."
+  ],
+  "applications": [
+    "Set an agenda that examines a manageable number of representative, consequential claims and records the rest for follow-up."
+  ],
+  "questions": [
+    "What examination time and evidence would each assertion require, independently of how quickly it was made?"
+  ],
+  "visualizationId": "logic-the-gish-gallop"
 }

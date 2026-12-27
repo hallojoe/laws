@@ -16,7 +16,7 @@
     "problem-solving",
     "clarity"
   ],
-  "statement": "Entities should not be multiplied beyond necessity.",
+  "statement": "When competing explanations account for the relevant evidence comparably well, prefer avoiding unnecessary assumptions or complexity, all else being equal.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -58,5 +58,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Occam's razor is a family of parsimony principles rather than a unique rule for deciding truth. A simpler model may be easier to test, understand and generalize, and redundant entities or parameters need independent justification. But simplicity can be measured in different ways, and an explanation with extra structure can be superior when the data require it.",
+  "mechanism": [
+    "Extra flexible assumptions can fit incidental detail without improving prediction.",
+    "Comparing explanatory coverage, predictive performance and a defined measure of complexity exposes trade-offs."
+  ],
+  "examples": [
+    {
+      "title": "Plant growth model",
+      "description": "Two models predict measured plant height equally well over independent observations; one uses a single growth parameter while the other requires many adjustable coefficients. The simpler model is a reasonable working choice."
+    },
+    {
+      "title": "Machine fault",
+      "description": "A common loose connection explains a machine's symptoms, but a second component failure is considered if testing reveals observations the first cause cannot explain."
+    }
+  ],
+  "limitations": [
+    "A simple hypothesis need not be true, and the universe is not required to be simple.",
+    "Different complexity measures may rank the same hypotheses differently; improved explanatory or predictive power can justify extra complexity."
+  ],
+  "applications": [
+    "Compare candidate models using independent checks and state what counts as an unnecessary assumption."
+  ],
+  "questions": [
+    "Does added complexity explain or predict anything that the simpler model cannot?"
+  ],
+  "visualizationId": "logic-occams-razor"
 }

@@ -434,3 +434,14 @@ h1+p,h2+p,h3+p{margin-top:12px}
 .phil-diagram canvas{height:auto;aspect-ratio:24/11;border-radius:6px;min-height:0}
 .phil-diagram figcaption{font-size:.875rem;line-height:1.55;color:var(--muted);padding:10px 2px 0}
 .phil-interactive-cards{margin-bottom:16px}
+
+/* Logic: accessible argument comparisons and compact truth tables. */
+.logic-interactive-cards{margin-bottom:16px}
+.logic-truth-table{margin-top:22px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.logic-truth-table table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:.875rem;line-height:1.45}
+.logic-truth-table caption{text-align:left;padding:12px;background:var(--bg);color:var(--text);font-size:.875rem;line-height:1.5}
+.logic-truth-table th,.logic-truth-table td{padding:10px 6px;border-top:1px solid var(--line);text-align:center;overflow-wrap:anywhere;vertical-align:middle}
+.logic-truth-table thead th{color:var(--muted);font-weight:600;background:var(--bg)}
+.logic-truth-table tbody th{font-weight:500}
+.logic-truth-table .logic-selected{outline:2px solid #4b8969;outline-offset:-2px;background:var(--bg);font-weight:700;color:var(--ink)}
+@media(max-width:500px){.logic-truth-table table{font-size:.78rem}.logic-truth-table th,.logic-truth-table td{padding:7px 3px}}

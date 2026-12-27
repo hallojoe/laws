@@ -7,13 +7,13 @@
     "Proof by contradiction",
     "Apagogical argument"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "To refute a claim, assume it true and show it leads to something absurd or contradictory.",
+  "statement": "Reductio ad absurdum tests a proposition by provisionally assuming it and deriving a contradiction or an unacceptable consequence under specified premises.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -27,7 +27,8 @@
   },
   "sourceIds": [
     "src-eeec8dce9d88a95c",
-    "src-486b19b87ef58b5e"
+    "src-486b19b87ef58b5e",
+    "src-c078341f1f6cf3c3"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/reductio-ad-absurdum/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In a formal proof by contradiction, deriving an explicit contradiction from an assumption and accepted premises permits rejecting that assumption. In classical logic, disproving the negation can establish the original claim. In informal arguments, an undesirable implication instead challenges a position only if the other premises and the judgment of undesirability are accepted.",
+  "mechanism": [
+    "Temporarily adopt the assumption rather than assert it as true.",
+    "Use justified inference rules and background premises to obtain an incompatible consequence; identify the assumption discharged."
+  ],
+  "examples": [
+    {
+      "title": "Integer parity",
+      "description": "Suppose an integer is both even and odd. The definitions imply it is divisible by two and leaves remainder one when divided by two, a contradiction under ordinary arithmetic."
+    },
+    {
+      "title": "Rule consistency",
+      "description": "A proposed policy requires a room to be both accessible and inaccessible at the same time to the same users. The contradiction prompts revision of one requirement or clarification of its scope."
+    }
+  ],
+  "limitations": [
+    "An unwelcome consequence is not necessarily a formal contradiction.",
+    "If other premises are questionable, deriving a contradiction shows the combined assumptions are inconsistent, not which individual premise must be rejected.",
+    "Some nonclassical logics distinguish constructive negation from classical elimination of double negation."
+  ],
+  "applications": [
+    "Check a specification by assuming a proposed invariant fails and deriving a contradiction from explicitly listed premises."
+  ],
+  "questions": [
+    "Which assumption is discharged, and which inference rules and background premises remain in force?"
+  ],
+  "formula": {
+    "notation": "Γ, P ⊢ ⊥ ⇒ Γ ⊢ ¬P",
+    "description": "Negation introduction in a standard proof system: a contradiction derived from background premises Γ and assumption P licenses ¬P."
+  },
+  "visualizationId": "logic-reductio-ad-absurdum"
 }

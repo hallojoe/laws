@@ -4,12 +4,12 @@
   "name": "The Nirvana Fallacy",
   "aliases": [],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "The nirvana fallacy rejects a workable solution by comparing it only to an idealized, unrealistic alternative rather than the real options.",
+  "statement": "The nirvana fallacy dismisses a feasible option because it falls short of an ideal benchmark, without comparing realistic alternatives and their trade-offs.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -23,7 +23,8 @@
   },
   "sourceIds": [
     "src-9f50aa31b9138f5b",
-    "src-61d1b3bc3ff37d8a"
+    "src-61d1b3bc3ff37d8a",
+    "src-a96876642bb37be0"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nirvana-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The nirvana approach is a criticism of comparing an imperfect real-world institution or proposal with a hypothetical flawless alternative. Ideals can orient improvement, but a decision requires comparing available alternatives under comparable constraints, including the cost and feasibility of implementing each. An imperfect intervention may be better or worse than another feasible option; imperfection alone does not determine the answer.",
+  "mechanism": [
+    "The comparison gives an ideal option benefits without accounting for its implementation constraints.",
+    "A feasible alternative is rejected for residual defects even when available alternatives have equal or greater defects."
+  ],
+  "examples": [
+    {
+      "title": "Scheduling tools",
+      "description": "A team rejects a scheduling tool that reduces missed deadlines from ten to four because it does not eliminate them all. Comparing it with the existing process and other workable tools provides a better decision basis."
+    },
+    {
+      "title": "Library access",
+      "description": "A local library cannot immediately provide every requested edition. A practical interlibrary service could improve access despite remaining delays; a perfect instant collection is not a currently comparable option."
+    }
+  ],
+  "limitations": [
+    "A proposal may genuinely be unacceptable if its remaining defects violate a necessary constraint.",
+    "Ideal models can reveal important limitations, inspire innovation or establish theoretical bounds, provided their feasibility is not assumed."
+  ],
+  "applications": [
+    "Compare feasible alternatives using common outcome metrics, costs, risks and constraints, retaining the ideal as an aspirational reference."
+  ],
+  "questions": [
+    "Which feasible option performs best relative to the baseline when its actual limitations are included?"
+  ],
+  "visualizationId": "logic-the-nirvana-fallacy"
 }

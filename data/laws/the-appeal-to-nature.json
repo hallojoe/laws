@@ -6,13 +6,13 @@
     "The naturalness fallacy",
     "Natural-is-better"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Assume something is good because it is natural, or bad because it is unnatural.",
+  "statement": "The appeal to nature infers that something is beneficial, morally good or preferable merely because it is natural, or inferior merely because it is artificial.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-70fb5af33d9b2615",
-    "src-cd316450c54c9aa6"
+    "src-cd316450c54c9aa6",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-appeal-to-nature/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Naturalness describes a possible origin or process, while desirable outcomes depend on evaluative criteria such as reliability, environmental impact or suitability. The argument goes wrong by assuming a general bridge from natural origin to value without defending it. Natural properties can be relevant, but only through their actual consequences or an explicitly justified value premise.",
+  "mechanism": [
+    "A descriptive classification as natural or artificial is offered.",
+    "A favorable or unfavorable conclusion follows only if an additional norm or empirical relationship is independently supported."
+  ],
+  "examples": [
+    {
+      "title": "Material choice",
+      "description": "A designer claims untreated wood must be the best material for every outdoor component because it is natural. Weather resistance and intended use are relevant criteria that the label alone cannot settle."
+    },
+    {
+      "title": "Park management",
+      "description": "A naturally occurring invasive process may conflict with a conservation objective; a constructed barrier may serve that objective. The evaluation depends on ecological consequences and stated goals rather than origin alone."
+    }
+  ],
+  "limitations": [
+    "Naturalness can matter to an aesthetic preference, conservation ethic or clearly specified environmental aim.",
+    "The appeal to nature is distinct from Moore's metaethical naturalistic fallacy and from the broader issue of deriving an ought from an is."
+  ],
+  "applications": [
+    "Replace the natural/artificial label with the measurable or value-relevant properties being claimed."
+  ],
+  "questions": [
+    "If the origin changed but the relevant properties remained the same, would the conclusion still follow?"
+  ],
+  "visualizationId": "logic-the-appeal-to-nature"
 }

@@ -6,13 +6,13 @@
     "False dichotomy",
     "The either/or fallacy"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Present only two options as if they were the only ones, when in fact more exist.",
+  "statement": "A false dilemma presents a set of alternatives as exhaustive or mutually exclusive when relevant alternatives or combinations have been omitted.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-394d665bb82e01c5",
-    "src-19d3fd6b352f54c1"
+    "src-19d3fd6b352f54c1",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-false-dilemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A disjunctive argument can be valid if its stated options genuinely exhaust the possibilities. The fallacy arises when a limited choice is imposed without showing that other feasible paths are excluded. It can involve a third option, a continuum, compatibility between the options or an ability to defer the decision.",
+  "mechanism": [
+    "A premise asserts an either/or classification or choice.",
+    "Analysis shows an omitted possibility or overlap, so the proposed conclusion is not forced by the actual decision space."
+  ],
+  "examples": [
+    {
+      "title": "Project scope",
+      "description": "A team is told it must either release an unfinished product immediately or cancel the project. A phased release or reduced scope might be feasible third options."
+    },
+    {
+      "title": "Communication choices",
+      "description": "A discussion is framed as either agreeing with every proposal or opposing the entire project. A participant may support its aim while objecting to particular details."
+    }
+  ],
+  "limitations": [
+    "Some dichotomies are exhaustive by definition in classical logic, such as P or not P, though applications may have vague or incomplete information.",
+    "Constraints may genuinely leave only two feasible options; alternatives must be relevant and available."
+  ],
+  "applications": [
+    "Enumerate options, identify which are compatible and document constraints before narrowing a choice."
+  ],
+  "questions": [
+    "What additional option or combination would undermine the claimed exhaustiveness?"
+  ],
+  "visualizationId": "logic-the-false-dilemma"
 }

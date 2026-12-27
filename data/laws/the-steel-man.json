@@ -7,13 +7,13 @@
     "Steelman argument",
     "The steelman"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Before you refute an argument, rebuild it into the strongest version its holder could give.",
+  "statement": "Steelmanning reconstructs an opposing argument in its strongest plausible, faithful form before evaluating it.",
   "origin": {
     "year": 2011,
     "yearPrecision": "reported",
@@ -27,7 +27,8 @@
   },
   "sourceIds": [
     "src-e38093dfce098381",
-    "src-92cdb9bab4dabe2c"
+    "src-92cdb9bab4dabe2c",
+    "src-5e645988d325726e"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-steel-man/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The practice is a constructive counterpart to the straw man fallacy. It often involves clarifying scope, replacing a weak illustrative example with a better one, identifying a defensible warrant and acknowledging relevant evidence. Unlike simply inventing a better argument on the same broad topic, a successful reconstruction should remain recognizable to its advocate or be explicitly labeled an alternative.",
+  "mechanism": [
+    "The initial formulation is separated from its apparent weaknesses and substantive commitments.",
+    "A strengthened, faithful presentation is evaluated on its merits, with any additional assumptions made explicit."
+  ],
+  "examples": [
+    {
+      "title": "Remote work",
+      "description": "A critic of remote work focuses on missed informal learning. A fair strong reconstruction acknowledges potential benefits and formulates the narrower concern about mentorship for new staff before evaluating evidence."
+    },
+    {
+      "title": "Library hours",
+      "description": "Instead of treating extended hours supporters as indifferent to staffing costs, an opponent reconstructs their concern about access for people unavailable during existing hours and then examines feasible schedules."
+    }
+  ],
+  "limitations": [
+    "A stronger argument may no longer be the argument the person actually made; do not silently attribute it to them.",
+    "Charity is not a requirement to accept an unsupported premise or disregard factual errors."
+  ],
+  "applications": [
+    "Before rebutting, summarize the relevant claim, best supporting reasons and remaining uncertainty, and invite correction."
+  ],
+  "questions": [
+    "Would the original advocate recognize this reconstruction, and which added assumptions are mine?"
+  ],
+  "visualizationId": "logic-the-steel-man"
 }

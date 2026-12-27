@@ -7,12 +7,12 @@
     "Argumentum ad logicam"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "A bad argument for a claim does not prove the claim false; the conclusion may still be true.",
+  "statement": "Showing that an argument for a conclusion is invalid or otherwise defective does not by itself establish that the conclusion is false.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-981653264a7612f8",
-    "src-b958f636bc9eeb24"
+    "src-b958f636bc9eeb24",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fallacy-fallacy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Sometimes an argument supports a true conclusion for the wrong reasons. Evaluating validity concerns the connection between premises and conclusion; evaluating truth concerns the proposition itself. If one justification fails, the conclusion remains to be assessed using other evidence or a valid argument.",
+  "mechanism": [
+    "A defect in a particular inference is identified.",
+    "An unjustified second inference moves from failure of that argument to falsity of its conclusion."
+  ],
+  "examples": [
+    {
+      "title": "Number property",
+      "description": "Someone claims 12 is divisible by three because it is even. The reasoning is defective, but 12 really is divisible by three, as division confirms."
+    },
+    {
+      "title": "Design proposal",
+      "description": "An advocate gives an irrelevant celebrity endorsement for a modular design. Rejecting that endorsement does not establish that the design will fail; independent testing may support it."
+    }
+  ],
+  "limitations": [
+    "Disproving the only available evidence can rationally reduce confidence without proving the opposite.",
+    "If an independent argument demonstrates the contrary conclusion, rejecting the original conclusion may be justified for that separate reason."
+  ],
+  "applications": [
+    "Record the failure of the argument separately from the evidence for or against its conclusion."
+  ],
+  "questions": [
+    "Have I established that the conclusion is false, or only that this reason is insufficient?"
+  ],
+  "visualizationId": "logic-the-fallacy-fallacy"
 }
