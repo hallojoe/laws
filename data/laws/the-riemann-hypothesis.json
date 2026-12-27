@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Every nontrivial zero of the Riemann zeta function lies exactly on the critical line, half.",
+  "statement": "The Riemann hypothesis states that every nontrivial zero of the analytically continued Riemann zeta function has real part exactly one half.",
   "origin": {
     "year": 1859,
     "yearPrecision": "reported",
@@ -31,7 +31,12 @@
   },
   "sourceIds": [
     "src-803a8c956ed7824f",
-    "src-951f0edd90c89ff7"
+    "src-951f0edd90c89ff7",
+    "src-25dbe578b7862fdd",
+    "src-dfc21f4681be8734",
+    "src-5b122975bb82608b",
+    "src-fcb9a1f6966b26fb",
+    "src-41132da2691b31b1"
   ],
   "externalLinks": [
     {
@@ -51,7 +56,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-riemann-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Riemann's 1859 conjecture links the zeros of ζ(s) to fluctuations in the distribution of prime numbers. The zeta function initially defined by a convergent Dirichlet series for Re(s)>1 extends meromorphically to the complex plane with a pole at 1. Its nontrivial zeros lie within the critical strip 0<Re(s)<1. Clay's 23 December 2026 notice reports the November announcement of a formally verified proof; the institute's current list still describes the problem as active rather than solved.",
+  "mechanism": [
+    "The Euler product relates the zeta function to primes in its region of absolute convergence.",
+    "Analytic continuation and functional-equation symmetry constrain zeros; the conjecture specifies their exact real coordinate."
+  ],
+  "examples": [
+    {
+      "title": "Trivial zeros",
+      "description": "At s=−2, −4 and so on, the analytically continued zeta function vanishes. These negative even integer zeros are explicitly excluded from the hypothesis."
+    },
+    {
+      "title": "Critical-line sample",
+      "description": "An early nontrivial zero is approximately 0.5+14.134725i, and its conjugate has the opposite imaginary coordinate. A finite list of such zeros illustrates the conjecture without proving it."
+    }
+  ],
+  "limitations": [
+    "The original Dirichlet series cannot simply be summed inside the critical strip without a valid continuation or alternative representation.",
+    "Even extremely many verified zeros do not settle a statement about all zeros.",
+    "The proof announcement and formal-verification report are not independently evaluated in this editorial record; active status is dated."
+  ],
+  "applications": [
+    "Explore the complex plane, logarithmic prime distribution and the difference between numerical zero verification and a universal proof."
+  ],
+  "questions": [
+    "What is the difference between the critical strip, the critical line and the set of actual zeros?"
+  ],
+  "formula": {
+    "notation": "ζ(ρ)=0, 0<Re(ρ)<1 ⇒ Re(ρ)=1/2",
+    "description": "Statement for nontrivial zeros of the meromorphically continued Riemann zeta function."
+  },
+  "visualizationId": "mathematics-the-riemann-hypothesis"
 }

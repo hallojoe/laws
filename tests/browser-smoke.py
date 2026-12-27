@@ -559,6 +559,51 @@ with sync_playwright() as p:
   if slug in {"godels-incompleteness-theorems","russells-paradox","the-liar-paradox","the-law-of-noncontradiction","the-principle-of-explosion","the-fallacy-fallacy","sagan-standard","the-sorites-paradox","the-nirvana-fallacy","the-toulmin-model","the-unexpected-hanging-paradox","the-straw-man","post-hoc-ergo-propter-hoc","occams-razor"}:
    panel.screenshot(path=f"site-screenshots/logic/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ # Mathematics collection: check the 51 new entries; two overlaps were checked earlier.
+ mathematics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "mathematics" in r["domains"]]
+ assert len(mathematics)==53
+ Path("site-screenshots/mathematics").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=mathematics",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="mathematics"
+ page.screenshot(path="site-screenshots/mathematics/library.png")
+ for record in mathematics:
+  if not record.get("visualizationId","").startswith("mathematics-"): continue
+  slug=record["slug"]
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  if record.get("visualizationId"):
+   panel=page.locator("[data-technology-visual]")
+   panel.wait_for()
+   assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+   controls=panel.locator("[data-tech-control]")
+   if controls.count():
+    assert panel.locator(".tech-metric").count()>=1
+    before=panel.locator(".tech-metrics").inner_text()
+    cards=panel.locator("[data-math-cards]")
+    previous_cards=cards.inner_text() if cards.count() else None
+    first=controls.first
+    first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+    if previous_cards is not None:
+     assert cards.inner_text()!=previous_cards,slug+" argument cards did not update"
+    first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    canvas=panel.locator(".tech-chart canvas")
+    if not canvas.is_visible(): canvas=panel.locator("[data-math-canvas]")
+    if canvas.is_visible():
+     page.wait_for_function("""() => { const c=document.querySelector('[data-technology-visual] canvas'); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+     assert canvas.get_attribute("aria-label")
+    else:
+     assert panel.locator(".tech-bar").count()>=1 or panel.locator("[data-math-cards] .tech-diagram-card").count()==3
+   else:
+    assert panel.locator(".tech-diagram-card").count()>=3
+  else:
+   panel=page.locator(".experiment")
+   panel.wait_for()
+  if slug in {"cantors-diagonal-argument","eulers-identity","ramseys-theorem","taylors-theorem","the-coastline-paradox","the-four-color-theorem","the-fundamental-theorem-of-algebra","the-birch-and-swinnerton-dyer-conjecture","the-fundamental-theorem-of-calculus","the-hairy-ball-theorem","the-inclusion-exclusion-principle","the-jordan-curve-theorem","the-millennium-prize-problems","the-navier-stokes-existence-and-smoothness","the-potato-paradox","the-pythagorean-theorem","the-riemann-hypothesis","zorns-lemma"}:
+   panel.screenshot(path=f"site-screenshots/mathematics/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
@@ -674,6 +719,17 @@ with sync_playwright() as p:
   if canvas.is_visible():
    assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390
   panel.screenshot(path=f"site-screenshots/logic/mobile-{slug}.png")
+ for slug in ["cantors-diagonal-argument","eulers-identity","ramseys-theorem","the-birch-and-swinnerton-dyer-conjecture","the-coastline-paradox","the-pythagorean-theorem","the-jordan-curve-theorem","the-fundamental-theorem-of-calculus","the-prime-number-theorem","the-riemann-hypothesis","the-millennium-prize-problems","zorns-lemma"]:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=mobile.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  canvas=panel.locator("[data-math-canvas]")
+  if not canvas.is_visible(): canvas=panel.locator(".tech-chart canvas")
+  if canvas.is_visible():
+   assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390
+  panel.screenshot(path=f"site-screenshots/mathematics/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, and 41 logic visualizations, responsive typography, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, and 53 mathematics visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()

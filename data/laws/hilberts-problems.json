@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "A list of 23 problems posed in 1900 that set the agenda for 20th-century mathematics.",
+  "statement": "Hilbert's problems are 23 mathematical challenges published in connection with his 1900 Paris address, spanning foundations, number theory, geometry, analysis and other fields.",
   "origin": {
     "year": 1900,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hilberts-problems/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "David Hilbert presented a selection of his list at the International Congress of Mathematicians. The full set offered a research agenda rather than a single mathematical proposition. Some problems have definitive solutions, some have partial or reformulated answers, and others depend on what was meant by the original broad wording.",
+  "mechanism": [
+    "Each problem crystallizes a foundational question about a discipline or method.",
+    "A solution may require developing an entirely new mathematical framework, as happened with computability and set-theoretic independence."
+  ],
+  "examples": [
+    {
+      "title": "Tenth problem",
+      "description": "The question about deciding whether arbitrary polynomial Diophantine equations have integer solutions was answered negatively through the work of Davis, Putnam, Robinson and Matiyasevich: no general algorithm exists."
+    },
+    {
+      "title": "First problem",
+      "description": "The continuum hypothesis and related questions about well-ordering motivated developments in set theory. Independence results explain why the continuum hypothesis cannot be decided in ZFC if that theory is consistent."
+    }
+  ],
+  "limitations": [
+    "The list is historical, not a complete catalogue of modern mathematics, and the status of some broadly formulated problems is nuanced.",
+    "Do not confuse it with the seven Millennium Prize Problems selected a century later."
+  ],
+  "applications": [
+    "Use the list to trace how carefully formulated questions can influence entire research traditions."
+  ],
+  "questions": [
+    "How does a negative solution or an independence result answer a research problem differently from constructing an object?"
+  ],
+  "visualizationId": "mathematics-hilberts-problems"
 }

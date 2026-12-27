@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "You cannot comb the hair on a ball flat without leaving at least one cowlick.",
+  "statement": "Every continuous tangent vector field on the two-dimensional sphere must vanish somewhere; more generally no even-dimensional sphere admits a continuous nowhere-zero tangent vector field.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hairy-ball-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The hairy ball theorem is a topological obstruction to assigning a nonzero tangent direction continuously at every point of a sphere. It is not about hairs pointing normally outward: the vectors must lie in tangent planes. The result is linked to the nonzero Euler characteristic of an even-dimensional sphere.",
+  "mechanism": [
+    "A tangent field must preserve tangency and continuity under movement around the surface.",
+    "Index or Euler characteristic arguments show that on the sphere the zero indices cannot all disappear."
+  ],
+  "examples": [
+    {
+      "title": "Rotational field",
+      "description": "For a sphere rotating around its vertical axis, the tangent velocity u(x,y,z)=(-y,x,0) vanishes at the two poles. Everywhere else it points along a latitude circle."
+    },
+    {
+      "title": "Circle contrast",
+      "description": "On the one-dimensional unit circle, (-y,x) is a continuous nonzero tangent field everywhere. This demonstrates why the sphere's dimension and topology matter."
+    }
+  ],
+  "limitations": [
+    "The field must be continuous and tangent; discontinuous arrows or vectors that leave the surface are not subject to the same statement.",
+    "The theorem guarantees a zero, not the number or position of all zeros in every field.",
+    "Many physical fields merely approximate the ideal assumptions."
+  ],
+  "applications": [
+    "Use the theorem to understand why global tangent frames and continuous directional patterns can require singularities on certain surfaces."
+  ],
+  "questions": [
+    "Why does a field directed outward from the sphere not refute the theorem?"
+  ],
+  "formula": {
+    "notation": "∀ continuous v on S² with v(x)·x=0, ∃x: v(x)=0",
+    "description": "Tangency on the unit sphere is expressed by the dot product with x being zero."
+  },
+  "visualizationId": "mathematics-the-hairy-ball-theorem"
 }

@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "There is no size of infinity strictly between the counting numbers and the real number line.",
+  "statement": "The continuum hypothesis states that there is no cardinality strictly between that of the natural numbers and the real numbers; it is independent of ZFC assuming ZFC is consistent.",
   "origin": {
     "year": 1878,
     "yearPrecision": "reported",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-94aac85cf01657ce",
-    "src-d7ab7bb04c0524a6"
+    "src-d7ab7bb04c0524a6",
+    "src-621c11bacae5cad6"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-continuum-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The real numbers have cardinality 2^ℵ₀, which Cantor proved exceeds ℵ₀. CH identifies that cardinal with the first uncountable cardinal ℵ₁. Gödel's constructible-universe result and Cohen's forcing result establish relative consistency of CH and its negation with the usual axioms of Zermelo–Fraenkel set theory plus choice.",
+  "mechanism": [
+    "The power set of the natural numbers has the same cardinality as the reals.",
+    "Different models of ZFC, assuming consistency, can satisfy CH or its negation; the usual axioms cannot decide between them."
+  ],
+  "examples": [
+    {
+      "title": "Cardinal distinction",
+      "description": "Integers and rational numbers are countable, while the reals are uncountable. This identifies two different sizes but does not establish whether an intermediate cardinal exists."
+    },
+    {
+      "title": "Alternative axioms",
+      "description": "A set-theoretic model satisfying CH identifies the size of the reals with ℵ₁. A model satisfying not-CH has a larger continuum under its cardinal ordering."
+    }
+  ],
+  "limitations": [
+    "The independence result is relative to the consistency of ZFC; it is not evidence that the hypothesis is meaningless or that both sides hold in the same model.",
+    "Additional axioms may settle CH and raise separate questions about their justification."
+  ],
+  "applications": [
+    "Use the result when distinguishing provability relative to an axiom system from truth in a specified model of set theory."
+  ],
+  "questions": [
+    "Which assumption about infinite sets would be needed to decide CH beyond the standard ZFC axioms?"
+  ],
+  "formula": {
+    "notation": "2^ℵ₀ = ℵ₁",
+    "description": "The cardinality of the power set of the natural numbers equals the smallest uncountable cardinal, in the CH formulation within ZFC."
+  },
+  "visualizationId": "mathematics-the-continuum-hypothesis"
 }

@@ -3,13 +3,13 @@
   "slug": "the-triangle-inequality",
   "name": "The Triangle Inequality",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "The length of any side of a triangle is at most the sum of the lengths of the other two sides.",
+  "statement": "For any vectors in a normed vector space, the norm of their sum is at most the sum of their norms; in Euclidean geometry a triangle side cannot exceed the sum of the other two.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -17,8 +17,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -43,7 +43,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-triangle-inequality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The triangle inequality generalizes the geometric fact that traveling directly between two points is no longer than following a two-segment route. In a metric space, distances obey d(x,z)≤d(x,y)+d(y,z); in a normed vector space the corresponding condition makes norms compatible with vector addition.",
+  "mechanism": [
+    "A norm must satisfy subadditivity as one of its axioms.",
+    "For Euclidean vectors, expanding the squared length of a sum and applying Cauchy–Schwarz yields the bound."
+  ],
+  "examples": [
+    {
+      "title": "Perpendicular vectors",
+      "description": "A vector of length 3 added to a perpendicular vector of length 4 has length 5, which is less than 3+4=7."
+    },
+    {
+      "title": "Aligned vectors",
+      "description": "Two vectors of lengths 3 and 4 in the same direction have a sum of length 7, attaining equality. Opposite directions yield length 1."
+    }
+  ],
+  "limitations": [
+    "A nondegenerate Euclidean triangle satisfies strict inequalities; equality describes a collinear degenerate configuration.",
+    "The specific equality condition depends on the norm, and arbitrary similarity measures can violate metric inequalities."
+  ],
+  "applications": [
+    "Use the inequality to bound total vector magnitudes, path distances and propagated errors."
+  ],
+  "questions": [
+    "At which relative angle do Euclidean vectors attain the maximum possible sum length?"
+  ],
+  "formula": {
+    "notation": "‖u+v‖ ≤ ‖u‖+‖v‖; d(x,z)≤d(x,y)+d(y,z)",
+    "description": "Norm and metric forms of the triangle inequality."
+  },
+  "visualizationId": "mathematics-the-triangle-inequality"
 }

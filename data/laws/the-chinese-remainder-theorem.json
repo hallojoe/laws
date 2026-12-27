@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "If you know a number's remainders on division by several coprime moduli, those remainders pin it down uniquely.",
+  "statement": "For pairwise coprime positive integer moduli, every system of residue constraints has a solution unique modulo their product.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-chinese-remainder-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Chinese remainder theorem turns a congruence system into an equivalent single residue class. With pairwise coprime moduli, the product M captures all joint possibilities. A constructive solution uses coefficients built from modular inverses, and a more general theorem handles noncoprime moduli when their residues are compatible.",
+  "mechanism": [
+    "For each modulus mᵢ, M/mᵢ is invertible modulo mᵢ and divisible by all other moduli.",
+    "Weighted multiples of these components match the desired residue independently in each congruence."
+  ],
+  "examples": [
+    {
+      "title": "Two residues",
+      "description": "Solve x≡2 mod 3 and x≡3 mod 5. The smallest nonnegative solution is 8, and every solution is 8+15k for an integer k."
+    },
+    {
+      "title": "Three constraints",
+      "description": "The system x≡2 mod 3, x≡3 mod 5 and x≡2 mod 7 has smallest nonnegative solution 23, repeated modulo 105."
+    }
+  ],
+  "limitations": [
+    "For noncoprime moduli arbitrary residues may be inconsistent, for example x≡0 mod 2 and x≡1 mod 4.",
+    "Uniqueness is modulo the product in the coprime case, not uniqueness among all integers."
+  ],
+  "applications": [
+    "Use the theorem to combine modular computations, synchronize periodic events or reconstruct integer residues."
+  ],
+  "questions": [
+    "Why does coprimality ensure that each component can be adjusted without changing the other residue constraints?"
+  ],
+  "formula": {
+    "notation": "x ≡ ∑ᵢ aᵢ Mᵢ yᵢ (mod M), M=∏ᵢmᵢ, Mᵢ=M/mᵢ, Mᵢyᵢ≡1 mod mᵢ",
+    "description": "Constructive form for residues aᵢ and pairwise coprime moduli mᵢ."
+  },
+  "visualizationId": "mathematics-the-chinese-remainder-theorem"
 }

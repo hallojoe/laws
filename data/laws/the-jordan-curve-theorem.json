@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Every simple loop drawn in the plane splits it cleanly into an inside and an outside.",
+  "statement": "Every simple closed curve in the plane separates its complement into exactly two connected components, one bounded and one unbounded, with the curve as their common boundary.",
   "origin": {
     "year": 1887,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-jordan-curve-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Jordan curve theorem gives a rigorous version of the intuitive distinction between inside and outside of a loop. A simple closed curve is a continuous injective image of a circle, so apart from closure it does not cross itself. The result remains true even for curves much less regular than polygons.",
+  "mechanism": [
+    "A simple closed embedding of a circle creates a topological barrier in the plane.",
+    "For polygonal loops, crossings of a generic ray can demonstrate the parity distinction between interior and exterior; general continuous curves require a deeper proof."
+  ],
+  "examples": [
+    {
+      "title": "Triangle",
+      "description": "A point inside a triangular boundary lies in its bounded complementary component, while a point outside lies in the unbounded component. Moving between them without touching the curve is impossible."
+    },
+    {
+      "title": "Concave polygon",
+      "description": "A simple U-shaped closed polygon still separates plane points into interior and exterior, even though a straight line between two interior points may briefly leave the interior."
+    }
+  ],
+  "limitations": [
+    "An open curve or a figure-eight self-intersection does not satisfy the simple closed curve hypothesis.",
+    "The theorem concerns a planar curve, not every embedded curve on an arbitrary surface.",
+    "Polygon ray-casting requires special treatment of vertices and points on the boundary."
+  ],
+  "applications": [
+    "Use it to understand region filling, containment tests and the topology of simple closed boundaries."
+  ],
+  "questions": [
+    "What changes when the curve crosses itself or fails to close?"
+  ],
+  "formula": {
+    "notation": "ℝ²∖C = U_inside ⊔ U_outside",
+    "description": "For a simple closed curve C, the complement consists of two disjoint connected components, bounded and unbounded, both with boundary C."
+  },
+  "visualizationId": "mathematics-the-jordan-curve-theorem"
 }

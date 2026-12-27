@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Differentiation and integration are inverse operations; each undoes the other.",
+  "statement": "For continuous functions, differentiation of an accumulated definite integral recovers the integrand, and an antiderivative evaluated at two endpoints gives their definite integral.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-calculus/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The two parts connect local rate of change with accumulated signed area. If A(x)=∫ₐˣ f(t)dt and f is continuous on an interval, then A′(x)=f(x) in its interior. If F′=f on the interval, integration over [a,b] gives F(b)−F(a) under the standard conditions.",
+  "mechanism": [
+    "A short increment of the accumulated integral is approximately the local function value times the interval length, giving the derivative.",
+    "The mean value theorem or telescoping increment sums connects the integral of a derivative to the change in its antiderivative."
+  ],
+  "examples": [
+    {
+      "title": "Polynomial area",
+      "description": "For f(x)=2x and bounds 1 to 3, an antiderivative is x², so the signed area equals 9−1=8."
+    },
+    {
+      "title": "Motion example",
+      "description": "If a simplified body's velocity is v(t)=3t in consistent units, displacement from t=0 to t=4 is (3/2)×4²=24 distance units, independent of starting position."
+    }
+  ],
+  "limitations": [
+    "Integrals are signed; geometric area below the axis requires absolute value or splitting the interval.",
+    "More general versions require appropriate integrability or absolute continuity hypotheses; isolated discontinuities may affect pointwise derivative claims.",
+    "An indefinite integral includes an additive constant."
+  ],
+  "applications": [
+    "Use definite integrals to calculate accumulated change and recover rates under appropriate regularity assumptions."
+  ],
+  "questions": [
+    "Why does changing the upper limit of an integral reveal its integrand at that limit?"
+  ],
+  "formula": {
+    "notation": "d/dx ∫ₐˣ f(t)dt=f(x); ∫ₐᵇ f(x)dx=F(b)−F(a), F′=f",
+    "description": "Standard fundamental theorem for continuous f on the relevant interval."
+  },
+  "visualizationId": "mathematics-the-fundamental-theorem-of-calculus"
 }

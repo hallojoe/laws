@@ -6,13 +6,13 @@
     "Euler's formula for polyhedra",
     "The Descartes-Euler formula"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "For any solid without holes, the vertices minus the edges plus the faces always equals two.",
+  "statement": "For a convex polyhedron, or a finite polygonal cell decomposition of a surface homeomorphic to a sphere, vertices minus edges plus faces equals two.",
   "origin": {
     "year": 1750,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/eulers-polyhedron-formula/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Euler's formula measures the Euler characteristic of the polyhedral surface. It counts vertices, edges and faces rather than their sizes or shapes. For suitable closed orientable surfaces the characteristic is 2−2g, where g counts handles, extending the relation beyond sphere-like surfaces.",
+  "mechanism": [
+    "Vertices and edges define the boundaries of faces on a sphere-like surface.",
+    "Subdividing a face or edge changes counts in compensating ways, preserving the alternating sum."
+  ],
+  "examples": [
+    {
+      "title": "Cube",
+      "description": "A cube has 8 vertices, 12 edges and 6 faces. Its Euler characteristic is 8 − 12 + 6 = 2."
+    },
+    {
+      "title": "Tetrahedron",
+      "description": "A tetrahedron has 4 vertices, 6 edges and 4 faces, giving 4 − 6 + 4 = 2. A toroidal cell decomposition instead has characteristic zero."
+    }
+  ],
+  "limitations": [
+    "The expression requires an appropriate finite cell decomposition; it is not true for every solid or complex with holes or nonmanifold features.",
+    "It does not specify the shape or edge lengths, and the same characteristic need not imply homeomorphism for arbitrary spaces."
+  ],
+  "applications": [
+    "Use Euler characteristic to check mesh topology and distinguish sphere-like surfaces from surfaces with handles."
+  ],
+  "questions": [
+    "Which count changes when you split one face with a new diagonal, and why is the alternating sum unchanged?"
+  ],
+  "formula": {
+    "notation": "χ = V − E + F = 2 − 2g",
+    "description": "For a connected closed orientable surface with a suitable finite cell decomposition and genus g; convex polyhedra have g = 0."
+  },
+  "visualizationId": "mathematics-eulers-polyhedron-formula"
 }

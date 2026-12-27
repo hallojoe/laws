@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "There are infinitely many prime numbers, however far up the number line you look.",
+  "statement": "There are infinitely many prime numbers.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/euclids-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Euclid's proof shows that no finite list can contain every prime. Multiply the listed primes and add one. This number is greater than one and not divisible by any prime in the list, so at least one of its prime divisors is missing. The constructed number need not itself be prime.",
+  "mechanism": [
+    "Assume a finite proposed complete list p₁ through pₖ.",
+    "The number N = p₁p₂…pₖ + 1 leaves remainder one under division by any listed prime; a prime divisor of N must be new."
+  ],
+  "examples": [
+    {
+      "title": "Small list",
+      "description": "For primes 2, 3 and 5, their product plus one is 31, which is prime and not in the list."
+    },
+    {
+      "title": "Composite construction",
+      "description": "The product of 2, 3, 5, 7, 11 and 13 plus one is 30031 = 59 × 509. Both factors are absent from the original list even though the constructed number is composite."
+    }
+  ],
+  "limitations": [
+    "The construction need not yield the very next prime or generate all primes in increasing order.",
+    "The theorem establishes infinitude rather than the frequency of primes or bounds on successive prime gaps."
+  ],
+  "applications": [
+    "Use the argument as a model for disproving a proposed finite exhaustive list and distinguishing existence from efficient computation."
+  ],
+  "questions": [
+    "Why is it enough to find a prime factor of N rather than prove N is prime?"
+  ],
+  "formula": {
+    "notation": "N = 1 + ∏ᵢ pᵢ",
+    "description": "For a nonempty finite list of primes, N mod pᵢ = 1 for every listed pᵢ, and N has a prime divisor outside the list."
+  },
+  "visualizationId": "mathematics-euclids-theorem"
 }

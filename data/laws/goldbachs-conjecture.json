@@ -6,13 +6,13 @@
     "The strong Goldbach conjecture",
     "The binary Goldbach conjecture"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "Every even number greater than 2 is the sum of two primes.",
+  "statement": "The strong Goldbach conjecture proposes that every even integer greater than two can be expressed as a sum of two primes.",
   "origin": {
     "year": 1742,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-29b10e320dcc1350",
-    "src-70ba9cfb0be46d81"
+    "src-70ba9cfb0be46d81",
+    "src-2b4e8f630d61d7f5"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/goldbachs-conjecture/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The statement concerns existence, not uniqueness or an efficient formula for the pair. Many even integers have several prime decompositions. Computational confirmations and analytic partial results give evidence, but a universal proof must cover every even integer; the related weak Goldbach theorem for odd integers greater than five is distinct.",
+  "mechanism": [
+    "For a target even N, test prime candidates p up to N/2 and check whether N−p is also prime.",
+    "Analytic number theory studies the distribution and correlation of candidate primes rather than simply enumerating a finite interval."
+  ],
+  "examples": [
+    {
+      "title": "Small examples",
+      "description": "10 equals 3 + 7 and 5 + 5. Both are legitimate representations because equal primes are allowed."
+    },
+    {
+      "title": "Larger example",
+      "description": "100 equals 3 + 97, 11 + 89, 17 + 83 and 29 + 71, among other valid pairs. Counting these pairs illustrates existence without uniqueness."
+    }
+  ],
+  "limitations": [
+    "The strong conjecture is not established by checking many finite inputs.",
+    "It differs from the proved weak Goldbach theorem, which expresses each odd integer greater than five as a sum of three primes."
+  ],
+  "applications": [
+    "Use prime sieves and paired searches to explore additive number theory while distinguishing examples from proofs."
+  ],
+  "questions": [
+    "How could a proof guarantee at least one prime pair for every even target, beyond the range of a sieve?"
+  ],
+  "formula": {
+    "notation": "N = p + q, N even and N > 2; p,q prime",
+    "description": "The conjecture asserts existence of at least one prime pair for every qualifying N."
+  },
+  "visualizationId": "mathematics-goldbachs-conjecture"
 }

@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "For a prime p and any integer a, a raised to the p leaves the same remainder as a itself when divided by p.",
+  "statement": "For every prime p and integer a, aᵖ is congruent to a modulo p; if p does not divide a, aᵖ⁻¹ is congruent to one modulo p.",
   "origin": {
     "year": 1640,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fermats-little-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Fermat's little theorem captures a periodicity of arithmetic modulo primes. For a nonzero residue a modulo p, multiplying every nonzero residue by a permutes the same set. Comparing products and canceling the invertible factorial yields the multiplicative form; the zero residue is handled separately.",
+  "mechanism": [
+    "Nonzero residues modulo a prime form a multiplicative group.",
+    "Multiplication by an invertible residue permutes its elements, making the product comparison legitimate."
+  ],
+  "examples": [
+    {
+      "title": "Residue cycle",
+      "description": "With p = 7 and a = 3, 3⁶ = 729 = 7 × 104 + 1. Thus 3⁷ leaves remainder 3."
+    },
+    {
+      "title": "Composite caution",
+      "description": "The composite number 341 satisfies 2³⁴⁰ ≡ 1 mod 341 even though 341 = 11 × 31. Passing a single Fermat test does not establish primality."
+    }
+  ],
+  "limitations": [
+    "The multiplicative form requires gcd(a,p) = 1, and its converse is false for a fixed base.",
+    "The congruence is computed modulo p; directly forming huge powers is unnecessary and may be infeasible."
+  ],
+  "applications": [
+    "Use modular exponentiation for arithmetic simplification and as one ingredient in primality testing."
+  ],
+  "questions": [
+    "What property of nonzero residues fails for general composite moduli?"
+  ],
+  "formula": {
+    "notation": "aᵖ ≡ a (mod p); aᵖ⁻¹ ≡ 1 (mod p) if p ∤ a",
+    "description": "For prime p and integer a. The second congruence uses invertibility modulo p."
+  },
+  "visualizationId": "mathematics-fermats-little-theorem"
 }

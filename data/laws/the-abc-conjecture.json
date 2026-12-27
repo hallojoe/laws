@@ -6,13 +6,13 @@
     "Oesterlé-Masser conjecture",
     "The abc conjecture"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "If a + b = c with a, b, c coprime, then c is rarely much bigger than the primes dividing abc.",
+  "statement": "For every ε > 0, the abc conjecture asserts that only finitely many coprime positive integer triples a+b=c have c greater than rad(abc)^(1+ε).",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,12 +21,13 @@
   },
   "evidence": {
     "type": "unknown",
-    "status": "unreviewed",
+    "status": "disputed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-03b864ef10f64e45",
-    "src-a06958ef6fbf76f5"
+    "src-a06958ef6fbf76f5",
+    "src-00c5cfa17f95ae7f"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-abc-conjecture/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The conjecture relates addition to multiplicative prime factorization. The radical rad(n) is the product of the distinct primes dividing n, ignoring their exponents. A sum with a large c and unusually small radical is a high-quality abc triple. Shinichi Mochizuki proposed a proof later published in 2021; its correctness remains disputed in the mathematical literature, so the record does not classify the conjecture as an established theorem.",
+  "mechanism": [
+    "Coprimality prevents trivial scaling of a triple and imposes separate prime factors.",
+    "The conjecture controls the exceptional triples whose prime powers make c large relative to the product of distinct primes."
+  ],
+  "examples": [
+    {
+      "title": "Simple triple",
+      "description": "For 1 + 8 = 9, the distinct prime divisors of 72 are 2 and 3. rad(72)=6; the quality log(9)/log(6) is about 1.226."
+    },
+    {
+      "title": "Ordinary triple",
+      "description": "For 5 + 7 = 12, the distinct prime divisors of 420 are 2, 3, 5 and 7; rad(420)=210, much larger than c."
+    }
+  ],
+  "limitations": [
+    "A finite search cannot decide whether exceptional triples are finite for every positive ε.",
+    "The conjecture permits exceptions and does not assert c ≤ rad(abc) for every triple.",
+    "Published proposed proofs and objections need specialist review; classification is deliberately disputed rather than settled."
+  ],
+  "applications": [
+    "Explore radical, prime powers and quality to understand why additive and multiplicative structures interact in Diophantine problems."
+  ],
+  "questions": [
+    "Why must a, b and c be coprime rather than allowing every multiple of the same triple?"
+  ],
+  "formula": {
+    "notation": "rad(n) = ∏ₚ∣ₙ p; c < Kε rad(abc)^(1+ε)",
+    "description": "Equivalent bounded form of the conjecture: for each ε>0 some positive constant Kε works for every qualifying coprime triple."
+  },
+  "visualizationId": "mathematics-the-abc-conjecture"
 }

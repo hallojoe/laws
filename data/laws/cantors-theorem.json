@@ -9,7 +9,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Some infinities are bigger than others, and there is no biggest.",
+  "statement": "For every set S, its power set P(S), the collection of all subsets of S, has strictly greater cardinality than S.",
   "origin": {
     "year": 1891,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6e5d073d23fbe42b",
-    "src-4df31fe908150f87"
+    "src-4df31fe908150f87",
+    "src-621c11bacae5cad6"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cantors-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cantor's theorem compares sizes by the existence of bijections and injections, including for infinite sets. The singleton map embeds S into its power set. No function from S onto its power set can exist: diagonalizing over the proposed function produces a subset that cannot appear as any value.",
+  "mechanism": [
+    "An injection sends each x in S to the singleton {x}.",
+    "For a proposed surjection f, construct D = {x in S : x is not in f(x)}. If D were f(d), then membership of d contradicts its defining condition."
+  ],
+  "examples": [
+    {
+      "title": "Three-element set",
+      "description": "A set {a,b,c} has eight subsets, from the empty set to the entire set. Eight is larger than three, as the finite formula 2³ predicts."
+    },
+    {
+      "title": "Infinite subsets",
+      "description": "Every subset of the natural numbers corresponds to an infinite binary membership sequence. Cantor's theorem explains why that collection cannot be enumerated by natural numbers."
+    }
+  ],
+  "limitations": [
+    "For infinite sets the comparison concerns bijective cardinality, not physical volume, density or order.",
+    "The theorem does not determine every intermediate cardinal between specified sizes, such as the question posed by the continuum hypothesis."
+  ],
+  "applications": [
+    "Use power sets to understand hierarchies of cardinalities and limitations of universal indexing schemes."
+  ],
+  "questions": [
+    "Why can no candidate f(d) equal the diagonal subset D?"
+  ],
+  "formula": {
+    "notation": "card(P(S)) = 2^card(S) > card(S)",
+    "description": "Cardinality of a power set exceeds that of S in standard set theory; for finite S of n elements the count is exactly 2ⁿ."
+  },
+  "visualizationId": "mathematics-cantors-theorem"
 }

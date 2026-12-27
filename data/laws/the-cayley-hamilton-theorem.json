@@ -9,7 +9,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Every square matrix over a commutative ring satisfies its own characteristic equation.",
+  "statement": "Every square matrix over a commutative ring with identity satisfies its characteristic polynomial when the polynomial is evaluated at that matrix.",
   "origin": {
     "year": 1858,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cayley-hamilton-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For an n×n matrix A, the characteristic polynomial is p(t)=det(tI−A). The Cayley–Hamilton theorem states that substituting A for the scalar variable, using coefficients times the identity, gives the zero matrix. This provides a way to express higher powers of A in terms of earlier ones.",
+  "mechanism": [
+    "The characteristic polynomial encodes determinant and trace information and, over suitable fields, eigenvalues.",
+    "An algebraic proof using polynomial matrix identities establishes p(A)=0 even for matrices that are not diagonalizable."
+  ],
+  "examples": [
+    {
+      "title": "Two-by-two example",
+      "description": "For A=[[2,1],[0,3]], p(t)=t²−5t+6. Direct matrix multiplication gives A²−5A+6I=0, including the off-diagonal entry."
+    },
+    {
+      "title": "Repeated eigenvalue",
+      "description": "For A=[[2,1],[0,2]], p(t)=(t−2)² and (A−2I)²=0 even though A is not diagonalizable over the reals."
+    }
+  ],
+  "limitations": [
+    "Ordinary characteristic determinants require the specified commutative coefficient setting; results for noncommutative rings require qualifications.",
+    "The characteristic polynomial need not be the minimal polynomial, and the theorem does not mean each individual entry is a root."
+  ],
+  "applications": [
+    "Use characteristic identities to reduce matrix powers, derive recurrences and analyze linear transformations."
+  ],
+  "questions": [
+    "Why does the polynomial evaluation require replacing the constant coefficient by that coefficient times the identity matrix?"
+  ],
+  "formula": {
+    "notation": "p(A)=0, p(t)=det(tI−A); for n=2: A²−tr(A)A+det(A)I=0",
+    "description": "The zero denotes the zero matrix; scalar coefficients act as scalar multiples of I."
+  },
+  "visualizationId": "mathematics-the-cayley-hamilton-theorem"
 }

@@ -11,7 +11,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Every whole number above one factors into primes in exactly one way.",
+  "statement": "Every integer greater than one is a product of primes, uniquely up to the order of the prime factors.",
   "origin": {
     "year": 1801,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-arithmetic/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Prime factorization is an exact structural property of positive integers. Existence follows by repeated factorization or induction. Uniqueness follows from Euclid's lemma that if a prime divides a product, it divides at least one of its factors. The canonical factorization records prime bases and exponents.",
+  "mechanism": [
+    "A composite integer breaks into smaller positive factors greater than one; repeating must terminate.",
+    "Euclid's lemma permits matching and canceling a shared prime factor from two proposed factorizations until all prime factors agree."
+  ],
+  "examples": [
+    {
+      "title": "Factorization",
+      "description": "360 = 2³×3²×5. Factoring 360 via 36×10 or 18×20 yields the same primes with the same exponents despite different intermediate factors."
+    },
+    {
+      "title": "Divisor count",
+      "description": "Because 72=2³×3², a positive divisor chooses an exponent from 0 to 3 for 2 and 0 to 2 for 3. Thus there are (3+1)(2+1)=12 positive divisors."
+    }
+  ],
+  "limitations": [
+    "The integer 1 is the empty product, not prime; zero and negative integers require separate conventions.",
+    "Unique factorization need not hold in every algebraic number ring; efficient factorization algorithms are a distinct question."
+  ],
+  "applications": [
+    "Use factorizations to compute gcd, lcm, divisor counts and modular-arithmetic properties."
+  ],
+  "questions": [
+    "Which lemma rules out an entirely different prime decomposition of the same integer?"
+  ],
+  "formula": {
+    "notation": "n = ∏ₚ p^eₚ, eₚ ≥ 0; only finitely many eₚ nonzero",
+    "description": "For integer n≥2 the prime exponents are unique, irrespective of factor order."
+  },
+  "visualizationId": "mathematics-the-fundamental-theorem-of-arithmetic"
 }

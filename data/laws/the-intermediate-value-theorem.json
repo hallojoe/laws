@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "A continuous function that takes two values also takes every value in between.",
+  "statement": "A real continuous function on a closed interval assumes every value between its two endpoint values at some point in the interval.",
   "origin": {
     "year": 1817,
     "yearPrecision": "reported",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-intermediate-value-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The intermediate value theorem guarantees that a continuous function cannot jump over a target value between f(a) and f(b). Its zero-crossing form is central to existence arguments and bracketed numerical root-finding. It guarantees existence rather than uniqueness or an explicit solution.",
+  "mechanism": [
+    "The continuous image of a connected interval is connected in the real numbers, hence an interval.",
+    "If f(a) and f(b) lie on opposite sides of a target, continuity prevents missing that target."
+  ],
+  "examples": [
+    {
+      "title": "Zero crossing",
+      "description": "For f(x)=x²−2 on [1,2], f(1)=−1 and f(2)=2. Continuity guarantees at least one root in (1,2), namely √2."
+    },
+    {
+      "title": "Temperature interpolation",
+      "description": "A modeled continuous temperature changes from 12 to 20 units over an interval. Somewhere it reaches 15 units, although the theorem alone does not say when or how many times."
+    }
+  ],
+  "limitations": [
+    "The continuity hypothesis matters: a step function may jump from −1 to 1 without attaining zero.",
+    "Equal endpoint signs do not exclude an interior root, and different signs do not establish uniqueness.",
+    "Numerical values at sampled times alone do not prove an underlying physical process is continuous."
+  ],
+  "applications": [
+    "Use the theorem to bracket roots and to support existence arguments before applying iterative numerical methods."
+  ],
+  "questions": [
+    "Why does a discontinuous jump with opposite endpoint signs fail the theorem's premise?"
+  ],
+  "formula": {
+    "notation": "f(a)≤y≤f(b) or f(b)≤y≤f(a) ⇒ ∃c∈[a,b]: f(c)=y",
+    "description": "For real f continuous on [a,b]; strict intermediate values occur in the open interval."
+  },
+  "visualizationId": "mathematics-the-intermediate-value-theorem"
 }

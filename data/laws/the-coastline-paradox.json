@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "The shorter your measuring stick, the longer a coastline becomes, so it has no single true length.",
+  "statement": "A measured coastline length can depend strongly on the spatial scale used to approximate its irregular boundary; finer measurements can yield longer estimates.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coastline-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The coastline paradox highlights scale dependence in measuring irregular curves. As a ruler or sampling interval becomes smaller, more bends and indentations can be represented. For an idealized self-similar fractal with dimension D greater than one, the measured length at a characteristic step ε can scale like ε^(1−D); real coastlines have finite ranges of scale and changing definitions.",
+  "mechanism": [
+    "Geometric approximation smooths features smaller than the chosen scale.",
+    "If additional detail increases the number of segments faster than their length decreases, the estimated total grows as resolution increases."
+  ],
+  "examples": [
+    {
+      "title": "Koch curve",
+      "description": "Replacing each line segment by four segments one-third as long multiplies total length by 4/3 at each iteration. This exact fractal model explains a form of scale-dependent measurement."
+    },
+    {
+      "title": "Mapping example",
+      "description": "A map traced at one-kilometer spacing may omit small inlets represented in a ten-meter survey. The lengths can differ legitimately if each method states its resolution and tidal boundary definition."
+    }
+  ],
+  "limitations": [
+    "Real coastlines are not exact mathematical fractals at all scales, and their measured lengths need not diverge under every definition.",
+    "Tides, erosion, map projection and measurement methods also matter; finer resolution does not automatically improve every practical estimate."
+  ],
+  "applications": [
+    "Report measurement scale and boundary definition when comparing geographic lengths or analyzing spatial sampling."
+  ],
+  "questions": [
+    "At each finer stage, how does the number of measured segments change relative to their individual lengths?"
+  ],
+  "formula": {
+    "notation": "L(ε) ∝ ε^(1−D)",
+    "description": "An idealized fractal scaling relation over a suitable scale range; for the Koch construction D=log 4/log 3."
+  },
+  "visualizationId": "mathematics-the-coastline-paradox"
 }

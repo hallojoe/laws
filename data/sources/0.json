@@ -63,6 +63,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-00c5cfa17f95ae7f",
+    "citation": "Scholze, P. and Stix, J. (2018). Why abc is still a conjecture. Technical account of objections to the proposed proof and statement of dissenting views.",
+    "url": "https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-00ff7bdbc66d6dad",
     "citation": "Gluten, Wikipedia. — gluten as the elastic network of wheat's gliadin and glutenin proteins, the cross-linking by disulfide bonds on hydration and kneading, the trapping of carbon dioxide that makes dough rise, the protein-content effect on chewiness, and the celiac-disease immune response.",
     "url": "https://en.wikipedia.org/wiki/Gluten",
@@ -383,6 +390,13 @@
     "url": "https://en.wikipedia.org/wiki/Rule_of_72",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-067b48abc1e4be40",
+    "citation": "Institut des Hautes Études Scientifiques (5 August 2024). On the Proof of the Geometric Langlands Correspondence. Scope of the unramified geometric Langlands proof series and links to the preprints.",
+    "url": "https://www.ihes.fr/en/gaitsgory-glc/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-0683eeca1df43ae0",

@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "A number above one is prime exactly when one less than it, factorialised, is one short of a multiple of it.",
+  "statement": "An integer n greater than one is prime if and only if (n−1)! is congruent to −1 modulo n.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wilsons-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wilson's theorem provides an exact primality characterization through factorial residues. For prime p, every nonzero residue has a multiplicative inverse, and all apart from the self-inverse residues 1 and −1 pair off in the product. For composite n, a proper divisor appears in the factorial, preventing the required congruence.",
+  "mechanism": [
+    "Modulo a prime, the nonzero residues form a group; pair each residue with its inverse.",
+    "If n is composite, a proper divisor d divides (n−1)! but cannot divide (n−1)!+1, ruling out divisibility of that sum by n."
+  ],
+  "examples": [
+    {
+      "title": "Prime example",
+      "description": "For n=7, 6!=720=7×102+6, so the residue is 6=−1 mod 7. Wilson’s prime criterion holds."
+    },
+    {
+      "title": "Composite example",
+      "description": "For n=8, 7!=5040 is divisible by 8 and therefore has residue 0 rather than 7. The test correctly rejects 8."
+    }
+  ],
+  "limitations": [
+    "The statement excludes n=1 and needs modular arithmetic.",
+    "Computing (n−1)! explicitly or even computing each modular product is inefficient for large primality tests; much faster methods exist.",
+    "For p=2, the residues 1 and −1 coincide; handle that case directly."
+  ],
+  "applications": [
+    "Use modular products to study primality characterizations, finite groups and inverse pairing."
+  ],
+  "questions": [
+    "Why can only 1 and −1 be their own multiplicative inverses modulo an odd prime?"
+  ],
+  "formula": {
+    "notation": "n prime ⇔ (n−1)! ≡ −1 (mod n), n>1",
+    "description": "The factorial can be evaluated iteratively modulo n without forming its full integer value."
+  },
+  "visualizationId": "mathematics-wilsons-theorem"
 }

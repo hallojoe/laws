@@ -6,13 +6,13 @@
     "Hilbert's paradox of the Grand Hotel",
     "The infinite hotel"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "paradox",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "A hotel with infinitely many rooms, every one occupied, can still make room for a new guest.",
+  "statement": "A countably infinite hotel can be fully occupied yet admit another guest by moving every existing guest from room n to room n+1.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hilberts-hotel/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hilbert's hotel illustrates how a countably infinite set can be put in bijection with a proper subset of itself. A full hotel indexed by positive integers can accommodate one or finitely many new guests by a shift, or countably many new guests by placing incumbents in even-numbered rooms and newcomers in odd-numbered ones.",
+  "mechanism": [
+    "Each room has a unique positive-integer index, with no last room.",
+    "An injective reassignment frees specified room numbers while preserving one room for each existing guest."
+  ],
+  "examples": [
+    {
+      "title": "One newcomer",
+      "description": "Move the guest in room 1 into room 2, room 2 into room 3, and so forth. Room 1 becomes free; no incumbent is assigned the same destination as another."
+    },
+    {
+      "title": "Countably many arrivals",
+      "description": "Move existing guest n to room 2n and assign newcomer n to room 2n−1. Every positive room index is assigned exactly once in the new arrangement."
+    }
+  ],
+  "limitations": [
+    "A finite hotel has a last room and cannot perform the same reassignment while retaining every guest.",
+    "This is a set-theoretic thought experiment, not a feasible simultaneous physical operation or a proof that every infinity is countable."
+  ],
+  "applications": [
+    "Use explicit bijections to reason about countability, infinite unions and arithmetic of infinite sets."
+  ],
+  "questions": [
+    "What assignment frees infinitely many rooms without creating collisions between guests?"
+  ],
+  "formula": {
+    "notation": "n ↦ n+1; n ↦ 2n",
+    "description": "A shift frees the first room; mapping incumbents to the even rooms frees countably many odd rooms."
+  },
+  "visualizationId": "mathematics-hilberts-hotel"
 }

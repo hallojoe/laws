@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Seven great open problems, each worth a million dollars, chosen for the year 2000.",
+  "statement": "The Millennium Prize Problems are seven mathematical challenges designated by the Clay Mathematics Institute in 2000, with a prize of one million US dollars attached to each qualifying solution.",
   "origin": {
     "year": 2000,
     "yearPrecision": "reported",
@@ -26,7 +26,10 @@
   },
   "sourceIds": [
     "src-dfc21f4681be8734",
-    "src-545e0743ab8c2615"
+    "src-545e0743ab8c2615",
+    "src-25dbe578b7862fdd",
+    "src-f805a46f8df62abe",
+    "src-c61b36502c262c3a"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-millennium-prize-problems/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The selected problems span complexity theory, number theory, geometry, analysis and mathematical physics. They include P vs NP, the Riemann hypothesis, Birch and Swinnerton-Dyer, Hodge, Poincaré, Navier–Stokes and Yang–Mills existence and mass gap. Clay's list as checked on 27 December 2026 classifies Poincaré as solved; Riemann, Birch–Swinnerton-Dyer and Navier–Stokes as active in light of proof developments; and the other three as unsolved.",
+  "mechanism": [
+    "Each problem is a precise statement with an official description and evaluation rules rather than a prediction derived from the prize.",
+    "Recognition depends on mathematical correctness and broad acceptance; a preprint, proof announcement or formalization is distinct from a settled prize decision."
+  ],
+  "examples": [
+    {
+      "title": "Poincaré example",
+      "description": "Grigori Perelman's work on Ricci flow resolved the three-dimensional topology problem. Clay awarded him its prize in 2010, which he declined; the result remains mathematically established."
+    },
+    {
+      "title": "Active research example",
+      "description": "The 23 December 2026 Clay notice addresses the November Riemann proof announcement and December proposed BSD solution with formal verification, while continuing to evaluate their mathematical understanding."
+    }
+  ],
+  "limitations": [
+    "A prize listing is a historical and dated status snapshot, not immutable evidence of proof correctness.",
+    "The original problem descriptions and substatements matter; a partial result need not meet full prize requirements.",
+    "The prizes are not a complete list of important mathematical challenges."
+  ],
+  "applications": [
+    "Use the list to explore broad research areas and compare proof status with precise problem statements."
+  ],
+  "questions": [
+    "Which part of each problem is a mathematical claim, and which part is an institutional status or recognition process?"
+  ],
+  "visualizationId": "mathematics-the-millennium-prize-problems"
 }

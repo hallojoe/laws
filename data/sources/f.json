@@ -672,6 +672,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f805a46f8df62abe",
+    "citation": "Clay Mathematics Institute (11 September 2026). Navier-Stokes Announcement. Statement regarding apparent resolution and forthcoming evaluation.",
+    "url": "https://www.claymath.org/news/navier-stokes-announcement/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f80b24e4528c50e2",
     "citation": "Oil drop experiment, Wikipedia. — Millikan and Fletcher's 1909 to 1913 measurement of the elementary charge by balancing gravity and an electric field on charged oil droplets, the quantization of charge, the value close to 1.6e-19 C, the 1923 Nobel Prize, and the controversies over data selection and Fletcher's credit.",
     "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment",
@@ -936,6 +943,13 @@
     "url": "https://www.aeaweb.org/aer/top20/45.1.1-28.pdf",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-fcb9a1f6966b26fb",
+    "citation": "mpmath mathematical library documentation. Zeta functions, L-series and polylogarithms. Numerical zetazero function and tabulated examples.",
+    "url": "https://www.mpmath.org/doc/current/functions/zeta.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-fce5b0e1a2beeb4f",

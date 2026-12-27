@@ -11,7 +11,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Over any interval, a smooth curve has some point where its slope equals the average slope.",
+  "statement": "If a real-valued function is continuous on a closed interval and differentiable on its interior, some interior point has derivative equal to the secant slope across the interval.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -19,8 +19,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -45,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mean-value-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The mean value theorem connects an average rate of change with an instantaneous rate. By subtracting the secant line from the function, the resulting function has equal endpoint values; Rolle's theorem yields a stationary point. It is fundamental in establishing derivative bounds and monotonicity results.",
+  "mechanism": [
+    "Continuity on [a,b] and differentiability on (a,b) permit Rolle's theorem after subtracting the secant.",
+    "At a stationary point of the difference function, the derivative of the original equals the secant slope."
+  ],
+  "examples": [
+    {
+      "title": "Quadratic example",
+      "description": "For f(x)=x² on [1,3], the average slope is (9−1)/2=4. Its derivative 2x equals 4 at x=2, midway between the endpoints."
+    },
+    {
+      "title": "Speed illustration",
+      "description": "A differentiable position function increases by 120 distance units over two time units. At some interior instant its velocity equals the average of 60 distance units per time unit."
+    }
+  ],
+  "limitations": [
+    "The theorem requires differentiability on the open interval; f(x)=abs(x) on [-1,1] has secant slope zero but no interior differentiable point with slope zero.",
+    "It guarantees at least one such point, not uniqueness or an efficient formula to find it."
+  ],
+  "applications": [
+    "Use the theorem to connect derivative bounds with finite changes in a function and estimate approximation errors."
+  ],
+  "questions": [
+    "Where would the tangent have the same slope as the line joining the endpoints?"
+  ],
+  "formula": {
+    "notation": "f′(c)=[f(b)−f(a)]/(b−a), c∈(a,b)",
+    "description": "For a<b, f continuous on [a,b] and differentiable on (a,b)."
+  },
+  "visualizationId": "mathematics-the-mean-value-theorem"
 }
