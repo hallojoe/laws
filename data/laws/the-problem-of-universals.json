@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "When many things share a feature, is there one repeatable entity they share, or only the particulars?",
+  "statement": "The problem of universals asks what explains shared characteristics or classifications among multiple particular things.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-universals/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Realists about universals posit repeatable properties in some sense; nominalists, trope theorists and other approaches offer alternatives. The issue concerns ontology and predication, not merely whether two objects can be described by the same word.",
+  "mechanism": [
+    "Many particulars appear to instantiate or resemble the same property.",
+    "Competing theories explain common predication through universals, resemblance, tropes or other relations."
+  ],
+  "examples": [
+    {
+      "title": "Color example",
+      "description": "Different red objects share a descriptive predicate; students compare whether this requires one common entity or distinct similar features."
+    },
+    {
+      "title": "Geometry example",
+      "description": "Several distinct triangular drawings are classified together, prompting a distinction between the diagrams, the predicate and a possible abstract universal."
+    }
+  ],
+  "limitations": [
+    "Accounts differ substantially about the existence, location and instantiation of universals.",
+    "Ordinary classification and successful scientific generalization do not by themselves decide the metaphysics of properties."
+  ],
+  "applications": [
+    "Separate the existence of concrete particulars from different proposed explanations of their shared features."
+  ],
+  "questions": [
+    "Does the fact that two objects have a shared description entail that they share a numerically identical property entity?"
+  ],
+  "visualizationId": "philosophy-the-problem-of-universals"
 }

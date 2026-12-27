@@ -9,7 +9,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The courtier's reply dismisses a critic by claiming they lack the credentials or expertise to criticize, without addressing the substance.",
+  "statement": "The courtier's reply is an informal criticism of dismissing objections by appealing solely to presumed expertise or credentials instead of considering substance.",
   "origin": {
     "year": 2006,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-courtiers-reply/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The expression uses an analogy to the emperor's new clothes, highlighting occasions where technical objections are dismissed without an answer. Expertise and prerequisite knowledge can be relevant, however, and the label does not establish that a criticism is sound or that specialists are avoiding scrutiny.",
+  "mechanism": [
+    "Appeals to authority can substitute for examination of premises when expertise is irrelevant to the specific claim.",
+    "Relevant expertise can legitimately support testimony and identify missing technical context."
+  ],
+  "examples": [
+    {
+      "title": "Technical review",
+      "description": "A reviewer asks for a specific derivation rather than accepting a dismissal based only on whether they possess a particular institutional title."
+    },
+    {
+      "title": "Historical argument",
+      "description": "A historian explains a missing source and why it matters instead of treating a novice's question as invalid simply because it comes from a novice."
+    }
+  ],
+  "limitations": [
+    "Appeal to appropriate expertise is not inherently fallacious, and understanding complex arguments can require background knowledge.",
+    "The label is rhetorical and must not be used to dismiss substantive expert responses."
+  ],
+  "applications": [
+    "Consider both relevant expertise and the actual evidence or reasoning offered for a claim."
+  ],
+  "questions": [
+    "When is a request to learn prerequisites helpful rather than a substitute for answering an objection?"
+  ],
+  "visualizationId": "philosophy-the-courtiers-reply"
 }

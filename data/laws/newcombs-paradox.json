@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Two rules of rational choice, dominance and expected value, give opposite answers to the same decision.",
+  "statement": "Newcomb's problem contrasts dominance reasoning with evidential expected-value reasoning in a decision involving a highly accurate predictor.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   "sourceIds": [
     "src-95389056624fbabc",
     "src-4d8bdaa14e575317",
-    "src-bd7654fe0e703224"
+    "src-bd7654fe0e703224",
+    "src-0630e34fedc524d4"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/newcombs-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A hypothetical predictor has already allocated a valuable reward to an opaque box according to a prediction of whether a person chooses only that box or both boxes. A transparent box has a smaller sure amount. Competing decision theories disagree about which dependencies matter; no real predictor or wagering scenario is assumed.",
+  "mechanism": [
+    "Conditioning on a choice can be informative about the predictor's earlier action.",
+    "Holding the earlier box contents fixed, taking both boxes adds the transparent amount, creating the dominance argument."
+  ],
+  "examples": [
+    {
+      "title": "Abstract decision",
+      "description": "A toy decision table compares one-box and two-box choices under assumed predictor accuracy and fixed invented point values."
+    },
+    {
+      "title": "Decision theory",
+      "description": "Students compare conditioning on an observed action with evaluating a hypothetical intervention that holds previously established facts fixed."
+    }
+  ],
+  "limitations": [
+    "The predictor's accuracy and causal structure are stipulated and unusual; the paradox is not ordinary investment or gambling advice.",
+    "Different decision theories contest which counterfactuals and probabilities are appropriate."
+  ],
+  "applications": [
+    "Specify the causal and evidential assumptions when comparing two apparently rational choice principles."
+  ],
+  "questions": [
+    "Why can a fixed-state dominance comparison differ from a conditional expected-value comparison?"
+  ],
+  "visualizationId": "philosophy-newcombs-paradox"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Legitimate law expresses the general will, the community's shared aim at the common good, not just the sum of private interests.",
+  "statement": "Rousseau's general will is a normative political idea concerning citizens' shared interest or common good, not simply the aggregate of private preferences.",
   "origin": {
     "year": 1762,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-general-will/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Social Contract, Rousseau distinguishes the general will from the will of all. His account relates legitimate legislation to citizens as members of a political community, while scholars debate how the common interest can be identified and how the theory handles disagreement and pluralism.",
+  "mechanism": [
+    "A shared political standpoint is evaluated differently from the sum of private interests.",
+    "Legitimacy is connected to laws applying to citizens as members of the whole rather than privileging particular private interests."
+  ],
+  "examples": [
+    {
+      "title": "Civic seminar",
+      "description": "Students distinguish a majority preference that benefits one subgroup from a rule they argue addresses a genuinely common interest."
+    },
+    {
+      "title": "Institutional discussion",
+      "description": "A fictional association assesses whether a proposed common rule treats members as equals while preserving room for disagreement."
+    }
+  ],
+  "limitations": [
+    "The general will is not automatically whatever a ruler, majority or speaker claims it to be.",
+    "The theory faces questions about dissent, coercion and defining common interests in diverse societies."
+  ],
+  "applications": [
+    "Look for reasons that can be justified publicly while respecting dissent and legal rights; do not equate unanimity or popularity with legitimacy."
+  ],
+  "questions": [
+    "Could a majority-supported proposal fail to represent a common good, and what evidence would matter?"
+  ],
+  "visualizationId": "philosophy-the-general-will"
 }

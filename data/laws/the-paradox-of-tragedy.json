@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Why do we seek out and enjoy art that makes us feel sorrow, fear, and distress?",
+  "statement": "The paradox of tragedy asks why people voluntarily engage with artworks that evoke unpleasant emotions and may find them valuable.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -41,7 +41,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-tragedy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophical accounts invoke catharsis, aesthetic appreciation, understanding, emotional transformation or meaningful engagement. The puzzle concerns the relationship between negative emotion and the value of a whole artistic encounter, not a simple preference for distress.",
+  "mechanism": [
+    "A work can produce unpleasant feelings as one component of an otherwise valued experience.",
+    "Reflection, formal appreciation and meaning-making may affect overall evaluation without eliminating negative emotions."
+  ],
+  "examples": [
+    {
+      "title": "Drama viewing",
+      "description": "An audience member values a tragic play's insight and construction even while feeling sadness about its fictional events."
+    },
+    {
+      "title": "Literary rereading",
+      "description": "A reader revisits a moving narrative for its depth and imaginative significance rather than because each moment feels pleasant."
+    }
+  ],
+  "limitations": [
+    "Some people avoid tragic art, and distress may outweigh artistic value in particular contexts.",
+    "No single explanation applies to every audience or work; aesthetic value is not proof of psychological benefit."
+  ],
+  "applications": [
+    "Separate momentary feelings from overall evaluation and consider the reader's voluntary preferences."
+  ],
+  "questions": [
+    "Can an experience be valuable as a whole even when some of its components are unpleasant?"
+  ],
+  "visualizationId": "philosophy-the-paradox-of-tragedy"
 }

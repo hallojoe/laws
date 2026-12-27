@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A donkey placed exactly between two identical piles of hay, with no reason to prefer either, would starve unable to choose.",
+  "statement": "Perfectly balanced reasons for choosing between alternatives raise a puzzle about how a rational agent can decide at all.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/buridans-ass/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The traditional donkey example dramatizes apparent indifference between equally attractive options. Associated with Buridan's name but not securely found in his surviving work in that form, it is a philosophical problem about choice, symmetry and whether a further reason is required to act.",
+  "mechanism": [
+    "A preference ranking may assign equal value to multiple feasible options.",
+    "A tie-breaking rule or random selection can determine an action without claiming that one option was intrinsically better."
+  ],
+  "examples": [
+    {
+      "title": "Identical folders",
+      "description": "A clerk choosing between two equally usable folders can select either without discovering a new relevant difference."
+    },
+    {
+      "title": "Scheduling puzzle",
+      "description": "Two equally suitable meeting slots receive identical ratings; a predefined tie-break selects a slot while preserving the original evaluation."
+    }
+  ],
+  "limitations": [
+    "Real agents and environments rarely have perfect symmetry.",
+    "Indifference between options does not imply inability to act; requirements and costs of further deliberation matter."
+  ],
+  "applications": [
+    "Use transparent tie-breaking when a choice is required and criteria do not distinguish acceptable options."
+  ],
+  "questions": [
+    "Can a reason to choose something coexist with no reason to choose one particular option?"
+  ],
+  "visualizationId": "philosophy-buridans-ass"
 }

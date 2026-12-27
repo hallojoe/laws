@@ -428,3 +428,9 @@ h1+p,h2+p,h3+p{margin-top:12px}
 .sociology-network figure{overflow:hidden}
 .sociology-network canvas{height:auto;aspect-ratio:48/25;border-radius:6px;min-height:0}
 .sociology-network figcaption{font-size:.875rem;line-height:1.55;color:var(--muted);padding:10px 2px 0}
+
+/* Philosophy discussion panels and schematic drawings. */
+.phil-diagram figure{overflow:hidden}
+.phil-diagram canvas{height:auto;aspect-ratio:24/11;border-radius:6px;min-height:0}
+.phil-diagram figcaption{font-size:.875rem;line-height:1.55;color:var(--muted);padding:10px 2px 0}
+.phil-interactive-cards{margin-bottom:16px}

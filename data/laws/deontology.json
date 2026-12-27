@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Some acts are right or wrong in themselves, by rule or duty, whatever consequences they produce.",
+  "statement": "Deontological ethical theories assign independent significance to duties, rights, constraints or permissions, not solely to the value of outcomes.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/deontology/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Deontology encompasses diverse theories in which certain ways of acting toward others matter in their own right. Some theories recognize exceptions, conflicting responsibilities or thresholds; deontology does not mean mechanically following every rule without regard for circumstances.",
+  "mechanism": [
+    "A duty or right may give a reason independent of the total expected benefit of violating it.",
+    "Normative principles help distinguish permitted, required and prohibited conduct given a theory's account of exceptions."
+  ],
+  "examples": [
+    {
+      "title": "Confidentiality",
+      "description": "A researcher considers commitments of privacy when discussing data, not merely whether disclosure could be convenient for others."
+    },
+    {
+      "title": "Contract promise",
+      "description": "A worker weighs a promise to deliver a report against a later attractive opportunity, recognizing the commitment as a distinct moral reason."
+    }
+  ],
+  "limitations": [
+    "Duties can conflict and theories disagree about resolution, exceptions and moral status.",
+    "Not all legal rules are moral duties, and consequences may still matter within constraints."
+  ],
+  "applications": [
+    "Identify applicable rights and obligations alongside consequences rather than assume that aggregate benefit settles a moral question."
+  ],
+  "questions": [
+    "Which independent obligation might matter even if violating it produced a benefit elsewhere?"
+  ],
+  "visualizationId": "philosophy-deontology"
 }

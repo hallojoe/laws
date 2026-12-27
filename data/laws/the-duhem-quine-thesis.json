@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "No hypothesis is tested alone: an experiment tries a whole web of assumptions at once.",
+  "statement": "The Duhem–Quine thesis highlights that empirical tests depend on interconnected hypotheses and background assumptions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-duhem-quine-thesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Duhem emphasized that physical experiments test a theoretical package rather than a single isolated hypothesis; Quine extended holism more broadly. When prediction and observation conflict, the evidence may not uniquely identify which member of the conjunction should be revised.",
+  "mechanism": [
+    "A prediction typically depends on a focal hypothesis, auxiliary assumptions, instruments and initial conditions.",
+    "A failed prediction rules out a conjunction under suitable assumptions, not necessarily every conjunct separately."
+  ],
+  "examples": [
+    {
+      "title": "Lab example",
+      "description": "A prediction about a material conflicts with an observation; investigators separately check calibration, temperature assumptions and the proposed model."
+    },
+    {
+      "title": "Software test",
+      "description": "An unexpected integration-test failure may arise from the tested code, fixture setup or dependency contract, so the failing result alone does not identify which."
+    }
+  ],
+  "limitations": [
+    "Not all revisions are equally well supported, and independent tests can narrow alternatives.",
+    "Scientific holism does not establish that beliefs can be protected indefinitely without epistemic cost."
+  ],
+  "applications": [
+    "List indispensable assumptions and seek additional tests that discriminate among plausible sources of failure."
+  ],
+  "questions": [
+    "What follows logically from a false consequence of a conjunction under valid deduction?"
+  ],
+  "visualizationId": "philosophy-the-duhem-quine-thesis"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Everything that exists is physical, including the mind, which is grounded wholly in the brain.",
+  "statement": "Physicalism is a metaphysical family of views according to which everything is physical or appropriately grounded in the physical.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/physicalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Physicalist theories differ about identity, realization, supervenience and grounding, especially for mental properties. The position is not the same as asserting that contemporary physical science already explains every phenomenon or that higher-level descriptions are meaningless.",
+  "mechanism": [
+    "Physicalists appeal to the explanatory success and causal integration of physical accounts.",
+    "Mental and other higher-level properties may be related to physical states through differing proposed metaphysical relations."
+  ],
+  "examples": [
+    {
+      "title": "Scientific description",
+      "description": "A researcher distinguishes a neural explanation of cognitive activity from an additional metaphysical thesis about what exists."
+    },
+    {
+      "title": "Higher-level model",
+      "description": "A chemical description can remain useful even if all its constituents and interactions are understood within a physical ontology."
+    }
+  ],
+  "limitations": [
+    "The definition of physical and the status of consciousness pose substantive philosophical challenges.",
+    "Evidence of physical dependence does not directly settle all versions of grounding, reduction or identity."
+  ],
+  "applications": [
+    "Distinguish empirical explanations of mechanisms from the broader ontological claim that all phenomena are physical."
+  ],
+  "questions": [
+    "Could a physicalist accept irreducible higher-level explanatory descriptions without positing nonphysical substances?"
+  ],
+  "visualizationId": "philosophy-physicalism"
 }

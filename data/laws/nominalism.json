@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Only particular, concrete things exist; there are no universals or abstract objects.",
+  "statement": "Nominalists deny the existence of universals in a relevant sense; some also deny abstract objects more generally.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/nominalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Nominalist theories seek to explain shared predicates, classifications or abstract discourse without commitment to independently existing universal properties. Various accounts appeal to resemblance, linguistic conventions, classes or tropes, and not every nominalist rejects every kind of abstract object.",
+  "mechanism": [
+    "Multiple particulars may be classified together without positing a repeatable entity literally shared by them.",
+    "Different nominalist accounts explain predication and resemblance using different ontological resources."
+  ],
+  "examples": [
+    {
+      "title": "Classification",
+      "description": "Three differently sized red tiles are described using the same color term; a nominalist asks whether that requires an additional universal entity."
+    },
+    {
+      "title": "Mathematical language",
+      "description": "Students distinguish rejecting universals from separately rejecting numbers or other abstract entities, since positions can differ."
+    }
+  ],
+  "limitations": [
+    "Nominalism faces questions about objective similarity, generalization and truth of predication.",
+    "The label covers substantially different theses and is not simply denial of every nonconcrete object."
+  ],
+  "applications": [
+    "Clarify the proposed ontology when using predicates to classify multiple objects."
+  ],
+  "questions": [
+    "Does sharing a meaningful predicate require literally sharing one independently existing entity?"
+  ],
+  "visualizationId": "philosophy-nominalism"
 }

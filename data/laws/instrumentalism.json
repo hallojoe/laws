@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Theories are tools for prediction, not portraits of a hidden reality: judge them useful, not true.",
+  "statement": "Instrumentalism treats scientific theories principally as instruments for organizing observations and predicting outcomes rather than literal descriptions of unobservable reality.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/instrumentalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophical instrumentalism includes views that differ about the status of theoretical entities and the aims of science. Predictive adequacy can be valuable even if a model idealizes, simplifies or remains noncommittal about its metaphysical interpretation.",
+  "mechanism": [
+    "A model can yield reliable predictions within a domain without every element being literally instantiated.",
+    "Different theoretical interpretations may support comparable empirical predictions."
+  ],
+  "examples": [
+    {
+      "title": "Circuit approximation",
+      "description": "An idealized circuit model predicts relevant voltages within a specified range despite deliberately ignoring many microscopic details."
+    },
+    {
+      "title": "Scientific debate",
+      "description": "Researchers compare two empirically equivalent models and distinguish predictive success from a commitment to one model's unobservable entities."
+    }
+  ],
+  "limitations": [
+    "Predictive usefulness alone may not answer questions about explanation, intervention or why a model works.",
+    "Instrumentalism is not the claim that all theoretical entities are false or that truth is irrelevant in every context."
+  ],
+  "applications": [
+    "State a model's intended domain and separate predictive validation from ontological commitment."
+  ],
+  "questions": [
+    "Can a model be useful without its idealized objects being literal descriptions of reality?"
+  ],
+  "visualizationId": "philosophy-instrumentalism"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "What makes something art and gives it value is its form, not its subject matter or context.",
+  "statement": "Artistic formalism emphasizes a work's perceptible or structural relationships as central to its artistic appreciation or value.",
   "origin": {
     "year": 1914,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/formalism-in-art/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Formalist theories in aesthetics prioritize features such as line, color, organization, rhythm and compositional relations. They differ about whether form is sufficient for artistic status or value; many critics emphasize content, context, expression and history as well.",
+  "mechanism": [
+    "Formal relationships can organize perceptual attention and generate patterns independent of the depicted subject.",
+    "Comparing structural features can reveal similarities across works with different representational content."
+  ],
+  "examples": [
+    {
+      "title": "Abstract image",
+      "description": "A viewer compares balance and repetition in two nonrepresentational compositions without identifying objects or narratives."
+    },
+    {
+      "title": "Design analysis",
+      "description": "Students compare the visual organization of two posters before examining how their historical contexts and messages differ."
+    }
+  ],
+  "limitations": [
+    "Pure formalism can struggle with conceptual art and culturally situated meaning.",
+    "The salience of form does not establish that content, context or intended use is irrelevant."
+  ],
+  "applications": [
+    "Use formal analysis as one perspective while preserving relevant interpretive and historical context."
+  ],
+  "questions": [
+    "Can two visually identical objects differ artistically because of their histories or functions?"
+  ],
+  "visualizationId": "philosophy-formalism-in-art"
 }

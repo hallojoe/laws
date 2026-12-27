@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "An act is wrong if it violates a principle no one could reasonably reject as a basis for shared agreement.",
+  "statement": "Scanlonian contractualism tests whether conduct could be justified to others under principles that no one could reasonably reject.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/contractualism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Contractualism analyzes wrongness in terms of justifiability to individuals rather than maximizing aggregated welfare or obtaining actual unanimous consent. Reasons for rejecting a principle are compared from an interpersonal perspective; what counts as reasonable is a central philosophical question.",
+  "mechanism": [
+    "Principles are evaluated by reasons persons have to accept or reject them.",
+    "A particular person's objection is considered as a reason requiring justification rather than merely one small contribution to a total."
+  ],
+  "examples": [
+    {
+      "title": "Shared service",
+      "description": "A committee compares scheduling principles, including foreseeable objections from members who have constrained availability."
+    },
+    {
+      "title": "Publication agreement",
+      "description": "Collaborators discuss attribution rules that each could reasonably accept given unequal roles, rather than letting a majority ignore one contributor's claim."
+    }
+  ],
+  "limitations": [
+    "The framework does not specify a simple calculation for reasonableness or all conflicts.",
+    "Contractualism differs from historical consent and from mutual-advantage contractarian theories."
+  ],
+  "applications": [
+    "When evaluating a rule, ask whether affected people have reasonable objections and whether alternatives offer mutual justification."
+  ],
+  "questions": [
+    "How does comparing individual objections differ from comparing total net benefits?"
+  ],
+  "visualizationId": "philosophy-contractualism"
 }

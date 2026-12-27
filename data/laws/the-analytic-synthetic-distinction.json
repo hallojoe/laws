@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Some truths hold by meaning alone; others depend on how the world is.",
+  "statement": "Analytic truths are traditionally characterized as true by meaning, while synthetic truths depend in some relevant way on how things are.",
   "origin": {
     "year": 1781,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-analytic-synthetic-distinction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The distinction is central to Kant and later analytic philosophy but receives different formulations. Quine challenged the possibility of a sharp division grounded in meaning alone, and epistemic, semantic and modal categories are not interchangeable.",
+  "mechanism": [
+    "On a standard account, understanding the meanings can establish an analytic proposition under accepted rules.",
+    "Synthetic propositions require additional substantive facts or principles beyond simple definitional relations."
+  ],
+  "examples": [
+    {
+      "title": "Definition example",
+      "description": "A statement about a triangle having three sides follows from the ordinary definition in an elementary geometrical setting."
+    },
+    {
+      "title": "Empirical claim",
+      "description": "A statement about the number of triangular signs in a building requires observing or otherwise learning about that building."
+    }
+  ],
+  "limitations": [
+    "The precise notion of meaning-based truth is disputed and historical formulations differ.",
+    "Synthetic does not necessarily mean contingent or a posteriori in all philosophical systems."
+  ],
+  "applications": [
+    "Distinguish definitional implications from claims requiring substantive evidence and make the relevant theory explicit."
+  ],
+  "questions": [
+    "What is the difference between knowing what a concept means and discovering that something instantiates it?"
+  ],
+  "visualizationId": "philosophy-the-analytic-synthetic-distinction"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A con artist promising an astronomically large reward can, on pure expected value, talk you out of your wallet however unlikely the promise.",
+  "statement": "Pascal's mugging is a challenge to decision theories when extremely large proposed outcomes dominate expected value despite tiny probabilities.",
   "origin": {
     "year": 2009,
     "yearPrecision": "reported",
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/pascals-mugging/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The thought experiment asks whether an unbounded payoff multiplied by a very small assigned probability can improperly dominate ordinary finite decisions. It highlights assumptions about utility, credible evidence, probability assignments and robustness, not a method for soliciting money or making real choices.",
+  "mechanism": [
+    "Expected value multiplies outcome value by probability, so a sufficiently large number can outweigh finite alternatives.",
+    "Unbounded utilities and poorly grounded tiny probabilities can produce sensitive or counterintuitive comparisons."
+  ],
+  "examples": [
+    {
+      "title": "Toy points",
+      "description": "A classroom compares a fixed 10-point outcome with a stipulated rare event in an abstract model, changing only an assumed value."
+    },
+    {
+      "title": "Model audit",
+      "description": "An analyst notes that a speculative estimate overwhelms a bounded comparison because its proposed scale has no evidential support."
+    }
+  ],
+  "limitations": [
+    "The expected-value arithmetic alone does not establish justified beliefs or values.",
+    "Bounded utility, robustness, uncertainty about model structure and other decision theories lead to different conclusions."
+  ],
+  "applications": [
+    "Inspect whether probabilities and utility magnitudes are independently justified before relying on an expected-value calculation."
+  ],
+  "questions": [
+    "How does a bound on possible value change the threshold at which a rare possibility dominates?"
+  ],
+  "formula": {
+    "notation": "E = pV",
+    "description": "Expected value of a toy event yielding V points with probability p and zero otherwise."
+  },
+  "visualizationId": "philosophy-pascals-mugging"
 }

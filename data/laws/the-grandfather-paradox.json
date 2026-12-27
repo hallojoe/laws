@@ -9,7 +9,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The grandfather paradox asks what happens if a time traveler kills their own grandfather before their parent is conceived.",
+  "statement": "The grandfather paradox asks whether a hypothetical trip to the past could make the traveler's own existence or journey impossible.",
   "origin": {
     "year": 1943,
     "yearPrecision": "reported",
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-grandfather-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Time-travel scenarios generate a consistency puzzle when an imagined intervention would prevent a condition necessary for the intervention itself. Philosophical responses distinguish consistent histories, branching models and limits on what backward travelers could accomplish; none establishes that time travel is physically possible.",
+  "mechanism": [
+    "In a single consistent history, an event cannot both occur and not occur in the same relevant respect.",
+    "Alternative branching or consistency constraints change the assumptions of the scenario rather than permit a direct contradiction."
+  ],
+  "examples": [
+    {
+      "title": "Nonviolent timeline",
+      "description": "A traveler hypothetically prevents an earlier meeting that was stipulated as a necessary condition of their journey, producing a conflict in a single-history model."
+    },
+    {
+      "title": "Branching model",
+      "description": "Students compare whether an alternative history can contain the changed meeting without erasing the original history in which the traveler departed."
+    }
+  ],
+  "limitations": [
+    "The example requires controversial assumptions about time travel, causation and persistence of histories.",
+    "Logical consistency of an abstract model is distinct from physical feasibility."
+  ],
+  "applications": [
+    "Distinguish changing a past event in one history from creating or inhabiting a different history under a stipulated model."
+  ],
+  "questions": [
+    "If the journey depends on an earlier condition, can that same condition be false in one consistent history containing the journey?"
+  ],
+  "visualizationId": "philosophy-the-grandfather-paradox"
 }

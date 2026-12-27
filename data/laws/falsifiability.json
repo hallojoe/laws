@@ -15,7 +15,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A theory is scientific only if it forbids something: if some possible observation could prove it wrong.",
+  "statement": "Popper proposed falsifiability as a criterion of scientific status: a theory must rule out some possible observations.",
   "origin": {
     "year": 1934,
     "yearPrecision": "reported",
@@ -55,7 +55,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/falsifiability/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The proposal emphasizes risky testable predictions and potential refutation rather than verification by accumulating favorable instances. Actual inquiry also depends on measurement, auxiliary hypotheses and probabilistic models; falsifiability is influential but not a universally sufficient demarcation criterion.",
+  "mechanism": [
+    "A testable conjecture specifies outcomes incompatible with it under stated assumptions.",
+    "A contrary observation can challenge the combined theory, auxiliary assumptions or measurement procedure."
+  ],
+  "examples": [
+    {
+      "title": "Universal claim",
+      "description": "A hypothesis that every sample in a defined class has a property can be challenged by a verified counterexample from that class."
+    },
+    {
+      "title": "Model testing",
+      "description": "A researcher states prediction intervals and rejection criteria before collecting data, rather than reinterpret every observation as support."
+    }
+  ],
+  "limitations": [
+    "Probabilistic claims are not usually refuted by one unlikely event, and auxiliary assumptions matter.",
+    "The criterion does not classify every scientific field or every nonscientific but meaningful claim."
+  ],
+  "applications": [
+    "Specify what observations would count against a claim and what measurement assumptions are required."
+  ],
+  "questions": [
+    "Can a theory remain scientifically testable if an apparent counterexample prompts a warranted revision of an auxiliary assumption?"
+  ],
+  "visualizationId": "philosophy-falsifiability"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Prisoners chained to face a wall mistake the shadows cast on it for the whole of reality.",
+  "statement": "Plato's cave allegory depicts a movement from mistaking appearances for reality toward philosophical understanding, using an imagined cave setting.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-allegory-of-the-cave/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Republic, the analogy connects education, knowledge, and the relation between sensory appearances and intelligible understanding. Its interpretation also involves the philosopher's responsibilities in relation to others; it is not an empirical claim that ordinary experience is unreal.",
+  "mechanism": [
+    "Limited access to evidence can make a partial representation seem complete.",
+    "Education and inquiry can change the framework through which appearances and explanations are understood."
+  ],
+  "examples": [
+    {
+      "title": "Shadow diagram",
+      "description": "A student sees only a two-dimensional silhouette of an object and recognizes that multiple objects could produce similar projections."
+    },
+    {
+      "title": "Scientific model",
+      "description": "Researchers compare an observable pattern with rival underlying explanations, recognizing that the appearance alone may not identify its source."
+    }
+  ],
+  "limitations": [
+    "The allegory reflects Plato's distinctive metaphysical and educational commitments, which are debated.",
+    "It does not establish that people who disagree are ignorant or that concealed explanations are necessarily true."
+  ],
+  "applications": [
+    "Use the analogy to examine limitations of perspective and the evidential basis for new interpretations."
+  ],
+  "questions": [
+    "What additional evidence would distinguish the cause of an appearance from the appearance itself?"
+  ],
+  "visualizationId": "philosophy-the-allegory-of-the-cave"
 }

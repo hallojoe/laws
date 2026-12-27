@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "We can know things without certainty; any belief we hold could turn out to be mistaken.",
+  "statement": "Fallibilism holds that knowledge or reasonable belief need not require absolute immunity from error.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fallibilism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Fallibilist epistemologies distinguish adequate justification and knowledge from certainty, allowing that well-supported beliefs may be revisable in light of new evidence. They differ about the exact conditions under which a true belief counts as knowledge.",
+  "mechanism": [
+    "Evidence can justify a belief strongly without logically entailing its truth.",
+    "Epistemic standards and correction procedures can support warranted confidence while acknowledging residual uncertainty."
+  ],
+  "examples": [
+    {
+      "title": "Measurement",
+      "description": "A researcher reports a carefully calibrated measurement with an uncertainty interval rather than claiming infallible access to its value."
+    },
+    {
+      "title": "Historical account",
+      "description": "A scholar accepts a well-corroborated interpretation provisionally while remaining open to newly discovered records."
+    }
+  ],
+  "limitations": [
+    "Fallibilism does not imply all beliefs are equally uncertain or that false beliefs are knowledge.",
+    "It faces questions about knowledge thresholds, skeptical alternatives and context."
+  ],
+  "applications": [
+    "Communicate confidence and grounds for revision explicitly without confusing uncertainty with ignorance."
+  ],
+  "questions": [
+    "What distinguishes a well-supported fallible belief from mere unsupported opinion?"
+  ],
+  "visualizationId": "philosophy-fallibilism"
 }

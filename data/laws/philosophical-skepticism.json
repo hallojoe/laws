@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "We cannot know what we ordinarily claim to know: doubt raised to a philosophical principle.",
+  "statement": "Philosophical skepticism challenges whether or how ordinary claims to knowledge can be adequately justified.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/philosophical-skepticism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Skepticism includes ancient practices of suspending judgment and modern arguments about knowledge of the external world, induction or other minds. Some forms are local rather than global. Skeptical scenarios probe standards of justification without establishing that all beliefs are equally reasonable.",
+  "mechanism": [
+    "A skeptical argument may identify an alternative consistent with the believer's apparent evidence.",
+    "It may appeal to closure principles or demand justification for assumptions normally taken for granted."
+  ],
+  "examples": [
+    {
+      "title": "Perceptual example",
+      "description": "A person distinguishes a vivid dream from waking perception and asks what evidence supports the difference in ordinary circumstances."
+    },
+    {
+      "title": "Historical reasoning",
+      "description": "A scholar considers whether all available documents could share a systematic error and investigates independent corroboration."
+    }
+  ],
+  "limitations": [
+    "Skeptical alternatives can be logically possible without being equally probable or evidentially supported.",
+    "The force of skeptical arguments depends on contested knowledge standards and inference principles."
+  ],
+  "applications": [
+    "Use skepticism to inspect evidential assumptions without treating unsupported possibilities as established facts."
+  ],
+  "questions": [
+    "What standard of evidence would be required to rule out the proposed skeptical alternative?"
+  ],
+  "visualizationId": "philosophy-philosophical-skepticism"
 }

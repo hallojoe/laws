@@ -13,7 +13,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "You cannot logically derive what ought to be from what merely is; facts alone do not entail values.",
+  "statement": "Hume's is–ought problem highlights the need to explain how normative conclusions follow from descriptive premises.",
   "origin": {
     "year": 1740,
     "yearPrecision": "reported",
@@ -53,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-is-ought-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Treatise, Hume calls attention to abrupt shifts from statements using is and is not to those using ought and ought not. A common logical interpretation is that substantive normative conclusions require normative commitments or other bridging principles; the scope and exceptions are disputed.",
+  "mechanism": [
+    "Descriptive premises establish facts or relations concerning how things are.",
+    "A normative conclusion may depend on an additional evaluative or action-guiding premise not contained in descriptive observations alone."
+  ],
+  "examples": [
+    {
+      "title": "Allocation example",
+      "description": "Knowing that a process costs less does not alone imply it should be chosen without a premise giving weight to cost and other relevant criteria."
+    },
+    {
+      "title": "Policy seminar",
+      "description": "Students compare an argument containing only measured outcomes with one explicitly adding a normative principle about fair access to a service."
+    }
+  ],
+  "limitations": [
+    "The precise interpretation is disputed, including logical examples involving definitions, mixed claims and contradictions.",
+    "The distinction does not mean facts are irrelevant to moral reasoning or that normative premises cannot themselves be argued for."
+  ],
+  "applications": [
+    "Identify the normative bridge in a practical argument rather than presenting a value judgment as a purely factual inference."
+  ],
+  "questions": [
+    "What evaluative premise would be required to move from this factual claim to the proposed recommendation?"
+  ],
+  "visualizationId": "philosophy-the-is-ought-problem"
 }

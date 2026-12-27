@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Given the state of the world and the laws of nature, only one future is possible.",
+  "statement": "Causal determinism holds that a complete state of the world together with the laws of nature entails later states.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/determinism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Determinism is a claim about the relation of states and laws, not a guarantee of prediction, inevitability regardless of action or universal acceptance in physics. A deterministic system can be sensitive to initial conditions, making finite-information forecasts difficult.",
+  "mechanism": [
+    "A specified deterministic transition rule assigns a unique successor to a given state.",
+    "Tiny differences in initial state can yield very different trajectories in some deterministic dynamics."
+  ],
+  "examples": [
+    {
+      "title": "Cellular rule",
+      "description": "A simple deterministic update process produces the same next pattern from the same exact starting pattern and rule."
+    },
+    {
+      "title": "Weather model",
+      "description": "Even a deterministic model can yield differing forecasts when measurements of initial conditions differ slightly."
+    }
+  ],
+  "limitations": [
+    "Whether the actual universe is deterministic is not settled by toy models.",
+    "Determinism differs from fatalism, predictability and the philosophical question of free will."
+  ],
+  "applications": [
+    "Separate whether a system has a unique modeled trajectory from whether observers can compute or measure it accurately."
+  ],
+  "questions": [
+    "Could a deterministic process be impossible to forecast reliably with limited information?"
+  ],
+  "visualizationId": "philosophy-determinism"
 }

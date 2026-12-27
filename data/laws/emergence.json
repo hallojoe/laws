@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A whole can have properties its parts lack, arising from how they interact: the whole exceeds the sum of its parts.",
+  "statement": "Emergence concerns higher-level patterns or properties arising through interactions among lower-level components.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/emergence/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Weak emergence can refer to patterns derivable from component rules but difficult to predict without simulation. Strong emergence posits more fundamental novelty or irreducibility, a much more controversial metaphysical claim. Neither follows merely from combining parts.",
+  "mechanism": [
+    "Local interactions can generate collective organization absent from individual components considered in isolation.",
+    "Higher-level descriptions may capture stable patterns even when lower-level rules govern their production."
+  ],
+  "examples": [
+    {
+      "title": "Traffic pattern",
+      "description": "Interactions among many ordinary vehicles can produce waves of slowing traffic that no individual driver possesses as a property."
+    },
+    {
+      "title": "Grid model",
+      "description": "A deterministic cellular automaton develops patterns over time from simple local state-update rules."
+    }
+  ],
+  "limitations": [
+    "Unexpected patterns do not establish ontological irreducibility or new fundamental causal powers.",
+    "Definitions of emergence depend on levels of description and the type of explanation sought."
+  ],
+  "applications": [
+    "Compare component rules with collective patterns and state whether the claim is computational, explanatory or metaphysical."
+  ],
+  "questions": [
+    "Would a pattern fully derivable from component rules count as emergent in a weak sense?"
+  ],
+  "visualizationId": "philosophy-emergence"
 }

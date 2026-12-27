@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Observing a green apple, which is a non-black non-raven, seems to confirm that all ravens are black.",
+  "statement": "Hempel's raven paradox arises because a universal claim and its contrapositive are logically equivalent, yet some supporting observations seem irrelevant.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-37135caded9f16cb",
-    "src-48b148fb3eac3119"
+    "src-48b148fb3eac3119",
+    "src-48dff6b28a38d916"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-raven-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The proposition that every raven is black is equivalent in classical logic to the proposition that every nonblack thing is not a raven. A nonblack nonraven is a positive instance of the latter, creating a puzzle for simple confirmation principles when intuitions treat it as irrelevant to the former.",
+  "mechanism": [
+    "Classical contraposition preserves truth across the same domain.",
+    "Confirmation is not identical to logical equivalence and can depend on sampling, prior information and likelihoods."
+  ],
+  "examples": [
+    {
+      "title": "Classification table",
+      "description": "A green apple is neither black nor a raven, so it fits the contrapositive but does not establish the raven generalization."
+    },
+    {
+      "title": "Sampling discussion",
+      "description": "An ornithologist sampling ravens obtains different kinds of evidence from someone sampling arbitrary objects, despite their observations being logically compatible."
+    }
+  ],
+  "limitations": [
+    "Bayesian and other approaches distinguish the degree and context of confirmation; not all compatible instances are equally informative.",
+    "The paradox does not imply that inspecting nonravens establishes the truth of a universal claim."
+  ],
+  "applications": [
+    "Distinguish logical satisfaction of a proposition from evidential relevance under a sampling process."
+  ],
+  "questions": [
+    "Which observation would directly falsify both logically equivalent formulations?"
+  ],
+  "visualizationId": "philosophy-the-raven-paradox"
 }

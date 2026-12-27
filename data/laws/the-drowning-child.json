@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If you would ruin your clothes to save a drowning child at your feet, you cannot consistently refuse to give to save a dying child far away.",
+  "statement": "Singer's rescue analogy asks whether geographical distance or other differences undermine a moral obligation to prevent serious harm at modest personal cost.",
   "origin": {
     "year": 1972,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-drowning-child/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The 1972 argument contrasts a vivid nearby obligation with reasons to assist distant strangers and challenges some intuitions about moral demandingness. It is a normative argument about relevant moral differences, uncertainty and duties of assistance, not emergency rescue instruction or a claim that every aid intervention is equally effective.",
+  "mechanism": [
+    "The argument tests whether a difference such as physical distance itself changes a person's underlying moral reasons.",
+    "A principle of preventing serious harm where the cost is not comparably significant can generate demanding conclusions."
+  ],
+  "examples": [
+    {
+      "title": "Ethics seminar",
+      "description": "Students compare a stipulated low-cost opportunity to help someone nearby with an equally effective distant opportunity, isolating the role of distance."
+    },
+    {
+      "title": "Aid evaluation",
+      "description": "A class distinguishes the philosophical duty argument from questions about reliable evidence, institutional responsibility and independently evaluated effectiveness."
+    }
+  ],
+  "limitations": [
+    "The analogy stipulates low risk and clear benefit; actual situations contain uncertainty, personal safety concerns and competing obligations.",
+    "Critics debate demandingness, special relationships and institutional roles; no personal financial or emergency recommendation follows."
+  ],
+  "applications": [
+    "Compare morally relevant differences between cases and investigate evidence and alternatives in concrete situations."
+  ],
+  "questions": [
+    "Which differences between nearby and distant assistance would actually affect the strength of the analogy?"
+  ],
+  "visualizationId": "philosophy-the-drowning-child"
 }

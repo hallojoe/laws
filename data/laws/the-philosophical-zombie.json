@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A being physically identical to you but with no inner experience at all seems at least conceivable, and that alone threatens the view that mind is nothing but matter.",
+  "statement": "The philosophical zombie is a stipulated possible being physically identical to a conscious person but lacking phenomenal experience.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-philosophical-zombie/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Zombie arguments ask whether a world physically indistinguishable from ours without consciousness is conceivable or metaphysically possible, and what would follow for physicalism. The inference from conceivability to possibility and the consistency of the stipulation remain disputed.",
+  "mechanism": [
+    "The thought experiment holds the full physical description fixed while stipulating absence of experience.",
+    "If the stipulated difference is genuinely metaphysically possible, certain physicalist claims would require reconsideration."
+  ],
+  "examples": [
+    {
+      "title": "Conceptual exercise",
+      "description": "Students compare two stipulated descriptions with the same physical facts and differing experiential claims, examining whether the joint stipulation is coherent."
+    },
+    {
+      "title": "Mind debate",
+      "description": "A philosopher distinguishes an observable computer's behavior from the much stronger supposition of complete physical duplication of a conscious subject."
+    }
+  ],
+  "limitations": [
+    "The stipulation does not prove that such beings are possible or that any individual lacks consciousness.",
+    "The argument depends on disputed modal and epistemic premises; it is not a classification of real people or machines."
+  ],
+  "applications": [
+    "State the exact modal premise rather than treat an intuitive description as direct evidence against a metaphysical theory."
+  ],
+  "questions": [
+    "Does being able to imagine a description establish that the scenario is metaphysically possible?"
+  ],
+  "visualizationId": "philosophy-the-philosophical-zombie"
 }

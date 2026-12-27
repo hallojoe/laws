@@ -13,7 +13,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Persuasion works through three appeals: the speaker's character, the audience's emotion, and the argument's logic.",
+  "statement": "Aristotle's rhetorical framework distinguishes credibility or character, audience emotion and reasoning as dimensions of persuasion.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/ethos-pathos-logos/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ethos, pathos and logos describe different ways rhetorical arguments can be received: perceived trustworthiness of a speaker, the emotional orientation of an audience and reasoning presented in the speech. They overlap and do not determine whether a claim is true.",
+  "mechanism": [
+    "Credibility can be relevant when assessing testimony, but it does not substitute for evidence.",
+    "Emotions and logical structure can affect interpretation, attention and the evaluation of an argument."
+  ],
+  "examples": [
+    {
+      "title": "Public presentation",
+      "description": "A reader examines a speaker's stated expertise, emotional illustrations and supporting reasoning as distinct aspects of a claim."
+    },
+    {
+      "title": "Media literacy",
+      "description": "Students compare two reports and distinguish their evidence from the emotional language and presentation of the respective sources."
+    }
+  ],
+  "limitations": [
+    "Rhetorical effectiveness does not establish soundness or ethical acceptability.",
+    "These categories are interpretive and not exhaustive; credibility must be checked against relevant evidence."
+  ],
+  "applications": [
+    "Analyze rhetoric to scrutinize arguments, communicate transparently and support informed judgment rather than manipulate audiences."
+  ],
+  "questions": [
+    "Which part of an argument would remain evidentially relevant if its emotional and credibility cues were removed?"
+  ],
+  "visualizationId": "philosophy-ethos-pathos-logos"
 }

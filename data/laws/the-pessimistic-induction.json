@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The history of science is a graveyard of successful theories later found false, so today's may be too.",
+  "statement": "The pessimistic induction challenges scientific realism by noting that many historically successful scientific theories were later rejected or substantially revised.",
   "origin": {
     "year": 1981,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pessimistic-induction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The argument infers from historical cases that current theoretical commitments may eventually be abandoned despite their present success. Realists respond with selective realism, structural continuity and distinctions among kinds of success; the historical evidence and inference are contested.",
+  "mechanism": [
+    "Past empirical success has sometimes coexisted with theoretical claims later judged inaccurate.",
+    "An inductive argument extrapolates from those cases to uncertainty about concepts in current successful theories."
+  ],
+  "examples": [
+    {
+      "title": "Historical comparison",
+      "description": "Students examine an earlier theory that explained observations yet was replaced, identifying which predictions and mathematical relations survived the change."
+    },
+    {
+      "title": "Contemporary modeling",
+      "description": "A scientist distinguishes highly reproducible empirical relations from more speculative interpretations of their underlying mechanisms."
+    }
+  ],
+  "limitations": [
+    "Selection of historical examples and definitions of success, falsity and approximate truth affect the argument.",
+    "Revision of one theoretical component does not imply that all components or current empirical findings are false."
+  ],
+  "applications": [
+    "Track which parts of an earlier model were successful, abandoned or retained when assessing realist commitments."
+  ],
+  "questions": [
+    "Does historical replacement undermine belief in all parts of a current theory or only particular theoretical components?"
+  ],
+  "visualizationId": "philosophy-the-pessimistic-induction"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The evidence never quite forces one theory on us: rival theories can fit the same facts.",
+  "statement": "Underdetermination concerns the possibility that available empirical evidence does not uniquely select one theory among alternatives.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/underdetermination/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Different hypotheses can predict the same observations within a domain. Holistic and more global forms ask whether adjusting auxiliary assumptions or proposing empirically equivalent theories leaves choice open. Additional evidence and explanatory considerations may narrow alternatives but need not do so deductively.",
+  "mechanism": [
+    "Competing models can fit the same observed points while predicting different unobserved outcomes.",
+    "Theory evaluation may also involve independent predictions, background knowledge, explanatory virtues and criteria for comparing alternatives."
+  ],
+  "examples": [
+    {
+      "title": "Curve fit",
+      "description": "Two mathematical models pass through the same limited set of measured points but yield different values beyond the measured region."
+    },
+    {
+      "title": "Historical explanation",
+      "description": "Different accounts explain a documented outcome; new independent records could discriminate between them if their further implications differ."
+    }
+  ],
+  "limitations": [
+    "Local fit does not establish global empirical equivalence, and not every logically possible alternative is equally plausible.",
+    "The philosophical implications for realism and theory choice remain debated."
+  ],
+  "applications": [
+    "Record the evidence range and seek independently testable differences rather than equate fit with unique truth."
+  ],
+  "questions": [
+    "What additional observation would distinguish two models that agree on all current measurements?"
+  ],
+  "visualizationId": "philosophy-underdetermination"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Accept the hypothesis that, if true, would best explain the evidence before you.",
+  "statement": "Inference to the best explanation treats explanatory superiority as a reason to provisionally favor a hypothesis.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/inference-to-the-best-explanation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Also known as abductive inference, the approach compares candidate explanations for evidence using considerations such as fit, scope, simplicity and background knowledge. It is ampliative rather than deductively conclusive, and depends on the quality of the candidate set.",
+  "mechanism": [
+    "Hypotheses can be compared on how well they explain existing observations and independently validated findings.",
+    "Explanatory virtues may help guide inquiry, but missing alternatives can undermine the conclusion."
+  ],
+  "examples": [
+    {
+      "title": "Technical diagnosis",
+      "description": "Several explanations fit an error message; a developer checks logs and predictions to identify the account that explains the full pattern most coherently."
+    },
+    {
+      "title": "Historical inquiry",
+      "description": "A scholar compares explanations of a documented change against dates, correspondence and other independently corroborated evidence."
+    }
+  ],
+  "limitations": [
+    "The best considered explanation may be false if all available candidates are poor.",
+    "Criteria for explanatory quality can conflict and do not guarantee calibrated probabilities."
+  ],
+  "applications": [
+    "Compare credible alternatives, seek distinguishing evidence and record why one explanation is provisionally favored."
+  ],
+  "questions": [
+    "How could a new hypothesis undermine confidence in the best explanation previously considered?"
+  ],
+  "visualizationId": "philosophy-inference-to-the-best-explanation"
 }

@@ -13,7 +13,7 @@
     "organizational-change",
     "critical-thinking"
   ],
-  "statement": "Do not tear down a fence until you know why it was put up.",
+  "statement": "Before removing an established rule or structure, understand the problem it was intended to address and whether that purpose still matters.",
   "origin": {
     "year": 1929,
     "yearPrecision": "reported",
@@ -55,5 +55,31 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Chesterton's fence is a heuristic about institutional memory and reform. Its value lies in distinguishing apparently pointless arrangements from safeguards whose purpose has become obscure, without assuming that longevity proves continued usefulness or legitimacy.",
+  "mechanism": [
+    "Existing arrangements may embody constraints or lessons that are not immediately visible.",
+    "Understanding the original purpose helps compare retention, revision and removal against current conditions."
+  ],
+  "examples": [
+    {
+      "title": "Software migration",
+      "description": "A developer investigates an apparently redundant validation step and learns which historical data inconsistency it was intended to prevent."
+    },
+    {
+      "title": "Office procedure",
+      "description": "A team reviews an old approval requirement, determines its original purpose and checks whether a newer safeguard now serves that function."
+    }
+  ],
+  "limitations": [
+    "A harmful or obsolete rule may merit prompt change; origins do not determine present legitimacy.",
+    "Sometimes historical reasons are unavailable, so bounded investigation and risk-sensitive review are needed."
+  ],
+  "applications": [
+    "Document the purpose and current consequences of a rule before proposing a replacement."
+  ],
+  "questions": [
+    "What evidence would show that the original purpose remains important but is better served by another arrangement?"
+  ],
+  "visualizationId": "philosophy-chestertons-fence"
 }

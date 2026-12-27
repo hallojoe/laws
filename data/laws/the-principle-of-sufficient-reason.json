@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Nothing is so without a reason: everything that is has a sufficient reason why it is so.",
+  "statement": "The principle of sufficient reason holds in various forms that facts or truths require an explanation or sufficient reason for their obtaining.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-sufficient-reason/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Associated prominently with Leibniz, the principle has weaker and stronger formulations regarding events, contingent facts, existence and truths. It motivates explanatory inquiry but does not state which explanation is correct or require that every reason be immediately knowable.",
+  "mechanism": [
+    "The principle treats unexplained contingent facts as requiring a reason under the relevant formulation.",
+    "Different accounts of explanation may invoke causes, grounding, necessity or reasons rather than one universal type of explanation."
+  ],
+  "examples": [
+    {
+      "title": "Technical problem",
+      "description": "A researcher investigates why one measured output differs from another and distinguishes looking for an explanation from having established it."
+    },
+    {
+      "title": "Metaphysics seminar",
+      "description": "Students ask whether an infinite explanatory chain or a necessary fact can satisfy a particular version of the principle."
+    }
+  ],
+  "limitations": [
+    "The principle's scope, justification and implications are contested; brute facts and indeterministic explanations are debated.",
+    "Demanding a reason does not make an invented explanation true or demonstrate a predetermined outcome."
+  ],
+  "applications": [
+    "Use explanatory questions while making clear what kind of grounding, cause or reason is sought."
+  ],
+  "questions": [
+    "Would a chain of contingent explanations explain why the entire chain exists under a strong formulation of the principle?"
+  ],
+  "visualizationId": "philosophy-the-principle-of-sufficient-reason"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The control over our actions that makes us morally responsible, and whether we really have it.",
+  "statement": "Free will concerns the kinds of control over action that may ground agency and moral responsibility.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/free-will/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophical debates consider alternative possibilities, sourcehood, reasons-responsiveness, indeterminism and determinism. Theories disagree about which capacities are necessary and whether they are present in actual human action; the term does not describe a single experimentally measurable trait.",
+  "mechanism": [
+    "Some accounts prioritize the ability to do otherwise in relevant circumstances.",
+    "Other accounts focus on whether action originates from the agent's own deliberation and responsive capacities."
+  ],
+  "examples": [
+    {
+      "title": "Voluntary choice",
+      "description": "A person compares two reasonable options and acts on considered reasons rather than under a direct threat."
+    },
+    {
+      "title": "Responsibility discussion",
+      "description": "Students compare cases involving mistake, coercion and ordinary voluntary choice to examine which control conditions matter for evaluation."
+    }
+  ],
+  "limitations": [
+    "Neuroscientific observations alone do not resolve every conceptual or normative dispute about agency.",
+    "Moral responsibility may require further conditions beyond some notion of free action."
+  ],
+  "applications": [
+    "Specify the account of control before evaluating a claim about free will or responsibility."
+  ],
+  "questions": [
+    "Would random selection provide the kind of control required by a theory of free will?"
+  ],
+  "visualizationId": "philosophy-free-will"
 }

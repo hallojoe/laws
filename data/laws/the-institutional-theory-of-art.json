@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Something is art not because of how it looks but because the artworld confers that status on it.",
+  "statement": "Institutional theories understand artistic status partly through the social practices, roles and conventions of the artworld.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-institutional-theory-of-art/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Dickie's influential account distinguishes a work's status as art within an institutional framework from the aesthetic merit it may possess. Later formulations and critics debate what counts as an artworld practice, the circularity of definitions and the inclusion of art outside established institutions.",
+  "mechanism": [
+    "An object's artistic status may depend on relations to artists, audiences and practices, not intrinsic physical properties alone.",
+    "Institutional context can frame how an artifact is presented and interpreted."
+  ],
+  "examples": [
+    {
+      "title": "Exhibited object",
+      "description": "A manufactured item presented in a gallery is considered in relation to artistic practices, while a physically similar item serves an ordinary household purpose."
+    },
+    {
+      "title": "Community artwork",
+      "description": "A locally produced performance outside commercial galleries challenges narrow definitions of which institutions qualify as part of the artworld."
+    }
+  ],
+  "limitations": [
+    "Artworld status does not entail high artistic quality or legitimate authority to exclude traditions.",
+    "Circularity, outsider art and historical variation remain substantive objections."
+  ],
+  "applications": [
+    "Separate an object's formal features, institutional designation and the reasons for judging its merit."
+  ],
+  "questions": [
+    "Could a work be art outside existing formal institutions, and how would different accounts explain it?"
+  ],
+  "visualizationId": "philosophy-the-institutional-theory-of-art"
 }

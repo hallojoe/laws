@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Replace every plank of a ship one at a time, and it is unclear whether the result is the same ship.",
+  "statement": "The Ship of Theseus asks whether an object remains numerically identical through gradual replacement of its parts.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ship-of-theseus/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The classical puzzle concerns a ship preserved through successive repairs. A later complication imagines assembling discarded original components into a second ship, bringing material continuity into tension with continuous function, form and history; the paradox challenges criteria rather than giving a single answer.",
+  "mechanism": [
+    "Gradual replacement can preserve an uninterrupted functional and historical trajectory while material constituents change.",
+    "Reassembly can create a competing continuity claim based on original material, but numerical identity cannot straightforwardly branch."
+  ],
+  "examples": [
+    {
+      "title": "Workshop example",
+      "description": "A fictional tool has each component successively replaced during ordinary maintenance while its continuous use is documented."
+    },
+    {
+      "title": "Reassembled ship",
+      "description": "Students compare a continuously maintained vessel with a later vessel built from its removed parts, using distinct proposed identity criteria."
+    }
+  ],
+  "limitations": [
+    "Continuity criteria differ by object kind, metaphysical theory and intended practical question.",
+    "Similarity, original-material percentage and numerical identity are not interchangeable, and the puzzle supplies no legal determination."
+  ],
+  "applications": [
+    "Separate material, functional and historical continuity when reasoning about object persistence."
+  ],
+  "questions": [
+    "If both vessels satisfy different continuity criteria, can they both literally be numerically identical to the original under classical identity?"
+  ],
+  "visualizationId": "philosophy-the-ship-of-theseus"
 }

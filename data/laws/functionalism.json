@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A mental state is defined by what it does, its causal role, not by what it is made of.",
+  "statement": "Functionalist theories characterize mental states partly by their causal or functional roles rather than solely by their particular material realization.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/functionalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Functionalism distinguishes a state by its relations to inputs, other internal states and outputs. A major attraction is multiple realizability: different implementations might fulfill the same role. Competing functionalist accounts disagree about whether such roles explain all mental phenomena.",
+  "mechanism": [
+    "A functional characterization specifies what a state does within an organized system.",
+    "Distinct physical implementations can instantiate equivalent abstract roles under specified descriptions."
+  ],
+  "examples": [
+    {
+      "title": "Device analogy",
+      "description": "Two different electronic implementations can realize the same simple logical function, illustrating the distinction between role and material implementation."
+    },
+    {
+      "title": "Mind debate",
+      "description": "A philosopher compares hypothetical systems with matching functional organization and asks whether they must share a subjective experience."
+    }
+  ],
+  "limitations": [
+    "Functional equivalence depends on how the role is specified and may omit relevant detail.",
+    "Multiple realizability of computation does not establish that consciousness is fully characterized by function."
+  ],
+  "applications": [
+    "Separate functional specification, implementation and experiential claims when analyzing a mind or system."
+  ],
+  "questions": [
+    "What would establish that a shared functional role is sufficient for a particular mental state?"
+  ],
+  "visualizationId": "philosophy-functionalism"
 }

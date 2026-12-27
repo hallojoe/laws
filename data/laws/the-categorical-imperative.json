@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Act only on a rule you could will everyone to follow, and treat people as ends, never merely as means.",
+  "statement": "Kant's categorical imperative proposes unconditional principles of moral reasoning, including universalizability and treating humanity as an end in itself.",
   "origin": {
     "year": 1785,
     "yearPrecision": "reported",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-categorical-imperative/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kant distinguishes categorical from hypothetical imperatives, which depend on desired ends. Multiple formulations include assessing maxims as candidate universal laws and respecting rational beings as ends, not merely as instruments. Their interpretation and application remain debated.",
+  "mechanism": [
+    "A maxim specifies the principle of an action and can be evaluated under universalization.",
+    "The humanity formulation recognizes persons' rational agency and dignity independently of instrumental usefulness."
+  ],
+  "examples": [
+    {
+      "title": "Promise example",
+      "description": "A philosopher considers whether a maxim permitting insincere promises for convenience could coherently sustain a universal practice of promising."
+    },
+    {
+      "title": "Collaborative decision",
+      "description": "A team assesses whether an agreement respects each participant's informed agency rather than considering colleagues only as means to an outcome."
+    }
+  ],
+  "limitations": [
+    "Descriptions of maxims influence the analysis; interpreting contradiction and conflicting obligations is contested.",
+    "The formulations are philosophical principles, not an automatic decision algorithm or proof that all moral questions have simple answers."
+  ],
+  "applications": [
+    "State a maxim explicitly and consider both its generalizability and respect for persons."
+  ],
+  "questions": [
+    "How would universal adoption of the proposed maxim affect the practice it relies upon?"
+  ],
+  "visualizationId": "philosophy-the-categorical-imperative"
 }

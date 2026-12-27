@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Offered a machine that could give you any blissful experience you wanted for life, most people would refuse to plug in.",
+  "statement": "Nozick's experience machine asks whether a life of subjectively satisfying experiences would have all the value we seek from life.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-experience-machine/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The thought experiment imagines a machine supplying desired experiences regardless of corresponding actions or relationships outside it. Nozick uses intuitions about achievement, authenticity and contact with reality to challenge theories that reduce well-being to pleasurable experience alone.",
+  "mechanism": [
+    "The scenario holds experienced satisfaction constant while varying whether activities and relationships are actually realized.",
+    "Responses can reveal disagreement about whether achievements, agency and reality have independent value."
+  ],
+  "examples": [
+    {
+      "title": "Virtual illustration",
+      "description": "Two hypothetical lives feel similarly fulfilling, but only one includes the actual completion of a long creative project."
+    },
+    {
+      "title": "Seminar discussion",
+      "description": "Participants compare the value of genuinely maintaining a friendship with a stipulated experience that merely seems to involve the same relationship."
+    }
+  ],
+  "limitations": [
+    "Reactions vary and may depend on framing, uncertainty and attachment to existing life.",
+    "The thought experiment does not conclusively refute every hedonist theory or measure the worth of anyone's life."
+  ],
+  "applications": [
+    "Distinguish experienced well-being from other proposed values such as agency, relationships and achievement."
+  ],
+  "questions": [
+    "If every experience were identical, what reasons might still favor a genuinely realized activity?"
+  ],
+  "visualizationId": "philosophy-the-experience-machine"
 }

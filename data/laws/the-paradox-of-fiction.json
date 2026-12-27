@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "How can we feel real emotions for characters we know do not exist?",
+  "statement": "The paradox of fiction asks how genuine emotions toward fictional characters or events can coexist with knowing they are not real.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-paradox-of-fiction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A common formulation contrasts emotional responses to fiction, the belief that fictional entities do not exist and a proposed requirement of belief in existence for genuine emotion. Responses reject or reinterpret different premises through make-believe, thought, appraisal or other accounts.",
+  "mechanism": [
+    "Fictional representations can provide objects of imagination and emotional engagement.",
+    "The paradox arises if a theory also requires belief in the actual existence of an emotion's object."
+  ],
+  "examples": [
+    {
+      "title": "Novel example",
+      "description": "A reader feels concern about a fictional character's uncertain future while accurately recognizing that the person is invented."
+    },
+    {
+      "title": "Animation discussion",
+      "description": "An audience experiences sympathy during an imaginative story despite no corresponding actual event, prompting comparison of emotion and make-believe."
+    }
+  ],
+  "limitations": [
+    "The premises are contested, especially the existence-belief requirement.",
+    "Emotional engagement does not establish confusion about reality or literal belief in a fictional character."
+  ],
+  "applications": [
+    "Distinguish a response to represented events from factual belief in their occurrence."
+  ],
+  "questions": [
+    "Which premise must be rejected if genuine emotion does not require belief that its object exists?"
+  ],
+  "visualizationId": "philosophy-the-paradox-of-fiction"
 }

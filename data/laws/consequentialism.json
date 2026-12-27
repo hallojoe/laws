@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "An action is right or wrong solely according to its consequences; the best outcome makes the right act.",
+  "statement": "Consequentialist theories evaluate the moral rightness of actions, rules or other objects by their consequences according to a specified conception of value.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/consequentialism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Consequentialism is a family of normative theories, not one single optimization rule. Theories differ about which consequences count, whether actual or expected outcomes matter, how values are aggregated and whether the object of evaluation is an action, rule or practice.",
+  "mechanism": [
+    "Moral assessment depends ultimately on outcomes or the consequences of adopting a rule.",
+    "The evaluation requires a theory of value, uncertainty and comparison across affected parties."
+  ],
+  "examples": [
+    {
+      "title": "Community budget",
+      "description": "A committee compares plausible outcomes of two voluntary public projects, including benefits, burdens and uncertainty for different participants."
+    },
+    {
+      "title": "Shared workspace",
+      "description": "A group compares rules for reserving facilities by assessing their foreseeable effects on access, fairness and reliability."
+    }
+  ],
+  "limitations": [
+    "Consequences may be difficult to predict or compare and values can conflict.",
+    "Critics question whether rights, distribution and commitments can be adequately represented by consequences alone."
+  ],
+  "applications": [
+    "Make assumptions about whose outcomes, which values and what uncertainty matters explicit when comparing ethical arguments."
+  ],
+  "questions": [
+    "Would two consequentialist theories agree if they valued different kinds or distributions of outcomes?"
+  ],
+  "visualizationId": "philosophy-consequentialism"
 }

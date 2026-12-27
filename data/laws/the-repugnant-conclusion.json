@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Adding up welfare implies that a vast crowd of barely-worth-living lives can be better than a smaller world of flourishing ones.",
+  "statement": "Parfit's repugnant conclusion challenges total-utility population ethics by comparing different sizes of stipulated populations and welfare levels.",
   "origin": {
     "year": 1984,
     "yearPrecision": "reported",
@@ -27,7 +27,8 @@
   "sourceIds": [
     "src-acae4f23ec9d7d61",
     "src-e3690aee008ae45c",
-    "src-a874a9f61ae75c68"
+    "src-a874a9f61ae75c68",
+    "src-dff713109168b3b9"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-repugnant-conclusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A simple total-welfare ranking can prefer a sufficiently large hypothetical population with low but positive stipulated welfare per person over a smaller population with high welfare per person. The conclusion creates tension among plausible principles of population ethics and is not a judgment about actual persons or the value of their lives.",
+  "mechanism": [
+    "For a homogeneous toy population, total stipulated welfare scales with both population count and stipulated per-person level.",
+    "Alternative normative theories can weigh distribution, average welfare, thresholds and other values differently."
+  ],
+  "examples": [
+    {
+      "title": "Abstract points",
+      "description": "A seminar compares 10 fictional units each assigned 100 welfare points with a variable number of units assigned 5 positive points under a sum-only rule."
+    },
+    {
+      "title": "Population ethics",
+      "description": "Students compare total, average and other proposed rankings while discussing why each encounters difficulties in hypothetical cases."
+    }
+  ],
+  "limitations": [
+    "Welfare values are stipulated abstract quantities, not measures of real people's worth, happiness or desirability.",
+    "The conclusion depends on total aggregation and related assumptions; rival principles have their own challenges."
+  ],
+  "applications": [
+    "Identify the population-size and aggregation assumptions behind the paradox without treating abstract values as real human rankings."
+  ],
+  "questions": [
+    "Why might an aggregate total favor an option that an average-based account ranks differently?"
+  ],
+  "formula": {
+    "notation": "Total W=Nw",
+    "description": "A homogeneous abstract population of N units with stipulated welfare index w; not an actual population assessment."
+  },
+  "visualizationId": "philosophy-the-repugnant-conclusion"
 }

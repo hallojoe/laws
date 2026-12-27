@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The phrase the so-and-so is not a name but a disguised claim that exactly one thing fits.",
+  "statement": "Russell's theory analyzes definite descriptions such as the F as structured quantificational claims rather than ordinary referring names.",
   "origin": {
     "year": 1905,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-b8587602d62ca5a0",
-    "src-c2c639fe36e1bbcc"
+    "src-c2c639fe36e1bbcc",
+    "src-b5eb7cdd4b5b87db"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-theory-of-descriptions/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A familiar analysis of the F is G says that exactly one F exists and that F is G. It addresses apparent reference failures and scope possibilities, particularly involving negation; later theories debate how descriptions function in ordinary communicative use.",
+  "mechanism": [
+    "Existence, uniqueness and predication are separable components of the analysis.",
+    "Negation can scope over the entire quantified claim or a predicate within a narrower analysis."
+  ],
+  "examples": [
+    {
+      "title": "Catalog example",
+      "description": "The only blue folder is open has different truth conditions when no blue folder exists or when two blue folders exist."
+    },
+    {
+      "title": "Scope comparison",
+      "description": "Students distinguish denying that the unique coordinator is absent from asserting that a unique coordinator exists and is not absent."
+    }
+  ],
+  "limitations": [
+    "Russell's analysis is contested by other semantic and pragmatic theories; context can restrict a domain of discourse.",
+    "Ordinary utterances may have referential uses that differ from a simple quantificational reading."
+  ],
+  "applications": [
+    "Make quantification, uniqueness and scope explicit when analyzing apparently referential phrases."
+  ],
+  "questions": [
+    "What are the truth conditions if there are no objects matching the definite description?"
+  ],
+  "formula": {
+    "notation": "∃x[F(x) ∧ ∀y(F(y)→y=x) ∧ G(x)]",
+    "description": "Classical Russellian analysis of the F is G in a specified domain."
+  },
+  "visualizationId": "philosophy-the-theory-of-descriptions"
 }

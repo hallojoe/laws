@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "That the future will resemble the past cannot be justified without assuming the very thing in question.",
+  "statement": "The problem of induction asks how inference beyond observed cases can be justified without presupposing the very regularities being projected.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-problem-of-induction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hume distinguishes relations of ideas from matters of fact and argues that past experience does not deductively entail the future. Attempts to justify induction by citing its past success can appear circular; later responses include probabilistic, pragmatic, naturalistic and other epistemological approaches.",
+  "mechanism": [
+    "Finite observations may fit multiple hypotheses with different future implications.",
+    "A projection from observation requires assumptions about regularity or inferential norms not supplied by deductive entailment alone."
+  ],
+  "examples": [
+    {
+      "title": "Manufacturing sample",
+      "description": "Ten tested items have the same property; the next item's property is not deductively established without additional premises about production."
+    },
+    {
+      "title": "Weather model",
+      "description": "Two candidate patterns fit a historical record yet diverge later, prompting researchers to use validation and independent explanatory evidence."
+    }
+  ],
+  "limitations": [
+    "Induction can be extremely useful and well supported without deductive certainty.",
+    "The philosophical problem does not establish that all projections are equally plausible or that scientific prediction is futile."
+  ],
+  "applications": [
+    "State assumptions, alternative explanations and out-of-sample uncertainty when projecting from limited observations."
+  ],
+  "questions": [
+    "What further premise would allow a finite observed pattern to entail a general conclusion?"
+  ],
+  "visualizationId": "philosophy-the-problem-of-induction"
 }

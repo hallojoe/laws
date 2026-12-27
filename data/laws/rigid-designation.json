@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A name picks out the same thing in every possible world; a description need not.",
+  "statement": "A rigid designator picks out the same individual in every possible world in which that individual exists, relative to the relevant semantics.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/rigid-designation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kripke's account of rigid designation distinguishes proper names and certain other designators from ordinary descriptions that may pick out different individuals across counterfactual situations. Rigidity concerns reference across worlds rather than factual certainty about an object's properties.",
+  "mechanism": [
+    "A name can refer to an individual even when that individual's contingent properties are imagined differently.",
+    "A nonrigid description may track whichever individual satisfies the description in each world."
+  ],
+  "examples": [
+    {
+      "title": "Award scenario",
+      "description": "The name of a fictional inventor continues to refer to that person in an alternative scenario where someone else wins an award."
+    },
+    {
+      "title": "Office description",
+      "description": "In two possible situations, the description current team coordinator denotes different individuals while a particular person's name keeps its reference."
+    }
+  ],
+  "limitations": [
+    "Not every description is nonrigid and not every use of a name behaves identically in all contexts.",
+    "The theory presupposes a suitable modal semantics and does not settle the ontology of possible worlds."
+  ],
+  "applications": [
+    "Distinguish a referent from descriptions that happen to identify it in the actual context."
+  ],
+  "questions": [
+    "In an alternative world where a different person holds a role, do the name and role description still pick out the same person?"
+  ],
+  "visualizationId": "philosophy-rigid-designation"
 }

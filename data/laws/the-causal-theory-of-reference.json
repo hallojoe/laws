@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A name refers to its bearer through a chain of use tracing back to a first naming, not a description.",
+  "statement": "Causal-historical theories explain some reference through a chain connecting later uses of an expression with its initial designation or referent.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-causal-theory-of-reference/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kripke's influential account challenges the view that ordinary names refer solely through descriptions associated with them. A name can be introduced through an initial fixing of reference and transmitted through a community, with speakers deferring to earlier users even when some associated descriptions are incorrect.",
+  "mechanism": [
+    "An initial naming or reference-fixing event can establish a referential connection.",
+    "Later competent uses can inherit reference through communicative and historical links without complete identifying knowledge."
+  ],
+  "examples": [
+    {
+      "title": "Archive example",
+      "description": "A record's unique label is introduced for a particular artifact and passed among researchers who learn different facts about it."
+    },
+    {
+      "title": "Name usage",
+      "description": "A reader refers to a historical figure using a name learned from a reliable source despite knowing only a few of the figure's attributes."
+    }
+  ],
+  "limitations": [
+    "Reference chains can break, change or branch and descriptions can help fix or disambiguate reference.",
+    "Not every kind of expression is best explained by a causal-historical theory."
+  ],
+  "applications": [
+    "Track provenance and reference-fixing conventions rather than equate a familiar description with a stable referent."
+  ],
+  "questions": [
+    "Could a speaker refer successfully even if one of their associated descriptions is mistaken?"
+  ],
+  "visualizationId": "philosophy-the-causal-theory-of-reference"
 }

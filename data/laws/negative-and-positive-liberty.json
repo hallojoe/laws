@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Freedom can mean being left alone by others, or being master of oneself, and the two can pull apart.",
+  "statement": "Berlin distinguished freedom from interference and freedom involving self-direction or control over one's life.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/negative-and-positive-liberty/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Negative liberty concerns the area in which a person can act without interference by others; positive liberty concerns being one's own master or participating in determining one's life. The concepts address different questions, and political theorists debate their meanings, relationships and risks.",
+  "mechanism": [
+    "External restrictions can limit available action even when a person has the skills or resources to act.",
+    "Capacities, self-direction and collective arrangements can affect a person's effective ability to pursue chosen purposes."
+  ],
+  "examples": [
+    {
+      "title": "Library access",
+      "description": "A rule allows anyone to use a service without interference, but inaccessible formats may still constrain some readers' practical use."
+    },
+    {
+      "title": "Participation",
+      "description": "A group compares freedom to decline an activity with opportunities to participate meaningfully in setting its shared rules."
+    }
+  ],
+  "limitations": [
+    "Positive liberty is not identical to having every resource or every preference satisfied.",
+    "Both concepts are contested, and invoking one does not automatically justify limiting another person's rights."
+  ],
+  "applications": [
+    "Identify the kind of freedom at issue and examine proposed trade-offs without treating one dimension as a complete measure."
+  ],
+  "questions": [
+    "Can an option be free from interference yet practically unavailable, and which concept addresses that difference?"
+  ],
+  "visualizationId": "philosophy-negative-and-positive-liberty"
 }

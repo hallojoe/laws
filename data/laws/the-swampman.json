@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "If lightning by freak chance assembled an exact copy of you, its thoughts would mean nothing, because it has no history.",
+  "statement": "Davidson's Swampman asks whether a physically exact but historically novel duplicate would initially share the original's meaningful thoughts and reference.",
   "origin": {
     "year": 1987,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-swampman/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The scenario stipulates a duplicate that arises without the causal and linguistic history of the original. Davidson uses it to argue for the relevance of history to content, recognition and identity; critics debate whether internal functional organization alone could suffice for some content.",
+  "mechanism": [
+    "A theory can link intentional content to causal relations with the environment and prior linguistic interactions.",
+    "An exact qualitative duplicate may lack the specific history through which the original's words and beliefs acquired reference."
+  ],
+  "examples": [
+    {
+      "title": "Fictional duplicate",
+      "description": "A newly created abstract system has the same stored symbol patterns as an old system but no history of interactions associated with them."
+    },
+    {
+      "title": "Language seminar",
+      "description": "Students compare a historical reference chain with a fresh identical sequence of symbols to examine whether matching structure establishes matching reference."
+    }
+  ],
+  "limitations": [
+    "The scenario is physically fantastic and not a claim about actual copied minds or people.",
+    "Davidson's conclusions about initial thought and meaning are disputed and depend on externalist premises."
+  ],
+  "applications": [
+    "Distinguish an internal match from historical, semantic and numerical-identity relations."
+  ],
+  "questions": [
+    "Does an identical internal state carry identical reference if its history is entirely different?"
+  ],
+  "visualizationId": "philosophy-the-swampman"
 }

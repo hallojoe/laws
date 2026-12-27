@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Is there any objective standard for judgments of beauty, or is taste merely subjective?",
+  "statement": "Hume's standard-of-taste problem concerns how aesthetic judgments can have standards despite variation in individual taste.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-standard-of-taste/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hume observes both diversity of sentiment and recurring judgments of artistic merit. His essay appeals to qualities of qualified judges, including practice, comparison, delicacy and freedom from prejudice; later philosophers debate objectivity, cultural pluralism and whose standards count.",
+  "mechanism": [
+    "Experience, comparison and careful attention may inform appraisal beyond immediate preference.",
+    "Differences in background, interpretive conventions and aims affect judgments of merit."
+  ],
+  "examples": [
+    {
+      "title": "Art review",
+      "description": "Two viewers initially disagree about a painting but reconsider after examining composition, historical context and comparable works."
+    },
+    {
+      "title": "Critical discussion",
+      "description": "A reader distinguishes their personal preference for a genre from reasons a particular work achieves a stated aesthetic purpose."
+    }
+  ],
+  "limitations": [
+    "Qualified judgment does not guarantee universal agreement, and criteria can embed cultural exclusions.",
+    "The existence of disagreement does not alone disprove all objective aesthetic considerations."
+  ],
+  "applications": [
+    "Give reasons for aesthetic judgments, listen to diverse interpretations and distinguish personal liking from criteria of merit."
+  ],
+  "questions": [
+    "Can informed critics reasonably disagree even after attending carefully to the same work?"
+  ],
+  "visualizationId": "philosophy-the-standard-of-taste"
 }

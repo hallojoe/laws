@@ -9,7 +9,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Conversation works because we assume each other to be cooperating.",
+  "statement": "Grice's maxims describe expectations of quantity, quality, relation and manner in cooperative conversation.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -49,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gricean-maxims/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The cooperative principle models how listeners infer more than literal meaning from ordinarily purposeful contributions. Speakers need not follow every maxim literally; apparent flouting can generate implicatures, while genuine violations, changing goals and cultural conventions complicate interpretation.",
+  "mechanism": [
+    "Listeners may assume contributions are sufficiently informative, supported, relevant and clear for the conversational goal.",
+    "An apparent departure can prompt an implicature when a cooperative explanation makes sense in context."
+  ],
+  "examples": [
+    {
+      "title": "Information request",
+      "description": "Asked for a meeting time, someone gives a date without a time; the listener notices missing quantity and requests clarification."
+    },
+    {
+      "title": "Ambiguous wording",
+      "description": "A project message contains a vague pronoun, so colleagues ask which document it denotes rather than assuming a shared interpretation."
+    }
+  ],
+  "limitations": [
+    "Maxims are not strict universal rules, and communication varies by genre, culture, context and relationship.",
+    "Flouting and violation are distinct; apparent uncooperativeness does not establish a speaker's intent."
+  ],
+  "applications": [
+    "Check that important communication is sufficiently informative, accurate, relevant and clear, and invite clarification."
+  ],
+  "questions": [
+    "How can a seemingly less-than-fully informative response convey additional meaning through context?"
+  ],
+  "visualizationId": "philosophy-the-gricean-maxims"
 }

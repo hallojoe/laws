@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Even a full account of the brain seems to leave unexplained why any of it feels like anything.",
+  "statement": "The explanatory gap concerns why physical or functional accounts seem not to explain the particular subjective character of conscious experience.",
   "origin": {
     "year": 1983,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-explanatory-gap/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Levine's influential formulation asks how a description of physical processes can render experiential qualities intelligible. The gap may concern the limits of concepts or explanations rather than an ontological divide; philosophers disagree on what would count as bridging it.",
+  "mechanism": [
+    "Physical mechanisms can explain discriminations, reports and related functions.",
+    "A further question concerns whether those accounts explain why an experience feels a particular way to a subject."
+  ],
+  "examples": [
+    {
+      "title": "Color comparison",
+      "description": "A detailed account of wavelength discrimination and neural signaling is compared with the perceived character of a particular color."
+    },
+    {
+      "title": "Cognitive research",
+      "description": "A scientist explains why two stimuli trigger different reports, while a philosopher asks whether that explanation also accounts for subjective character."
+    }
+  ],
+  "limitations": [
+    "An apparent explanatory gap does not by itself establish substance dualism or irreducibility.",
+    "Different theories dispute the adequacy of the demanded form of explanation and the status of phenomenal concepts."
+  ],
+  "applications": [
+    "Distinguish explanations of behavioral functions from arguments about the explanatory status of subjective experience."
+  ],
+  "questions": [
+    "Would a better relation between physical and phenomenal concepts bridge the gap without adding new substances?"
+  ],
+  "visualizationId": "philosophy-the-explanatory-gap"
 }

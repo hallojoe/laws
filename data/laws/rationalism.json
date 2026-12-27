@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Reason, not sense experience, is the chief source and test of knowledge.",
+  "statement": "Rationalism gives reason a significant independent role in the acquisition or justification of certain knowledge.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/rationalism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Historical rationalists such as Descartes, Spinoza and Leibniz differed in their accounts of innate ideas, intuition and deduction. Rationalism does not require rejecting experience in all inquiries; it concerns what knowledge or concepts can be warranted through reason beyond particular observations.",
+  "mechanism": [
+    "Deduction can establish a conclusion from accepted premises without surveying every possible instance.",
+    "Some rationalist accounts propose a priori concepts or principles that organize or constrain experience."
+  ],
+  "examples": [
+    {
+      "title": "Mathematical proof",
+      "description": "A learner establishes a result using a general proof rather than measuring every instance to which the theorem applies."
+    },
+    {
+      "title": "Logical comparison",
+      "description": "A philosopher derives a conclusion from stated premises independently of whether a particular empirical example instantiates them."
+    }
+  ],
+  "limitations": [
+    "Rationalists disagree about which principles and domains are knowable independently of experience.",
+    "A valid inference does not make unsupported premises true or settle empirical facts by reasoning alone."
+  ],
+  "applications": [
+    "Distinguish logical derivation, a priori warrant and empirically supported assumptions in an argument."
+  ],
+  "questions": [
+    "When does a proof establish a general result independently of a survey of examples?"
+  ],
+  "visualizationId": "philosophy-rationalism"
 }

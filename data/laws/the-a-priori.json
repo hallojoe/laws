@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Some things can be known by reason alone, independently of experience.",
+  "statement": "A priori knowledge or justification is epistemically independent of particular empirical observations in the relevant sense.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-a-priori/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The a priori concerns the source or status of justification rather than whether a person first acquired a concept through experience. Mathematical, logical and philosophical claims provide examples and disputed cases; a priori, analytic and necessary are not simply synonyms.",
+  "mechanism": [
+    "A proof may justify a general conclusion through reasoning rather than a survey of particular observations.",
+    "Acquiring the concepts used in a proof can involve experience without making each justificatory step empirical."
+  ],
+  "examples": [
+    {
+      "title": "Arithmetic proof",
+      "description": "Students demonstrate a numerical identity by algebraic transformation rather than relying on repeated measurements of physical objects."
+    },
+    {
+      "title": "Definition exercise",
+      "description": "A learner distinguishes understanding a definition from checking whether an actual object fits the defined category."
+    }
+  ],
+  "limitations": [
+    "Accounts disagree about a priori knowledge, conceptual learning and whether certain apparently a priori claims are revisable.",
+    "Not every seemingly obvious proposition is a priori, true or necessary."
+  ],
+  "applications": [
+    "Identify whether the proposed justification depends on observation of the relevant fact or on reasoning from accepted grounds."
+  ],
+  "questions": [
+    "Could a person learn the concepts through experience while justifying a proposition about them a priori?"
+  ],
+  "visualizationId": "philosophy-the-a-priori"
 }

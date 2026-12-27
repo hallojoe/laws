@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A meaningful sentence is a picture of a possible fact, sharing its logical structure.",
+  "statement": "In the early Wittgenstein's picture theory, propositions represent possible states of affairs by sharing a relevant logical structure with them.",
   "origin": {
     "year": 1921,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-picture-theory-of-language/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Tractatus develops a theory in which the configuration of elements of a proposition can represent a possible fact. A picture need not visually resemble its referent; its logical form makes truth and falsity possible. Wittgenstein's later philosophy adopted different emphases.",
+  "mechanism": [
+    "An arrangement of signs can represent a possible arrangement of objects through correlations and structure.",
+    "A proposition can be true or false depending on whether the represented state of affairs obtains."
+  ],
+  "examples": [
+    {
+      "title": "Object diagram",
+      "description": "A simple schematic places two named objects in a spatial relation, while a corresponding proposition describes which one is left of the other."
+    },
+    {
+      "title": "Logic exercise",
+      "description": "Students distinguish the structure represented by a sentence from whether the corresponding relation is actually present in a stipulated scene."
+    }
+  ],
+  "limitations": [
+    "The account is part of a distinctive early philosophical system and not a general theory of all language uses.",
+    "Questions, promises and other speech practices challenge overly broad representational readings."
+  ],
+  "applications": [
+    "Distinguish a proposition's represented structure from its actual truth and from its communicative role."
+  ],
+  "questions": [
+    "How can the same proposition retain its representational structure when its truth value changes?"
+  ],
+  "visualizationId": "philosophy-the-picture-theory-of-language"
 }

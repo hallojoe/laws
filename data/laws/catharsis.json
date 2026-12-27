@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Tragedy's cleansing of the emotions: the purgation, purification, or clarification of pity and fear.",
+  "statement": "Catharsis is Aristotle's debated account of what tragedy does with emotions such as pity and fear.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/catharsis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Poetics, Aristotle connects tragedy with catharsis, a term interpreted as purgation, purification or clarification. The passage is brief and competing accounts emphasize different emotional, cognitive and aesthetic consequences rather than a settled psychological mechanism.",
+  "mechanism": [
+    "A narrative can provide a structured object of emotional attention.",
+    "Reflection on represented events may alter understanding of emotions, action or consequences."
+  ],
+  "examples": [
+    {
+      "title": "Dramatic performance",
+      "description": "An audience member feels pity for a fictional character and later reflects on the conflict rather than seeking a literal release of emotion."
+    },
+    {
+      "title": "Literary discussion",
+      "description": "Students compare interpretations of a tragic ending as emotional transformation, clarification or part of artistic structure."
+    }
+  ],
+  "limitations": [
+    "Aristotle's precise meaning remains disputed.",
+    "Engaging with sad art does not guarantee emotional relief or establish a therapeutic effect."
+  ],
+  "applications": [
+    "Discuss how a work organizes emotion and understanding without assuming that catharsis is treatment."
+  ],
+  "questions": [
+    "How would purgation and clarification accounts interpret the same response differently?"
+  ],
+  "visualizationId": "philosophy-catharsis"
 }

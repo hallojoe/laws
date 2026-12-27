@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "An intellect knowing the position and motion of every particle could calculate the entire future and past of the universe.",
+  "statement": "Laplace's idealized intellect illustrates a classical deterministic worldview in which complete state information and laws would determine past and future.",
   "origin": {
     "year": 1814,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/laplaces-demon/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The thought experiment assumes precise knowledge, enough computational ability and suitable deterministic laws. It distinguishes an imagined perfect predictor from actual scientific prediction, which involves measurement errors, computational limits and the possibility that deterministic assumptions do not hold universally.",
+  "mechanism": [
+    "Deterministic rules can mathematically specify a trajectory from an exact state.",
+    "Limited precision and sensitivity to initial conditions can make long-range predictions unreliable even in deterministic toy systems."
+  ],
+  "examples": [
+    {
+      "title": "Trajectory example",
+      "description": "A simple modeled object has a calculable position when its initial conditions and mathematical rule are fully specified."
+    },
+    {
+      "title": "Chaotic map",
+      "description": "Two very close starting values under the same deterministic rule can separate over repeated iterations, showing the distinction between deterministic and practically predictable."
+    }
+  ],
+  "limitations": [
+    "An idealized intellect's existence or feasibility is not established by the thought experiment.",
+    "Quantum theory, chaos, computability and the nature of laws raise different issues about determinism and prediction."
+  ],
+  "applications": [
+    "Distinguish exact specification in a chosen model from the ability of a real observer to obtain and compute it."
+  ],
+  "questions": [
+    "How could a world governed by deterministic equations still frustrate finite-precision prediction?"
+  ],
+  "visualizationId": "philosophy-laplaces-demon"
 }

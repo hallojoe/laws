@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Our best theories are approximately true, and the unobservable things they posit really exist.",
+  "statement": "Scientific realists generally hold that successful mature scientific theories can provide approximately true accounts of unobservable as well as observable reality.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,7 +25,8 @@
   },
   "sourceIds": [
     "src-b96d06c74bd7b125",
-    "src-9142cad61326e830"
+    "src-9142cad61326e830",
+    "src-4ac590a06823fc2a"
   ],
   "externalLinks": [
     {
@@ -45,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/scientific-realism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Realism includes epistemic, semantic and metaphysical commitments, with variants that emphasize entities, structures or particular theoretical components. Predictive and explanatory success supports realism for some philosophers, while historical theory change and alternative explanations motivate criticism.",
+  "mechanism": [
+    "Successful novel predictions and independent interventions can be interpreted as evidence that theoretical components track reality.",
+    "Realists may distinguish well-supported structures or entities from idealizations liable to revision."
+  ],
+  "examples": [
+    {
+      "title": "Atomic theory",
+      "description": "A philosopher examines converging evidence from different experimental methods rather than treating one useful model as literal in every detail."
+    },
+    {
+      "title": "Scientific model",
+      "description": "Researchers distinguish a successful idealized approximation from the theoretical entities whose existence independent evidence supports."
+    }
+  ],
+  "limitations": [
+    "Success does not logically entail truth, and historical theories have been predictively useful while later revised.",
+    "Realists disagree about how selective their commitments should be and how to interpret approximate truth."
+  ],
+  "applications": [
+    "State which theoretical components have independent support and which remain idealized or speculative."
+  ],
+  "questions": [
+    "Can empirical success justify commitment to some parts of a theory without commitment to all of it?"
+  ],
+  "visualizationId": "philosophy-scientific-realism"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "On a planet identical to ours except that water is a different chemical, the word water would mean something different, though nothing in anyone's head has changed.",
+  "statement": "Putnam's Twin Earth thought experiment asks whether physically similar speakers in different environments can use an internally similar term with different reference.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/twin-earth/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The scenario imagines two communities whose familiar liquid has similar observable properties but different stipulated underlying composition. Putnam uses it to motivate semantic externalism: the reference of some natural-kind terms depends on environmental relations and community practice, not just internal descriptions.",
+  "mechanism": [
+    "An ordinary speaker can refer to a kind without independently knowing its underlying composition.",
+    "Different histories of contact with superficially similar kinds can lead to different reference under an externalist account."
+  ],
+  "examples": [
+    {
+      "title": "Twin sample",
+      "description": "Two fictional fluids exhibit similar ordinary appearances but have stipulated distinct compositions; students compare the reference of their local labels."
+    },
+    {
+      "title": "Scientific vocabulary",
+      "description": "A learner defers to the community's established identification of a kind even if their personal descriptive knowledge is incomplete."
+    }
+  ],
+  "limitations": [
+    "The story's chemistry is stipulated and not a feasible chemical claim.",
+    "The semantics of natural-kind terms and the implications for narrow mental content are disputed."
+  ],
+  "applications": [
+    "Separate visible characteristics, underlying classification, linguistic history and psychological descriptions."
+  ],
+  "questions": [
+    "Would the same descriptive beliefs alone guarantee identical reference across the stipulated environments?"
+  ],
+  "visualizationId": "philosophy-twin-earth"
 }

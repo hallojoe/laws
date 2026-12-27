@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "There is no pure seeing: what scientists observe is shaped by the theories they already hold.",
+  "statement": "Theory-ladenness concerns how prior concepts, instruments and theoretical commitments shape scientific observation and its interpretation.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-theory-ladenness-of-observation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophers disagree about how deeply observation depends on theory, distinguishing perception, classification, measurement and inference. Theory involvement does not imply that evidence is arbitrary or impossible to check across frameworks; calibration and shared protocols can constrain interpretations.",
+  "mechanism": [
+    "Selecting and classifying observations can require concepts supplied by a theoretical framework.",
+    "Measurement instruments and interpretation procedures embody assumptions that can be investigated independently."
+  ],
+  "examples": [
+    {
+      "title": "Microscope record",
+      "description": "Two researchers examine the same image but classify an ambiguous feature differently according to their prior concepts and compare independent criteria."
+    },
+    {
+      "title": "Historical observation",
+      "description": "A class compares explanations of a celestial pattern while distinguishing the recorded positions from model-specific interpretations."
+    }
+  ],
+  "limitations": [
+    "Theory-ladenness does not remove external constraints or establish that all frameworks are equally supported.",
+    "The degree of dependence varies with the task and level of observation."
+  ],
+  "applications": [
+    "Record observations, instrument assumptions and interpretive classifications separately, and test alternatives."
+  ],
+  "questions": [
+    "What part of a recorded measurement is shared across theories and what part depends on interpretation?"
+  ],
+  "visualizationId": "philosophy-the-theory-ladenness-of-observation"
 }

@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Some sentences don't describe an act; uttering them is the act, like I promise or I do.",
+  "statement": "Some utterances perform an act through being uttered in appropriate conventional and social circumstances.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/performative-utterances/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Austin used performatives to challenge the assumption that all meaningful sentences merely describe and can be evaluated as true or false. Promising, naming and other acts depend on context and felicity conditions; his later speech-act analysis also complicates a simple performative–constative divide.",
+  "mechanism": [
+    "An utterance can count as an act when relevant conventions, intentions and conditions are satisfied.",
+    "Inappropriate authority or circumstances can make an attempted performance infelicitous rather than simply false."
+  ],
+  "examples": [
+    {
+      "title": "Promise",
+      "description": "A person sincerely makes a commitment to submit an agreed report by a date, creating a promise rather than merely describing one."
+    },
+    {
+      "title": "Meeting procedure",
+      "description": "An authorized chair opens a meeting using a recognized expression under the organization's agreed procedure."
+    }
+  ],
+  "limitations": [
+    "Uttering words alone does not necessarily establish authority, consent or legal effect.",
+    "The distinction between performing and describing is not exhaustive and many sentences perform indirect acts."
+  ],
+  "applications": [
+    "Identify the act being attempted and relevant conditions before treating an utterance as an effective commitment."
+  ],
+  "questions": [
+    "Why can the same words perform an act in one setting but not in another?"
+  ],
+  "visualizationId": "philosophy-performative-utterances"
 }

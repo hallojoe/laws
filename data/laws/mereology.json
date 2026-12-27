@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "The formal theory of parts and wholes, and of when some things compose a further thing.",
+  "statement": "Mereology is the formal and metaphysical study of part–whole relations and principles of composition.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mereology/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mereological theories examine proper parts, overlap, fusion and whether arbitrary collections compose a whole. Formal axioms and metaphysical interpretations vary, including disagreement about when composition occurs and whether every object is exhaustively composed of simpler parts.",
+  "mechanism": [
+    "Relations of parthood can be represented independently of ordinary labels for objects.",
+    "Different axioms determine which collections qualify as fusions and whether overlap implies shared parts."
+  ],
+  "examples": [
+    {
+      "title": "Component inventory",
+      "description": "A workshop's assembly diagram distinguishes screws, panels and assemblies and tracks shared or included components."
+    },
+    {
+      "title": "Abstract set analogy",
+      "description": "Students use a finite element representation to explore overlap and containment, while recognizing that set membership and metaphysical parthood are not identical."
+    }
+  ],
+  "limitations": [
+    "Formal relations do not decide all metaphysical questions about identity or composition.",
+    "Set diagrams are analogies, not a proof that ordinary objects are sets or that arbitrary fusion exists."
+  ],
+  "applications": [
+    "State which parthood relation is meant when comparing components and wholes."
+  ],
+  "questions": [
+    "When do two objects overlap in a formal model, and does that establish a further composite object?"
+  ],
+  "visualizationId": "philosophy-mereology"
 }

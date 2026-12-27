@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Imagining people without any government is a way to reason about why we have one and what it owes us.",
+  "statement": "The state of nature is a hypothetical condition without a common political authority, used to examine reasons for and limits of political institutions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-state-of-nature/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hobbes, Locke and Rousseau employ distinct conceptions of prepolitical life to motivate different accounts of legitimacy, rights and social order. The scenarios need not be literal histories of actual societies and depend on assumptions about human dispositions and available resources.",
+  "mechanism": [
+    "Removing a common formal authority isolates questions of coordination, security, rights and enforcement.",
+    "Different assumptions about cooperation and conflict generate different reasons for establishing institutions."
+  ],
+  "examples": [
+    {
+      "title": "Conceptual scenario",
+      "description": "Students compare two fictional groups without a common governing body, one with reliable cooperation and another facing recurrent coordination failures."
+    },
+    {
+      "title": "Political argument",
+      "description": "A class examines whether a proposed institution addresses the difficulty specified in a philosopher's hypothetical starting condition."
+    }
+  ],
+  "limitations": [
+    "Actual communities without centralized states can have complex governance, traditions and cooperation.",
+    "The thought experiment can reflect contested assumptions and should not be used to stereotype societies or claim a universal historical sequence."
+  ],
+  "applications": [
+    "Identify the assumed coordination problems and compare whether proposed institutions resolve them justifiably."
+  ],
+  "questions": [
+    "How would different assumptions about cooperation change the argument for political authority?"
+  ],
+  "visualizationId": "philosophy-the-state-of-nature"
 }

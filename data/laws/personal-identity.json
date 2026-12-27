@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "What makes you the same person over time: your body, your memories, or something else?",
+  "statement": "Personal identity over time concerns what makes an earlier and later person numerically the same individual.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/personal-identity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Philosophers distinguish numerical identity from qualitative similarity, and psychological, bodily, animalist and narrative approaches address different continuity questions. Branching and duplication thought experiments challenge simple criteria without establishing one definitive answer.",
+  "mechanism": [
+    "Psychological continuity can link experiences through memory, intention and character relations.",
+    "Bodily or organismic continuity offers a different account of persistence across change, including cases with limited memory."
+  ],
+  "examples": [
+    {
+      "title": "Childhood record",
+      "description": "An adult recognizes earlier photographs and records as part of their history while many of their beliefs, appearance and memories have changed."
+    },
+    {
+      "title": "Fictional duplication",
+      "description": "Two hypothetical successors share relevant memories with a predecessor, raising a question about whether one individual can literally be identical to both."
+    }
+  ],
+  "limitations": [
+    "Continuity and identity are distinct, and identity is transitive whereas similarity can branch.",
+    "The theories do not supply a clinical test or legal determination of identity."
+  ],
+  "applications": [
+    "Separate resemblance, continuity, numerical identity and practical concern when assessing persistence arguments."
+  ],
+  "questions": [
+    "Could multiple successors have equivalent psychological continuity yet fail to be numerically identical to one predecessor?"
+  ],
+  "visualizationId": "philosophy-personal-identity"
 }

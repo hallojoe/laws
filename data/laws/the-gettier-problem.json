@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "You can have a justified true belief and still not know, if it is true only by luck.",
+  "statement": "Gettier cases challenge the claim that justified true belief is sufficient for knowledge by introducing epistemically significant luck.",
   "origin": {
     "year": 1963,
     "yearPrecision": "reported",
@@ -32,7 +32,8 @@
   "sourceIds": [
     "src-13dd1fb2066617e4",
     "src-0864ee126f5b6678",
-    "src-132081a8c037adae"
+    "src-132081a8c037adae",
+    "src-f18bac417cf4002e"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gettier-problem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gettier's short 1963 paper presents cases where a person's justified belief is true despite a misleading supporting premise or accidental link to the facts. Many later examples and responses debate whether safety, sensitivity, reliability, virtue or additional conditions are needed.",
+  "mechanism": [
+    "Justification and truth can coincide even when the path connecting evidence to the true proposition is defective.",
+    "Additional epistemic conditions aim to exclude the relevant kind of luck without making knowledge impossible."
+  ],
+  "examples": [
+    {
+      "title": "Stopped clock",
+      "description": "A traveler consults a normally dependable clock that stopped at the exact current time, obtaining a true belief without the usual reliable connection."
+    },
+    {
+      "title": "Office example",
+      "description": "A worker sees what appears to be a colleague's current desk calendar, but the accurate date is coincidental because the calendar belongs to an old year."
+    }
+  ],
+  "limitations": [
+    "Different Gettier cases challenge different proposed additional conditions.",
+    "Not every role for luck undermines knowledge in the same way, and no universally accepted solution exists."
+  ],
+  "applications": [
+    "Assess whether evidence appropriately connects the truth of a claim to the belief rather than simply checking three independent conditions."
+  ],
+  "questions": [
+    "Why might an independently verified clock provide knowledge when an apparently identical stopped-clock reading does not?"
+  ],
+  "visualizationId": "philosophy-the-gettier-problem"
 }

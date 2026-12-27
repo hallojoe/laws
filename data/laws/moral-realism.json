@@ -12,7 +12,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "There are objective moral facts: some moral claims are simply true, independent of what anyone thinks.",
+  "statement": "Moral realism broadly maintains that moral claims can be objectively true, with truth not simply reducible to individual or social endorsement.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moral-realism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Metaethical realism concerns the status of moral propositions and facts. Realists disagree about whether moral facts are natural, nonnatural or grounded in other features of reality, and about how they can be known. This is distinct from confidence in any specific moral judgment.",
+  "mechanism": [
+    "Moral disagreements may involve truth-apt claims rather than only expressions of preference.",
+    "Realist accounts distinguish the truth of a claim from whether anyone happens to accept it."
+  ],
+  "examples": [
+    {
+      "title": "Fairness debate",
+      "description": "Two people disagree about unequal allocation; a realist asks whether there is a correct judgment independent of the participants' preferences."
+    },
+    {
+      "title": "Historical norm",
+      "description": "Students distinguish the prevalence of a practice in a society from the metaethical question of whether it is morally justified."
+    }
+  ],
+  "limitations": [
+    "Realism alone does not establish which moral claims are true or how to resolve disagreements.",
+    "Critics raise challenges about explanation, epistemic access, disagreement and motivation."
+  ],
+  "applications": [
+    "Separate metaethical claims about objectivity from substantive arguments about right action."
+  ],
+  "questions": [
+    "Would widespread acceptance of an unjustified practice settle its moral status under realism?"
+  ],
+  "visualizationId": "philosophy-moral-realism"
 }

@@ -14,7 +14,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "A scientist who knew every physical fact about color still learns something new when she first sees red.",
+  "statement": "Jackson's knowledge argument asks whether complete physical knowledge would suffice for knowing what a novel conscious experience is like.",
   "origin": {
     "year": 1982,
     "yearPrecision": "reported",
@@ -54,7 +54,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-knowledge-argument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mary is stipulated to know all physical facts about color vision while lacking a particular kind of color experience. The thought experiment asks what she gains on first experiencing color, and whether that is new propositional knowledge, an ability, acquaintance or something else. Jackson later abandoned his original anti-physicalist conclusion.",
+  "mechanism": [
+    "A distinction can be drawn between acquiring descriptive information and acquiring experience or acquaintance.",
+    "The argument needs a further premise that any newly acquired knowledge is knowledge of a nonphysical fact."
+  ],
+  "examples": [
+    {
+      "title": "Food analogy",
+      "description": "A person knows detailed scientific facts about a fruit's flavor before tasting it; a discussion distinguishes gaining experience from gaining a new proposition."
+    },
+    {
+      "title": "Mind seminar",
+      "description": "Students compare the ability hypothesis and acquaintance accounts with the claim that a complete physical description omits a fact about experience."
+    }
+  ],
+  "limitations": [
+    "The completeness of Mary's stipulated knowledge and what she learns are disputed.",
+    "The scenario is conceptual; it does not involve depriving anyone of sensory experience or testing an individual's vision."
+  ],
+  "applications": [
+    "Distinguish types of epistemic gain before inferring an ontological conclusion from an experiential example."
+  ],
+  "questions": [
+    "Could Mary gain a new skill or mode of acquaintance without discovering a new nonphysical fact?"
+  ],
+  "visualizationId": "philosophy-the-knowledge-argument"
 }

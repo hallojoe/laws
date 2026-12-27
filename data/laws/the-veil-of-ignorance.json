@@ -11,7 +11,7 @@
     "philosophy"
   ],
   "themes": [],
-  "statement": "Choose the rules of society without knowing which person in it you will be.",
+  "statement": "The veil of ignorance is Rawls's restriction on particular personal information within the hypothetical original position.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-veil-of-ignorance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Parties selecting principles of justice are stipulated not to know their own social class, talents, conception of the good or other particular circumstances relevant to favoritism, while having general knowledge about society. The informational device represents fairness rather than requiring ignorance in actual governance.",
+  "mechanism": [
+    "Excluding knowledge of one's eventual position prevents tailoring institutional principles to known personal advantage.",
+    "General knowledge enables evaluation of foreseeable institutional consequences and the interests of differently positioned people."
+  ],
+  "examples": [
+    {
+      "title": "Role exercise",
+      "description": "Participants compare fictional rules prior to learning their assigned position, then compare how each rule affects the various roles."
+    },
+    {
+      "title": "Institutional deliberation",
+      "description": "A class contrasts this hypothetical impartial standpoint with an actual consultation that must actively seek the perspectives of affected people."
+    }
+  ],
+  "limitations": [
+    "The appropriate information restrictions and resulting choice principles are contested.",
+    "Actual disadvantages and lived experience should not be ignored merely because an abstract thought experiment removes particular facts."
+  ],
+  "applications": [
+    "Use the thought experiment to inspect positional favoritism, while separately incorporating real evidence and participation."
+  ],
+  "questions": [
+    "How can a choice procedure exclude knowledge of one's own position yet retain general information about inequalities?"
+  ],
+  "visualizationId": "philosophy-the-veil-of-ignorance"
 }
