@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A solute lowers a solvent's vapour pressure in proportion to how much solvent remains.",
+  "statement": "For an ideal liquid solution in equilibrium with an ideal vapor, a volatile component's partial vapor pressure equals its liquid-phase mole fraction times its pure-component vapor pressure at that temperature.",
   "origin": {
     "year": 1887,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f64eb441d79015bb",
-    "src-ef365fdbb2c277f5"
+    "src-ef365fdbb2c277f5",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/raoults-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Raoult's law describes an ideal-solution reference where unlike and like molecular interactions are sufficiently similar. Dilution of a volatile solvent reduces its vapor pressure because its chemical activity is proportional to mole fraction; if several components are volatile, all contribute.",
+  "mechanism": [
+    "Liquid chemical potential varies with logarithm of solvent activity.",
+    "For an ideal solution a_i=x_i and equality of liquid and vapor chemical potentials yields the linear partial-pressure expression."
+  ],
+  "examples": [
+    {
+      "title": "Nonvolatile solute",
+      "description": "With pure solvent vapor pressure 20 kPa and solvent mole fraction 0.80, the ideal solvent partial pressure is 16 kPa when the solute contributes negligible vapor."
+    },
+    {
+      "title": "Two volatile components",
+      "description": "For an ideal binary liquid with x_A=0.30, p_A*=40 kPa and p_B*=10 kPa, the vapor contributions are 12 kPa and 7 kPa, giving total 19 kPa."
+    }
+  ],
+  "limitations": [
+    "Real solutions have activity coefficients; positive and negative deviations can be substantial and may produce azeotropes.",
+    "Use mole fractions and pure-component vapor pressures at the same temperature; dilute solutes can follow Henry's reference convention instead."
+  ],
+  "applications": [
+    "Estimate ideal vapor–liquid equilibrium trends and recognize when activity coefficients are required."
+  ],
+  "questions": [
+    "Why is the solute's own volatility relevant when estimating total vapor pressure?"
+  ],
+  "formula": {
+    "notation": "p_i=x_i p_i*; P=Σp_i",
+    "description": "Ideal liquid and ideal vapor equilibrium at fixed temperature."
+  },
+  "visualizationId": "chemistry-raoults-law"
 }

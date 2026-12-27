@@ -3,13 +3,13 @@
   "slug": "huckels-rule",
   "name": "Hückel's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "A planar, cyclic, fully conjugated molecule is aromatic if it has (4n + 2) pi electrons, where n is a non-negative integer.",
+  "statement": "A planar, cyclic, continuously conjugated π system is predicted to be aromatic in the basic Hückel model if it has 4n+2 π electrons, with n a nonnegative integer.",
   "origin": {
     "year": 1931,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4f5be3d2976d165c",
-    "src-114e8d238df18d49"
+    "src-114e8d238df18d49",
+    "src-2e8ba44ad8256450",
+    "src-018f31ece38d26fe"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/huckels-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hückel's rule follows from the molecular-orbital energy ordering of simple conjugated rings. Closed-shell occupation of bonding levels yields aromatic stabilization; a planar fully conjugated 4n-electron circuit can instead be antiaromatic, while loss of conjugation or planarity can make a molecule nonaromatic.",
+  "mechanism": [
+    "Cyclic overlap of p orbitals creates delocalized π molecular orbitals.",
+    "The characteristic level degeneracies favor closed-shell electron counts of 2, 6, 10 and so on under the simple model."
+  ],
+  "examples": [
+    {
+      "title": "Benzene",
+      "description": "Six π electrons in a planar continuously conjugated six-membered ring satisfy 4n+2 with n=1, consistent with aromatic stabilization and delocalized bonding."
+    },
+    {
+      "title": "Cyclobutadiene comparison",
+      "description": "A hypothetical planar fully conjugated four-π-electron ring meets the 4n count, not the aromatic count; real distortion can reduce degeneracy and antiaromatic destabilization."
+    }
+  ],
+  "limitations": [
+    "Electron count alone is insufficient without correct conjugation and geometry; polycyclic, charged or excited-state systems may require broader models.",
+    "Aromaticity has multiple criteria, and the rule is not a quantitative aromatic stabilization energy or stability predictor."
+  ],
+  "applications": [
+    "Assess simple cyclic conjugated structures while checking prerequisites before counting π electrons."
+  ],
+  "questions": [
+    "Why does a nonplanar isolated 4n+2 electron count not automatically establish aromaticity?"
+  ],
+  "formula": {
+    "notation": "N_π=4n+2; n=0,1,2,…",
+    "description": "Basic closed-shell aromatic criterion for planar, cyclic, continuously conjugated π systems."
+  },
+  "visualizationId": "chemistry-huckels-rule"
 }

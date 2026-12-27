@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "At constant pressure, a gas expands in step with its absolute temperature.",
+  "statement": "At constant absolute pressure and amount of ideal gas, volume is directly proportional to absolute temperature.",
   "origin": {
     "year": 1787,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-822b505fd4278ca1",
-    "src-e8bd3d41e4eff7f3"
+    "src-e8bd3d41e4eff7f3",
+    "src-5be7a61f2f2324f4",
+    "src-373bede6ffecaddb"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/charles-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "When an ideal gas is warmed at fixed pressure, its particles have greater average kinetic energy. A movable boundary must expand to lower particle number density and counter the increased momentum transfer, giving linear volume scaling in kelvin.",
+  "mechanism": [
+    "Average translational kinetic energy increases with absolute temperature.",
+    "At fixed pressure and amount, volume adjusts to maintain the same wall momentum transfer per area."
+  ],
+  "examples": [
+    {
+      "title": "Flexible gas volume",
+      "description": "An ideal gas occupying 2.00 L at 300 K becomes 2.40 L at 360 K if pressure and amount remain constant."
+    },
+    {
+      "title": "Cooling comparison",
+      "description": "The same gas at 240 K occupies 1.60 L in the ideal calculation, showing why percentage changes must be based on kelvin rather than Celsius."
+    }
+  ],
+  "limitations": [
+    "Real gases condense or become nonideal rather than following the mathematical line to zero volume at 0 K.",
+    "Pressure must remain constant and amount fixed; real containers may constrain the expansion."
+  ],
+  "applications": [
+    "Use the relation to reason about gas-volume changes in temperature-controlled systems."
+  ],
+  "questions": [
+    "Why would dividing two Celsius temperatures give the wrong volume ratio?"
+  ],
+  "formula": {
+    "notation": "V₁/T₁=V₂/T₂",
+    "description": "Fixed ideal gas amount and pressure, T measured on the absolute kelvin scale."
+  },
+  "visualizationId": "chemistry-charles-law"
 }

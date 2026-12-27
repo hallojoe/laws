@@ -11,7 +11,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A system at equilibrium, disturbed, shifts to partly counteract the disturbance.",
+  "statement": "When an equilibrated system undergoes a change in conditions, its equilibrium composition may shift in a direction that partially counteracts the imposed change, as determined by thermodynamic equilibrium.",
   "origin": {
     "year": 1884,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-156592ca2de3e440",
-    "src-340a679ea1566314"
+    "src-340a679ea1566314",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/le-chateliers-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Le Châtelier's principle is a qualitative guide to changes in reversible equilibrium. Quantitative prediction comes from comparing reaction quotient Q with equilibrium constant K, together with mass balance; temperature can change K, while composition or gas volume commonly changes Q.",
+  "mechanism": [
+    "A perturbation may change activities and thus reaction quotient relative to K.",
+    "The system evolves toward a state with zero reaction Gibbs energy if equilibrium is accessible under the new constraints."
+  ],
+  "examples": [
+    {
+      "title": "Concentration illustration",
+      "description": "For an idealized A⇌B reaction with K=2, an initial concentration ratio [B]/[A]=0.5 has Q<K, so the forward direction reduces the thermodynamic imbalance."
+    },
+    {
+      "title": "Gas compression",
+      "description": "For an ideal equilibrium with more gas moles on the reactant side than product side, uniform isothermal compression favors the fewer-gas-moles side when the quotient changes accordingly."
+    }
+  ],
+  "limitations": [
+    "The principle does not say that the disturbance is canceled, how rapidly equilibration occurs, or which kinetic pathway is followed.",
+    "Catalysts affect rates but not the equilibrium constant; added inert gas may have different effects at constant pressure versus constant volume."
+  ],
+  "applications": [
+    "Anticipate qualitative shifts and then solve equilibrium and mass balances for the actual new state."
+  ],
+  "questions": [
+    "Why is comparing Q with K more reliable than memorizing phrases about opposing disturbances?"
+  ],
+  "formula": {
+    "notation": "Δ_rG=RT ln(Q/K)",
+    "description": "For activities at chosen state, forward direction thermodynamically favorable when Q<K; K depends on T."
+  },
+  "visualizationId": "chemistry-le-chateliers-principle"
 }

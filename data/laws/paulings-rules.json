@@ -3,13 +3,13 @@
   "slug": "paulings-rules",
   "name": "Pauling's Rules",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "Pauling’s rules are five principles, published in 1929, that predict and rationalize the crystal structures of ionic compounds from ionic radii and charge.",
+  "statement": "Pauling's five rules are qualitative crystal-chemical guidelines concerning coordination, local bond strength, polyhedral connections, cation environments and structural simplicity in many ionic solids.",
   "origin": {
     "year": 1929,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-ca004cd36e520b95",
-    "src-b303219e9f4dc734"
+    "src-b303219e9f4dc734",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/paulings-rules/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rules rationalize recurring ionic crystal arrangements using geometric packing and electrostatic considerations. They include radius-ratio coordination tendencies, approximate local electrostatic valence balance, a preference against some shared polyhedral edges or faces, and parsimony in the number of distinct environments.",
+  "mechanism": [
+    "Ion size and environments constrain possible coordination polyhedra; charge divided by coordination gives a rough bond-strength measure.",
+    "Local valence balance and avoidance of strongly repelling nearby cations help explain some connectivity patterns, especially in simple ionic structures."
+  ],
+  "examples": [
+    {
+      "title": "Geometry comparison",
+      "description": "An ideal tetrahedral hole in close-packed spherical anions has a radius ratio near 0.225, while an ideal octahedral hole has limiting ratio near 0.414; these geometric values illustrate the first rule but do not assign all real structures."
+    },
+    {
+      "title": "Valence balance",
+      "description": "In an idealized oxide network, a Si⁴⁺ ion coordinated by four oxygen neighbors contributes nominal bond strength 1 to each; oxygen bridging two such sites receives a sum 2, matching its formal charge magnitude."
+    }
+  ],
+  "limitations": [
+    "Effective ionic radii depend on coordination and chemical environment; simple radius ratios often fail to predict real coordination.",
+    "Covalency, pressure, electronic effects, disorder and energetics can override the five tendencies; actual crystal structures require structural determination."
+  ],
+  "applications": [
+    "Interpret known coordination environments and formulate structural hypotheses without treating radius tables as a crystal-structure solver."
+  ],
+  "questions": [
+    "Why can sharing a face between two highly charged coordination polyhedra be unfavorable compared with sharing a corner?"
+  ],
+  "formula": {
+    "notation": "s≈z/CN; Σs≈abs(z_anion)",
+    "description": "Pauling's approximate electrostatic valence balance; z cation valence and CN coordination number."
+  },
+  "visualizationId": "chemistry-paulings-rules"
 }

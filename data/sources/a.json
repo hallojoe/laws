@@ -644,6 +644,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-a771be9ea7e51b3d",
+    "citation": "Science History Institute. Justus von Liebig and Friedrich Wöhler. Biographical and historical context of urea and organic chemistry.",
+    "url": "https://www.sciencehistory.org/education/scientific-biographies/justus-von-liebig-and-friedrich-wohler/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-a772efb1453498a3",
     "citation": "Law of multiple proportions, Encyclopaedia Britannica. — the statement, the 1803 announcement, and its role as evidence for atomic theory.",
     "url": "https://www.britannica.com/science/law-of-multiple-proportions",
@@ -854,6 +861,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-aa052bce62cc97ba",
+    "citation": "USDA FSIS. Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline. Validated controls and distinction between quality attributes and food safety.",
+    "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-aa06275482d6d68a",
     "citation": "Wien's displacement law, Wikipedia. — the statement, the constant, and the per-wavelength/per-frequency peak subtlety.",
     "url": "https://en.wikipedia.org/wiki/Wien%27s_displacement_law",
@@ -964,6 +978,13 @@
     "url": "https://www.britannica.com/art/just-intonation",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-ab40bc8c9ccb2448",
+    "citation": "Marcus, R. A. (1992). Electron Transfer Reactions in Chemistry: Theory and Experiment. Nobel lecture.",
+    "url": "https://www.nobelprize.org/uploads/2018/06/marcus-lecture.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-ab54dc886c14e0f2",

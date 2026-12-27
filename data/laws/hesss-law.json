@@ -11,7 +11,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A reaction's total heat change is the same whatever path it takes.",
+  "statement": "For specified initial and final thermodynamic states, the total reaction enthalpy is independent of the path or intermediate reaction steps.",
   "origin": {
     "year": 1840,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8bcb40a6c213a778",
-    "src-1b0e84fe19f953a0"
+    "src-1b0e84fe19f953a0",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hesss-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Enthalpy is a state function. Hess's law permits known reaction enthalpies to be added after aligning stoichiometry, direction and physical states to obtain the enthalpy of an overall transformation, even when a direct measurement is difficult.",
+  "mechanism": [
+    "The enthalpy difference depends only on the initial and final states, not the process sequence.",
+    "Reversing a reaction reverses its enthalpy and multiplying a balanced equation scales it; canceling intermediates produces the overall equation."
+  ],
+  "examples": [
+    {
+      "title": "Hypothetical path",
+      "description": "If A→B has ΔH=−40 kJ/mol and B→C has ΔH=+15 kJ/mol on a matched molar basis, overall A→C has ΔH=−25 kJ/mol."
+    },
+    {
+      "title": "Comparing paths",
+      "description": "If A→D has ΔH=+10 kJ/mol and D→C has ΔH=−35 kJ/mol with identical initial and final states, their sum gives the same −25 kJ/mol."
+    }
+  ],
+  "limitations": [
+    "Physical states, temperature, pressure and stoichiometric basis must agree; a phase change can alter the enthalpy budget.",
+    "Heat is not generally a state function; reaction enthalpy equals heat under appropriate constant-pressure conditions with only pressure-volume work."
+  ],
+  "applications": [
+    "Construct thermochemical cycles and detect inconsistent reaction-energy bookkeeping."
+  ],
+  "questions": [
+    "Why must changing the direction of a thermochemical equation also change the sign of ΔH?"
+  ],
+  "formula": {
+    "notation": "ΔH_overall=Σν_j ΔH_j",
+    "description": "Sum component reaction enthalpies with appropriate signed equation multipliers ν_j."
+  },
+  "visualizationId": "chemistry-hesss-law"
 }

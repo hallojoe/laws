@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A pure compound always holds its elements in the same fixed proportion by mass.",
+  "statement": "A stoichiometric chemical compound of specified isotopic composition contains its constituent elements in fixed proportions by mass, independent of sample size and preparation route.",
   "origin": {
     "year": 1799,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-43c61602a6c68414",
     "src-0f27733f6d6db725",
-    "src-20173f259525024b"
+    "src-20173f259525024b",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-definite-proportions/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of definite proportions helped distinguish compounds from mixtures and support atomic theory. A fixed chemical formula specifies an integer count or definite stoichiometric ratio of constituent atoms; their molar masses determine the corresponding mass fractions.",
+  "mechanism": [
+    "A fixed stoichiometric formula establishes each element's amount relative to the others.",
+    "Multiplying stoichiometric counts by consistent atomic masses and normalizing gives mass fractions."
+  ],
+  "examples": [
+    {
+      "title": "Water example",
+      "description": "With conventional atomic weights H≈1.008 and O≈15.999, pure H₂O contains about 11.19% hydrogen and 88.81% oxygen by mass."
+    },
+    {
+      "title": "Sample scaling",
+      "description": "A 10 g sample of the same ordinary water composition contains approximately 1.119 g hydrogen and 8.881 g oxygen; a 20 g sample doubles both amounts without changing percentages."
+    }
+  ],
+  "limitations": [
+    "Nonstoichiometric solids, solid solutions and mixtures can vary composition without behaving like a simple fixed-ratio molecular compound.",
+    "Isotope abundances change molar masses slightly; the statement requires a specified stoichiometric compound and composition."
+  ],
+  "applications": [
+    "Check formula-to-composition conversions and distinguish variable mixtures from definite stoichiometric substances."
+  ],
+  "questions": [
+    "Why must two samples of pure ordinary water have the same elemental mass fractions even when their masses differ?"
+  ],
+  "formula": {
+    "notation": "w_i=ν_i M_i/Σν_j M_j",
+    "description": "Elemental mass fraction from stoichiometric count ν and atomic molar mass M."
+  },
+  "visualizationId": "chemistry-the-law-of-definite-proportions"
 }

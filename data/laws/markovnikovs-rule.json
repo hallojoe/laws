@@ -3,13 +3,13 @@
   "slug": "markovnikovs-rule",
   "name": "Markovnikov's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "When acid adds to a lopsided double bond, the hydrogen goes to the carbon that already has more.",
+  "statement": "In typical ionic addition of HX to an unsymmetrical alkene, the hydrogen often adds to the carbon already bearing more hydrogens, and the other fragment to the more substituted carbon.",
   "origin": {
     "year": 1870,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9f0a557ef7fd2980",
-    "src-b8061d26abca5834"
+    "src-b8061d26abca5834",
+    "src-2e8ba44ad8256450"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/markovnikovs-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Markovnikov's rule captures a common regioselectivity of electrophilic addition under suitable mechanisms. Protonation can produce alternative positive-charge distributions or intermediates; a more stabilized carbocation-like pathway often has lower energy, favoring one orientation.",
+  "mechanism": [
+    "In an ionic protonation model, alternative addition orientations lead to different charge stabilization.",
+    "Electron donation, resonance and substitution influence relative transition-state energies and product formation."
+  ],
+  "examples": [
+    {
+      "title": "Propene comparison",
+      "description": "For ordinary ionic addition to the unsymmetrical two-carbon double bond in propene, the standard orientation places the new hydrogen on the terminal carbon and the other fragment on the middle carbon."
+    },
+    {
+      "title": "Symmetric alkene",
+      "description": "If the two alkene carbons are constitutionally equivalent, adding hydrogen in either orientation yields the same regioisomer, so the rule is unnecessary for that comparison."
+    }
+  ],
+  "limitations": [
+    "Mechanism changes such as radical addition or other addition pathways can give opposite orientation; rearrangements and competing reactions complicate predictions.",
+    "Substitution counts alone may fail when resonance, directing groups or electronic effects dominate; the rule provides no yield or procedure."
+  ],
+  "applications": [
+    "Identify possible regioisomers and the mechanistic assumptions behind the predicted preference."
+  ],
+  "questions": [
+    "Why can the same unsymmetrical alkene give different regioselectivity under mechanisms with different intermediates?"
+  ],
+  "visualizationId": "chemistry-markovnikovs-rule"
 }

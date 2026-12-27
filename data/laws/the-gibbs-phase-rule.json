@@ -11,7 +11,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Degrees of freedom equal components minus phases, plus two.",
+  "statement": "For a nonreacting or appropriately component-counted equilibrium system with variables temperature and pressure, the Gibbs phase rule gives the number of independent intensive degrees of freedom as components minus phases plus two.",
   "origin": {
     "year": 1875,
     "yearPrecision": "reported",
@@ -24,15 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-cb6ff64a124bbc00",
     "src-54a4bcb91b4cbe4f",
     "src-4d6731adaba97a7f",
-    "src-a567d749d5e3533f"
+    "src-a567d749d5e3533f",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gibbs-phase-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Phase equilibrium imposes equality constraints on chemical potentials across phases. The number of independent components, phases and available intensive variables determines how many quantities can be varied without changing the number of coexisting equilibrium phases.",
+  "mechanism": [
+    "Each phase provides composition variables, subject to normalization.",
+    "Equilibrium chemical potential equalities across phases impose constraints, leaving F=C−P+2 for the standard case."
+  ],
+  "examples": [
+    {
+      "title": "Pure substance",
+      "description": "With one component in a single homogeneous phase, F=2 so pressure and temperature can vary independently within the phase region."
+    },
+    {
+      "title": "Triple point",
+      "description": "One component with three coexisting phases has F=0; ideal equilibrium occurs at a fixed combination of temperature and pressure for the specified system."
+    }
+  ],
+  "limitations": [
+    "The rule assumes equilibrium and correct independent component count; reactions can change that count.",
+    "Fixing pressure or temperature adds constraints; extra fields, surface effects or other work variables can modify the standard phase rule."
+  ],
+  "applications": [
+    "Interpret phase diagrams, identify invariant points and distinguish phases from chemical species."
+  ],
+  "questions": [
+    "Why can a single-component liquid and vapor at equilibrium have only one independent intensive degree of freedom?"
+  ],
+  "formula": {
+    "notation": "F=C−P+2",
+    "description": "Standard Gibbs phase rule with temperature and pressure as independent external intensive variables."
+  },
+  "visualizationId": "chemistry-the-gibbs-phase-rule"
 }

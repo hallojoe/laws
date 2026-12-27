@@ -3,13 +3,13 @@
   "slug": "baldwins-rules",
   "name": "Baldwin's Rules",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "Ring-closure reactions are favored or disfavored depending on ring size, the exo/endo mode, and the geometry (tet, trig, dig) of the attacked carbon.",
+  "statement": "Baldwin's rules classify the kinetic favorability of intramolecular ring closure according to ring size, exo or endo closure, and the geometry of the attacked center.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-612cf5e150dca323",
     "src-d91df2779ec9ff31",
-    "src-873fc9933b748021"
+    "src-873fc9933b748021",
+    "src-2e8ba44ad8256450",
+    "src-2efa8763e31dea8a"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/baldwins-rules/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rules organize how a tethered nucleophile or radical can approach an electrophilic or unsaturated center. The notation distinguishes tetrahedral, trigonal and digonal geometries and whether a breaking bond or relevant unsaturation lies outside or within the new ring; favorable alignment often predicts preferred closure modes.",
+  "mechanism": [
+    "A tether must adopt a geometry that aligns the interacting orbitals while closing the new ring.",
+    "Ring size and closure topology constrain the accessible approach angles; substrate electronics and mechanism modify the preference."
+  ],
+  "examples": [
+    {
+      "title": "Ordinary trigonal closure",
+      "description": "A 5-exo-trig closure is generally favored in the conventional rules because the five-membered exo approach can achieve suitable orbital geometry."
+    },
+    {
+      "title": "Alternative topology",
+      "description": "A 5-endo-trig approach is generally disfavored in the conventional classification; this contrasts with the often favorable 6-endo-trig closure, but does not forbid every such reaction."
+    }
+  ],
+  "limitations": [
+    "These are empirical stereoelectronic guidelines, not thermodynamic or universal impossibility rules.",
+    "Radical, metal-mediated and alkyne cyclizations can follow modified guidelines; substituents, conditions and competing reactions matter."
+  ],
+  "applications": [
+    "Classify plausible closure geometries in proposed mechanisms before seeking experimental evidence."
+  ],
+  "questions": [
+    "Why can similar ring sizes favor different closure modes when the geometry of the reactive center changes?"
+  ],
+  "formula": {
+    "notation": "ring-size + exo/endo + tet/trig/dig",
+    "description": "Classification notation; not a quantitative yield or rate equation."
+  },
+  "visualizationId": "chemistry-baldwins-rules"
 }

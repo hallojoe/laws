@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "By weighing what he burned, Lavoisier showed burning is combining with oxygen and that mass is conserved.",
+  "statement": "Lavoisier's quantitative combustion experiments helped establish that ordinary chemical reactions conserve mass when all participating substances are accounted for, and that combustion in air often involves combining with oxygen.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-37b40a386d27b9ce",
-    "src-b501f8bda2f3050f"
+    "src-b501f8bda2f3050f",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lavoisier-and-combustion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lavoisier challenged the phlogiston framework through quantitative chemical analysis and oxygen-based interpretations of combustion and calcination. Accurate mass accounting includes gaseous substances entering or leaving a material, explaining why a solid can gain mass as it reacts with oxygen.",
+  "mechanism": [
+    "Oxygen-containing material formed in an oxidation includes atoms originally present in the surrounding gas.",
+    "In a closed chemical system, atomic rearrangements conserve total ordinary chemical mass to excellent approximation; open-system balances include exchanged matter."
+  ],
+  "examples": [
+    {
+      "title": "Oxidation ledger",
+      "description": "If a closed hypothetical system starts with 10.0 g of metal and 5.0 g of available oxygen and exactly 2.0 g of oxygen becomes incorporated without other changes, the oxidized material is 12.0 g and remaining oxygen 3.0 g."
+    },
+    {
+      "title": "Open-system comparison",
+      "description": "Burning organic material may leave less solid residue because carbon-containing products and water vapor enter the gas phase; accounting only for residue misses material released."
+    }
+  ],
+  "limitations": [
+    "Not every reaction called combustion requires oxygen specifically; other oxidants and broader redox definitions exist.",
+    "The law in chemistry neglects exceedingly small mass changes corresponding to chemical energy transfer; exact relativistic bookkeeping concerns mass-energy. The historical account involved multiple researchers."
+  ],
+  "applications": [
+    "Use closed-system matter balances and recognize missing gaseous participants in apparent mass changes."
+  ],
+  "questions": [
+    "Why can a reaction increase the mass of one solid without creating matter in the total system?"
+  ],
+  "formula": {
+    "notation": "m_initial=m_final",
+    "description": "Closed-system ordinary chemical mass balance to excellent approximation; all phases must be counted."
+  },
+  "visualizationId": "chemistry-lavoisier-and-combustion"
 }

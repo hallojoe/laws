@@ -5,13 +5,13 @@
   "aliases": [
     "The rule of eight"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "Atoms bond so as to surround themselves with eight valence electrons.",
+  "statement": "Many main-group atoms form common Lewis structures in which their valence-shell electron count is eight, but important stable exceptions exist.",
   "origin": {
     "year": 1919,
     "yearPrecision": "reported",
@@ -24,14 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-11c8523171ef8d63",
     "src-ee25852061ae92b2",
-    "src-efe7a30506ea22af"
+    "src-efe7a30506ea22af",
+    "src-5be7a61f2f2324f4",
+    "src-2e8ba44ad8256450"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-octet-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The octet rule arises from the closed-shell valence configurations of noble-gas-like main-group species. It is a useful Lewis-structure bookkeeping heuristic for sharing, transfer and formal charge, rather than a universal physical requirement imposed on every atom.",
+  "mechanism": [
+    "Lewis structures count lone-pair electrons and electrons participating in bonds around a chosen atom.",
+    "Many common second-period atoms reach valence-shell configurations of eight through bonding, while hydrogen follows a duet model."
+  ],
+  "examples": [
+    {
+      "title": "Water",
+      "description": "In the simple Lewis structure of H₂O, oxygen has two bonds and two lone pairs, giving eight electrons around oxygen; each hydrogen has two."
+    },
+    {
+      "title": "Boron exception",
+      "description": "A neutral Lewis representation of BF₃ gives boron three bonds and six surrounding valence electrons; this electron-deficient molecule is a classic exception to a strict octet."
+    }
+  ],
+  "limitations": [
+    "Odd-electron species, electron-deficient molecules, transition-metal compounds and hypervalent bonding descriptions can violate or complicate the heuristic.",
+    "Formal Lewis counts do not directly determine actual charge density, molecular shapes, stability or reaction yields."
+  ],
+  "applications": [
+    "Construct introductory Lewis structures while checking total valence electrons, formal charge and known exceptions."
+  ],
+  "questions": [
+    "Why can a chemically meaningful Lewis representation contain a six-electron central atom?"
+  ],
+  "formula": {
+    "notation": "Lewis count = 2(number of bond pairs + lone pairs)",
+    "description": "Simple count around a central atom with two-electron bonds; radicals and multicenter descriptions require care."
+  },
+  "visualizationId": "chemistry-the-octet-rule"
 }

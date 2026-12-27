@@ -3,13 +3,13 @@
   "slug": "fajans-rules",
   "name": "Fajans' Rules",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "Fajans’ rules predict that bonds become more covalent when a small, highly charged cation polarizes a large, easily deformed anion.",
+  "statement": "Fajans' rules predict a greater covalent contribution to nominally ionic bonding when a strongly polarizing cation distorts a readily polarizable anion.",
   "origin": {
     "year": 1923,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-4f4ba48f5dc8e851",
-    "src-eb6a5f8c31c01f46"
+    "src-eb6a5f8c31c01f46",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fajans-rules/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The simple ionic picture treats ions as discrete charges, whereas their electron clouds can deform. A small or highly charged cation tends to exert a stronger electric field at nearby anions, and larger anions often have more deformable electron density; this yields trends rather than an absolute boundary between bond types.",
+  "mechanism": [
+    "High cation charge density can distort neighboring anion electron density toward the cation.",
+    "Anion polarizability generally increases with more diffuse electron clouds; electronic configuration and coordination also matter."
+  ],
+  "examples": [
+    {
+      "title": "Cation comparison",
+      "description": "In a qualitative comparison of similarly coordinated compounds, a small highly charged aluminum ion tends to polarize a chloride anion more strongly than a singly charged sodium ion."
+    },
+    {
+      "title": "Anion comparison",
+      "description": "With the same cation and comparable geometry, iodide generally has a more polarizable electron cloud than fluoride, so Fajans' rules suggest a larger covalent contribution."
+    }
+  ],
+  "limitations": [
+    "Ionic and covalent bonding form a continuum; the rules do not provide a universal percentage of covalency.",
+    "Lattice energy, coordination, orbital character, solvation and crystal environment may change simple comparisons."
+  ],
+  "applications": [
+    "Compare trends in bonding and structure while treating the rules as qualitative reasoning aids."
+  ],
+  "questions": [
+    "Why is a larger anion generally easier to polarize than a smaller anion of similar charge?"
+  ],
+  "visualizationId": "chemistry-fajans-rules"
 }

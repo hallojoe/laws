@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Every cooking oil has a temperature where it starts to break down and smoke bitterly.",
+  "statement": "The smoke point is the experimentally determined temperature at which an oil emits observable smoke under a specified test method, reflecting volatile products and composition. It is not a universal onset of degradation or an ignition point.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-88563e3222d90fcc",
-    "src-1e7a1b6d2535162f"
+    "src-1e7a1b6d2535162f",
+    "src-fb4d4b756e52478a"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-smoke-point/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Oils contain mixtures of triglycerides, free fatty acids and minor compounds. Thermal and oxidative changes can produce volatile species, which become visible as smoke under certain conditions. Refinement, age, prior exposure, impurities and the measurement procedure influence the result.",
+  "mechanism": [
+    "Heating and oxidation can form volatile degradation products; existing free fatty acids and impurities can affect smoke appearance.",
+    "A standardized observation of sustained smoke provides a practical comparative marker, not a complete reaction-mechanism threshold."
+  ],
+  "examples": [
+    {
+      "title": "Refinement comparison",
+      "description": "Two oils from the same raw ingredient can have different experimentally observed smoke points if refining changes free fatty-acid content and other minor compounds."
+    },
+    {
+      "title": "Repeated-use comparison",
+      "description": "An oil sample that has experienced previous heating or contamination can change composition, so its smoke-point measurement need not equal that of the corresponding fresh oil."
+    }
+  ],
+  "limitations": [
+    "Some degradation occurs below visible smoking; smoke point is not a measure of all oxidation products or nutritional quality.",
+    "Smoke, flash point and fire point are different phenomena; the entry does not provide heating, fire-safety or reuse instructions."
+  ],
+  "applications": [
+    "Interpret standardized oil-quality measurements and avoid equating a quoted value with universal thermal stability."
+  ],
+  "questions": [
+    "Why might an oil's experimentally measured smoke point change even though the original oil type is the same?"
+  ],
+  "visualizationId": "chemistry-the-smoke-point"
 }

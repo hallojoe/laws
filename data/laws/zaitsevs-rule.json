@@ -3,13 +3,13 @@
   "slug": "zaitsevs-rule",
   "name": "Zaitsev's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "In elimination reactions, the major alkene product is usually the more substituted, more stable alkene.",
+  "statement": "For many elimination reactions with competing β positions, the more substituted alkene tends to be favored when the mechanism and conditions permit, although substantial exceptions exist.",
   "origin": {
     "year": 1875,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-14abe1c915f92847",
-    "src-6e3a64127f1d0fe8"
+    "src-6e3a64127f1d0fe8",
+    "src-2e8ba44ad8256450"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/zaitsevs-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Zaitsev's rule expresses a common regioselectivity trend in elimination, often associated with the relative stability of more substituted alkene products and related transition-state energies. It competes with steric accessibility, bond alignment, conjugation and mechanism-specific control.",
+  "mechanism": [
+    "Alternative β positions can lead to distinct alkene substitution patterns.",
+    "Relative activation barriers and product stabilization may correlate within a particular reaction family but are not generally identical measures."
+  ],
+  "examples": [
+    {
+      "title": "Four-carbon comparison",
+      "description": "A suitable simple four-carbon elimination substrate can yield 1-butene or 2-butene; 2-butene is more substituted and is the Zaitsev option, without predicting its quantitative yield."
+    },
+    {
+      "title": "Conjugation contrast",
+      "description": "In a different substrate, formation of a conjugated alkene may stabilize an otherwise less substituted arrangement; substitution counting alone may then miss the preferred product."
+    }
+  ],
+  "limitations": [
+    "Bulky environments, Hofmann-type behavior, stereoelectronic constraints, conjugation and mechanism changes can alter or reverse selectivity.",
+    "Kinetic selectivity need not equal equilibrium stability; the rule does not predict every stereoisomer or provide reaction conditions."
+  ],
+  "applications": [
+    "Classify potential elimination products and reason about exceptions before using measured product distributions."
+  ],
+  "questions": [
+    "Why might a less substituted product be favored even when a more substituted product is lower in free energy?"
+  ],
+  "visualizationId": "chemistry-zaitsevs-rule"
 }

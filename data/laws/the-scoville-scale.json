@@ -13,7 +13,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Chili heat is graded in Scoville units, from a bland zero to millions for the fiercest peppers.",
+  "statement": "Scoville heat units describe standardized pepper pungency, historically through an organoleptic dilution method and now often through analytical measurement of capsaicinoid concentrations.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -26,8 +26,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -52,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-scoville-scale/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Capsaicin and related capsaicinoids activate sensory ion channels and produce pungency rather than thermal temperature. Modern laboratory methods can quantify individual capsaicinoids and convert measured composition to estimated SHU using appropriate weighting and basis; pepper samples naturally vary.",
+  "mechanism": [
+    "The original method used sensory detection after dilution, with limitations from individual response and adaptation.",
+    "Chromatographic measurements estimate concentrations of capsaicinoids; conversion factors approximate relative pungency."
+  ],
+  "examples": [
+    {
+      "title": "Numerical conversion",
+      "description": "For a hypothetical sample containing 100 mg/kg of pure-capsaicin-equivalent analyte on a specified mass basis, a factor near 16 SHU per mg/kg gives about 1,600 SHU."
+    },
+    {
+      "title": "Basis comparison",
+      "description": "Two reported SHU estimates cannot be directly compared if one is based on dried pepper and the other on fresh mass without accounting for moisture and method."
+    }
+  ],
+  "limitations": [
+    "SHU is not temperature, pain intensity for a particular person, or a safety threshold; sensory response depends on food matrix and individual sensitivity.",
+    "Measurement methods, relative capsaicinoid potency, moisture and growing conditions influence estimates; avoid treating variety labels as precise quantities."
+  ],
+  "applications": [
+    "Compare standardized analytical pungency values and interpret mass-basis differences."
+  ],
+  "questions": [
+    "Why can drying a pepper increase a mass-basis pungency estimate even without creating additional capsaicinoid molecules?"
+  ],
+  "formula": {
+    "notation": "SHU≈16×c_eq",
+    "description": "Approximate for pure-capsaicin-equivalent concentration c_eq in mg/kg on a specified mass basis; individual analytes may need distinct factors."
+  },
+  "visualizationId": "chemistry-the-scoville-scale"
 }

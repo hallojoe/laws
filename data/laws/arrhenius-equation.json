@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A reaction's rate climbs exponentially as the temperature rises.",
+  "statement": "Over an appropriate temperature range, many chemical rate constants follow an Arrhenius relation in which the logarithm of the rate constant varies approximately linearly with inverse absolute temperature.",
   "origin": {
     "year": 1889,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4b7d0ce339eb1309",
     "src-10b86e78e240cf2a",
-    "src-8c8cc5707f4fbf0a"
+    "src-8c8cc5707f4fbf0a",
+    "src-5be7a61f2f2324f4",
+    "src-fda25032963addfc"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/arrhenius-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Arrhenius equation represents the temperature sensitivity of a rate constant using an activation energy and prefactor. When those parameters remain approximately constant over a range, warmer conditions increase the fraction of thermally accessible reactive configurations for positive activation energy.",
+  "mechanism": [
+    "Thermally distributed molecular energies influence the probability of crossing a reaction barrier.",
+    "Taking logarithms of k=A exp(−E_a/RT) gives a line of slope −E_a/R against 1/T if A and E_a are constant."
+  ],
+  "examples": [
+    {
+      "title": "Rate ratio",
+      "description": "For illustrative E_a=50 kJ/mol with fixed prefactor, increasing temperature from 300 K to 330 K increases k by about 6.19 times."
+    },
+    {
+      "title": "Fitted slope",
+      "description": "An Arrhenius plot slope of −6,014 K corresponds to apparent activation energy near 50 kJ/mol when the plotted quantity is natural log k."
+    }
+  ],
+  "limitations": [
+    "Mechanism changes, diffusion limitations, tunneling and temperature-dependent prefactors can lead to curved or anomalous Arrhenius plots.",
+    "Rate constant is distinct from reaction rate, which also depends on concentrations or other state variables; parameter units and rate order matter."
+  ],
+  "applications": [
+    "Fit temperature-dependent kinetic data and assess whether a single Arrhenius model is credible."
+  ],
+  "questions": [
+    "Why is a plot of ln k against 1/T useful for testing the model?"
+  ],
+  "formula": {
+    "notation": "k=Ae^(−E_a/RT); ln(k₂/k₁)=E_a/R(1/T₁−1/T₂)",
+    "description": "Constant fitted prefactor A and activation energy E_a."
+  },
+  "visualizationId": "chemistry-arrhenius-equation"
 }

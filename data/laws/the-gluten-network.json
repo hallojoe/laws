@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Wet wheat flour and knead it, and its proteins link into an elastic web that traps gas.",
+  "statement": "When wheat flour proteins hydrate and interact, mechanical deformation can develop a viscoelastic gluten network that influences dough strength, extensibility and gas retention.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-gluten-network/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gluten is a complex assembly primarily of gliadin and glutenin protein fractions. Hydration increases molecular mobility; protein interactions and entanglements, including disulfide-related associations, can produce a network that deforms and recovers while dough expands.",
+  "mechanism": [
+    "Water hydrates protein chains and permits their rearrangement and interaction.",
+    "Mechanical working, time, formulation and protein characteristics affect the network's elastic and viscous behavior and its ability to retain gas cells."
+  ],
+  "examples": [
+    {
+      "title": "Bread dough texture",
+      "description": "Two doughs with similar masses of flour and water can differ in stretch and gas retention if their wheat protein composition or processing history differs."
+    },
+    {
+      "title": "Comparison with starch",
+      "description": "A starch gel can thicken a mixture through hydrated granules and dispersed polysaccharides even without a gluten protein network, so viscosity alone does not establish gluten development."
+    }
+  ],
+  "limitations": [
+    "Flour type, water, other ingredients, enzymes, mixing and resting affect structure; a network can be disrupted as well as developed.",
+    "Gluten content or dough texture is not a food safety or dietary suitability assessment; gluten-containing products matter for medically required avoidance."
+  ],
+  "applications": [
+    "Interpret dough material properties and distinguish protein networks from starch-based thickening."
+  ],
+  "questions": [
+    "Why are stretchability and elasticity distinct properties when evaluating dough behavior?"
+  ],
+  "visualizationId": "chemistry-the-gluten-network"
 }

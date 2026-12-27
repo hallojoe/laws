@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Any non-linear molecule or ion with a spatially degenerate electronic ground state will spontaneously distort its geometry to remove that degeneracy and lower its energy.",
+  "statement": "A nonlinear molecular or coordination system with a spatially degenerate electronic state can be unstable to suitable symmetry-lowering distortions that remove degeneracy and reduce energy, under the Jahn–Teller theorem's assumptions.",
   "origin": {
     "year": 1937,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-jahn-teller-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Electronic degeneracy can couple to nuclear vibrational displacements. In a high-symmetry configuration, contrary electronic components can respond differently to distortion; lowering symmetry can split levels and yield a more stable geometry. The true ground state may be dynamically averaged over equivalent distortions.",
+  "mechanism": [
+    "Vibronic coupling splits a degenerate orbital or electronic-state manifold when a symmetry-lowering displacement is introduced.",
+    "At first order in an active distortion coordinate the electronic energy gain can outweigh the quadratic elastic penalty near the symmetric configuration."
+  ],
+  "examples": [
+    {
+      "title": "Octahedral d⁹ illustration",
+      "description": "Cu²⁺ in many octahedral ligand environments has uneven occupation of the degenerate e_g set; axial elongation is commonly observed, though the exact distortion depends on the environment."
+    },
+    {
+      "title": "Ideal model",
+      "description": "For a linear splitting coefficient g and elastic stiffness k, a lower branch E(Q)=½kQ²−gQ has a minimum at Q=g/k for Q≥0, illustrating the competition between splitting and deformation cost."
+    }
+  ],
+  "limitations": [
+    "Degeneracy involving spin alone is not the ordinary spatial Jahn–Teller condition; not all degeneracies couple equally to a chosen mode.",
+    "Real multi-mode systems, spin–orbit coupling, pseudo-Jahn–Teller effects and dynamic distortions need richer models."
+  ],
+  "applications": [
+    "Interpret observed symmetry lowering in spectra and crystal structures while testing vibronic mechanisms."
+  ],
+  "questions": [
+    "Why does weak linear energy lowering dominate a small positive quadratic distortion cost near the symmetric point?"
+  ],
+  "formula": {
+    "notation": "E_±(Q)=½kQ²±gQ",
+    "description": "Simplified two-branch linear vibronic model in one signed coordinate, not a general molecular geometry prediction."
+  },
+  "visualizationId": "chemistry-the-jahn-teller-effect"
 }

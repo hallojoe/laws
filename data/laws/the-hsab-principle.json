@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Hard acids preferentially bind hard bases and soft acids preferentially bind soft bases, favoring the more stable acid–base combination.",
+  "statement": "The hard and soft acids and bases principle describes the frequent preference for hard Lewis acids to coordinate hard bases and soft Lewis acids to coordinate soft bases.",
   "origin": {
     "year": 1963,
     "yearPrecision": "reported",
@@ -17,8 +17,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hsab-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "HSAB classifies Lewis acids and bases by charge density and polarizability. Hard partners tend to favor interactions with substantial electrostatic character, while soft partners more readily share deformable electron density; matching can rationalize relative affinities in related environments.",
+  "mechanism": [
+    "Hard species tend to have less polarizable, more localized charge distributions.",
+    "Soft species tend to have more polarizable electron density; complementary character can favor interaction under particular conditions."
+  ],
+  "examples": [
+    {
+      "title": "Hard match",
+      "description": "Mg²⁺ is commonly classified as a hard Lewis acid and oxygen donor groups as hard bases, helping rationalize its preference for many oxygen-containing ligands."
+    },
+    {
+      "title": "Soft match",
+      "description": "Ag⁺ is a relatively soft Lewis acid, and sulfur-containing donors are often relatively soft bases, consistent with affinity trends in appropriate coordination systems."
+    }
+  ],
+  "limitations": [
+    "Hardness is not identical to acid strength, and borderline or amphoteric species do not fit a rigid binary classification.",
+    "Solvation, competing ligands, sterics, redox behavior, chelation and entropy can dominate outcomes; matching does not guarantee reaction or stability."
+  ],
+  "applications": [
+    "Compare coordination preferences and guide hypotheses about selectivity while consulting actual equilibria."
+  ],
+  "questions": [
+    "Why does a hard–hard match not guarantee the strongest acid–base reaction in every solvent?"
+  ],
+  "visualizationId": "chemistry-the-hsab-principle"
 }

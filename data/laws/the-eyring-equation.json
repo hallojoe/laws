@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "The Eyring equation gives the reaction rate constant as k = (kappa k_B T / h) exp(-DeltaG double-dagger / RT), from transition state theory.",
+  "statement": "Transition-state theory expresses a rate constant in terms of temperature, a transmission coefficient and the activation Gibbs free energy for a specified elementary reaction step.",
   "origin": {
     "year": 1935,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-96dbf9dc8fe6fb22",
-    "src-56d96a024131b078"
+    "src-56d96a024131b078",
+    "src-fda25032963addfc",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eyring-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Eyring equation interprets reaction rate through an equilibrium-like population of configurations near a dividing surface and a characteristic crossing frequency proportional to k_BT/h. Activation free energy includes enthalpic and entropic contributions, linking kinetics with thermodynamics.",
+  "mechanism": [
+    "A quasi-equilibrium model relates transition-state population to reactant-state free energies.",
+    "A crossing-frequency factor and transmission coefficient translate that population into reactive flux under transition-state assumptions."
+  ],
+  "examples": [
+    {
+      "title": "First-order illustration",
+      "description": "At 300 K, κ=1 and ΔG‡=75 kJ/mol, the ideal unimolecular rate estimate is about 0.546 s⁻¹."
+    },
+    {
+      "title": "Barrier sensitivity",
+      "description": "Raising ΔG‡ by 5 kJ/mol at fixed 300 K multiplies the rate by exp(−5000/(RT))≈0.135, illustrating sensitivity to modest barrier changes."
+    }
+  ],
+  "limitations": [
+    "Recrossing, tunneling, diffusion and complex mechanisms can violate elementary transition-state assumptions; κ may differ from one.",
+    "Activation parameters depend on standard-state conventions and reaction order; numerical examples are unimolecular and not operational predictions for real reactions."
+  ],
+  "applications": [
+    "Compare activated-process free energies and understand how activation entropy enters a kinetic model."
+  ],
+  "questions": [
+    "Why do two steps with similar activation enthalpies sometimes have very different rate constants?"
+  ],
+  "formula": {
+    "notation": "k=κ(k_BT/h)e^(−ΔG‡/RT); ΔG‡=ΔH‡−TΔS‡",
+    "description": "Molar activation free energy; ideal unimolecular form with consistent standard state."
+  },
+  "visualizationId": "chemistry-the-eyring-equation"
 }

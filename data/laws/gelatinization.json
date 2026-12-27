@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Heat starch in water and its granules swell, burst, and thicken the mixture into a sauce.",
+  "statement": "Starch gelatinization is the disruption of ordered granule structures as starch is heated in the presence of sufficient water, often accompanied by swelling and viscosity changes.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1aee45d55d507b0b",
-    "src-596b5b16b2bca4ec"
+    "src-596b5b16b2bca4ec",
+    "src-44b76de8b532fff1"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gelatinization/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Starch granules contain amylose and amylopectin arranged into regions of differing order. In water, heating can disrupt intermolecular and crystalline organization and promote swelling and molecular dispersion, changing the texture of a mixture.",
+  "mechanism": [
+    "Water penetrates accessible granule regions and heat changes their molecular order.",
+    "Granule swelling and leaching of some starch molecules alter flow properties; subsequent cooling may lead to further organization."
+  ],
+  "examples": [
+    {
+      "title": "Sauce comparison",
+      "description": "A starch-water suspension can initially remain thin, then thicken as granules swell and molecules disperse through the continuous phase under suitable heating."
+    },
+    {
+      "title": "Storage texture",
+      "description": "A cooled starch-rich gel may become firmer as some chains reassociate, a later process called retrogradation rather than a continuation of initial gelatinization."
+    }
+  ],
+  "limitations": [
+    "Starch source, available water, mixing, sugar, salt, fat and processing history modify gelatinization ranges and viscosity.",
+    "Granules do not necessarily burst; gelatinization, pasting, gelation and retrogradation are related but distinct processes."
+  ],
+  "applications": [
+    "Interpret texture development in starch-containing foods and compare measurements rather than relying on universal temperatures."
+  ],
+  "questions": [
+    "Why can two starches heated under the same conditions produce different final viscosities?"
+  ],
+  "visualizationId": "chemistry-gelatinization"
 }

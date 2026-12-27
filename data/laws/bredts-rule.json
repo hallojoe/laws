@@ -3,13 +3,13 @@
   "slug": "bredts-rule",
   "name": "Bredt's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "A carbon-carbon double bond cannot form at the bridgehead of a small bridged bicyclic ring system without prohibitive strain.",
+  "statement": "A double bond at the bridgehead of a sufficiently small bridged bicyclic framework is strongly disfavored because the framework would impose severe distortion on the π bond.",
   "origin": {
     "year": 1924,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1b0cb7ee46ecefe4",
-    "src-552d99df99890029"
+    "src-552d99df99890029",
+    "src-2e8ba44ad8256450",
+    "src-f9f712a1eb4bf8c5"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bredts-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ordinary alkenes approach trigonal planar geometry so their adjacent p orbitals overlap effectively. A constrained bridgehead can force twisting and pyramidalization, increasing energy and reactivity. Bredt's historical formulation is best treated as a structural stability guideline, not an absolute prohibition.",
+  "mechanism": [
+    "Bridged ring topology restricts the geometry around the shared bridgehead.",
+    "Distortion of the alkene π system imposes strain and can make a bridgehead alkene difficult to isolate or highly reactive."
+  ],
+  "examples": [
+    {
+      "title": "Small framework",
+      "description": "A hypothetical bridgehead alkene in a very small rigid bicyclic skeleton cannot easily adopt ordinary alkene geometry; a simple planar depiction hides substantial strain."
+    },
+    {
+      "title": "Recent counterexample",
+      "description": "McDermott and colleagues reported ways to access and capture anti-Bredt olefins in a 2024 Science study, showing that such species can exist transiently rather than being categorically impossible."
+    }
+  ],
+  "limitations": [
+    "Bridged frameworks with sufficiently accommodating geometry may support bridgehead unsaturation; ring size alone is not a universal cutoff.",
+    "Generating or trapping a transient species is distinct from isolating a persistent stable compound; no general synthesis yield follows from the rule."
+  ],
+  "applications": [
+    "Recognize highly strained alkene geometries and update historical rules when reliable counterexamples emerge."
+  ],
+  "questions": [
+    "Why does a successful trapping experiment refute an absolute prohibition without eliminating the underlying strain argument?"
+  ],
+  "visualizationId": "chemistry-bredts-rule"
 }

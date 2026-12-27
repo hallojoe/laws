@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Beat oil into water hard enough, with a binder, and the two unmixable liquids hold together.",
+  "statement": "An emulsion is a dispersion of droplets of one liquid within another liquid with which it is ordinarily immiscible.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/emulsion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Oil and water tend to minimize unfavorable interfacial contact, so producing droplets increases interfacial area. Emulsifiers and stabilizers can change the interfacial properties and slow coalescence, creaming and other breakdown mechanisms; not every emulsion is thermodynamically stable.",
+  "mechanism": [
+    "Mechanical dispersion creates droplets and increases total interface.",
+    "Adsorbed surfactants, proteins or particles can reduce interfacial tension or inhibit droplet merging; continuous-phase viscosity affects droplet motion."
+  ],
+  "examples": [
+    {
+      "title": "Geometry example",
+      "description": "If a fixed dispersed volume is represented by spherical droplets of radius 10 µm rather than 20 µm, its total interface area doubles; the count increases eightfold."
+    },
+    {
+      "title": "Food comparison",
+      "description": "Milk is an oil-in-water emulsion stabilized by surface-active material, whereas some spreads are water-in-oil dispersions, so their continuous phases and properties differ."
+    }
+  ],
+  "limitations": [
+    "The geometry formula does not predict actual droplet distributions, stability or emulsifier requirements.",
+    "Droplet size, density contrast, composition, temperature, interface mobility and aging influence separation; some specialized microemulsions differ thermodynamically."
+  ],
+  "applications": [
+    "Analyze the tradeoff between droplet size and interfacial area and distinguish dispersed and continuous phases."
+  ],
+  "questions": [
+    "Why can making droplets smaller increase the demand for interfacial stabilization?"
+  ],
+  "formula": {
+    "notation": "A_total=3V_d/r",
+    "description": "Total area of equal spherical droplets with total dispersed volume V_d, neglecting interactions."
+  },
+  "visualizationId": "chemistry-emulsion"
 }

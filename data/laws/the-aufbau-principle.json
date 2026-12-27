@@ -11,7 +11,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Electrons fill the lowest-energy orbitals first, building an atom up from the bottom.",
+  "statement": "The Aufbau principle describes filling lower-energy available electron orbitals before higher-energy orbitals in approximate ground-state electronic configurations, consistent with exclusion and Hund's rules.",
   "origin": {
     "year": 1936,
     "yearPrecision": "reported",
@@ -19,14 +19,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-917c3c077e3116e9",
     "src-e821d90529f7ed87",
-    "src-547f1f7e328e0528"
+    "src-547f1f7e328e0528",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aufbau-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Electron configuration models organize atoms by occupied orbital energies. A common classroom filling sequence uses increasing n+l with lower n first at equal sums, but actual orbital energies vary with atomic number, charge and correlation; the principle is not an immutable ordering across all atoms.",
+  "mechanism": [
+    "Quantum states have allowed occupation and energies that depend on the effective electronic environment.",
+    "Ground-state configurations minimize total energy subject to exclusion and interactions, so the simple ordering is a useful approximation."
+  ],
+  "examples": [
+    {
+      "title": "Neon",
+      "description": "For ten electrons, the familiar ground-state configuration is 1s² 2s² 2p⁶, filling the lower shell and subshells."
+    },
+    {
+      "title": "Chromium exception",
+      "description": "Neutral chromium is commonly represented as [Ar] 3d⁵ 4s¹, not the naive [Ar] 3d⁴ 4s² filling result, reflecting closeness of energies and interactions."
+    }
+  ],
+  "limitations": [
+    "Orbital ordering changes among neutral atoms, ions and molecular environments; transition-metal ionization often removes ns electrons before (n−1)d.",
+    "Independent-orbital configurations are approximate representations of many-electron states; the n+l rule has known exceptions."
+  ],
+  "applications": [
+    "Build introductory configurations while checking measured exceptions rather than inferring exact energy order from a mnemonic."
+  ],
+  "questions": [
+    "Why can ionizing a transition metal remove electrons from an orbital filled earlier in the simple sequence?"
+  ],
+  "formula": {
+    "notation": "Approximate order by n+l then n",
+    "description": "Madelung mnemonic for many neutral ground-state configurations, not a universal orbital-energy theorem."
+  },
+  "visualizationId": "chemistry-the-aufbau-principle"
 }

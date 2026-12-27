@@ -777,6 +777,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-2af7c03eae4e7c15",
+    "citation": "Nix, R. Surface Science, §3.1 The Langmuir Isotherm: Introduction. Chemistry LibreTexts.",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Surface_Science_%28Nix%29/03%3A_The_Langmuir_Isotherm/3.01%3A_Introduction",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2b0342dc3bf55436",
     "citation": "Purkinje effect, Wikipedia. — the shift of peak luminance sensitivity toward blue at low light, the reds-darken observation, the cone (~555 nm) and rod (~507 nm) peaks and rod insensitivity to red, the Purkyně 1819 attribution, and the red-light night-vision application.",
     "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
@@ -959,6 +966,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-2e8ba44ad8256450",
+    "citation": "McMurry, J. Organic Chemistry (OpenStax). Open textbook, mirrored by Chemistry LibreTexts.",
+    "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_%28OpenStax%29",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2e97a511c6554a2b",
     "citation": "Pullum & Scholz, 'Empirical assessment of stimulus poverty arguments,' The Linguistic Review 19:9-50 (2002). — the challenge that the crucial input is attested in corpora.",
     "url": "https://www.degruyter.com/document/doi/10.1515/tlir.19.1-2.9/html",
@@ -999,6 +1013,13 @@
     "url": "https://ritholtz.com/2002/04/michael-crichtons-why-speculate/",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-2efa8763e31dea8a",
+    "citation": "Gilmore, K.; Alabugin, I. V. (2011). Cyclizations of Alkynes: Revisiting Baldwin's Rules for Ring Closure. Chemical Reviews.",
+    "url": "https://pubs.acs.org/doi/10.1021/cr200164y",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-2f0d19fe1104ac00",

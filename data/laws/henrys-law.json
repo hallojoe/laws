@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "The amount of a gas that dissolves in a liquid is proportional to its pressure.",
+  "statement": "At fixed temperature and infinite-dilution conditions, the equilibrium dissolved activity or dilute concentration of a gas is proportional to its gas-phase fugacity or partial pressure under an appropriate Henry-law convention.",
   "origin": {
     "year": 1803,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b5ed5a058cabe63f",
     "src-9f57781c4329ec9a",
-    "src-4d9090355450249f"
+    "src-4d9090355450249f",
+    "src-5be7a61f2f2324f4",
+    "src-e8b47daa01754ac5"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/henrys-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A dissolved gas exchanges molecules with the gas phase until chemical potentials match. At low dissolved concentration and sufficiently ideal gas behavior this gives a linear relationship between pressure and concentration. Henry constants depend on gas, solvent, temperature and the chosen convention.",
+  "mechanism": [
+    "Gas-phase chemical potential changes with fugacity.",
+    "At infinite dilution, dissolved activity is approximately proportional to concentration, yielding a linear equilibrium partition relation."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative solubility",
+      "description": "For a chosen coefficient k_cp=0.010 mol/(L·bar), a partial pressure of 2 bar corresponds to 0.020 mol/L dissolved gas if the dilute approximation applies."
+    },
+    {
+      "title": "Pressure change",
+      "description": "Halving that gas partial pressure at unchanged temperature gives equilibrium concentration 0.010 mol/L, although actual equilibration may take time."
+    }
+  ],
+  "limitations": [
+    "Constants are reported in several reciprocal or dimensionless conventions; units must be stated.",
+    "High concentration or pressure, chemical reaction of the gas with solvent, salt effects and temperature changes can invalidate a simple coefficient; equilibrium does not determine transfer rate."
+  ],
+  "applications": [
+    "Calculate dilute equilibrium solubility and compare data using a consistent coefficient convention."
+  ],
+  "questions": [
+    "Why do Henry constants in different units sometimes appear to have opposite trends?"
+  ],
+  "formula": {
+    "notation": "c=k_cp p",
+    "description": "Concentration-per-pressure convention for an ideal gas and dilute equilibrium solution; alternatives include p=H_x x."
+  },
+  "visualizationId": "chemistry-henrys-law"
 }

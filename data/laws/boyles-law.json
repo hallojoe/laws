@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "At constant temperature, a gas's pressure rises as its volume falls.",
+  "statement": "For a fixed amount of ideal gas at constant absolute temperature, pressure varies inversely with volume.",
   "origin": {
     "year": 1662,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a680ea7a4f9a1ef4",
-    "src-297db6766b4efb50"
+    "src-297db6766b4efb50",
+    "src-5be7a61f2f2324f4",
+    "src-373bede6ffecaddb"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/boyles-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Boyle's law describes an isothermal compression or expansion of gas. A smaller space at fixed temperature gives a higher particle collision rate per unit wall area, raising pressure; the product of absolute pressure and volume remains constant.",
+  "mechanism": [
+    "Thermal molecular energy is unchanged when temperature stays constant.",
+    "The particles encounter the boundary more frequently per unit area as the volume shrinks, producing the inverse pressure–volume relation."
+  ],
+  "examples": [
+    {
+      "title": "Sealed gas model",
+      "description": "An ideal gas at 100 kPa in 2 L reaches 200 kPa when its volume becomes 1 L isothermally, with amount unchanged."
+    },
+    {
+      "title": "Expansion",
+      "description": "If the same gas expands from 2 L to 5 L at constant temperature, pressure falls from 100 kPa to 40 kPa."
+    }
+  ],
+  "limitations": [
+    "Rapid compression or expansion need not be isothermal; heat exchange and other processes affect temperature.",
+    "Use absolute pressure, not gauge pressure; real gases depart from the relation near phase transitions or at high density."
+  ],
+  "applications": [
+    "Interpret isothermal gas-compression data and estimate pressure–volume tradeoffs in ideal models."
+  ],
+  "questions": [
+    "What changes if the same compression also increases the temperature of the gas?"
+  ],
+  "formula": {
+    "notation": "P₁V₁=P₂V₂",
+    "description": "Fixed amount of ideal gas at constant T; absolute pressure."
+  },
+  "visualizationId": "chemistry-boyles-law"
 }

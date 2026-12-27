@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "At equilibrium, the ratio of products to reactants, each raised to its coefficient, is fixed.",
+  "statement": "At thermodynamic equilibrium for a given reaction, the product of species activities raised to their signed stoichiometric coefficients equals a temperature-dependent equilibrium constant.",
   "origin": {
     "year": 1864,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-cbf6677cd0d9e5fa",
     "src-470b998b3ebd9085",
-    "src-0ff5f327b7518b59"
+    "src-0ff5f327b7518b59",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-mass-action/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The equilibrium form of the law of mass action arises from the reaction Gibbs free energy. The reaction quotient Q has the same mathematical expression at any composition; it equals K at equilibrium and may differ away from equilibrium. K is dimensionless in activity form.",
+  "mechanism": [
+    "Chemical potentials contain terms RT ln a_i for each species.",
+    "Summing them with signed stoichiometric coefficients gives Δ_rG=Δ_rG°+RT lnQ, and Δ_rG=0 at equilibrium implies Q=K."
+  ],
+  "examples": [
+    {
+      "title": "Simple isomerization",
+      "description": "For A⇌B with K=3 and ideal activities proportional to concentrations, [B]/[A]=3 at equilibrium; starting with 1.0 mol-equivalent of A alone gives 0.75 of B and 0.25 of A at equilibrium under the simple model."
+    },
+    {
+      "title": "Stoichiometric powers",
+      "description": "For 2A⇌B, Q=a_B/a_A². If a_A=0.50 and a_B=0.20, Q=0.80; K and temperature determine the thermodynamic direction."
+    }
+  ],
+  "limitations": [
+    "Use activities and consistent standard states; concentration or partial-pressure expressions are approximations or convention-dependent forms.",
+    "The mass-action rate law follows stoichiometric powers for elementary steps under appropriate kinetics, not arbitrary overall reactions."
+  ],
+  "applications": [
+    "Solve equilibrium calculations with stoichiometric mass balances and distinguish equilibrium quotient from reaction rate."
+  ],
+  "questions": [
+    "Why do pure solid and liquid phases often not appear as variable concentration terms in an equilibrium quotient?"
+  ],
+  "formula": {
+    "notation": "Q=∏a_i^ν_i; K=Q_eq=e^(−Δ_rG°/RT)",
+    "description": "Activity-based quotient with products positive and reactants negative in signed ν."
+  },
+  "visualizationId": "chemistry-the-law-of-mass-action"
 }

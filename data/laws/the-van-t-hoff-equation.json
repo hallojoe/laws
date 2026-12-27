@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "The van 't Hoff equation states that d(ln K)/dT equals the standard reaction enthalpy divided by RT², linking equilibrium-constant shifts to temperature.",
+  "statement": "The temperature derivative of the natural logarithm of a thermodynamic equilibrium constant equals the standard reaction enthalpy divided by RT².",
   "origin": {
     "year": 1884,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5dabefbed74bc168",
-    "src-7b2b83a327c7ede5"
+    "src-7b2b83a327c7ede5",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-van-t-hoff-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The van 't Hoff equation quantifies how equilibrium changes with temperature. At constant standard reaction enthalpy, plotting ln K against reciprocal absolute temperature gives a straight line. Endothermic forward reactions generally have increasing K with T; exothermic ones have decreasing K.",
+  "mechanism": [
+    "The equation follows from the temperature dependence of standard Gibbs free energy and the Gibbs–Helmholtz relation.",
+    "Integrating assumes knowledge of reaction enthalpy versus temperature; constant enthalpy gives the familiar two-temperature relation."
+  ],
+  "examples": [
+    {
+      "title": "Endothermic example",
+      "description": "For illustrative ΔH°=40 kJ/mol and K=1 at 300 K, assuming constant enthalpy gives K≈4.30 at 330 K."
+    },
+    {
+      "title": "Exothermic example",
+      "description": "For ΔH°=−40 kJ/mol with the same initial K and temperatures, the predicted K≈0.233 at 330 K, the reciprocal of the positive-enthalpy case."
+    }
+  ],
+  "limitations": [
+    "Reaction enthalpy can vary with temperature through heat-capacity changes or phase transitions; a constant-enthalpy integration is approximate.",
+    "Equilibrium constants refer to consistent standard states and activities; the equation does not specify how quickly equilibrium is reached."
+  ],
+  "applications": [
+    "Analyze temperature-dependent equilibrium data and estimate reaction enthalpy over an applicable range."
+  ],
+  "questions": [
+    "Why can warming shift equilibrium toward an endothermic direction even while reaction rates in both directions increase?"
+  ],
+  "formula": {
+    "notation": "d lnK/dT=ΔH°/(RT²); ln(K₂/K₁)=ΔH°/R(1/T₁−1/T₂)",
+    "description": "Integrated form assumes constant standard reaction enthalpy."
+  },
+  "visualizationId": "chemistry-the-van-t-hoff-equation"
 }
