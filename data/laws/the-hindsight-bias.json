@@ -7,11 +7,14 @@
     "Creeping determinism"
   ],
   "type": "bias",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "measurement"
+  ],
   "statement": "Knowing an outcome can make that outcome appear more predictable than it was beforehand.",
   "origin": {
     "year": 1975,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A meta-analysis documents retrospective shifts toward known outcomes. Separate genuinely updated knowledge from distorted reconstruction of prior predictions."
   },
   "sourceIds": [
+    "src-5220b0b2cbdaf220",
     "src-bdda3638239ff3b6",
     "src-a7d59f67cb387e15"
   ],

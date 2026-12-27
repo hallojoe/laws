@@ -3,12 +3,15 @@
   "slug": "thorndikes-law-of-effect",
   "name": "Thorndike's Law of Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "feedback"
+  ],
   "statement": "Responses followed by satisfying outcomes tend to recur in similar situations, under conditions that support the learned association.",
   "origin": {
     "year": 1911,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The law of effect is a historical learning principle about consequences modifying response probability. Modern conditioning distinguishes contingencies, reinforcers and response history."
   },
   "sourceIds": [
+    "src-67319e50bbeda532",
     "src-c4ace6830e256fad",
     "src-f19fc36691a58584",
     "src-d76581abc46e37bd"

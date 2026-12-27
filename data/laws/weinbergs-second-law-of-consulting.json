@@ -5,7 +5,7 @@
   "aliases": [
     "Weinberg's people problem principle"
   ],
-  "type": "law",
+  "type": "heuristic",
   "typeStatus": "editorial",
   "domains": [
     "management",
@@ -37,9 +37,11 @@
   },
   "evidence": {
     "type": "professional-observation",
-    "status": "unreviewed"
+    "status": "unverified",
+    "notes": "The author's book and professional context support this as consulting guidance. The statement warns against purely technical diagnoses, not a measured frequency of human versus technical causes."
   },
   "sourceIds": [
+    "src-821ef533b79001c5",
     "src-456526f5f4c95fe7",
     "src-edc2bef25aa878e4"
   ],

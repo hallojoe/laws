@@ -6,11 +6,14 @@
     "Base rate neglect"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "critical-thinking"
+  ],
   "statement": "Judgments can become misleading when background prevalence is ignored in favor of a striking description or signal.",
   "origin": {
     "year": 1973,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Prediction experiments show that descriptions can outweigh base-rate information. Whether a response is erroneous depends on the specified probabilities and diagnostic evidence."
   },
   "sourceIds": [
+    "src-672c58c22b4e655d",
     "src-938c5b4625146f78",
     "src-efa65c465de1a2d4",
     "src-7b4b2772fcece174"

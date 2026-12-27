@@ -4,11 +4,14 @@
   "name": "The Clever Hans Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "critical-thinking"
+  ],
   "statement": "Unintentional cues from an observer can produce apparently impressive responses without the underlying ability being tested.",
   "origin": {
     "year": 1907,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The historical Clever Hans account documents unintentional cues as an alternative explanation for apparent ability. It motivates blinding and controls rather than claims about animals generally."
   },
   "sourceIds": [
+    "src-624bbbe56e29ca20",
     "src-6407603c38fb4f66",
     "src-0d7fc9147419756a"
   ],

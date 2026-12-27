@@ -6,12 +6,15 @@
     "The Monte Carlo fallacy"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
-  "statement": "In independent random trials, previous outcomes do not make a particular next outcome due.",
+  "themes": [
+    "risk",
+    "critical-thinking"
+  ],
+  "statement": "When trials are independent with a fixed known probability, preceding outcomes do not make a particular next outcome due or overdue.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -24,11 +27,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Given known independent trials with fixed probability, preceding outcomes do not alter the next trial's distribution. The cited selection-bias research cautions against confusing conditional sampling with independence."
   },
   "sourceIds": [
+    "src-6df015b3a2fde510",
+    "src-cde15919b986eecb",
     "src-3c4147ec440a01da",
     "src-7e48bddef2acb924"
   ],

@@ -6,12 +6,15 @@
     "Ponzo's illusion",
     "The railway-lines illusion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Equal-sized objects can appear unequal when arranged within a scene suggesting different distances.",
   "origin": {
     "year": 1911,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Systematic review of geometric illusions documents the Ponzo configuration and developmental variation; the strength depends on scene geometry and age, and the precise mechanism remains conditional."
   },
   "sourceIds": [
+    "src-08317555c0f2b572",
     "src-60bcfe440b46b94e",
     "src-a01cbb4be1c2ebe1"
   ],

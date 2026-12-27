@@ -11,7 +11,7 @@
     "citation": "Benham's Top, Michael Bach (optical illusions). — the black-and-white disc producing colour, the differing temporal responses of the colour channels, and the note that the mechanism is not fully understood.",
     "url": "https://michaelbach.de/ot/col-Benham/",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-5025896070f923f6",
@@ -180,6 +180,20 @@
     "url": "https://www.scientificamerican.com/article/kryders-law/",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-52092244ead2881a",
+    "citation": "The Nature of Love",
+    "url": "https://sanlab.psych.ucla.edu/wp-content/uploads/sites/31/2016/03/Harlow-1958-nature_of_love.pdf#page=6",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-5220b0b2cbdaf220",
+    "citation": "The hindsight bias: A meta-analysis",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/074959789190010Q",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-522b1e49b0c0874f",
@@ -441,6 +455,20 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-5607cfa171c60642",
+    "citation": "Demand Characteristics Confound the Rubber Hand Illusion",
+    "url": "https://online.ucpress.edu/collabra/article/6/1/22/113067/Demand-Characteristics-Confound-the-Rubber-Hand",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-5620599ef747ed16",
+    "citation": "The illusion of control.",
+    "url": "https://doi.org/10.1037/0022-3514.32.2.311",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-562f075211167f6c",
     "citation": "What is the El Nino-Southern Oscillation (ENSO) in a nutshell?, NOAA Climate.gov. — the normal, El Nino, and La Nina states and the wind-and-temperature mechanism.",
     "url": "https://www.climate.gov/news-features/blogs/enso/what-el-nino-southern-oscillation-enso-nutshell",
@@ -502,6 +530,13 @@
     "url": "https://web.iitd.ac.in/~nkurur/2014-15/IIsem/cyl565/Laidler_TST.pdf",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-56dbedc30295685b",
+    "citation": "Attachment, exploration, and separation: illustrated by the behavior of one-year-olds in a strange situation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-56e1632211342400",
@@ -735,6 +770,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-595780b8694305f3",
+    "citation": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+    "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory/44023F1147D4A1D44BDC0AD226838496",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-596b5b16b2bca4ec",
     "citation": "Starch retrogradation, ScienceDirect Topics. — the recrystallization of gelatinized starch on cooling, distinct from gelatinization, and its role in bread staling and gel firming.",
     "url": "https://www.sciencedirect.com/topics/food-science/starch-retrogradation",
@@ -901,6 +943,13 @@
     "url": "https://www.cs.utexas.edu/~fussell/courses/cs352h/papers/moore.pdf",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-5ba6d78310754a50",
+    "citation": "The precedence effect.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10530009/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-5bdecc3f9c533af9",

@@ -417,7 +417,7 @@
     "citation": "\"Never Attribute to Malice That Which Is Adequately Explained by Stupidity.\" Quote Investigator (2016). — dated timeline from Hume to Hanlon; debunks the Napoleon attribution.",
     "url": "https://quoteinvestigator.com/2016/12/30/not-malice/",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-94f909276c48f485",
@@ -777,6 +777,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-98a48108d66f99a2",
+    "citation": "The Elusive Backfire Effect: Mass Attitudes’ Steadfast Factual Adherence",
+    "url": "https://gwern.net/doc/psychology/cognitive-bias/2018-wood.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-98b01ab00d83a066",
     "citation": "Abraham S. Luchins, Wikipedia. — his authorship of the water-jar studies and the Einstellung concept.",
     "url": "https://en.wikipedia.org/wiki/Abraham_S._Luchins",
@@ -817,6 +824,13 @@
     "url": "https://en.wikipedia.org/wiki/Pavel_Cherenkov",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-99413d46b6801176",
+    "citation": "Note on the drawing power of crowds of different size.",
+    "url": "https://www.scispace.com/pdf/note-on-the-drawing-power-of-crowds-of-different-size-5bjijezzg7.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9962352f1339cedc",

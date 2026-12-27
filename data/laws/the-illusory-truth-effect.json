@@ -8,11 +8,14 @@
     "The validity effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "media-literacy",
+    "learning"
+  ],
   "statement": "Repeated statements can feel more credible than novel statements even when repetition provides no independent evidence.",
   "origin": {
     "year": 1977,
@@ -21,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A meta-analysis documents repetition-induced truth ratings across tasks; actual verification and prior knowledge remain important. Repeated claims do not become factual."
   },
   "sourceIds": [
+    "src-be0ab3f2015737ec",
     "src-ed6caa12d725a498",
     "src-dd22a638c0f4700a"
   ],

@@ -8,11 +8,14 @@
     "The impostor experience"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "personal-growth",
+    "expectations"
+  ],
   "statement": "People may feel undeserving of demonstrated achievements and fear being exposed as less capable than others believe.",
   "origin": {
     "year": 1978,
@@ -21,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Systematic review reports substantial variation in measures and prevalence estimates; the impostor phenomenon is an experience, not a standalone clinical diagnosis or proof someone lacks ability."
   },
   "sourceIds": [
+    "src-74387b3db65502cf",
     "src-11492241fcfdd4c7",
     "src-d9bed46c1c237ad2"
   ],

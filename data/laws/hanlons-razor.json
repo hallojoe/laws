@@ -4,7 +4,7 @@
   "name": "Hanlon's Razor",
   "aliases": [],
   "type": "razor",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
@@ -26,14 +26,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Folk-adage"
+    "type": "folklore",
+    "status": "unverified",
+    "legacyClassification": "Folk-adage",
+    "notes": "Historical quote research traces variants and attribution, not an empirical prevalence of mistakes over malice. Consider alternative explanations without dismissing evidence of intent."
   },
   "sourceIds": [
+    "src-94d2167f466c7821",
     "src-6b313a0c3d97622a",
     "src-d77303e1faace943",
-    "src-94d2167f466c7821",
     "src-da5502dc1f9a7976"
   ],
   "externalLinks": [

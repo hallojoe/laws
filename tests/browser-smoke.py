@@ -423,6 +423,21 @@ with sync_playwright() as p:
  page.goto(base+"library/?domain=psychology",wait_until="networkidle")
  assert page.locator("#domain").input_value()=="psychology"
  page.screenshot(path="site-screenshots/psychology/library.png")
+ page.goto(base+"library/?domain=psychology&evidence=status:disputed",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="psychology"
+ assert page.locator("#evidence").input_value()=="status:disputed"
+ assert page.locator(".law-card .evidence-status").count()>0
+ assert all(x=="Evidence: Disputed" for x in page.locator(".law-card .evidence-status").all_inner_texts())
+ for slug in ["the-stanford-prison-experiment","the-picture-superiority-effect","the-semmelweis-reflex"]:
+  record=next(r for r in psychology if r["slug"]==slug)
+  page.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  page.locator(".evidence-note").wait_for()
+  assert page.locator(".evidence-note").inner_text()==record["evidence"]["notes"]
+  assert ("Evidence: "+record["evidence"]["status"].capitalize()) in page.locator(".detail-header .chip-row").inner_text()
+  assert "Editorial:" in page.locator(".detail-header .chip-row").inner_text()
+  assert "Imported classification:" in page.locator(".meta-list").inner_text()
+  assert any(x in page.locator(".source-list li").first.locator(".chip-row").inner_text().lower() for x in ("draft","reviewed","verified"))
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" evidence note overflow"
  for record in psychology:
   if not record.get("visualizationId","").startswith("psychology-"): continue
   slug=record["slug"]

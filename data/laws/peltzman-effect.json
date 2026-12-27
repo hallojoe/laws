@@ -5,12 +5,15 @@
   "aliases": [
     "Risk compensation"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "incentives"
+  ],
   "statement": "Changes in perceived protection can sometimes be accompanied by changes in behavior that offset part of a safety benefit.",
   "origin": {
     "year": 1975,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Risk-compensation literature distinguishes possible behavioral offsets from the stronger assertion that safety benefits disappear. Effects depend on risk perception and setting."
   },
   "sourceIds": [
+    "src-497a02918e39157d",
     "src-4aa90a1439e5b962",
     "src-d5186f4df232094f",
     "src-4f74e0a43c04bb82"

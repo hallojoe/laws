@@ -6,13 +6,16 @@
     "Digital amnesia",
     "Search-engine memory"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
-  "statement": "When people expect information to remain readily accessible, they may remember where to find it rather than all of its content.",
+  "themes": [
+    "learning",
+    "attention"
+  ],
+  "statement": "The Google effect is a proposed change in what people remember when they expect later access to information; evidence for the classic experimental result is mixed.",
   "origin": {
     "year": 2011,
     "yearPrecision": "reported",
@@ -20,11 +23,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The original study examined memory when future information access is expected; the replication atlas records unsuccessful replications of a test. It does not show the internet permanently damages memory."
   },
   "sourceIds": [
+    "src-05af2ee6267ace12",
+    "src-2247911374dd030f",
     "src-bd11be90d3fb7c4a",
     "src-d87e082db0de3083"
   ],
@@ -66,7 +72,8 @@
   ],
   "limitations": [
     "Replication and task generalizability vary; technology use is not uniformly harmful to memory.",
-    "Reliable access and correct source evaluation remain necessary when relying on external storage."
+    "Reliable access and correct source evaluation remain necessary when relying on external storage.",
+    "The original study examined memory when future information access is expected; the replication atlas records unsuccessful replications of a test. It does not show the internet permanently damages memory."
   ],
   "applications": [
     "Choose deliberately which knowledge requires fluent recall and which can be retrieved reliably."

@@ -6,12 +6,15 @@
     "Piaget's theory of cognitive development",
     "Piagetian stages"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "personal-growth"
+  ],
   "statement": "Piaget described qualitative changes in children's reasoning through interaction with their environment.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Piaget's developmental account identifies characteristic reasoning tasks; contemporary instructional treatment distinguishes the historical stages from variability across tasks and children."
   },
   "sourceIds": [
+    "src-f1b3b1d42a78dbf3",
     "src-f1f0204e6e0ded6c",
     "src-4d982e79642df263"
   ],

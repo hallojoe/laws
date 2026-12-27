@@ -49,6 +49,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-008e768b71c3c2f1",
+    "citation": "All’s well that ends (and peaks) well? A meta-analysis of the peak-end rule and duration neglect",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0749597822000334",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-00b43f363be86e60",
     "citation": "Deterrence theory, Wikipedia. — the typology of punishment and denial, the rationality assumption, and the criticisms.",
     "url": "https://en.wikipedia.org/wiki/Deterrence_theory",
@@ -96,6 +103,13 @@
     "url": "https://en.wikipedia.org/wiki/Hydrogen_spectral_series",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-0138bdaca3ecf828",
+    "citation": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+    "url": "https://ideas.repec.org/a/oup/jconrs/v37y2010i3p409-425.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-017f015bce059ac1",
@@ -399,6 +413,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-05af2ee6267ace12",
+    "citation": "FORRT Replication Atlas: Google Effects on Memory (replication records).",
+    "url": "https://forrt.org/flora-replication-atlas/doi/10.1126/science.1207745/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-05b8b600c26a55aa",
     "citation": "Tversky & Kahneman, \"The Framing of Decisions and the Psychology of Choice,\" Science 211(4481):453-458 (1981). — the definition, the Asian disease problem, and the risk-aversion-to-risk-seeking reversal.",
     "url": "https://sites.stat.columbia.edu/gelman/surveys.course/TverskyKahneman1981.pdf",
@@ -431,6 +452,13 @@
     "citation": "Stanford Encyclopedia of Philosophy. Causal Decision Theory. Newcomb’s problem and the distinction between evidential and causal decision theories.",
     "url": "https://plato.stanford.edu/archives/spr2023/entries/decision-causal/",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-063de39ce683b9ca",
+    "citation": "Hearing lips and seeing voices",
+    "url": "https://www.nature.com/articles/264746a0",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {
@@ -532,6 +560,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-072ba073e064f92a",
+    "citation": "Liking a Person as a Function of Doing Him a Favour",
+    "url": "https://journals.sagepub.com/doi/10.1177/001872676902200407",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-0730689dd433a06f",
     "citation": "Geologic Principles: Superposition and Original Horizontality, U.S. National Park Service. — the statement and its role in relative dating.",
     "url": "https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm",
@@ -574,6 +609,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-07bc24f468e62b3e",
+    "citation": "Moore & Healy (2008). The Trouble with Overconfidence.",
+    "url": "https://healy.econ.ohio-state.edu/papers/Moore_Healy-TroubleWithOverconfidence.pdf#page=1",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-07d34d63e7350e99",
     "citation": "Wikipedia's article on the Roche limit, giving the definition, the fluid-body coefficient of about 2.44, and examples like Saturn's rings and Shoemaker-Levy 9 — supports the formula and illustrative cases.",
     "url": "https://en.wikipedia.org/wiki/Roche_limit",
@@ -600,6 +642,13 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3381512/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-08317555c0f2b572",
+    "citation": "The development of susceptibility to geometric visual illusions in children – A systematic review.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0885201423001156",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-084f001950cfc3cf",
@@ -726,6 +775,13 @@
     "url": "https://www.britannica.com/science/law-of-simultaneous-contrast",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-099a565f25f231da",
+    "citation": "Flynn effect and its reversal are both environmentally caused.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29891660/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-099c0f850756fc3b",
@@ -1005,6 +1061,13 @@
     "citation": "NASA Science. Hubble and Cosmological Redshift. Expansion and the distance–velocity relation.",
     "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-0d167ce88644204a",
+    "citation": "The halo effect: Evidence for unconscious alteration of judgments",
+    "url": "https://www.researchgate.net/publication/232501672_The_Halo_Effect_Evidence_for_Unconscious_Alteration_of_Judgments",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {
@@ -1328,6 +1391,13 @@
     "url": "https://plato.stanford.edu/entries/wittgenstein/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-0feadedb4f2c8afc",
+    "citation": "Toward empirical behavior laws. I. positive reinforcement.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/13668003/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-0ff3a4010d8aa7c3",

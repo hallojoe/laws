@@ -6,12 +6,15 @@
     "ZPD",
     "Vygotsky's zone of proximal development"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "feedback"
+  ],
   "statement": "The zone of proximal development describes tasks a learner can accomplish with appropriate guidance but not yet independently.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Educational literature interprets the zone as the difference between independent and assisted performance. It is a framework for assessment, not an exact fixed numerical ability gap."
   },
   "sourceIds": [
+    "src-ee27631b9c9d5c99",
     "src-8c816c35868ae677",
     "src-747f2addbaaa9a9f"
   ],

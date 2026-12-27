@@ -7,11 +7,14 @@
     "The favour effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "conflict"
+  ],
   "statement": "People sometimes report more favorable attitudes toward someone after doing them a favor, but the effect is context-dependent.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
+    "type": "empirical-research",
     "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "legacyClassification": "Empirical",
+    "notes": "Jecker and Landy tested favor-doing and interpersonal liking under specific conditions. A broader replication assessment is needed before recommending it as a dependable persuasion technique."
   },
   "sourceIds": [
+    "src-072ba073e064f92a",
     "src-4c98f8322ca5be54",
     "src-1443d3f8537ca922"
   ],

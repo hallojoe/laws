@@ -1296,8 +1296,8 @@
     "id": "rel-3ab9d1f951bbab63",
     "from": "law-1057",
     "to": "law-239",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "illusory-correlation",
@@ -1305,7 +1305,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-a56c3281ad830d0a",
+      "src-cd50d7398e41f0af"
+    ],
+    "rationale": "Salient or retrievable pairings can influence judgments of association or occurrence. Illusory correlation concerns a perceived joint relationship, availability a judgment cue; neither necessarily causes the other."
   },
   {
     "id": "rel-3ae06ae337859e1d",

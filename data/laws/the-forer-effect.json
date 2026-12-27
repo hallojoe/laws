@@ -6,12 +6,15 @@
     "The Barnum effect",
     "The fallacy of personal validation"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "measurement"
+  ],
   "statement": "People may perceive broad, generally applicable personality descriptions as highly specific to themselves.",
   "origin": {
     "year": 1949,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Forer's classroom demonstration found that generic personal descriptions could be accepted as individualized. It tests perceived validity, not accuracy of all personality assessments."
   },
   "sourceIds": [
+    "src-af30b25267e8c4fa",
     "src-9aca023cedcf4646",
     "src-d72832351c39c49b",
     "src-077b2263b85a888d"

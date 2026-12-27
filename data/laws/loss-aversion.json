@@ -3,12 +3,15 @@
   "slug": "loss-aversion",
   "name": "Loss Aversion",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "risk"
+  ],
   "statement": "In some decisions, changes framed as losses have greater influence than equivalent gains relative to a reference point.",
   "origin": {
     "year": 1979,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Reference-dependent loss weighting is important in prospect theory, but the critique by Gal and Rucker questions its generality. Magnitude and direction depend on elicitation and reference point."
   },
   "sourceIds": [
+    "src-409fa5e37d472b28",
     "src-20c6110c9d21ea36",
     "src-f1632a8f94a91055",
     "src-e7f3de4c4cca4d46"

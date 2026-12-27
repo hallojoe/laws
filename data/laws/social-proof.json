@@ -6,12 +6,15 @@
     "Informational social influence",
     "The herd instinct"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "conformity",
+    "decision-making"
+  ],
   "statement": "In uncertainty, people may treat others' behavior as information about what is appropriate, useful or likely true.",
   "origin": {
     "year": 1984,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Crowd-looking experiments document behavior following others' cues; they do not prove that majority beliefs are correct or that all observed conformity is informational."
   },
   "sourceIds": [
+    "src-99413d46b6801176",
     "src-bccad86fdba9b3c9",
     "src-47ae073982d96c4b"
   ],

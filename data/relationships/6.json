@@ -593,18 +593,27 @@
   },
   {
     "id": "rel-65aa5dbb0cddb99d",
-    "from": "law-243",
-    "to": "law-242",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-242",
+    "to": "law-243",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
+      {
+        "fromSlug": "loss-aversion",
+        "toSlug": "the-endowment-effect",
+        "kind": "consequence"
+      },
       {
         "fromSlug": "the-endowment-effect",
         "toSlug": "loss-aversion",
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-409fa5e37d472b28",
+      "src-4c9d3879ce6c9a60"
+    ],
+    "rationale": "Reference-dependent loss weighting offers one possible account of valuation gaps after ownership. Procedure effects and alternative mechanisms mean neither the gap nor the theory establishes the other causally."
   },
   {
     "id": "rel-65b11a29b81a2b7b",
@@ -1650,21 +1659,6 @@
         "fromSlug": "res-ipsa-loquitur",
         "toSlug": "the-burden-of-proof",
         "kind": "kindred"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
-    "id": "rel-6e37c91d6fbee333",
-    "from": "law-827",
-    "to": "law-831",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "trichromacy",
-        "toSlug": "color-blindness",
-        "kind": "consequence"
       }
     ],
     "sourceIds": []

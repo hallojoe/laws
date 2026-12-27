@@ -7,11 +7,14 @@
     "Zimbardo's prison study"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "power",
+    "accountability"
+  ],
   "statement": "The Stanford prison study is a controversial historical case about institutional roles and research ethics, not proof that roles inevitably cause cruelty.",
   "origin": {
     "year": 1971,
@@ -20,14 +23,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "Archival and interview-based critique documents experimenter involvement and methodological shortcomings. The study is a case in research ethics, not reliable causal proof of role-induced cruelty."
   },
   "sourceIds": [
+    "src-e59fb3bdc71ad287",
     "src-607e0531e15d47b3",
-    "src-1238e92f72220705",
-    "src-e59fb3bdc71ad287"
+    "src-1238e92f72220705"
   ],
   "externalLinks": [
     {
@@ -67,7 +71,8 @@
   ],
   "limitations": [
     "The design, reporting and participant treatment raise substantial validity and ethical concerns.",
-    "No universal conclusions about human nature or explanations of real-world atrocities follow from it."
+    "No universal conclusions about human nature or explanations of real-world atrocities follow from it.",
+    "Archival and interview-based critique documents experimenter involvement and methodological shortcomings. The study is a case in research ethics, not reliable causal proof of role-induced cruelty."
   ],
   "applications": [
     "Teach contested scientific evidence and the importance of independent oversight and participant protection."

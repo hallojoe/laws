@@ -154,6 +154,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-821ef533b79001c5",
+    "citation": "The Secrets of Consulting - A Guide to Giving and Getting Advice Successfully",
+    "url": "https://geraldmweinberg.com/Site/Consulting_Secrets.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-821f985d2caa548b",
     "citation": "Fundamental theorem of calculus, Wikipedia. — the two parts, the inverse relationship of differentiation and integration, and the Newton-Leibniz and Stokes context.",
     "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus",
@@ -273,6 +280,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-84005342e217fc22",
+    "citation": "Systematic review of the Hawthorne effect: New concepts are needed to study research participation effects",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0895435613003545",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-84263a32f8ea2aac",
     "citation": "Social loafing, Wikipedia. — Ingham et al. (1974) isolating motivation loss and Latané, Williams & Harkins (1979) coining social loafing.",
     "url": "https://en.wikipedia.org/wiki/Social_loafing",
@@ -299,6 +313,13 @@
     "url": "https://www.nngroup.com/videos/jakobs-law-internet-ux/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-846fbe123ddd0dd7",
+    "citation": "Solomon & Lennie (2007). The Machinery of Colour Vision. Nature Reviews Neuroscience 8, 276–286.",
+    "url": "https://www.nature.com/articles/nrn2094",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-848de0352cd7592b",
@@ -462,6 +483,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-8643df4bd246d78c",
+    "citation": "The illusion of transparency: biased assessments of others' ability to read one's emotional states.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9731312/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-8682f809cd199883",
     "citation": "Reliabilist Epistemology, Stanford Encyclopedia of Philosophy. — reliabilism as emphasizing the truth-conduciveness of belief-forming processes, process reliabilism as originally formulated by Goldman in What Is Justified Belief? (1979), its base and recursive clauses, its status as a paradigm externalism, and the generality problem.",
     "url": "https://plato.stanford.edu/entries/reliabilism/",
@@ -551,6 +579,13 @@
     "url": "https://www.britannica.com/topic/utilitarianism-philosophy",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-88265ec620b77e43",
+    "citation": "Sherif et al. The Robbers Cave Experiment (publisher’s record, Wesleyan University Press).",
+    "url": "https://www.weslpress.org/9780819569905/the-robbers-cave-experiment/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8844fa5e2573012c",
@@ -679,6 +714,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-89647049fc9f78b7",
+    "citation": "Kohlberg’s theory of moral development – APA Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/kohlbergs-theory-of-moral-development",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-898eb9516b4a6edf",
     "citation": "HyperPhysics, \"Mass Spectrometer.\" — that charged particles curve in a magnetic field with radius set by mass-to-charge ratio.",
     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/maspec.html",
@@ -691,6 +733,13 @@
     "url": "https://en.wikipedia.org/wiki/Dramaturgy_(sociology)",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-89ca46c76ccb9002",
+    "citation": "Change blindness: past, present, and future",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364661304002931/pdfft",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-89f68f0816dbcd1a",
@@ -761,6 +810,13 @@
     "url": "https://www.rand.org/pubs/perspectives/PE198.html",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-8a61861456aa443e",
+    "citation": "Adesope, Trevisan & Sundararajan (2017). Rethinking the Use of Tests: A Meta-Analysis of Practice Testing.",
+    "url": "https://journals.sagepub.com/doi/pdf/10.3102/0034654316689306",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8a67d29d65b4f353",
@@ -1020,6 +1076,13 @@
     "url": "https://doi.org/10.1017/s0074180900235638",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-8d799bf60db6b1a6",
+    "citation": "Risk Perception and Affect",
+    "url": "https://journals.sagepub.com/doi/abs/10.1111/j.1467-8721.2006.00461.x",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8d8334b8e235fc0e",

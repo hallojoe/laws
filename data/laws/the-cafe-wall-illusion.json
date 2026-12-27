@@ -6,12 +6,15 @@
     "Cafe wall illusion",
     "The Munsterberg illusion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Parallel horizontal mortar lines can appear tilted when alternating light and dark tiles are arranged in offset rows.",
   "origin": {
     "year": 1979,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Gregory and Heard describe a reproducible geometric distortion involving staggered tiles and mortar contrast. Magnitude varies with geometry and viewing conditions."
   },
   "sourceIds": [
+    "src-6ff71802850b41b9",
     "src-73e5e3f1de5a5183",
     "src-66007a5f13f3ed49"
   ],

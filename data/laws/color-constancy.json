@@ -6,12 +6,15 @@
     "Colour constancy",
     "Colour perception constancy"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Perceived surface color can remain relatively stable as illumination changes, although the compensation is incomplete.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Foster's review documents experimental color constancy and incomplete compensation across illuminants; perceived color cannot be inferred solely from physical reflectance."
   },
   "sourceIds": [
+    "src-aa5d94a8fc02632d",
     "src-b8034135a3729ed3",
     "src-cf1cc568b49dbe26"
   ],

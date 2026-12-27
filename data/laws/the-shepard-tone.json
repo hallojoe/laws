@@ -6,12 +6,15 @@
     "Shepard scale",
     "The auditory barber pole"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "A Shepard tone is a complex tone whose pitch-class structure can create the impression of continuously rising or falling pitch when sequenced.",
   "origin": {
     "year": 1964,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The Shepard–Risset construction uses overlapping octave-related components to maintain pitch-class progression without indefinite physical frequency growth. Perception varies with listener and stimulus."
   },
   "sourceIds": [
+    "src-c35211bc3eb62616",
     "src-5669cdb32812a085",
     "src-99b5e40ed3274c10"
   ],

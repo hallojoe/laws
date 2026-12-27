@@ -6,12 +6,15 @@
     "Five-Factor Model",
     "OCEAN model"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "measurement"
+  ],
   "statement": "The Big Five describe broad continuous dimensions of personality: openness, conscientiousness, extraversion, agreeableness and neuroticism.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The BFI-2 validates a hierarchical inventory of five continuous dimensions with facets. The taxonomy is a descriptive model, not five biological types or fixed personal destinies."
   },
   "sourceIds": [
+    "src-4a76c3cd72b43663",
     "src-42c0c9f625d546b8",
     "src-b71ec6bf20328aad"
   ],

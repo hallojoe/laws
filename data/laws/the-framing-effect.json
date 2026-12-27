@@ -3,12 +3,15 @@
   "slug": "the-framing-effect",
   "name": "The Framing Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "risk"
+  ],
   "statement": "Mathematically equivalent descriptions can evoke different choices or judgments depending on how outcomes are presented.",
   "origin": {
     "year": 1981,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A meta-analysis finds risk-framing differences vary with design. Equivalent numerical outcomes can be described differently without all wording changes being equivalent manipulations."
   },
   "sourceIds": [
+    "src-43410a7cf1ca9ffc",
     "src-05b8b600c26a55aa",
     "src-8844fa5e2573012c",
     "src-8a823f5b8e4408f9"

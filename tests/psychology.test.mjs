@@ -82,3 +82,38 @@ test("Psychology models and conceptual diagrams remain finite, bounded and respo
   }
  }
 });
+
+test("Psychology evidence pass preserves historical labels and complete draft scope",()=>{
+ const sources=new Map(data.sources.map(s=>[s.id,s]));
+ for(const l of entries){
+  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.equal(l.typeStatus,"editorial",l.slug);
+  assert.notEqual(l.evidence.type,"unknown",l.slug);
+  assert.ok(l.evidence.notes?.length>=90,l.slug);
+  assert.ok(l.themes.length,l.slug);
+  assert.ok(l.sourceIds.some(id=>!(/wikipedia\.org/.test(sources.get(id).url??""))),l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(sources.get(l.sourceIds[0]).reviewStatus),l.slug);
+ }
+ const bySlug=new Map(entries.map(l=>[l.slug,l]));
+ for(const slug of ["dunbars-number","gardners-multiple-intelligences","the-actor-observer-bias","the-backfire-effect","the-kubler-ross-model","the-rosenhan-experiment","the-stanford-prison-experiment"])assert.equal(bySlug.get(slug).evidence.status,"disputed",slug);
+ for(const slug of ["decision-fatigue","dunning-kruger-effect","the-google-effect","the-paradox-of-choice","the-marshmallow-test","zeigarnik-effect"])assert.equal(bySlug.get(slug).evidence.status,"mixed",slug);
+ for(const slug of ["color-constancy","trichromacy","the-spacing-effect","the-testing-effect","the-stroop-effect"])assert.equal(bySlug.get(slug).evidence.status,"established",slug);
+ assert.equal(bySlug.get("the-semmelweis-reflex").evidence.status,"unverified");
+ assert.equal(bySlug.get("blooms-taxonomy").evidence.type,"definition");
+ assert.equal(bySlug.get("cognitive-load-theory").evidence.type,"theoretical-model");
+ assert.equal(bySlug.get("the-gamblers-fallacy").evidence.type,"mathematical-proof");
+ assert.match(bySlug.get("the-picture-superiority-effect").evidence.notes,/disappear or reverse/);
+ assert.equal(bySlug.get("the-picture-superiority-effect").origin.year,null);
+});
+test("Psychology legacy causal relationships have been replaced with scoped draft rationales",()=>{
+ const ids=new Set(entries.map(l=>l.id));
+ const touching=data.relationships.filter(e=>ids.has(e.from)||ids.has(e.to));
+ assert.ok(!touching.some(e=>["legacy_cause","legacy_consequence"].includes(e.type)));
+ const causalLegacy=touching.filter(e=>e.legacyEdges.some(l=>["cause","consequence"].includes(l.kind)));
+ assert.equal(causalLegacy.length,24); // 22 Psychology this pass + 2 already normalized in Economics
+ for(const e of causalLegacy){
+  assert.equal(e.reviewStatus,"draft",e.id);
+  assert.ok(e.rationale?.length>=70,e.id);
+  assert.ok(e.sourceIds.length,e.id);
+ }
+});

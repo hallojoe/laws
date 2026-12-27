@@ -6,12 +6,15 @@
     "Maslow's pyramid",
     "Hierarchy of needs"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "motivation",
+    "personal-growth"
+  ],
   "statement": "Maslow proposed that needs such as safety, belonging, esteem and fulfillment influence motivation, often concurrently.",
   "origin": {
     "year": 1943,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Cross-national research supports links between need fulfillment and well-being without requiring strict sequential fulfillment. The familiar pyramid is not a universal ordering."
   },
   "sourceIds": [
+    "src-79bf14013a13bb14",
     "src-03355574cf98e3f6",
     "src-1f971ab7460f31fd",
     "src-1352d3aa1b8ffbb4"

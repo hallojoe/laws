@@ -3,12 +3,15 @@
   "slug": "naive-realism",
   "name": "Naïve Realism",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "conflict",
+    "critical-thinking"
+  ],
   "statement": "People can experience their own interpretation as objective and infer that disagreement reflects ignorance or bias.",
   "origin": {
     "year": null,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Intergroup-perception experiments compare actual with assumed differences in construal; the bias describes one explanation for disagreement, not a diagnostic of every opponent."
   },
   "sourceIds": [
+    "src-fdb7244fbe8e83d2",
     "src-e1b2cd3679214c2c",
     "src-b323c4c63427d550",
     "src-40be1f48ca1e5a4a"

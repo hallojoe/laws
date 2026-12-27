@@ -4,11 +4,14 @@
   "name": "The Availability Heuristic",
   "aliases": [],
   "type": "heuristic",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "critical-thinking"
+  ],
   "statement": "People may estimate frequency or probability from how readily relevant examples come to mind.",
   "origin": {
     "year": 1973,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Retrieval ease can influence probability judgment, as tested in classic experiments; readily available instances can also accurately reflect true frequency."
   },
   "sourceIds": [
+    "src-cd50d7398e41f0af",
     "src-683e546a0bd41110",
     "src-429ae9e991762d43",
     "src-963301288f5bd7e2"

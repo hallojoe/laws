@@ -5,12 +5,15 @@
   "aliases": [
     "Seligman's learned helplessness"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "motivation",
+    "expectations"
+  ],
   "statement": "Experiences of uncontrollability can change later expectations and behavior even when opportunities for control become available.",
   "origin": {
     "year": 1967,
@@ -19,11 +22,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Maier and Seligman's later neuroscience review revises the original account of learning uncontrollability, particularly the role of learned control; avoid extrapolating animal studies directly to individuals."
   },
   "sourceIds": [
+    "src-b60d1aa791341cd4",
     "src-e5c3c930091b94c2",
     "src-25eca6f6cde7e198",
     "src-fef8c3d7e808e74d"

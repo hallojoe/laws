@@ -4,11 +4,14 @@
   "name": "The Affect Heuristic",
   "aliases": [],
   "type": "heuristic",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "risk"
+  ],
   "statement": "Immediate feelings about an option may influence judgments of its benefits, costs and risks.",
   "origin": {
     "year": 2000,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Affect research links feelings to risk and benefit judgments; affect can carry relevant experience as well as misleading impressions."
   },
   "sourceIds": [
+    "src-8d799bf60db6b1a6",
     "src-efe5007cd3ec4dc2",
     "src-7732b39a37cf4688"
   ],

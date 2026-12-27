@@ -6,12 +6,15 @@
     "Apparent motion",
     "Wertheimer's phi"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Under suitable temporal conditions, separate stationary visual stimuli can give rise to an experience of apparent movement.",
   "origin": {
     "year": 1912,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Apparent movement can emerge from temporally separated stimuli under suitable timing; distinctions between strict phi and beta motion matter in experimental terminology."
   },
   "sourceIds": [
+    "src-392ec934992bff4b",
     "src-8d8472f9e4164d77",
     "src-8b09727ec3c1d7e4"
   ],

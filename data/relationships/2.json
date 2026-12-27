@@ -209,15 +209,24 @@
     "from": "law-777",
     "to": "law-778",
     "type": "related_to",
-    "reviewStatus": "imported",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-critical-band",
         "toSlug": "beats",
         "kind": "kindred"
+      },
+      {
+        "fromSlug": "beats",
+        "toSlug": "the-critical-band",
+        "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-a172b663429e94bd",
+      "src-0da7c50d4f90ac3f"
+    ],
+    "rationale": "Close-frequency components can interact within overlapping auditory filters, making beats or roughness perceptually relevant. Physical interference and auditory filter selectivity are distinct."
   },
   {
     "id": "rel-218eaa0c859873b2",
@@ -1016,18 +1025,26 @@
   },
   {
     "id": "rel-29187caf7eb8dd79",
-    "from": "law-831",
-    "to": "law-827",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-827",
+    "to": "law-831",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "color-blindness",
         "toSlug": "trichromacy",
         "kind": "cause"
+      },
+      {
+        "fromSlug": "trichromacy",
+        "toSlug": "color-blindness",
+        "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-846fbe123ddd0dd7"
+    ],
+    "rationale": "Color-vision variation can involve altered or absent cone photopigments relative to typical trichromatic vision. The existence of three cone classes does not itself cause color-vision deficiency."
   },
   {
     "id": "rel-291ce32fde64a331",
@@ -1416,18 +1433,27 @@
   },
   {
     "id": "rel-2d98e518636ce076",
-    "from": "law-712",
-    "to": "law-246",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-246",
+    "to": "law-712",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "diffusion-of-responsibility",
         "toSlug": "the-bystander-effect",
         "kind": "cause"
+      },
+      {
+        "fromSlug": "the-bystander-effect",
+        "toSlug": "diffusion-of-responsibility",
+        "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-f1350f8b3fb5a11d",
+      "src-4af2aade55916f84"
+    ],
+    "rationale": "Reduced perceived individual responsibility is one proposed mechanism for some bystander effects; danger, ambiguity, competency and relationships also matter. The effect and mechanism do not entail each other."
   },
   {
     "id": "rel-2e2771c9932ee6a7",

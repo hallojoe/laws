@@ -6,12 +6,15 @@
     "ELM",
     "Central and peripheral routes"
   ],
-  "type": "mental-model",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "critical-thinking"
+  ],
   "statement": "Persuasion can depend on the degree of thoughtful consideration of a message as well as cues associated with its presentation.",
   "origin": {
     "year": 1986,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Petty and Cacioppo model variation in elaboration and persuasion. Central and peripheral routes are analytical distinctions, not two rigidly exclusive mental systems."
   },
   "sourceIds": [
+    "src-f986b23b002607fd",
     "src-1c560afe85d6b684",
     "src-1929b1f0f299b552"
   ],

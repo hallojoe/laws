@@ -6,12 +6,15 @@
     "Kohlberg's moral stages",
     "Kohlberg's theory of moral development"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "human-behavior"
+  ],
   "statement": "Kohlberg proposed levels of moral reasoning based on the justification a person gives for judgments, not on their moral worth.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The stage classification concerns justifications of moral choices. It is not a universal developmental sequence or a way to rank people's moral worth."
   },
   "sourceIds": [
+    "src-89647049fc9f78b7",
     "src-eae49376b3a8a4c8",
     "src-ea7896a4ca35f03e"
   ],

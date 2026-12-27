@@ -6,12 +6,15 @@
     "Muller-Lyer illusion",
     "The arrow illusion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Equal line segments can appear unequal when their endpoints have differently oriented arrow-like fins.",
   "origin": {
     "year": 1889,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "A recognized geometric illusion demonstrates fin-dependent perceived line length. Its strength varies by configuration and explanation; equality can be checked directly."
   },
   "sourceIds": [
+    "src-d58957fb49f6a834",
     "src-89f68f0816dbcd1a",
     "src-1eb8eceea208b8c0"
   ],

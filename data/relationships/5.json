@@ -194,15 +194,24 @@
     "from": "law-822",
     "to": "law-824",
     "type": "related_to",
-    "reviewStatus": "imported",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-afterimage",
         "toSlug": "complementary-colors",
         "kind": "kindred"
+      },
+      {
+        "fromSlug": "complementary-colors",
+        "toSlug": "the-afterimage",
+        "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-1780938a612589fe",
+      "src-846fbe123ddd0dd7"
+    ],
+    "rationale": "Negative color afterimages can resemble opponent or complementary colors under specified adaptation conditions; their hues depend on stimulus, background and visual adaptation."
   },
   {
     "id": "rel-519f866c96593702",
@@ -1095,21 +1104,6 @@
         "fromSlug": "the-rule-of-72",
         "toSlug": "moores-law",
         "kind": "kindred"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
-    "id": "rel-5cab783895f79aae",
-    "from": "law-840",
-    "to": "law-714",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "the-asch-conformity-experiments",
-        "toSlug": "groupthink",
-        "kind": "consequence"
       }
     ],
     "sourceIds": []

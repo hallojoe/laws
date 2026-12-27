@@ -189,6 +189,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-a172b663429e94bd",
+    "citation": "Moore & Glasberg (1987). Formulae describing frequency selectivity as a function of frequency and level, and their use in calculating excitation patterns.",
+    "url": "https://www.sciencedirect.com/science/article/pii/0378595587900505",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-a17c06f66fd8551e",
     "citation": "Hodgkin, A. L. and Huxley, A. F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. Journal of Physiology 117, 500–544. Publisher includes modern voltage convention supplement.",
     "url": "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.1952.sp004764",
@@ -410,7 +417,7 @@
     "citation": "\"Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects.\" Humanities and Social Sciences Communications (2025).",
     "url": "https://www.nature.com/articles/s41599-025-05000-w",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-a4030ec4d9010512",
@@ -537,6 +544,13 @@
     "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Free_Energy_1e_(Snee)/08:_Phase_Changes/8.01:_The_Gibbs_Phase_Rule",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-a56c3281ad830d0a",
+    "citation": "Illusory correlation in observational report",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0022537167800665",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-a5a90718f75a7ef2",
@@ -1022,6 +1036,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-aa5d94a8fc02632d",
+    "citation": "Foster (2011). Color constancy. Vision Research 51, 674–700.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0042698910004402",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-aa5ec455dba3d907",
     "citation": "van Veelen, \"The problem with the Price equation,\" Philosophical Transactions of the Royal Society B 375:20190355 (2020). — the critique of its generality and dynamic insufficiency.",
     "url": "https://royalsocietypublishing.org/doi/10.1098/rstb.2019.0355",
@@ -1176,6 +1197,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-abeb4347265b9d03",
+    "citation": "Status Quo Bias in Decision Making",
+    "url": "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/rzeckhauser/files/status_quo_bias_in_decision_making.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-abfe3d592ae5453f",
     "citation": "Marketplace of ideas, Wikipedia. — the metaphor and its intellectual roots, Holmes's free-trade-in-ideas dissent and the later coinage of the exact phrase, and the criticisms concerning market failures and unequal access.",
     "url": "https://en.wikipedia.org/wiki/Marketplace_of_ideas",
@@ -1323,6 +1351,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-ad9b2e94eb43c406",
+    "citation": "When Product Assortment Leads to Choice Overload: A Conceptual Review and Meta-Analysis",
+    "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ad9b82673e219729",
     "citation": "Wald, A Method of Estimating Plane Vulnerability Based on Damage of Survivors, Center for Naval Analyses reprint (1980). — the original 1943 reasoning that accounts for the downed planes.",
     "url": "https://www.cna.org/analyses/1980/a-method-of-estimating-plane-vulnerability",
@@ -1449,6 +1484,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-af30b25267e8c4fa",
+    "citation": "The fallacy of personal validation; a classroom demonstration of gullibility.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18110193/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-af331805b2a35f9a",
     "citation": "NASA Astrobiology. Could Life Hitch a Ride to Saturn and Jupiter? Discussion of natural material exchange and uncertainties.",
     "url": "https://astrobiology.nasa.gov/news/could-life-hitch-a-ride-to-saturn-and-jupiter/",
@@ -1496,6 +1538,13 @@
     "url": "https://en.wikipedia.org/wiki/Prospect_theory",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-afe3ff0dd80b2452",
+    "citation": "A review of empirical evidence on different uncanny valley hypotheses: support for perceptual mismatch as one road to the valley of eeriness",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00390/full",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-affb01387bb909ea",

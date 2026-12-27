@@ -7,11 +7,14 @@
     "Harlow's surrogate-mother studies"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "learning"
+  ],
   "statement": "Harlow's historical macaque research highlighted the significance of contact comfort and social relationships beyond feeding alone.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Harlow's historical rhesus research showed contact comfort mattered beyond feeding in the test conditions. Its ethical problems and species limitations preclude direct prescriptions about human caregiving."
   },
   "sourceIds": [
+    "src-52092244ead2881a",
     "src-0c6735066d12aff0",
     "src-c1a96ebfe5683919"
   ],

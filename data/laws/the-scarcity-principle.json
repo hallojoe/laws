@@ -6,12 +6,15 @@
     "Scarcity heuristic",
     "The rule of scarcity"
   ],
-  "type": "principle",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "incentives"
+  ],
   "statement": "Limited availability can influence perceived value or urgency, but a scarce option is not necessarily valuable or suitable.",
   "origin": {
     "year": 1984,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A quantitative review of commodity theory finds scarcity can increase valuation under certain conditions, not that any rare item is valuable or urgency is truthful."
   },
   "sourceIds": [
+    "src-e12e5733502e6d2a",
     "src-27bcd3d5e18e9c37",
     "src-8e7d96eace22e404"
   ],

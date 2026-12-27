@@ -6,12 +6,15 @@
     "Deutsch's tritone paradox",
     "The half-octave illusion"
   ],
-  "type": "paradox",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Listeners can disagree about the direction of pitch movement in particular ambiguous octave-complex tone pairs.",
   "origin": {
     "year": 1986,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Deutsch's experiments report variation in perceived direction for octave-ambiguous tone pairs, including associations with language background. It is not a change in the physical interval."
   },
   "sourceIds": [
+    "src-f4628988e5fb9f48",
     "src-b37210df2d15f3b9",
     "src-ee4462641f25b5e2"
   ],

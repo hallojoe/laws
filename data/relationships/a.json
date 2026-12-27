@@ -1316,21 +1316,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-abe9f126f2da3e90",
-    "from": "law-837",
-    "to": "law-844",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "operant-conditioning",
-        "toSlug": "the-skinner-box",
-        "kind": "consequence"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-abf68204ff0d82aa",
     "from": "law-234",
     "to": "law-586",
@@ -1366,21 +1351,6 @@
         "fromSlug": "kiss-principle",
         "toSlug": "yagni",
         "kind": "kindred"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
-    "id": "rel-ac350701e7dc4a9f",
-    "from": "law-242",
-    "to": "law-243",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "loss-aversion",
-        "toSlug": "the-endowment-effect",
-        "kind": "consequence"
       }
     ],
     "sourceIds": []
@@ -1422,10 +1392,10 @@
   },
   {
     "id": "rel-ad38fc520f690084",
-    "from": "law-326",
-    "to": "law-245",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-245",
+    "to": "law-326",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-just-world-hypothesis",
@@ -1433,7 +1403,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-39c89293ba8d533d",
+      "src-4550bcee3fad6918"
+    ],
+    "rationale": "Both frameworks address responses to inconsistencies between expectations and experience. A threatened belief in fairness can be uncomfortable, but just-world research does not establish cognitive dissonance as its universal cause."
   },
   {
     "id": "rel-ad43be076c3505b1",

@@ -3,12 +3,15 @@
   "slug": "halo-effect",
   "name": "The Halo Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "measurement"
+  ],
   "statement": "A positive overall impression can spill over into judgments of separate attributes without adequate evidence.",
   "origin": {
     "year": 1920,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Nisbett and Wilson experimentally varied impressions of an instructor; ratings of other characteristics shifted. Correlated traits can also reflect genuine information, not halo contamination."
   },
   "sourceIds": [
+    "src-0d167ce88644204a",
     "src-a5443f5ece9fa8d8",
     "src-c1940e093a16a6a3",
     "src-9112e5942e784116"

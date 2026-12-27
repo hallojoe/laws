@@ -6,12 +6,15 @@
     "Correspondence bias",
     "The attribution effect"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "human-behavior"
+  ],
   "statement": "Observers may give disproportionate weight to personal dispositions and insufficient weight to situational constraints when explaining behavior.",
   "origin": {
     "year": 1977,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Jones and Harris's attribution studies show inferred attitudes despite situational constraints; attribution biases vary across contexts and cultures, and behavior can provide true trait evidence."
   },
   "sourceIds": [
+    "src-1009058ae9d4eb85",
     "src-637bca8da904c33b",
     "src-d4dfcdafb46b302d"
   ],

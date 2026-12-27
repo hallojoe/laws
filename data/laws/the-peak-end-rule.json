@@ -5,12 +5,15 @@
   "aliases": [
     "Peak-end effect"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "expectations"
+  ],
   "statement": "Retrospective evaluations of some experiences can be influenced disproportionately by an intense moment and the ending.",
   "origin": {
     "year": 1993,
@@ -19,11 +22,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Meta-analysis supports contributions of peaks and endings to retrospective evaluation under studied conditions. Duration, average experience and context can still matter."
   },
   "sourceIds": [
+    "src-008e768b71c3c2f1",
     "src-e8260a67cb08d565",
     "src-8d8334b8e235fc0e"
   ],

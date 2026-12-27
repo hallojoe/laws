@@ -6,12 +6,15 @@
     "The law of simultaneous contrast",
     "Chevreul's law"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Identical colors or shades can appear different when placed against different surrounding colors or luminances.",
   "origin": {
     "year": 1839,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Experimental brightness-contrast work shows context can alter perceived brightness even when target luminance matches. Color contrast involves related but not identical mechanisms."
   },
   "sourceIds": [
+    "src-f695afd1a4113df8",
     "src-57bae285fcf68cd3",
     "src-098f6d72a012cd28"
   ],

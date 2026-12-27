@@ -3,12 +3,15 @@
   "slug": "illusory-correlation",
   "name": "Illusory Correlation",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "measurement"
+  ],
   "statement": "People may perceive an association between events even when the underlying observations show little or no relationship.",
   "origin": {
     "year": 1967,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Chapman's controlled observations show apparent associations can be learned or reported where the underlying pairing frequencies do not warrant them. Use actual joint frequencies."
   },
   "sourceIds": [
+    "src-a56c3281ad830d0a",
     "src-0546c224f5f8e3f2",
     "src-7fe0dee4ca31cfde"
   ],

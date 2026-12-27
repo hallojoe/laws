@@ -77,6 +77,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c11b409d4d9d9123",
+    "citation": "Does the chimpanzee have a theory of mind? 30 years later.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18424224/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c1940e093a16a6a3",
     "citation": "Halo effect, Wikipedia. — Thorndike's finding, the horn effect, Nisbett & Wilson, and Rosenzweig's business critique.",
     "url": "https://en.wikipedia.org/wiki/Halo_effect",
@@ -133,6 +140,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c21792f48f6e697f",
+    "citation": "Ross, Lepper & Hubbard (1975). Perseverance in Self-Perception and Social Perception: Biased Attributional Processes in the Debriefing Paradigm.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1185517/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c228759dafb613ce",
     "citation": "NOAA. Definitions of El Niño, La Niña and ENSO. Pacific Marine Environmental Laboratory; coupled ocean and atmospheric variations.",
     "url": "https://pmel.noaa.gov/elnino/definitions/",
@@ -145,6 +159,13 @@
     "url": "https://doi.org/10.5531/sd.paleo.7",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c237c957b2b8088c",
+    "citation": "Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0120644",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c256ef9561acb493",
@@ -189,6 +210,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c2ff433a2c835b7e",
+    "citation": "A pessimistic view of optimistic belief updating.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27542765/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c31ef70dbf3d7523",
     "citation": "Umami, Encyclopaedia Britannica. — umami as the savoury fifth taste derived from glutamate, guanylate, and inosinate, and its taste receptor.",
     "url": "https://www.britannica.com/topic/umami",
@@ -208,6 +236,13 @@
     "url": "https://research.ibm.com/publications/design-of-ion-implanted-mosfets-with-very-small-physical-dimensions",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c35211bc3eb62616",
+    "citation": "Frontiers | Listening to the Shepard-Risset Glissando: the Relationship between Emotional Response, Disruption of Equilibrium, and Personality",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00300/full",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c37b7c4e42a785c5",
@@ -630,6 +665,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c843a0bbadeaa811",
+    "citation": "A Scoping Review of Flow Research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9022035/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c85171f018c02abc",
     "citation": "Markowitz, H. M. (1990). Foundations of Portfolio Theory. Nobel Prize lecture.",
     "url": "https://www.nobelprize.org/uploads/2018/06/markowitz-lecture.pdf#page=1",
@@ -642,6 +684,13 @@
     "url": "https://en.wikipedia.org/wiki/Third-person_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c879b993f4bb1321",
+    "citation": "Cautioning Health-Care Professionals: Bereaved Persons Are Misguided Through the Stages of Grief",
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/0030222817691870#page=1",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c88e3f91bf51e7df",
@@ -697,7 +746,7 @@
     "citation": "Zimmer, B. \"'Frequency illusion' in the OED,\" Language Log. — Zwicky's 2005 coinage and the OED's 2019 addition.",
     "url": "https://languagelog.ldc.upenn.edu/nll/?p=42180",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c9caa0aff419d209",
@@ -868,6 +917,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-cba0ea2aa03667e5",
+    "citation": "The Rashomon Effect: When Ethnographers Disagree",
+    "url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/aa.1988.90.1.02a00050",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-cbb10878e0ccd362",
     "citation": "The Gettier Problem, Internet Encyclopedia of Philosophy. — the traditional JTB account of knowledge, the requirement that a justified belief be well supported rather than a lucky guess, and Gettier's 1963 counterexamples refuting the sufficiency of JTB.",
     "url": "https://iep.utm.edu/gettier/",
@@ -915,6 +971,13 @@
     "url": "https://en.wikipedia.org/wiki/Slippery_slope",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cc2e0f936bc9e965",
+    "citation": "Judgment under Uncertainty: Heuristics and Biases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17835457/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cc444aca78f53de8",
@@ -966,6 +1029,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-cd1de2ddde2252bc",
+    "citation": "Nelson, Reed & Walling (1976). Pictorial Superiority Effect.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1003125/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-cd237176574e3598",
     "citation": "Ćwiek et al., 'The bouba/kiki effect is robust across cultures and writing systems,' Philosophical Transactions of the Royal Society B (2022). — the cross-cultural sound-symbolism challenge to strict arbitrariness.",
     "url": "https://royalsocietypublishing.org/doi/10.1098/rstb.2020.0390",
@@ -1001,10 +1071,24 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-cd50d7398e41f0af",
+    "citation": "Availability: A heuristic for judging frequency and probability",
+    "url": "https://www.sciencedirect.com/science/article/pii/0010028573900339",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-cd71d97766f930b1",
     "citation": "American Chemical Society. Deciphering the Genetic Code. Historical context of sequence and protein synthesis.",
     "url": "https://www.acs.org/education/whatischemistry/landmarks/geneticcode.html",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-cd96dc4375568704",
+    "citation": "Aronson, Willerman & Floyd (1966). The Effect of a Pratfall on Increasing Interpersonal Attractiveness.",
+    "url": "https://link.springer.com/content/pdf/10.3758/BF03342263.pdf#page=1",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {
@@ -1027,6 +1111,13 @@
     "url": "https://en.wikipedia.org/wiki/Oxygen%E2%80%93hemoglobin_dissociation_curve",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cde15919b986eecb",
+    "citation": "Miller & Sanjurjo (2018). Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers.",
+    "url": "https://marketing.wharton.upenn.edu/wp-content/uploads/2018/11/Paper-Joshua-Miller.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cdfc9146ea0fa8ac",
@@ -1153,6 +1244,13 @@
     "url": "https://plato.stanford.edu/entries/logical-empiricism/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cfa84859e514e85f",
+    "citation": "Confidence, not consistency, characterizes flashbulb memories.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12930476/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cfab6af4c767685e",

@@ -7,11 +7,14 @@
     "The law of the first wavefront"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "When similar sounds arrive with small delays from different directions, spatial perception may be dominated by the earlier arrival.",
   "origin": {
     "year": 1949,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Acoustic review distinguishes fusion, localization dominance and discrimination suppression. The time windows depend on signal properties, room and listener."
   },
   "sourceIds": [
+    "src-5ba6d78310754a50",
     "src-e4f1b9857f2bdb53",
     "src-370002032b675a9d"
   ],

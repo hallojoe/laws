@@ -633,10 +633,10 @@
   },
   {
     "id": "rel-759742584d089b96",
-    "from": "law-829",
-    "to": "law-827",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-827",
+    "to": "law-829",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "metamerism",
@@ -644,7 +644,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-846fbe123ddd0dd7",
+      "src-11911d08c722d382"
+    ],
+    "rationale": "Different spectra can generate similar cone signals under specified viewing conditions and therefore match in perceived color. The mapping from spectra to receptor responses explains the possibility, not every observer-specific match."
   },
   {
     "id": "rel-75a8b923ffa485a5",
@@ -1130,8 +1134,8 @@
     "id": "rel-7a8c1ebf6117b889",
     "from": "law-825",
     "to": "law-828",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "simultaneous-contrast",
@@ -1139,7 +1143,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-f695afd1a4113df8",
+      "src-846fbe123ddd0dd7"
+    ],
+    "rationale": "Cone-opponent pathways provide a physiological context for color contrast; simultaneous brightness contrast additionally involves spatial and luminance processing. Do not equate color opponency with the full contrast mechanism."
   },
   {
     "id": "rel-7a930dfa5af466bc",

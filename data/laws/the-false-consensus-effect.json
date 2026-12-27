@@ -6,12 +6,15 @@
     "False consensus bias",
     "The consensus bias"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "group-decisions"
+  ],
   "statement": "People may overestimate how widely other people share their own choices, attitudes or beliefs.",
   "origin": {
     "year": 1977,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Ross and colleagues document projection of personal responses onto estimates of others; estimates may also reflect actual shared environments and preferences."
   },
   "sourceIds": [
+    "src-b9d10471a4de5d08",
     "src-356717be960f0e64",
     "src-08cedfb16f3daa67"
   ],

@@ -1801,21 +1801,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-8fd09155b968b81b",
-    "from": "law-875",
-    "to": "law-872",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "kohlbergs-stages-of-moral-development",
-        "toSlug": "piagets-stages-of-cognitive-development",
-        "kind": "cause"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-8fdb34e44b1dd38a",
     "from": "law-093",
     "to": "law-426",

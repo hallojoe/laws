@@ -4,11 +4,14 @@
   "name": "The Hawthorne Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "feedback"
+  ],
   "statement": "Behavior may change when people know they are being studied, but the original industrial evidence is ambiguous.",
   "origin": {
     "year": 1958,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Systematic review finds research participation can affect behavior, but definitions, mechanisms and effect sizes differ; observation does not reliably improve output."
   },
   "sourceIds": [
+    "src-84005342e217fc22",
     "src-198239c18201c31b",
     "src-077e1b14a606af5e",
     "src-57ac7ab37beb20c1"

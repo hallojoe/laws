@@ -7,11 +7,14 @@
     "Critical bandwidth"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "attention"
+  ],
   "statement": "Auditory frequency selectivity means frequency components near one another can interact strongly within overlapping auditory filters.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Auditory-filter models describe frequency selectivity and masking. Filter width varies with frequency and level; critical bands are not fixed nonoverlapping physical partitions."
   },
   "sourceIds": [
+    "src-a172b663429e94bd",
     "src-8da33d3bd873b815",
     "src-e9872831aa5accc3"
   ],

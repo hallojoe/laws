@@ -6,12 +6,15 @@
     "Foot in the door",
     "The FITD technique"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "decision-making"
+  ],
   "statement": "Agreement to an initial small request can sometimes affect willingness to consider a related later request.",
   "origin": {
     "year": 1966,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Burger's review discusses several processes behind sequential-request compliance. Effects vary by initial behavior, later request and context."
   },
   "sourceIds": [
+    "src-681070dea091d1d3",
     "src-1c27259d3811c5bf",
     "src-579e6a36b16bcf08"
   ],

@@ -1656,6 +1656,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-6ba7be6513acd1b9",
+    "name": "Robert A. Koelling",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-6bb34eada63dae6b",
     "name": "Persi Diaconis and Frederick Mosteller",
     "kind": "attribution-label",
@@ -2088,6 +2094,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-860172f4e3bb871a",
+    "name": "Mark Lepper",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-860f07d462762e5a",
     "name": "Max Zorn",
     "kind": "attribution-label",
@@ -2496,6 +2508,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-a66b9f23242aa8aa",
+    "name": "Lee Ross",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-a6bdfc4c2d3adf52",
     "name": "Thomas Gresham",
     "kind": "attribution-label",
@@ -2578,6 +2596,12 @@
     "name": "Hans Moravec",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-ac8dd0004617fc18",
+    "name": "Douglas L. Nelson",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-acd93b681646f8d2",
@@ -2788,6 +2812,12 @@
     "name": "Philip W. Anderson",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-b8013b9aa6af48f1",
+    "name": "Michael Hubbard",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-b86ad4507b91b47e",
@@ -3360,6 +3390,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-d941236979958dca",
+    "name": "John R. Walling",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-d99a321a186a4a78",
     "name": "Melvin Lerner",
     "kind": "attribution-label",
@@ -3376,6 +3412,12 @@
     "name": "Thomas Johann Seebeck",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-da10e230575821d1",
+    "name": "Valerie S. Reed",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-dad6136bfdde1421",

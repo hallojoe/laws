@@ -7,12 +7,15 @@
     "Overprecision",
     "The overconfidence bias"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "decision-making"
+  ],
   "statement": "Confidence can exceed accuracy, but overestimation, overplacement and overprecision are distinct forms of miscalibration.",
   "origin": {
     "year": 1960,
@@ -21,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Moore and Healy distinguish overestimation, overplacement and overprecision; underconfidence in one measure can coexist with overconfidence in another."
   },
   "sourceIds": [
+    "src-07bc24f468e62b3e",
     "src-a45434205d320116",
     "src-6a328c752d614f67"
   ],

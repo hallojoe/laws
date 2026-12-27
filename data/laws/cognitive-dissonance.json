@@ -3,12 +3,15 @@
   "slug": "cognitive-dissonance",
   "name": "Cognitive Dissonance",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "decision-making"
+  ],
   "statement": "Inconsistency between important beliefs, commitments and actions can create discomfort and motivate adjustment.",
   "origin": {
     "year": 1957,
@@ -22,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Forced-compliance experiments support attitude adjustment under particular conditions. Discomfort is not directly demonstrated by every change in attitude and competing accounts are possible."
   },
   "sourceIds": [
-    "src-511476070ddadbed",
-    "src-4550bcee3fad6918"
+    "src-4550bcee3fad6918",
+    "src-511476070ddadbed"
   ],
   "externalLinks": [
     {

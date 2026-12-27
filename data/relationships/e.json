@@ -69,15 +69,24 @@
     "from": "law-714",
     "to": "law-840",
     "type": "related_to",
-    "reviewStatus": "imported",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "groupthink",
         "toSlug": "the-asch-conformity-experiments",
         "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-asch-conformity-experiments",
+        "toSlug": "groupthink",
+        "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-72e6e340f6ead46c",
+      "src-b936e31853837dda"
+    ],
+    "rationale": "Asch-style experiments demonstrate pressure toward public conformity; groupthink is a broader proposed group decision process with antecedents beyond conformity. A line-judgment result does not establish groupthink in real teams."
   },
   {
     "id": "rel-e1069fc19a626a47",
@@ -123,8 +132,8 @@
     "id": "rel-e12bc14d1ba95813",
     "from": "law-820",
     "to": "law-827",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "additive-color",
@@ -132,7 +141,10 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-846fbe123ddd0dd7"
+    ],
+    "rationale": "Additive mixing of light can match colors because typical photopic vision samples light through three cone classes. An engineering mixing model and biological sampling are related, not cause and effect."
   },
   {
     "id": "rel-e15f962f0a3caf69",

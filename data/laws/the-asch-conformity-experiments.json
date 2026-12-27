@@ -7,11 +7,14 @@
     "Asch line experiments"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "conformity",
+    "group-decisions"
+  ],
   "statement": "Asch's line-judgment studies demonstrated that unanimous group judgments can influence some individuals' public answers.",
   "origin": {
     "year": 1951,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Meta-analysis of Asch-style line judgments finds variation across cultures and study contexts. These experiments show conditional public conformity, not universal obedience."
   },
   "sourceIds": [
+    "src-72e6e340f6ead46c",
     "src-15b90079a52f468f",
     "src-4232ae82d94dc540"
   ],

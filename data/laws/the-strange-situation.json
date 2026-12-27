@@ -7,11 +7,14 @@
     "Strange Situation procedure"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "measurement"
+  ],
   "statement": "The Strange Situation is a standardized observational assessment of infant-caregiver attachment behavior under specified conditions.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Ainsworth and Bell document a specified observational procedure. Classification depends on trained interpretation and context; it does not determine a child's future or diagnose caregivers."
   },
   "sourceIds": [
+    "src-56dbedc30295685b",
     "src-a6d0a9c8b0360cb6",
     "src-0ede7df4fbef7736",
     "src-7aec505107d677c7"

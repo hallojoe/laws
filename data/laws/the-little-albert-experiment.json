@@ -7,11 +7,14 @@
     "Watson and Rayner's conditioning of fear"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "critical-thinking"
+  ],
   "statement": "Watson and Rayner's historical study attempted to demonstrate learned fear through conditioning in an infant.",
   "origin": {
     "year": 1920,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Historical reconstruction highlights methodological and documentation limitations of this single-infant study; it cannot establish enduring phobias or justify replicating its ethically unacceptable procedure."
   },
   "sourceIds": [
+    "src-ef97b9475ae3c083",
     "src-f4ead5792284b8ff",
     "src-46dd75570bbefbd9"
   ],
@@ -66,7 +71,8 @@
   ],
   "limitations": [
     "A single historical case with questionable measurement cannot establish universality or long-term effects.",
-    "Its methods are ethically unacceptable by contemporary standards."
+    "Its methods are ethically unacceptable by contemporary standards.",
+    "Historical reconstruction highlights methodological and documentation limitations of this single-infant study; it cannot establish enduring phobias or justify replicating its ethically unacceptable procedure."
   ],
   "applications": [
     "Teach conditioning separately from harmful historical procedures and emphasize ethical research design."

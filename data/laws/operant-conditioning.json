@@ -6,12 +6,15 @@
     "Instrumental conditioning",
     "Skinnerian conditioning"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "feedback"
+  ],
   "statement": "The consequences of an action can influence the probability of that action in similar contexts.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The APA definition emphasizes changes in behavior as a function of its consequences; whether an outcome reinforces behavior depends on demonstrated response changes."
   },
   "sourceIds": [
+    "src-b8a8a9b2df955edf",
     "src-04a4669d53bcc483",
     "src-b9b7d9a3f0754c0d"
   ],

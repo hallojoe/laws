@@ -80,21 +80,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-f1287923dd700bc5",
-    "from": "law-836",
-    "to": "law-835",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "classical-conditioning",
-        "toSlug": "the-little-albert-experiment",
-        "kind": "consequence"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-f1331dfd7be9ebc3",
     "from": "law-943",
     "to": "law-946",
@@ -749,21 +734,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-f6c0f6e643bac528",
-    "from": "law-822",
-    "to": "law-824",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "complementary-colors",
-        "toSlug": "the-afterimage",
-        "kind": "consequence"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-f70a48cf0840c489",
     "from": "law-867",
     "to": "law-868",
@@ -899,21 +869,6 @@
         "fromSlug": "the-kondo-effect",
         "toSlug": "the-hall-effect",
         "kind": "kindred"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
-    "id": "rel-f7ede9bb8cb44935",
-    "from": "law-778",
-    "to": "law-771",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "the-critical-band",
-        "toSlug": "consonance-and-dissonance",
-        "kind": "cause"
       }
     ],
     "sourceIds": []
@@ -1511,15 +1466,24 @@
     "from": "law-872",
     "to": "law-875",
     "type": "related_to",
-    "reviewStatus": "imported",
+    "reviewStatus": "draft",
     "legacyEdges": [
+      {
+        "fromSlug": "kohlbergs-stages-of-moral-development",
+        "toSlug": "piagets-stages-of-cognitive-development",
+        "kind": "cause"
+      },
       {
         "fromSlug": "piagets-stages-of-cognitive-development",
         "toSlug": "kohlbergs-stages-of-moral-development",
         "kind": "kindred"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-89647049fc9f78b7",
+      "src-f1b3b1d42a78dbf3"
+    ],
+    "rationale": "Kohlberg extended a developmental approach to moral reasoning influenced by Piaget; the frameworks describe different kinds of reasoning and neither stages sequence entails the other."
   },
   {
     "id": "rel-fd14b7e7edfd9f39",

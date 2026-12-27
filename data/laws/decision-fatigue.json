@@ -6,12 +6,15 @@
     "Decision-making fatigue",
     "Choice depletion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "motivation"
+  ],
   "statement": "Repeated demanding decisions may influence later judgments, but a universal depletion mechanism is not established.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "A simulation critique of the parole-order study shows that scheduling and case-duration assumptions can exaggerate its apparent effect. No universal finite decision resource is established."
   },
   "sourceIds": [
+    "src-6cbedf2b5a580130",
     "src-c1db2e28d227587a",
     "src-cd9ab48885a61256",
     "src-4a957311fff281fd",
@@ -68,7 +73,8 @@
   ],
   "limitations": [
     "Research on ego depletion and decision fatigue is mixed, with heterogeneous methods.",
-    "Order effects can be confounded by scheduling or case difficulty; avoid diagnosing people from timing."
+    "Order effects can be confounded by scheduling or case difficulty; avoid diagnosing people from timing.",
+    "A simulation critique of the parole-order study shows that scheduling and case-duration assumptions can exaggerate its apparent effect. No universal finite decision resource is established."
   ],
   "applications": [
     "Reduce avoidable choice burden and evaluate important decisions with consistent criteria."

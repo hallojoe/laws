@@ -238,6 +238,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-32b41d494616a30b",
+    "citation": "Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes - Psychological Science - APS",
+    "url": "https://www.psychologicalscience.org/journals/psychological-science/0956797618761661/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-32b97649124053ff",
     "citation": "Personal Identity, Internet Encyclopedia of Philosophy. — personal identity as the conditions for the survival of persons, numerical versus qualitative identity, psychological continuity, the bodily and somatic criteria, the simple view, teletransportation, and the claim that identity is not what matters in survival.",
     "url": "https://iep.utm.edu/person-i/",
@@ -250,6 +257,13 @@
     "url": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-3311e71b1d32a213",
+    "citation": "Michalski. Tools for assessing needs and impacts. ICCROM, Conservation Science, p. 29 (tool bias discussion).",
+    "url": "https://www.iccrom.org/sites/default/files/2017-12/conservation_science.pdf#page=29",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-332228c93f7fb477",
@@ -383,6 +397,13 @@
     "url": "https://edu.rsc.org/opinion/five-ideas-in-chemical-education-that-must-die-le-chateliers-principle/2010035.article",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-340ad85bcb84cecc",
+    "citation": "The Curse of Knowledge in Economic Settings: An Experimental Analysis",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/261651",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-340c375105fac1a3",
@@ -558,6 +579,13 @@
     "url": "https://en.wikipedia.org/wiki/The_dose_makes_the_poison",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-366fbffa492fe3b4",
+    "citation": "Simons & Chabris (1999). Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events.",
+    "url": "https://chabris.com/Simons1999.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-36f27ee980f90a1b",
@@ -812,6 +840,20 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-392c6ce81c6c808a",
+    "citation": "Yerkes-Dodson: A Law for all Seasons",
+    "url": "https://journals.sagepub.com/doi/10.1177/0959354394044004",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-392ec934992bff4b",
+    "citation": "phi phenomenon – APA Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/phi-phenomenon",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-394d665bb82e01c5",
     "citation": "False dilemma, Wikipedia. — the definition and alternate names, the true-versus-false dichotomy distinction via contradictories and contraries, and the black-and-white-thinking connection.",
     "url": "https://en.wikipedia.org/wiki/False_dilemma",
@@ -844,7 +886,7 @@
     "citation": "Hafer & Begue, \"Experimental research on just-world theory: Problems, developments, and future challenges,\" Psychological Bulletin (2005). — the review of the evidence and its caveats.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15631556/",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-39dc48fd207edcdf",
@@ -908,6 +950,27 @@
     "url": "https://ncse.ngo/ncse-and-gish-gallop-los-angeles-times",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-3ade5c60735f1c01",
+    "citation": "Buehler, Griffin & Ross (1994). Exploring the Planning Fallacy: Why People Underestimate Their Task Completion Times.",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/67_J_Personality_and_Social_Psychology_366%2C_1994.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-3aff10af6a9719a0",
+    "citation": "Teacher expectations and self-fulfilling prophecies: knowns and unknowns, resolved and unresolved controversies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15869379/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-3b02fdf66ccfca5c",
+    "citation": "Erikson’s eight stages of psychosocial development – APA Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/eriksons-eight-stages-of-psychosocial-development",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-3b226515c80ce123",

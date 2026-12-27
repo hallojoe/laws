@@ -7,11 +7,14 @@
     "Aronson's pratfall"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "expectations"
+  ],
   "statement": "A minor mistake can sometimes increase likability of someone already viewed as highly capable, but can also reduce it.",
   "origin": {
     "year": 1966,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
+    "type": "empirical-research",
     "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "legacyClassification": "Empirical",
+    "notes": "Aronson and colleagues' original experiment found interaction with perceived competence. Broad independent replication and applicability outside that task remain to be established."
   },
   "sourceIds": [
+    "src-cd96dc4375568704",
     "src-d89804a4fb82ed7a",
     "src-eb8670e22f3ea4cc",
     "src-20b66ffca9ac71b5"
@@ -67,7 +72,8 @@
   ],
   "limitations": [
     "Effects depend on existing impressions, culture, severity and context; some mistakes cause real harm.",
-    "Historical findings do not establish that deliberately making errors increases likability."
+    "Historical findings do not establish that deliberately making errors increases likability.",
+    "Aronson and colleagues' original experiment found interaction with perceived competence. Broad independent replication and applicability outside that task remain to be established."
   ],
   "applications": [
     "Evaluate competence and ordinary human imperfection separately; address actual mistakes responsibly."

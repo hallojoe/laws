@@ -7,11 +7,14 @@
     "McCollough aftereffect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Exposure to particular color-orientation combinations can produce orientation-contingent color aftereffects.",
   "origin": {
     "year": 1965,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "McCollough's experimental report establishes orientation-contingent color adaptation under specific stimuli; duration differs with induction and viewing conditions."
   },
   "sourceIds": [
+    "src-4f202bc179b3390b",
     "src-68eab5756d3f272b",
     "src-27099c074b544b1d"
   ],

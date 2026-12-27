@@ -14,6 +14,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b059dd0ee77ca7a0",
+    "citation": "The abilene paradox: The management of agreement",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0090261674900059",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b059e77b9260c8d5",
     "citation": "Trolley problem, Wikipedia. — the switch and footbridge cases and the Foot and Thomson attributions.",
     "url": "https://en.wikipedia.org/wiki/Trolley_problem",
@@ -462,6 +469,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b60d1aa791341cd4",
+    "citation": "Learned Helplessness at Fifty: Insights from Neuroscience",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b60dadb6480b42f0",
     "citation": "Gould, 'Is uniformitarianism necessary?,' American Journal of Science 263 (1965): 223-228. — the methodological versus substantive distinction.",
     "url": "https://ajsonline.org/article/61297-is-uniformitarianism-necessary",
@@ -516,6 +530,13 @@
     "url": "https://en.wikipedia.org/wiki/Magnus_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b6cc239b716a9caf",
+    "citation": "BEHAVIORAL STUDY OF OBEDIENCE.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14049516/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b71ec6bf20328aad",
@@ -644,6 +665,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b8a8a9b2df955edf",
+    "citation": "APA Dictionary of Psychology: Operant conditioning.",
+    "url": "https://dictionary.apa.org/operant-conditioning",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b8bda65ef04060a4",
     "citation": "Jeans, J. H. (1902). \"The Stability of a Spherical Nebula.\" Philosophical Transactions of the Royal Society A 199, p. 1.",
     "url": "https://doi.org/10.1098/rsta.1902.0012",
@@ -749,6 +777,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b9d10471a4de5d08",
+    "citation": "Ross, Greene & House (1977). The False Consensus Effect: An Egocentric Bias in Social Perception and Attribution Processes.",
+    "url": "https://www.sciencedirect.com/science/article/pii/002210317790049X",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b9da83fe7270a551",
     "citation": "Endothelial glycocalyx: Role in body fluid homeostasis and fluid management (2018). Revised Starling principle and local oncotic gradient.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6341886/",
@@ -845,6 +880,13 @@
     "url": "https://en.wikipedia.org/wiki/Conspicuous_consumption",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bb5e6a93ad557e53",
+    "citation": "Karau & Williams (1993). Social Loafing: A Meta-Analytic Review and Theoretical Integration.",
+    "url": "https://www.psych.purdue.edu/~willia55/392F-%2706/KarauWilliamsMetaAnalysisJPSP.pdf#page=1",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-bbcf183c15b0a58e",
@@ -987,6 +1029,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-bd26f6d519370211",
+    "citation": "Is there a universal positivity bias in attributions? A meta-analytic review of individual, developmental, and cultural differences in the self-serving attributional bias.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15367078/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-bd6be115a789b883",
     "citation": "Raft (algorithm), Wikipedia. — the authorship, design goals, roles/terms/election mechanics, the non-Byzantine limitation, and production adopters.",
     "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
@@ -1033,6 +1082,13 @@
     "citation": "Balassa, B. (1964). The Purchasing-Power Parity Doctrine: A Reappraisal. Journal of Political Economy, 72(6), 584–596.",
     "url": "https://www.journals.uchicago.edu/doi/10.1086/258965",
     "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-be0ab3f2015737ec",
+    "citation": "The truth about the truth: a meta-analytic review of the truth effect.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20023210/",
+    "type": "secondary",
     "reviewStatus": "draft"
   },
   {

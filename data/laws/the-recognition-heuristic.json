@@ -4,11 +4,14 @@
   "name": "The Recognition Heuristic",
   "aliases": [],
   "type": "heuristic",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "uncertainty"
+  ],
   "statement": "When one option is recognized and another is not, recognition can serve as a cue in certain uncertain comparisons.",
   "origin": {
     "year": 1999,
@@ -17,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Research review specifies when recognition predicts a criterion and distinguishes recognition from other knowledge. It is an adaptive cue only in suitable environments."
   },
   "sourceIds": [
-    "src-61495233ca8ccc1d",
-    "src-6543638432dacb7e"
+    "src-6543638432dacb7e",
+    "src-61495233ca8ccc1d"
   ],
   "externalLinks": [
     {

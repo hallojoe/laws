@@ -6,12 +6,15 @@
     "The change-detection failure",
     "Change detection blindness"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "People can miss substantial changes between views when attention is directed elsewhere or continuity is interrupted.",
   "origin": {
     "year": 1997,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Experimental reviews document failures to notice changes across disrupted views; magnitude depends on attention, scene and the kind of change."
   },
   "sourceIds": [
+    "src-89ca46c76ccb9002",
     "src-e0742d337b0c2a7d",
     "src-07b77f001bbd54ea"
   ],

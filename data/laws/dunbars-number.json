@@ -5,12 +5,15 @@
   "aliases": [
     "The rule of 150"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "coordination",
+    "human-behavior"
+  ],
   "statement": "Human relationship networks face time and social-cognitive constraints; 150 is a debated estimate, not a fixed limit.",
   "origin": {
     "year": 1992,
@@ -24,15 +27,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "A comparative reanalysis yields very broad estimates, undermining the precision of the popular 150-person cap. Social time constraints are not a fixed cognitive headcount."
   },
   "sourceIds": [
+    "src-16b935089f137e89",
     "src-42e8194025ded0ba",
     "src-8a1d7382e1f13b64",
-    "src-d76d771a66e579ac",
-    "src-16b935089f137e89"
+    "src-d76d771a66e579ac"
   ],
   "externalLinks": [
     {
@@ -72,7 +76,8 @@
   ],
   "limitations": [
     "Modern reanalyses show wide uncertainty around the original numerical extrapolation.",
-    "Neither brain size nor 150 establishes a universal organizational or individual capacity."
+    "Neither brain size nor 150 establishes a universal organizational or individual capacity.",
+    "A comparative reanalysis yields very broad estimates, undermining the precision of the popular 150-person cap. Social time constraints are not a fixed cognitive headcount."
   ],
   "applications": [
     "Observe actual collaboration patterns before restructuring a team around a numerical threshold."

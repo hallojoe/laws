@@ -4,11 +4,14 @@
   "name": "The Premack Principle",
   "aliases": [],
   "type": "principle",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "motivation"
+  ],
   "statement": "Under some contingencies, access to a more probable activity can reinforce a less probable activity.",
   "origin": {
     "year": 1965,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Premack's probability-based reinforcement relation is conditional on access and baseline activity probabilities; a more probable activity does not always reinforce under every contingency."
   },
   "sourceIds": [
+    "src-0feadedb4f2c8afc",
     "src-82926da5f1b549d7",
     "src-23df41882f2c6fd2",
     "src-2a1787c9fa694d07"

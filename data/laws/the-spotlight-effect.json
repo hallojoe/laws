@@ -3,12 +3,15 @@
   "slug": "the-spotlight-effect",
   "name": "The Spotlight Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "expectations"
+  ],
   "statement": "People sometimes overestimate how much others notice details of their appearance or behavior.",
   "origin": {
     "year": 2000,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experiments compare anticipated noticeability with observers' actual reports. Attention can be high in some circumstances; the bias is an average calibration pattern, not a reassurance that nobody notices."
   },
   "sourceIds": [
+    "src-151866bade0bdbc4",
     "src-50a114cca2ee198e",
     "src-361fab504c961cf2"
   ],

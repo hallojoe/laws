@@ -35,9 +35,11 @@
   },
   "evidence": {
     "type": "professional-observation",
-    "status": "unreviewed"
+    "status": "supported",
+    "notes": "Harvey's management case illustrates disagreement concealed by apparent consensus; it is a useful diagnostic pattern, not an estimate of how often groups make such choices."
   },
   "sourceIds": [
+    "src-b059dd0ee77ca7a0",
     "src-42fdcb8301072821"
   ],
   "externalLinks": [],

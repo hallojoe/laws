@@ -3,12 +3,15 @@
   "slug": "social-facilitation",
   "name": "Social Facilitation",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "group-performance",
+    "attention"
+  ],
   "statement": "The presence of others can alter performance, sometimes aiding familiar tasks while impairing difficult or unfamiliar ones.",
   "origin": {
     "year": 1898,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "A quantitative review of many studies reports different effects on speed and accuracy depending on task and presence of others; the simplified easy-versus-hard rule is a tendency."
   },
   "sourceIds": [
+    "src-da49c977793de588",
     "src-8ce702ae2d14829c",
     "src-7f98654adaba97f0",
     "src-f014d403bf0879b1"

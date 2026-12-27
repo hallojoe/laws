@@ -4,11 +4,14 @@
   "name": "The Representativeness Heuristic",
   "aliases": [],
   "type": "heuristic",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "critical-thinking"
+  ],
   "statement": "People may estimate category membership or probability by similarity to a prototype rather than by relevant statistical evidence.",
   "origin": {
     "year": 1974,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The classic heuristics research distinguishes similarity-based judgment from statistical probability. Similarity can be informative, but not a sufficient replacement for base rates."
   },
   "sourceIds": [
+    "src-cc2e0f936bc9e965",
     "src-55ce995b1d808285",
     "src-78678eab9b7ff34d"
   ],

@@ -1176,10 +1176,10 @@
   },
   {
     "id": "rel-b9613ade3536c358",
-    "from": "law-774",
-    "to": "law-770",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-770",
+    "to": "law-774",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-missing-fundamental",
@@ -1187,7 +1187,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-6c94df15bb5474e2",
+      "src-cdfc9146ea0fa8ac"
+    ],
+    "rationale": "A harmonic-series relationship among present components can support a pitch percept associated with an absent fundamental. The mathematical series is not a physical tone created in the stimulus."
   },
   {
     "id": "rel-b961e3d7636a09b9",
@@ -1863,10 +1867,10 @@
   },
   {
     "id": "rel-bebdac2a621fa4ec",
-    "from": "law-883",
-    "to": "law-098",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-098",
+    "to": "law-883",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "cognitive-load-theory",
@@ -1874,22 +1878,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
-  },
-  {
-    "id": "rel-bee964547c7f64ba",
-    "from": "law-828",
-    "to": "law-824",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "the-opponent-process-theory",
-        "toSlug": "the-afterimage",
-        "kind": "consequence"
-      }
+    "sourceIds": [
+      "src-ebb6b2f707d1874f",
+      "src-595780b8694305f3"
     ],
-    "sourceIds": []
+    "rationale": "Working-memory limits motivate instructional cognitive-load models; Miller’s item-span observation is not a universal capacity parameter or deduction of cognitive-load theory."
   },
   {
     "id": "rel-bef7e7443242d672",

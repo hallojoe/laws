@@ -4,7 +4,7 @@
   "name": "The Ringelmann Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology",
     "management"
@@ -27,15 +27,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Average productivity can decline with team size because contributions require coordination and motivation; the phenomenon is not a fixed group-size coefficient."
   },
   "sourceIds": [
+    "src-6e13290c74c45fc6",
     "src-0e4b380714689d35",
     "src-84263a32f8ea2aac",
-    "src-40344a0b237ae561",
-    "src-6e13290c74c45fc6"
+    "src-40344a0b237ae561"
   ],
   "externalLinks": [
     {

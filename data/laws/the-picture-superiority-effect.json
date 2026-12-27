@@ -7,24 +7,43 @@
     "The image-memory advantage"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "attention"
+  ],
   "statement": "Pictures are often remembered better than equivalent words in particular recognition and recall tasks.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
-    "attributionStatus": "unknown",
-    "contributors": []
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-ac8dd0004617fc18",
+        "role": "studied-by"
+      },
+      {
+        "personId": "person-da10e230575821d1",
+        "role": "studied-by"
+      },
+      {
+        "personId": "person-d941236979958dca",
+        "role": "studied-by"
+      }
+    ],
+    "notes": "1976 refers to the cited experiment documenting boundary conditions, not the earliest observation; pictorial-memory research predates it."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Nelson, Reed and Walling found picture-recognition advantages could disappear or reverse with visually similar items. Choosing images should depend on learning content and task."
   },
   "sourceIds": [
+    "src-cd1de2ddde2252bc",
     "src-77881013386efe29",
     "src-9e6ab07a4681db5c"
   ],
@@ -66,7 +85,8 @@
   ],
   "limitations": [
     "Complex or decorative images can distract or mislead; abstract concepts may require text and explanation.",
-    "Recognition and recall outcomes differ, and equivalent informational content is difficult to ensure."
+    "Recognition and recall outcomes differ, and equivalent informational content is difficult to ensure.",
+    "Nelson, Reed and Walling found picture-recognition advantages could disappear or reverse with visually similar items. Choosing images should depend on learning content and task."
   ],
   "applications": [
     "Choose informative visuals and accessible text according to the learning goal."
