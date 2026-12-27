@@ -567,7 +567,7 @@ with sync_playwright() as p:
  assert page.locator("#domain").input_value()=="mathematics"
  page.screenshot(path="site-screenshots/mathematics/library.png")
  for record in mathematics:
-  if not record.get("visualizationId","").startswith("mathematics-"): continue
+  if not (record.get("visualizationId") or "").startswith("mathematics-"): continue
   slug=record["slug"]
   page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
   page.get_by_role("heading",name="What it means",exact=True).wait_for()
