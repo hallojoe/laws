@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "An ATP-powered pump drives sodium out of the cell and potassium in, three for two, building the gradients life runs on.",
+  "statement": "The sodium–potassium ATPase normally uses one ATP per cycle to export three sodium ions and import two potassium ions across the cell membrane.",
   "origin": {
     "year": 1957,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a5c198949e3a06ea",
-    "src-4d20ebb282960be0"
+    "src-4d20ebb282960be0",
+    "src-3e53e0487b7098c3",
+    "src-0a82e2ea094a1853"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sodium-potassium-pump/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This membrane protein establishes and helps maintain electrochemical sodium and potassium gradients that influence resting voltage, transport of other substances and cell volume. Each cycle exports one more positive charge than it imports, giving an electrogenic contribution; fast action potentials depend primarily on ion channels.",
+  "mechanism": [
+    "ATP hydrolysis and phosphorylation-dependent conformational changes permit alternating access and ion binding on opposite membrane sides.",
+    "The usual cycle transports three Na⁺ outward and two K⁺ inward, maintaining gradients against passive leaks and other transport processes."
+  ],
+  "examples": [
+    {
+      "title": "Bookkeeping example",
+      "description": "Across four completed ideal pump cycles, 12 sodium ions are exported, 8 potassium ions imported and 4 ATP molecules hydrolysed, with net transfer of four positive charges outward."
+    },
+    {
+      "title": "Distinct processes",
+      "description": "A neuronal action potential involves rapid passive ionic currents through gated channels; the ATPase helps maintain the gradients that allow repeated activity rather than generating each spike directly."
+    }
+  ],
+  "limitations": [
+    "Actual rates depend on substrate availability, isoform, regulation, membrane environment and metabolic state.",
+    "The cycle accounting does not predict actual concentrations, membrane voltage, electrolyte status or changes from medications; no clinical intervention is implied."
+  ],
+  "applications": [
+    "Explain stoichiometric active transport and distinguish pump-maintained gradients from channel currents."
+  ],
+  "questions": [
+    "Why is the net charge movement not zero if ions of like charge travel in opposite directions?"
+  ],
+  "formula": {
+    "notation": "3 Na⁺_in + 2 K⁺_out + ATP → 3 Na⁺_out + 2 K⁺_in + ADP + P_i",
+    "description": "Standard ideal transport stoichiometry per completed ATPase cycle; proton and reaction details omitted."
+  },
+  "visualizationId": "medicine-the-sodium-potassium-pump"
 }

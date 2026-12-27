@@ -13,7 +13,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "An organ's uptake of a substance equals blood flow times the difference in its arterial and venous concentrations.",
+  "statement": "For a steady-flow control volume, the net uptake of a conserved substance equals flow multiplied by the difference between inflowing and outflowing concentrations when storage is negligible.",
   "origin": {
     "year": 1870,
     "yearPrecision": "reported",
@@ -26,13 +26,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7b8948a95064e347",
-    "src-4be1b486569d21a0"
+    "src-4be1b486569d21a0",
+    "src-cb4ddbc4c5b0bda0",
+    "src-4010b25665b2744f"
   ],
   "externalLinks": [
     {
@@ -52,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fick-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Applied to the circulation, the Fick principle relates tissue oxygen consumption to blood flow and the arterial–venous oxygen content difference, provided appropriate steady-state and sampling assumptions hold. The equation represents mass balance, not diffusion across a membrane or an automatically reliable clinical measurement.",
+  "mechanism": [
+    "Inflow transports a quantity Q times the inflowing concentration per unit time.",
+    "Outflow carries Q times the outflowing concentration; at steady state the difference equals net local uptake when other sources or sinks are absent."
+  ],
+  "examples": [
+    {
+      "title": "Abstract mass balance",
+      "description": "For flow 5 volume units per time unit and input and output concentrations of 20 and 15 quantity units per volume, modeled uptake is 25 quantity units per time."
+    },
+    {
+      "title": "Zero concentration difference",
+      "description": "At the same flow, equal input and output concentrations imply zero net uptake in the ideal steady-state balance, though exchange in opposite directions may still occur."
+    }
+  ],
+  "limitations": [
+    "Measured oxygen content is not the same as partial pressure or saturation; clinical cardiac-output estimation requires appropriate measurements and conditions.",
+    "Unsteady storage, shunts, mismatched sampling or additional inflows complicate mass balance; the model is not a patient cardiac-output calculator."
+  ],
+  "applications": [
+    "Use units and control-volume balances to understand the Fick measurement principle and distinguish it from Fick's diffusion laws."
+  ],
+  "questions": [
+    "If flow doubles while the concentration difference halves, what happens to net uptake under these assumptions?"
+  ],
+  "formula": {
+    "notation": "U=Q(C_in−C_out)",
+    "description": "Steady one-inlet one-outlet net uptake; use consistent concentration and flow units."
+  },
+  "visualizationId": "medicine-the-fick-principle"
 }

@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "The more the heart fills, the harder it contracts, so it ejects what it receives.",
+  "statement": "Within an appropriate physiological range and at comparable other loading and contractile conditions, increased ventricular filling can increase the force of contraction and stroke volume through length-dependent cardiac muscle activation.",
   "origin": {
     "year": 1918,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2f97f863cb0692d9",
-    "src-28906463b5feade5"
+    "src-28906463b5feade5",
+    "src-4010b25665b2744f"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-frank-starling-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Frank–Starling mechanism helps match cardiac output to changing venous return and coordinate the output of the ventricles. It reflects length-dependent activation and changes in sarcomere mechanics rather than unlimited increases in contractility; stroke volume also depends on afterload, heart rate and contractile state.",
+  "mechanism": [
+    "Increased filling stretches myocardial fibres and changes sarcomere conditions and sensitivity to calcium, affecting the force developed during contraction.",
+    "At a comparable contractile state and afterload, greater initial filling can increase ejected volume over part of the ventricular function relationship."
+  ],
+  "examples": [
+    {
+      "title": "Relative curve",
+      "description": "A toy saturating curve y=x/(1+x) gives normalized output 0.5 at filling index 1 and 0.667 at index 2, illustrating diminishing marginal response."
+    },
+    {
+      "title": "Shifted relationship",
+      "description": "Two otherwise hypothetical ventricles with different contractile states can eject different amounts at the same measured filling, so a single fixed curve is insufficient."
+    }
+  ],
+  "limitations": [
+    "The mechanism is not linear or limitless; disease, altered compliance, afterload and arrhythmia can change response.",
+    "Preload is myocardial stretch rather than simply a single pressure measurement; the educational curve is not a fluid administration, cardiac diagnosis or treatment tool."
+  ],
+  "applications": [
+    "Understand how filling and output relate under controlled assumptions and distinguish the cardiac mechanism from the microvascular Starling principle."
+  ],
+  "questions": [
+    "Why might additional filling produce little increase in stroke volume at some points of the relationship?"
+  ],
+  "formula": {
+    "notation": "y=a x/(1+x)",
+    "description": "Deliberately abstract saturating illustration at stipulated contractile parameter a; not a physiological fitting equation."
+  },
+  "visualizationId": "medicine-the-frank-starling-law"
 }

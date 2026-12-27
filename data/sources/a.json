@@ -168,6 +168,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-a17c06f66fd8551e",
+    "citation": "Hodgkin, A. L. and Huxley, A. F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. Journal of Physiology 117, 500–544. Publisher includes modern voltage convention supplement.",
+    "url": "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.1952.sp004764",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-a18b360360f66189",
     "citation": "Bateman's principle, Wikipedia. — the investment asymmetry, anisogamy, and the disputed founding study.",
     "url": "https://en.wikipedia.org/wiki/Bateman%27s_principle",
@@ -236,6 +243,13 @@
     "url": "https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_(OpenStax)/25:_Geometric_Optics/25.02:_The_Law_of_Reflection",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-a23b10a2710eb283",
+    "citation": "Park, B. H. and Vogelstein, B. Retinoblastoma—A Paradigm for Tumor-Suppressor Gene Function. Holland-Frei Cancer Medicine, 6th edition. NCBI Bookshelf.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK13944/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-a24cdc79572a1dff",

@@ -9,7 +9,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "A nerve or muscle fibre fires at full strength or not at all.",
+  "statement": "At a specified membrane region under ordinary conditions, a sufficiently depolarizing stimulus can trigger a regenerative action potential; a subthreshold stimulus does not produce a full action potential.",
   "origin": {
     "year": 1871,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-bc4931c88ff7c15a",
-    "src-9efa2a0a2fc88a20"
+    "src-9efa2a0a2fc88a20",
+    "src-3e53e0487b7098c3"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-all-or-none-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The all-or-none principle distinguishes a local regenerative spike from graded changes in membrane potential. Stronger stimulation does not simply enlarge a stereotypical spike in the same intact excitable region, although spike shape, firing rate and recruitment of multiple cells can change under different conditions.",
+  "mechanism": [
+    "Once sufficient depolarization activates voltage-dependent positive feedback, inward ionic currents can rapidly amplify the change.",
+    "Repolarizing currents, channel inactivation and refractory behavior constrain the resulting spike and subsequent excitability."
+  ],
+  "examples": [
+    {
+      "title": "Abstract threshold",
+      "description": "In a dimensionless teaching model with threshold 1, an input 0.8 evokes no model spike, while input 1.2 evokes a normalized spike of size 1."
+    },
+    {
+      "title": "Population response",
+      "description": "In a collection of motor units, recruitment of more fibres can increase total muscle force despite individual action potentials being regenerative events."
+    }
+  ],
+  "limitations": [
+    "Threshold and spike shape vary with channel state, cell type and previous activity; real excitable membranes are not ideal digital switches.",
+    "Whole nerve or muscle responses include many cells, and contraction force can be graded; this is not a stimulation setting or diagnostic electrophysiology tool."
+  ],
+  "applications": [
+    "Distinguish action-potential generation, graded potentials and summed tissue responses."
+  ],
+  "questions": [
+    "How can a stronger sensory stimulus convey more information if individual spikes have approximately stereotyped amplitudes?"
+  ],
+  "formula": {
+    "notation": "s(x)=0 if x<θ; s(x)=1 if x≥θ",
+    "description": "Dimensionless threshold teaching abstraction, not a membrane voltage or stimulation model."
+  },
+  "visualizationId": "medicine-the-all-or-none-law"
 }

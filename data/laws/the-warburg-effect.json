@@ -9,7 +9,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Most cancer cells preferentially generate energy via glycolysis and lactate production even when sufficient oxygen is available for oxidative phosphorylation.",
+  "statement": "Many cancer cells and some other proliferating cells exhibit elevated glycolytic glucose utilization and lactate production even in the presence of oxygen, a phenomenon termed aerobic glycolysis.",
   "origin": {
     "year": 1924,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a65a48a8bc8aba66",
-    "src-c9caa0aff419d209"
+    "src-c9caa0aff419d209",
+    "src-b7dc4e0e610bd8a7"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-warburg-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Warburg's observation helped establish that cancer metabolism can differ from that of many differentiated cells. Aerobic glycolysis may support biosynthesis, redox regulation and adaptation, while many cancer cells retain functional mitochondria and use oxidative metabolism; it is not the sole cause or a universal hallmark of all cancers.",
+  "mechanism": [
+    "Growth signaling and metabolic regulation can increase glucose uptake and glycolytic flux while directing intermediates to biomass formation.",
+    "Mitochondrial respiration, lactate production and other pathways can coexist, with their relative contributions shaped by cell type and environment."
+  ],
+  "examples": [
+    {
+      "title": "Metabolic coexistence",
+      "description": "A hypothetical proliferating cell may show substantial lactate production while still using oxygen and functioning mitochondria, which is not contradictory to aerobic glycolysis."
+    },
+    {
+      "title": "Non-cancer comparison",
+      "description": "Some activated immune cells also increase glycolytic metabolism during activation, illustrating that this metabolic pattern is not specific to cancer."
+    }
+  ],
+  "limitations": [
+    "Tumours are heterogeneous and can use multiple fuels and pathways; the existence of aerobic glycolysis does not mean mitochondrial damage is the universal cause of cancer.",
+    "This concept does not support dietary restriction, manipulating blood glucose, supplements or alternative cancer treatments. It is not a diagnostic marker by itself."
+  ],
+  "applications": [
+    "Compare metabolic phenotypes while separating observed pathway activity from causes of malignancy."
+  ],
+  "questions": [
+    "Why does lactate production in the presence of oxygen not prove that oxidative phosphorylation has ceased?"
+  ],
+  "visualizationId": "medicine-the-warburg-effect"
 }

@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "One infected person spreads a disease to this many others in a fully susceptible population.",
+  "statement": "The basic reproduction number R₀ is the expected number of secondary infections caused by a typical infectious individual in an otherwise susceptible population under specified baseline model conditions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3c77f9d893d055c6",
-    "src-cf43f15a4259bce0"
+    "src-cf43f15a4259bce0",
+    "src-76414f2cdf00cc58"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-basic-reproduction-number/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "R₀ summarizes the reproductive potential of an infectious process in a particular population and context. It is not a pathogen-only constant, an individual guarantee, or the same as the effective time-varying reproduction number Rₜ in a population with existing immunity and changing conditions.",
+  "mechanism": [
+    "Transmission opportunities and the distribution of infectious contacts determine the mean number of subsequent cases in the model.",
+    "Population susceptibility, behavior, immunity and interventions affect realized transmission and the effective reproduction number."
+  ],
+  "examples": [
+    {
+      "title": "Abstract branching",
+      "description": "In an ideal teaching model with reproduction number 2, one initial case gives expected cohort counts 1, 2, 4 and 8 across successive discrete generations if assumptions remain unchanged."
+    },
+    {
+      "title": "Mean versus variation",
+      "description": "A value of 2 does not mean each person transmits to exactly two others; some produce no secondary cases and others more, while the mean may still be two."
+    }
+  ],
+  "limitations": [
+    "Generation times, heterogeneous contacts, finite population and stochastic extinction affect observed outcomes; R₀ is model- and setting-dependent.",
+    "R₀>1 does not guarantee a large outbreak, and counts are not forecasts. This idealized hypothetical calculation is not for a real pathogen or public health decision."
+  ],
+  "applications": [
+    "Interpret epidemiological summaries and distinguish baseline reproduction from effective reproduction and observed growth rates."
+  ],
+  "questions": [
+    "Why can two epidemics with identical reproduction numbers grow at different rates in calendar time?"
+  ],
+  "formula": {
+    "notation": "E[Z_g]=Z₀R^g",
+    "description": "Ideal discrete branching expectation at constant mean R and generation g; no finite-population depletion."
+  },
+  "visualizationId": "medicine-the-basic-reproduction-number"
 }

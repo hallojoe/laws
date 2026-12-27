@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Brief intense activity can lastingly strengthen a synapse, the leading cellular model of memory.",
+  "statement": "Long-term potentiation (LTP) is a persistent increase in the effectiveness of synaptic transmission following particular patterns of activity, with mechanisms that vary among synapses.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b8ef80f7edefbea1",
-    "src-b0e3b6362b1c9238"
+    "src-b0e3b6362b1c9238",
+    "src-622416b72ac14af7"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/long-term-potentiation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "LTP is a major cellular model for learning-related plasticity. At some excitatory synapses, coordinated activity initiates calcium-dependent signaling and changes in receptor function or number that can increase subsequent responses. LTP is not identical to learning or memory as a whole.",
+  "mechanism": [
+    "At some synapses, signaling associated with postsynaptic activation changes synaptic properties, including receptor trafficking and sensitivity.",
+    "Some forms of lasting potentiation involve structural and gene-expression changes that support persistence; mechanisms differ across synapse types and time."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative response",
+      "description": "In a synthetic normalized response trace, a baseline of 1 followed by a persistent level of 1.4 represents a 40% increase in evoked response amplitude, not a measurement from a person."
+    },
+    {
+      "title": "Persistence distinction",
+      "description": "A temporary rise in synaptic response that rapidly returns to baseline differs from one with a longer-lasting increase, even if both initially reach the same height."
+    }
+  ],
+  "limitations": [
+    "LTP depends on synapse type, activity patterns and state, and can involve multiple pre- or postsynaptic mechanisms.",
+    "Learning also involves many cells, circuits and forms of plasticity; LTP does not provide a clinical memory test, enhancement prescription or stimulation instructions."
+  ],
+  "applications": [
+    "Interpret normalized synaptic response traces and distinguish transient facilitation from persistent plasticity."
+  ],
+  "questions": [
+    "Why is a sustained increase in synaptic strength not by itself proof that a particular memory exists?"
+  ],
+  "formula": {
+    "notation": "Relative response=R_after/R_baseline",
+    "description": "Normalized illustrative response amplitude, not a biological induction model."
+  },
+  "visualizationId": "medicine-long-term-potentiation"
 }

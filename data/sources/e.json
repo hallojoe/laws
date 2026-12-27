@@ -420,6 +420,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-e4663cc64a693bf4",
+    "citation": "National Library of Medicine. Therapeutic Index, Drug. Medical Subject Headings. Definition of the toxic-to-effective dose ratio.",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/2023303",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-e47c93e2d6eab82c",
     "citation": "Ockham, William of. Summa Logicae, part I, ch. 12. — one of Ockham's own statements of the principle.",
     "url": "https://archive.org/details/summalogicae0001will",
@@ -761,6 +768,13 @@
     "url": "https://en.wikipedia.org/wiki/Time_hierarchy_theorem",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-e885ed222d4f6379",
+    "citation": "World Health Organization. Coronavirus disease (COVID-19): Herd immunity, lockdowns and COVID-19 (historical Q&A, 31 December 2020; archived). Definition of indirect protection and vaccination rather than deliberate infection.",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/herd-immunity-lockdowns-and-COVID-19",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-e8a38637de40ca3d",

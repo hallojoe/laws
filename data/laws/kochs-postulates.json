@@ -5,13 +5,13 @@
   "aliases": [
     "The Henle-Koch postulates"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "Four tests to prove a specific microbe causes a specific disease.",
+  "statement": "Koch's classical postulates are historical evidentiary principles for linking a microorganism to a specific disease, rather than universally necessary or sufficient conditions for infectious causation.",
   "origin": {
     "year": 1884,
     "yearPrecision": "reported",
@@ -24,14 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8b9f912c604d0092",
     "src-0aa35d833222105d",
-    "src-9a65d56aacfc056c"
+    "src-9a65d56aacfc056c",
+    "src-d1766149390f1fd2",
+    "src-7171b867ac140b6a"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kochs-postulates/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The postulates emphasize reproducible association, distinction of the suspected agent from alternatives, evidence that the agent contributes to disease, and confirmation of its identity. Modern studies integrate molecular, epidemiological and clinical evidence, since many infections and host–microbiome relationships do not meet the original framework.",
+  "mechanism": [
+    "Causal inference strengthens when independent observations distinguish the suspected agent from coincidental association and alternative explanations.",
+    "Convergent evidence linking identity, disease mechanisms and relevant host responses helps establish a specific causal relationship."
+  ],
+  "examples": [
+    {
+      "title": "Historical distinction",
+      "description": "The framework helped investigators move from merely finding microorganisms near diseased tissue toward asking whether a particular agent was responsible for the disease pattern."
+    },
+    {
+      "title": "Modern limitation",
+      "description": "Asymptomatic carriage and infections involving agents that cannot be assessed in classical models illustrate why strict historical requirements may fail despite genuine causal evidence."
+    }
+  ],
+  "limitations": [
+    "The postulates do not fit all agents, ethical constraints, multifactorial diseases or host-dependent infections.",
+    "Modern infectious-disease investigation requires appropriate professional safety, ethics and evidence standards. No culture, inoculation, propagation or experimental instructions are provided."
+  ],
+  "applications": [
+    "Compare historical causal reasoning with modern evidence integration while respecting biosafety and ethical limitations."
+  ],
+  "questions": [
+    "Why might a confirmed causal agent be present in people who do not develop symptoms?"
+  ],
+  "visualizationId": "medicine-kochs-postulates"
 }

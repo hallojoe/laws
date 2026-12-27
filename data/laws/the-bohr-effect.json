@@ -11,7 +11,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Acid and carbon dioxide make hemoglobin release oxygen, unloading it where tissues need it most.",
+  "statement": "The Bohr effect is the reduced affinity of haemoglobin for oxygen with increased carbon dioxide and reduced pH under the relevant equilibrium conditions, facilitating oxygen unloading in tissues.",
   "origin": {
     "year": 1904,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-96c2ccc86d4cd5ce",
-    "src-57b567912547b63b"
+    "src-57b567912547b63b",
+    "src-7a465c24030d8bd1"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bohr-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In tissues producing carbon dioxide and acid equivalents, changes in haemoglobin's molecular interactions can shift the oxygen–haemoglobin dissociation curve toward higher oxygen partial pressures. In the lungs, lower carbon dioxide and changes in pH help favor oxygen loading; actual exchange also depends on gradients, flow and ventilation.",
+  "mechanism": [
+    "Protonation and carbon dioxide-related interactions can stabilize haemoglobin conformations with lower oxygen affinity.",
+    "A rightward curve shift means that at the same oxygen partial pressure the equilibrium fractional saturation is generally lower, under otherwise comparable conditions."
+  ],
+  "examples": [
+    {
+      "title": "Normalized curve",
+      "description": "In a Hill-model illustration with exponent 2.7 and dimensionless reference half-saturation pressure 1, saturation at pressure 1 is 50%; raising the half-saturation point to 1.25 lowers it to about 35.4%."
+    },
+    {
+      "title": "Tissue exchange",
+      "description": "In metabolically active tissue, the Bohr effect contributes to oxygen unloading as carbon dioxide and acid equivalents accumulate; other factors also influence actual oxygen delivery."
+    }
+  ],
+  "limitations": [
+    "The size of the shift depends on haemoglobin type, temperature, pH, carbon dioxide, organic phosphates and assumptions about equilibrium.",
+    "The illustration is not a clinical oxygen saturation target, blood gas interpretation or breathing instruction. The Haldane effect refers to the complementary influence of oxygenation on carbon dioxide carriage."
+  ],
+  "applications": [
+    "Distinguish changes in oxygen affinity from changes in total oxygen content and from the Haldane effect."
+  ],
+  "questions": [
+    "Why can oxygen saturation decrease at the same oxygen partial pressure when haemoglobin affinity changes?"
+  ],
+  "formula": {
+    "notation": "S=P^n/(P₅₀^n+P^n)",
+    "description": "Illustrative Hill curve with increased P₅₀ representing lower affinity; pressures in common units."
+  },
+  "visualizationId": "medicine-the-bohr-effect"
 }

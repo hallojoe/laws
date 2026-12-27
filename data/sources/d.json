@@ -63,6 +63,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d1766149390f1fd2",
+    "citation": "OpenStax (Rice University). Microbiology §3.2, Foundations of Modern Cell Theory: the Germ Theory of Disease. Historical infectious causation.",
+    "url": "https://openstax.org/books/microbiology/pages/3-2-foundations-of-modern-cell-theory",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d1a01f13e8dbd905",
     "citation": "Reasonable person, Wikipedia. — the objective reasonable-person definition, the man on the Clapham omnibus, its role in negligence, the adjusted standards for children and professionals, and the Vaughan v Menlove origin.",
     "url": "https://en.wikipedia.org/wiki/Reasonable_person",
@@ -791,6 +798,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-dcfed7c5d3201e8b",
+    "citation": "Environmental exposures and mechanisms in allergy and asthma development (2019). Review of microbial diversity, early-life exposure and alternative mechanisms.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436881/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-dd22a638c0f4700a",
     "citation": "Illusory truth effect, Wikipedia. — the effect, the processing-fluency mechanism, and the knowledge and plausibility nuances.",
     "url": "https://en.wikipedia.org/wiki/Illusory_truth_effect",
@@ -901,6 +915,13 @@
     "url": "https://plato.stanford.edu/entries/paradox-zeno/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-def4e85f3a60f6a6",
+    "citation": "Hill, A. B. (1965; reprinted 2015). The environment and disease: association or causation? Journal of the Royal Society of Medicine 108, 32–37. Original nine viewpoints.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4291332/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-df01d4ac0a9dfb6a",

@@ -357,6 +357,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b5991249e5c37e12",
+    "citation": "Schneiderman, H. (2004). It's not the law. CMAJ 171(4), 312. Clinical exceptions and distinction between sign and law.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC509024/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b5ad756c62fb98a2",
     "citation": "Gabriel, \"The Rise of Worse Is Better,\" dreamsongs.com. — the exact wording of the four qualities for both approaches.",
     "url": "https://dreamsongs.com/RiseOfWorseIsBetter.html",
@@ -495,6 +502,13 @@
     "url": "https://doi.org/10.5962/bhl.title.4532",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b7dc4e0e610bd8a7",
+    "citation": "Koppenol, W. H., Bounds, P. L. and Dang, C. V. (2011). Otto Warburg's contributions to current concepts of cancer metabolism. Nature Reviews Cancer 11, 325–337.",
+    "url": "https://www.nature.com/articles/nrc3038",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b7de428c05891596",
@@ -663,6 +677,13 @@
     "url": "https://doi.org/10.1103/PhysRevLett.59.381",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b9da83fe7270a551",
+    "citation": "Endothelial glycocalyx: Role in body fluid homeostasis and fluid management (2018). Revised Starling principle and local oncotic gradient.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6341886/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-ba0f0c3a2d3e94b8",
@@ -971,6 +992,13 @@
     "url": "https://en.wikipedia.org/wiki/Herbert_Freundlich",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bf85e66ef2fbe037",
+    "citation": "Higher order genetic interactions switch cancer genes from two-hit to one-hit drivers (2021). Evidence for context-dependent one-hit and two-hit models.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8642467/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-bf8dd7649d8dc562",

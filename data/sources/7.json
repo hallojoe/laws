@@ -84,6 +84,20 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-7126cb27ff120bc8",
+    "citation": "Hébert-Blouin, M. N. et al. (2014). Hilton's law revisited. Clinical Anatomy 27, 548–555. Branching relationships and scope of interpretation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24272922/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-7171b867ac140b6a",
+    "citation": "Thinking about the microbiome as a causal factor in human health and disease: philosophical and experimental considerations (2020). Scope and limits of classical postulates.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9464032/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-71752e7e141d67c0",
     "citation": "Minimax theorem, Wikipedia. — the max-min equals min-max statement, the saddle point, and the 1928 von Neumann origin.",
     "url": "https://en.wikipedia.org/wiki/Minimax_theorem",
@@ -348,6 +362,13 @@
     "url": "https://doi.org/10.1002/andp.18531640102",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-76414f2cdf00cc58",
+    "citation": "CDC Center for Forecasting and Outbreak Analytics. Rt: Estimating the direction of disease transmission (2026). Definitions of baseline and time-varying reproductive numbers.",
+    "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/modeling-handbook/mh-rt.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-76577ffc073ac606",
@@ -670,6 +691,13 @@
     "url": "https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-7a465c24030d8bd1",
+    "citation": "OpenStax. Anatomy and Physiology 2e, §22.5 Transport of Gases. Haemoglobin, oxygen affinity and carbon dioxide carriage.",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-7a659a0f4fa33f65",

@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Hemoglobin's oxygen saturation rises with oxygen pressure along an S-shaped curve, thanks to cooperative binding.",
+  "statement": "At specified conditions, haemoglobin's fractional oxygen saturation increases sigmoidally with oxygen partial pressure due to cooperative binding among its subunits.",
   "origin": {
     "year": 1904,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ac5c92666e550428",
-    "src-cddbe9f3be7674b9"
+    "src-cddbe9f3be7674b9",
+    "src-7a465c24030d8bd1"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-oxygen-hemoglobin-dissociation-curve/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The curve relates oxygen partial pressure to the fraction of haemoglobin binding sites occupied by oxygen. The relatively flat high-pressure portion and steeper intermediate portion illustrate efficient loading and unloading in relevant physiological settings, but actual oxygen content and delivery depend on more than saturation.",
+  "mechanism": [
+    "Oxygen binding shifts haemoglobin's conformational ensemble toward higher-affinity states, thereby influencing subsequent binding.",
+    "Factors including pH, temperature, carbon dioxide, 2,3-BPG and haemoglobin type shift affinity and curve shape."
+  ],
+  "examples": [
+    {
+      "title": "Half-saturation",
+      "description": "In a normalized Hill curve with pressure equal to its stipulated P₅₀, exactly half the binding sites are occupied by definition of the fitted parameter."
+    },
+    {
+      "title": "Upper-region comparison",
+      "description": "For relative pressure P/P₅₀=3 and Hill exponent 2.7, the illustrative saturation is about 95.1%, whereas at P/P₅₀=0.5 it is about 13.3%."
+    }
+  ],
+  "limitations": [
+    "The Hill coefficient is an empirical steepness parameter, not a literal binding-site count; real haemoglobin binding is more complex.",
+    "Saturation, partial pressure, blood oxygen content and tissue delivery are different variables. This visual is not an oximeter interpretation, patient threshold or guide to oxygen therapy."
+  ],
+  "applications": [
+    "Interpret saturation curves and the conceptual effect of changes in haemoglobin affinity using normalized axes."
+  ],
+  "questions": [
+    "Why can two blood samples with identical saturation contain different amounts of oxygen?"
+  ],
+  "formula": {
+    "notation": "S=P^n/(P₅₀^n+P^n)",
+    "description": "Approximate Hill saturation curve with common pressure units and empirical exponent n."
+  },
+  "visualizationId": "medicine-the-oxygen-hemoglobin-dissociation-curve"
 }

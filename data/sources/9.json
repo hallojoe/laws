@@ -273,6 +273,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-93a74ecfd23f667e",
+    "citation": "Law, M. and Wald, N. (1999). Why heart disease mortality is low in France: the time lag explanation; accompanying commentary on population heterogeneity. BMJ.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1115846/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-93ac9c4712ff9b3d",
     "citation": "Liquidity trap, Wikipedia. — the near-zero-rate impotence of monetary policy, the Keynes 1936 origin and Hicks IS-LM formalisation, the elastic-money-demand mechanism, the Japan and 2008 examples, the fiscal-policy and quantitative-easing responses, and the monetarist debate.",
     "url": "https://en.wikipedia.org/wiki/Liquidity_trap",
@@ -1069,6 +1076,13 @@
     "url": "https://ieeexplore.ieee.org/document/1456074",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-9e44e062e557fc3b",
+    "citation": "American Heart Association (2026). Dietary Guidance to Improve Cardiovascular Health: A Scientific Statement. Discussion of confounding and recommendation against initiating alcohol intake for cardiovascular benefit.",
+    "url": "https://www.ahajournals.org/doi/abs/10.1161/CIR.0000000000001435",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9e6ab07a4681db5c",
