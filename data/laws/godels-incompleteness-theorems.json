@@ -3,13 +3,13 @@
   "slug": "godels-incompleteness-theorems",
   "name": "Gödel's Incompleteness Theorems",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Any consistent system rich enough for arithmetic holds truths it cannot prove, and cannot prove its own consistency.",
+  "statement": "Every consistent, effectively axiomatized formal theory capable of representing sufficient elementary arithmetic is incomplete; such a theory, under the usual derivability conditions, cannot prove its own formal consistency.",
   "origin": {
     "year": 1931,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e5010175732909df",
     "src-445efb3a0c4a89b0",
-    "src-c7c4bb1a0db03ec8"
+    "src-c7c4bb1a0db03ec8",
+    "src-0818b2814c1c9ebb"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/godels-incompleteness-theorems/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gödel's first incompleteness theorem, in its strengthened Gödel–Rosser form, establishes that a suitably expressive consistent effective theory cannot decide every sentence in its language. The second constrains a standard arithmetized assertion of that same theory's consistency. These results concern formal provability relative to a theory, not a general impossibility of obtaining knowledge. Mathematical truth in the intended natural-number model must be distinguished from derivability.",
+  "mechanism": [
+    "Effective axiomatization permits syntactic proofs and statements about proofs to be encoded arithmetically.",
+    "Diagonal self-reference constructs sentences that interact with provability; consistency and the requisite derivability properties yield the limitations."
+  ],
+  "examples": [
+    {
+      "title": "Extending arithmetic",
+      "description": "Adding an undecidable sentence as an axiom may settle that sentence in a consistent extension if chosen appropriately, but an effective consistent extension with sufficient arithmetic is subject to incompleteness again."
+    },
+    {
+      "title": "Relative consistency",
+      "description": "A stronger theory can sometimes prove the formal consistency of a weaker theory. That is a result relative to the stronger axioms, not a proof of consistency by the weaker system itself."
+    }
+  ],
+  "limitations": [
+    "The theorem does not apply to every formal system: propositional logic has a complete effective proof system, and Presburger arithmetic is complete and decidable.",
+    "Incompleteness is not the same as inconsistency, computational undecidability in every problem, or a proof that human minds surpass computers.",
+    "The second theorem requires suitable coding and derivability conditions; unconventional consistency predicates need separate analysis."
+  ],
+  "applications": [
+    "When evaluating a formal verification claim, distinguish the object theory, its metatheory, the language, and the assumptions needed by the proof."
+  ],
+  "questions": [
+    "Which hypotheses on the theory make the incompleteness result applicable, and what would an external consistency proof establish?"
+  ],
+  "formula": {
+    "notation": "T ⊬ G and T ⊬ ¬G",
+    "description": "For a consistent effectively axiomatized sufficiently arithmetical theory T, some sentence G is undecidable in T (Gödel–Rosser form). Under standard conditions T ⊬ Con(T)."
+  },
+  "visualizationId": "logic-godels-incompleteness-theorems"
 }

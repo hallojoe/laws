@@ -7,13 +7,13 @@
     "Onus of proof",
     "Burden of proof (philosophy)"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Whoever makes a claim bears the duty to prove it; disbelief needs no proof of its own.",
+  "statement": "A participant who advances a disputed claim is ordinarily responsible for providing reasons adequate to the context; the allocation and strength of that responsibility depend on the kind of inquiry.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -27,7 +27,8 @@
   },
   "sourceIds": [
     "src-987e8b67b376035d",
-    "src-c702c2fa2e8b8e70"
+    "src-c702c2fa2e8b8e70",
+    "src-3efc680c3384fff6"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-burden-of-proof/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The burden of proof is a dialectical or procedural responsibility, not one universal rule for all conversations. In ordinary inquiry asserting P usually calls for reasons, while suspending judgment about P does not entail asserting not P. Procedures can assign presumptions and different burdens of production or persuasion, and a challenge can expose weaknesses without proving the opposite.",
+  "mechanism": [
+    "A dispute distinguishes claims, assumptions accepted for the purpose of discussion and withheld assent.",
+    "Shared standards determine what counts as an adequate case and when a burden shifts as new reasons are supplied."
+  ],
+  "examples": [
+    {
+      "title": "Unverified record",
+      "description": "A participant claims an old map contains a particular boundary. A request to see the map does not assert that the boundary is absent; the claimant should supply the reason for the assertion."
+    },
+    {
+      "title": "Competing hypotheses",
+      "description": "One researcher claims a pattern has cause A while another claims cause B. Both positive causal claims require support, even though each may challenge the other's evidence."
+    }
+  ],
+  "limitations": [
+    "Default presumptions and procedural rules differ across settings; no single philosophical slogan settles them.",
+    "Negative existential claims can also be supported or contested, and absence of expected evidence sometimes is relevant evidence."
+  ],
+  "applications": [
+    "Identify each proposition being advanced and agree what quality of evidence would be sufficient for the practical decision."
+  ],
+  "questions": [
+    "Who is asserting what, and what distinguishes withholding belief from asserting its negation?"
+  ],
+  "visualizationId": "logic-the-burden-of-proof"
 }

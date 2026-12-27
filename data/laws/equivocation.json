@@ -3,13 +3,13 @@
   "slug": "equivocation",
   "name": "Equivocation",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "An argument secretly shifts the meaning of an ambiguous word between its premises and conclusion.",
+  "statement": "Equivocation occurs when an inference depends on using the same expression with different meanings as though it had one stable meaning.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-41eeadc93e75a7d7",
-    "src-5c6496bb99080309"
+    "src-5c6496bb99080309",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/equivocation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Words can legitimately have many senses. The fallacy arises when a change of sense disconnects premises from the conclusion while their repeated wording disguises the gap. Replacing the ambiguous expression with separate precise terms often reveals that the inference requires another premise.",
+  "mechanism": [
+    "The verbal pattern repeats a term but its semantic role changes between occurrences.",
+    "A bridge between the two meanings is assumed without argument, making the apparent inference misleading."
+  ],
+  "examples": [
+    {
+      "title": "Physical and figurative light",
+      "description": "Someone reasons that a backpack is light and that light objects provide illumination, so the backpack emits light. The first occurrence means low mass; the second concerns visible radiation."
+    },
+    {
+      "title": "Free services",
+      "description": "A proposal says a service is free because no fee is charged and therefore its software must be freely modifiable. Price and permission are different meanings of free."
+    }
+  ],
+  "limitations": [
+    "Ambiguity alone is not a fallacy if context disambiguates the term or the argument explicitly connects its meanings.",
+    "Technical arguments can legitimately introduce a new definition when the change is stated and justified."
+  ],
+  "applications": [
+    "Substitute precise synonyms for each occurrence of a repeated key term and reevaluate the inference."
+  ],
+  "questions": [
+    "Does the same word refer to the same property in every premise and the conclusion?"
+  ],
+  "visualizationId": "logic-equivocation"
 }

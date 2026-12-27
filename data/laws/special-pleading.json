@@ -3,13 +3,13 @@
   "slug": "special-pleading",
   "name": "Special Pleading",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Special pleading is applying a rule to everyone except oneself or one's group, without a logically relevant reason for the exemption.",
+  "statement": "Special pleading introduces an exception to a general rule without a relevant reason for treating the exceptional case differently.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-5fdb29d7e365db29",
-    "src-a214fb91b9d0263f"
+    "src-a214fb91b9d0263f",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/special-pleading/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The error concerns consistency of justification. A person may invoke a general standard against some cases and exempt another because the standard has inconvenient consequences. Exceptions are legitimate when their grounds relate to the aim of the rule and are applied consistently to comparable cases.",
+  "mechanism": [
+    "A rule is presented as general or applied to comparable cases.",
+    "The exception is justified by an irrelevant distinction or no distinction, rather than a criterion that could be consistently generalized."
+  ],
+  "examples": [
+    {
+      "title": "Late submissions",
+      "description": "A reviewer rejects late reports from other teams but accepts an equally late report from their own group, giving no relevant reason for the different treatment."
+    },
+    {
+      "title": "Room bookings",
+      "description": "A rule allows exceptions for required building maintenance. An exception for a maintenance inspection has a relevant stated basis and therefore need not be special pleading."
+    }
+  ],
+  "limitations": [
+    "Equality of treatment does not demand ignoring differences in relevant circumstances.",
+    "Fair implementation may require explicit exceptions, accommodations or context-sensitive criteria."
+  ],
+  "applications": [
+    "State the relevant eligibility conditions for exceptions before comparing similarly situated cases."
+  ],
+  "questions": [
+    "Would I endorse the same exemption if the parties' identities were reversed?"
+  ],
+  "visualizationId": "logic-special-pleading"
 }

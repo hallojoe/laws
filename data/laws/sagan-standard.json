@@ -5,13 +5,13 @@
   "aliases": [
     "ECREE"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Extraordinary claims require extraordinary evidence.",
+  "statement": "The evidential strength needed to justify high confidence in a claim depends partly on how credible the claim was before the new evidence and how well the evidence distinguishes it from alternatives.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   "sourceIds": [
     "src-d9d79d509ae44d6a",
     "src-82e1fda5248eee1b",
-    "src-18ae885602c64ea0"
+    "src-18ae885602c64ea0",
+    "src-309071f984397209"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sagan-standard/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Sagan standard popularizes the idea that surprising claims deserve especially strong support. Bayesian updating provides one precise interpretation: evidence multiplies prior odds by its likelihood ratio. A low prior can be overcome by highly discriminating evidence, but mere surprise or social unfamiliarity is not a reason to reject a claim permanently.",
+  "mechanism": [
+    "Prior plausibility reflects background information, not merely personal dislike of a claim.",
+    "Evidence is powerful when it is much more probable if the claim holds than under plausible alternatives; dependencies between observations matter."
+  ],
+  "examples": [
+    {
+      "title": "Rare machine anomaly",
+      "description": "A report of a rare component defect requires careful tests because ordinary sensor noise also produces apparent anomalies. Independent inspection that rarely gives false positives can raise confidence sharply."
+    },
+    {
+      "title": "Astronomical observation",
+      "description": "A new interpretation of an unusual light signal is compared with instrumental artifacts and known astronomical events. Follow-up observations that distinguish predictions strengthen the case."
+    }
+  ],
+  "limitations": [
+    "Priors and likelihoods can be hard to estimate and disputed; Bayesian arithmetic does not supply them automatically.",
+    "The maxim is not a fixed threshold for all claims, and unconventional ideas must not be dismissed solely for being unconventional."
+  ],
+  "applications": [
+    "For a surprising assertion, ask how often the evidence would occur under both the proposed hypothesis and reasonable alternatives."
+  ],
+  "questions": [
+    "What likelihood ratio would change my prior confidence to the level required for this decision?"
+  ],
+  "formula": {
+    "notation": "O(H after E) = O(H before E) × P(E given H)/P(E given not H)",
+    "description": "Bayesian odds update for a binary hypothesis with nonzero evidence probability and appropriate conditional likelihoods."
+  },
+  "visualizationId": "logic-sagan-standard"
 }

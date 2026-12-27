@@ -6,13 +6,13 @@
     "Petitio principii",
     "Circular argument"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Assume the very thing you are trying to prove, so the argument proves nothing.",
+  "statement": "Begging the question occurs when an argument relies on the conclusion itself or on a premise whose credibility depends on already accepting that conclusion.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-13b1ac7ca4cea16a",
-    "src-8b39da1f3c2b8199"
+    "src-8b39da1f3c2b8199",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/begging-the-question/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The traditional petitio principii is a fault of justification, not necessarily a failure of deductive validity. A conclusion may follow perfectly from a premise that simply restates it, or from premises whose justification covertly requires the disputed claim. The reasoning offers no independent basis for a skeptical audience.",
+  "mechanism": [
+    "An apparently supporting premise presupposes the disputed proposition.",
+    "Restatement or an unexamined dependency makes the argument unsuitable for establishing the conclusion independently."
+  ],
+  "examples": [
+    {
+      "title": "Rules of a competition",
+      "description": "A committee argues that its scoring is fair because the competition follows a fair scoring system, without providing an independent standard of fairness."
+    },
+    {
+      "title": "Software reliability",
+      "description": "A developer says a component is reliable because it always behaves reliably. Test results or a specified reliability criterion would supply a different kind of premise."
+    }
+  ],
+  "limitations": [
+    "The form P therefore P is valid in classical logic; the defect is explanatory or justificatory.",
+    "An accepted premise may legitimately support a conclusion in a context where that premise is not in dispute."
+  ],
+  "applications": [
+    "Trace the warrant for each key premise until it rests on independently defended observations, definitions or assumptions."
+  ],
+  "questions": [
+    "Could an informed person accept the premise while still questioning the conclusion?"
+  ],
+  "formula": {
+    "notation": "P ⊢ P",
+    "description": "A proposition entails itself; the valid inference does not independently establish its truth."
+  },
+  "visualizationId": "logic-begging-the-question"
 }

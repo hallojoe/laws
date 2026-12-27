@@ -511,6 +511,54 @@ with sync_playwright() as p:
   if slug in {"the-ship-of-theseus","zenos-paradoxes","possible-worlds","the-gettier-problem","the-sleeping-beauty-problem","the-raven-paradox","newcombs-paradox","the-repugnant-conclusion","the-difference-principle","the-allegory-of-the-cave","emergence","the-grue-paradox","the-teletransportation-paradox","the-brain-in-a-vat"}:
    panel.screenshot(path=f"site-screenshots/philosophy/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ # Logic collection: check all 41 newly enriched entries.
+ logic=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "logic" in r["domains"]]
+ assert len(logic)==41
+ Path("site-screenshots/logic").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=logic",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="logic"
+ page.screenshot(path="site-screenshots/logic/library.png")
+ for record in logic:
+  if not record.get("visualizationId","").startswith("logic-"): continue
+  slug=record["slug"]
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  if record.get("visualizationId"):
+   panel=page.locator("[data-technology-visual]")
+   panel.wait_for()
+   assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+   controls=panel.locator("[data-tech-control]")
+   if controls.count():
+    assert panel.locator(".tech-metric").count()>=1
+    before=panel.locator(".tech-metrics").inner_text()
+    cards=panel.locator("[data-logic-cards]")
+    previous_cards=cards.inner_text() if cards.count() else None
+    table=panel.locator("[data-logic-table]")
+    previous_row=table.locator("tr[aria-current=true]").inner_text() if table.count() else None
+    first=controls.first
+    first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+    if previous_cards is not None:
+     assert cards.inner_text()!=previous_cards,slug+" argument cards did not update"
+    if previous_row is not None:
+     assert table.locator("tr[aria-current=true]").inner_text()!=previous_row,slug+" selected truth-table row did not update"
+    first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+    canvas=panel.locator(".tech-chart canvas")
+    if canvas.is_visible():
+     page.wait_for_function("""() => { const c=document.querySelector('[data-technology-visual] canvas'); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+     assert canvas.get_attribute("aria-label")
+    else:
+     assert panel.locator(".tech-bar").count()>=1 or panel.locator("[data-logic-cards] .tech-diagram-card").count()==3 or panel.locator("[data-logic-table] tbody tr").count()>=2
+   else:
+    assert panel.locator(".tech-diagram-card").count()>=3
+  else:
+   panel=page.locator(".experiment")
+   panel.wait_for()
+  if slug in {"godels-incompleteness-theorems","russells-paradox","the-liar-paradox","the-law-of-noncontradiction","the-principle-of-explosion","the-fallacy-fallacy","sagan-standard","the-sorites-paradox","the-nirvana-fallacy","the-toulmin-model","the-unexpected-hanging-paradox","the-straw-man","post-hoc-ergo-propter-hoc","occams-razor"}:
+   panel.screenshot(path=f"site-screenshots/logic/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
@@ -611,6 +659,21 @@ with sync_playwright() as p:
    assert canvas.is_visible() and canvas.get_attribute("aria-label")
    assert canvas.bounding_box()["width"] <= 390
   panel.screenshot(path=f"site-screenshots/philosophy/mobile-{slug}.png")
+ for slug in ["russells-paradox","the-principle-of-explosion","the-liar-paradox","the-fallacy-fallacy","the-sorites-paradox","sagan-standard","godels-incompleteness-theorems","the-toulmin-model","the-straw-man","the-unexpected-hanging-paradox"]:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=mobile.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  table=panel.locator("[data-logic-table] table")
+  if table.count():
+   assert table.is_visible() and table.locator("caption").inner_text()
+   assert table.bounding_box()["width"] <= 390
+   assert table.locator("tr[aria-current=true]").count()==1
+  canvas=panel.locator(".tech-chart canvas")
+  if canvas.is_visible():
+   assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390
+  panel.screenshot(path=f"site-screenshots/logic/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, and 152 philosophy visualizations, responsive typography, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, and 41 logic visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()

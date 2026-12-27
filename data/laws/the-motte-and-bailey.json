@@ -6,13 +6,13 @@
     "Motte-and-bailey fallacy",
     "Motte-and-bailey doctrine"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Advance a bold claim, retreat to a modest one when challenged, then quietly reclaim the bold one.",
+  "statement": "A motte-and-bailey maneuver alternates between a stronger contested claim and a weaker defensible claim while treating support for the weaker claim as support for the stronger one.",
   "origin": {
     "year": 2005,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-892e5b19d8181b6f",
-    "src-bb0f383ba848c591"
+    "src-bb0f383ba848c591",
+    "src-5e645988d325726e"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-motte-and-bailey/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Nicholas Shackel's metaphor identifies a shift between propositions with different argumentative commitments. When challenged on a broad claim, a participant defends a narrower claim; the discussion later returns to the broad claim as if its objections had been answered. It is importantly different from openly revising one's position.",
+  "mechanism": [
+    "A strong assertion implies, or is associated with, a more modest proposition that is easier to defend.",
+    "The defense establishes at most the modest claim, yet the stronger claim is retained without addressing the extra commitments."
+  ],
+  "examples": [
+    {
+      "title": "Education proposal",
+      "description": "A speaker claims every course must be delivered online. When challenged, they defend the modest view that online access can be useful, then present that defense as establishing the universal mandate."
+    },
+    {
+      "title": "Workplace policy",
+      "description": "An advocate says a particular procedure always improves outcomes, but supports only the claim that it sometimes helps. The weaker finding cannot establish the unrestricted conclusion."
+    }
+  ],
+  "limitations": [
+    "A genuine correction or clarification is appropriate if the revised scope is acknowledged openly.",
+    "The label should focus on the propositions and the unaddressed inference rather than assume intent or dishonesty."
+  ],
+  "applications": [
+    "Record the exact claim before and after each challenge and check whether the supporting reasons address its full scope."
+  ],
+  "questions": [
+    "Does the narrower claim entail the original one, or has the disputed scope changed?"
+  ],
+  "visualizationId": "logic-the-motte-and-bailey"
 }

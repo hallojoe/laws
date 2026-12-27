@@ -13,7 +13,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "From a single contradiction, absolutely anything can be proved: one falsehood makes everything derivable.",
+  "statement": "In classical logic and other explosive consequence relations, a contradiction P together with not-P entails any arbitrary proposition Q.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,8 +21,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -47,7 +47,39 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-explosion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The principle of explosion concerns the inferential effect of jointly accepting incompatible premises, not the mere presence of a false statement. A familiar classical derivation adds an arbitrary disjunction to P and then uses not-P to eliminate the P alternative. Semantically, there is no classical valuation satisfying both contradictory premises, so there is no countermodel to any purported entailment. Paraconsistent logics reject unrestricted explosion.",
+  "mechanism": [
+    "From P one may infer P or Q by disjunction introduction.",
+    "With not-P, disjunctive syllogism yields Q in the standard classical system.",
+    "The result holds for arbitrary Q, illustrating why consistency matters for such a system."
+  ],
+  "examples": [
+    {
+      "title": "Contradictory specification",
+      "description": "Suppose a classical rule system contains both A and not-A as facts. Ordinary inference rules permit deriving an unrelated B, demonstrating that the system no longer discriminates between conclusions."
+    },
+    {
+      "title": "Conflicting database records",
+      "description": "A database may contain incompatible reports without a practical query engine returning every possible answer. It can isolate conflicts or use a nonexplosive consequence relation, rather than implement unrestricted classical entailment."
+    }
+  ],
+  "limitations": [
+    "An isolated false proposition does not imply arbitrary claims.",
+    "Paraconsistent logics restrict inference so contradictions need not trivialize a theory; their rules vary.",
+    "The semantic validity of classical explosion is not a license to assert any real-world conclusion from unreliable information."
+  ],
+  "applications": [
+    "When evaluating inconsistent data or specifications, distinguish classical entailment from operational conflict-handling and examine the actual inference rules."
+  ],
+  "questions": [
+    "Which rule must fail or be restricted if a reasoning system is to tolerate some contradictions without triviality?"
+  ],
+  "formula": {
+    "notation": "P, ¬P ⊢ Q",
+    "description": "Explosion in classical logic: from P infer P ∨ Q; with ¬P, infer Q by disjunctive syllogism."
+  },
+  "visualizationId": "logic-the-principle-of-explosion"
 }

@@ -3,13 +3,13 @@
   "slug": "the-loaded-question",
   "name": "The Loaded Question",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "A question is phrased so that any direct answer concedes a controversial, unproven assumption.",
+  "statement": "A loaded question presupposes a disputed proposition so that an ordinary direct answer can appear to concede it even though it has not been established.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-0e18c993115bb339",
-    "src-b2cab51e6a697dd0"
+    "src-b2cab51e6a697dd0",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-loaded-question/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Questions commonly contain presuppositions, and they are not problematic when those assumptions are shared. The fallacy exploits a background assertion embedded in the question, making a yes-or-no answer appear to grant a contested claim. A respondent can reject or clarify that presupposition before answering the substantive question.",
+  "mechanism": [
+    "The interrogative contains an implicit proposition that is taken for granted.",
+    "The available direct responses leave that proposition unchallenged, obscuring the need for separate support."
+  ],
+  "examples": [
+    {
+      "title": "Meeting question",
+      "description": "A colleague asks when a team will fix its careless scheduling, even though carelessness has not been established. A response can first ask which scheduling decisions are alleged to be careless."
+    },
+    {
+      "title": "Survey item",
+      "description": "A questionnaire asks whether an already wasteful process should be improved. Respondents can separate whether the process is wasteful from whether a proposed improvement is beneficial."
+    }
+  ],
+  "limitations": [
+    "Presuppositions are necessary for economical communication and can be legitimate when established.",
+    "Some questions allow nuanced answers; whether a presupposition projects depends on wording and conversational context."
+  ],
+  "applications": [
+    "Restate loaded questions as separate neutral questions about the premise and the requested judgment."
+  ],
+  "questions": [
+    "What must be true for the question to be appropriately framed, and has that premise been established?"
+  ],
+  "visualizationId": "logic-the-loaded-question"
 }

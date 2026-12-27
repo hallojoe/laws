@@ -6,13 +6,13 @@
     "Argument from authority",
     "Argumentum ad verecundiam"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Cite an authority's say-so as proof, even when they are no expert or the point is theirs to assert.",
+  "statement": "An appeal to authority is fallacious when a person's status or testimony is treated as sufficient proof despite a lack of relevant expertise, reliable evidence or appropriate qualifications.",
   "origin": {
     "year": 1690,
     "yearPrecision": "reported",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-d4c6b5ce539357f8",
-    "src-fe8e7b7d1a0d42b7"
+    "src-fe8e7b7d1a0d42b7",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-appeal-to-authority/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Expert testimony can rationally inform judgments that listeners cannot independently verify in full. An unreliable appeal overlooks domain relevance, the source's record, uncertainty, conflicts, expert disagreement or the distinction between testimony and a definitive proof. The issue is the quality and scope of the reliance, not the mere mention of an expert.",
+  "mechanism": [
+    "The listener delegates some assessment to a purported expert or institution.",
+    "The inference becomes weak when authority is outside the domain, lacks evidential support, or is treated as infallible."
+  ],
+  "examples": [
+    {
+      "title": "Engineering judgment",
+      "description": "A well-known novelist recommends a bridge design as structurally sound without relevant expertise or calculations. Fame does not resolve the engineering question."
+    },
+    {
+      "title": "Scientific comparison",
+      "description": "A specialist summarizes findings from several independent published experiments and explicitly states the uncertainties. Their relevant expertise and accessible evidence make the testimony appropriately informative."
+    }
+  ],
+  "limitations": [
+    "Nonexperts need justified reliance on knowledgeable sources; verifying everything personally is often impractical.",
+    "Expert opinion does not replace a mathematical proof or eliminate uncertainty, and genuine expert consensus is more informative than a lone assertion."
+  ],
+  "applications": [
+    "Evaluate the authority's domain, supporting sources, degree of agreement and limits before relying on the claim."
+  ],
+  "questions": [
+    "Is the source qualified for this specific question, and what evidence supports their judgment?"
+  ],
+  "visualizationId": "logic-the-appeal-to-authority"
 }

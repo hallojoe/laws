@@ -3,13 +3,13 @@
   "slug": "poisoning-the-well",
   "name": "Poisoning the Well",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Poisoning the well discredits a speaker in advance by presenting negative information about them before they can speak.",
+  "statement": "Poisoning the well presents prejudicial information about a source in advance so that their forthcoming argument is dismissed without a fair assessment.",
   "origin": {
     "year": 1864,
     "yearPrecision": "reported",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-e228fc2017154656",
-    "src-db27d003fdacd56d"
+    "src-db27d003fdacd56d",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/poisoning-the-well/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This is a preemptive variant of irrelevant personal attack. By setting a hostile interpretation before the listener encounters the reasons, it encourages an audience to treat any response as suspect. It is the irrelevance or disproportionate use of the information, not disclosure itself, that creates the argumentative defect.",
+  "mechanism": [
+    "The source is framed negatively before the actual argument is considered.",
+    "The audience is encouraged to discount the reasons automatically rather than evaluate the claim and source evidence separately."
+  ],
+  "examples": [
+    {
+      "title": "Design review",
+      "description": "Before a colleague presents a proposal, a reviewer labels the colleague incompetent based on an unrelated disagreement. No features of the proposed design have yet been assessed."
+    },
+    {
+      "title": "Historical document",
+      "description": "An author tells readers to ignore a historian's forthcoming archival argument because the historian once had an unpopular opinion. The authenticity and interpretation of the records remain unanswered."
+    }
+  ],
+  "limitations": [
+    "A documented conflict of interest or history of inaccurate reporting may legitimately affect credibility.",
+    "Relevant cautions should be proportional and should not substitute for evaluating independent evidence."
+  ],
+  "applications": [
+    "Separate a prior credibility concern from the evaluation of a particular documented argument."
+  ],
+  "questions": [
+    "What would I conclude about the evidence if I received it without the speaker's name?"
+  ],
+  "visualizationId": "logic-poisoning-the-well"
 }

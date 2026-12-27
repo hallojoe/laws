@@ -7,13 +7,13 @@
     "Socratic questioning",
     "The method of elenchus"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Truth is pursued not by lecturing but by relentless questions that expose contradictions in what one believes.",
+  "statement": "The Socratic method uses disciplined questioning to clarify concepts, uncover assumptions and test the consistency of proposed beliefs.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-socratic-method/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Inspired by the questioning represented in Plato's dialogues, Socratic inquiry can proceed by eliciting a definition, examining consequences, offering counterexamples and inviting revision. The historical Socratic elenchus is one form of this practice; modern classroom methods vary. Its purpose can be intellectual clarification rather than winning a dispute or guaranteeing a final answer.",
+  "mechanism": [
+    "A question makes the participant's commitments explicit rather than imposing a conclusion.",
+    "Counterexamples or implications expose tensions and invite a revised account or recognition of uncertainty."
+  ],
+  "examples": [
+    {
+      "title": "Defining courage",
+      "description": "A student defines courage as absence of fear. The teacher asks about someone who acts despite fear, and the student revises the definition to account for the counterexample."
+    },
+    {
+      "title": "Project assumptions",
+      "description": "A facilitator asks what success means, which measures capture it, and whether a proposal can meet one measure while failing another. The team clarifies the criteria together."
+    }
+  ],
+  "limitations": [
+    "Questioning can be leading, humiliating or unproductive if it ignores knowledge gaps or power dynamics.",
+    "Not all inquiries can be resolved through consistency testing; empirical evidence, instruction and expertise may be necessary."
+  ],
+  "applications": [
+    "Use open, specific questions, check understanding and allow participants to revise or acknowledge uncertainty without pressure."
+  ],
+  "questions": [
+    "Which stated belief or definition does this question test, and what possible answer would prompt revision?"
+  ],
+  "visualizationId": "logic-the-socratic-method"
 }

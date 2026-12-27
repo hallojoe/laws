@@ -9,7 +9,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "What can be asserted without evidence can be dismissed without evidence.",
+  "statement": "A claim offered without adequate support need not be accepted merely because no one has disproved it.",
   "origin": {
     "year": 2007,
     "yearPrecision": "reported",
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hitchens-razor/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hitchens's razor is a conversational heuristic about epistemic responsibility. It makes withholding assent a legitimate response to an unsupported assertion. It does not convert lack of supplied evidence into a demonstration of falsity or relieve someone who asserts a contrary claim from defending that claim.",
+  "mechanism": [
+    "An assertion is distinct from evidence for it.",
+    "Suspending judgment avoids treating an unsupported claim and a well-supported claim as equally established."
+  ],
+  "examples": [
+    {
+      "title": "Archive claim",
+      "description": "A reader says an unnamed archival letter establishes a historical date but supplies neither the letter nor its reference. The reader can be asked for the source before the date is accepted."
+    },
+    {
+      "title": "Equipment claim",
+      "description": "A salesperson promises an unusually long service life but supplies no testing data. A buyer can treat the performance as unverified rather than infer that the claim is necessarily false."
+    }
+  ],
+  "limitations": [
+    "Evidence may exist even when a speaker has not yet supplied it.",
+    "Some background assumptions, firsthand reports or prima facie credible testimony can have evidential weight; standards vary with context."
+  ],
+  "applications": [
+    "Use a pending or unverified label for assertions whose evidence has not yet been provided."
+  ],
+  "questions": [
+    "What evidence supports the assertion, and am I rejecting it or merely withholding assent?"
+  ],
+  "visualizationId": "logic-hitchens-razor"
 }

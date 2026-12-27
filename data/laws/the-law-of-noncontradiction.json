@@ -13,7 +13,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "A proposition and its negation cannot both be true at the same time and in the same respect.",
+  "statement": "In classical logic a proposition and its negation cannot both be true under the same interpretation; the formula not (P and not-P) is true under every classical valuation.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-0a2c2cf225a4d88c",
-    "src-5ff1b90d723b527b"
+    "src-5ff1b90d723b527b",
+    "src-3e674dad07c5322b",
+    "src-7bdd366764dd2151"
   ],
   "externalLinks": [
     {
@@ -47,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-noncontradiction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of noncontradiction is a fundamental classical logical principle, commonly associated with Aristotle in its philosophical formulation. It prohibits jointly affirming a proposition and its negation in the same relevant respect and time. It does not prohibit different statements about different contexts or changes over time. Some nonclassical accounts challenge particular readings of the law.",
+  "mechanism": [
+    "Classical negation reverses the single truth value assigned to a proposition.",
+    "Conjunction is true only when both conjuncts are true, so P and not-P is false on every classical valuation."
+  ],
+  "examples": [
+    {
+      "title": "Switch state",
+      "description": "At one specified instant, a switch cannot both be on and not on under a binary state model. A switch on at noon and off at one o'clock presents no contradiction."
+    },
+    {
+      "title": "Requirements analysis",
+      "description": "A specification demands that the same request be approved and not approved under exactly the same conditions. Clarifying the meanings or modifying a requirement resolves the conflict in the classical model."
+    }
+  ],
+  "limitations": [
+    "Statements can appear contradictory because of ambiguity, differing times or levels of description.",
+    "Some paraconsistent and dialetheist systems allow forms of tolerated inconsistency; the precise law and consequence relation must be specified."
+  ],
+  "applications": [
+    "Normalize terminology, scope and time before treating two statements as contradictory."
+  ],
+  "questions": [
+    "Are the two propositions genuinely P and not-P with identical scope, or do they concern different conditions?"
+  ],
+  "formula": {
+    "notation": "¬(P ∧ ¬P)",
+    "description": "A classical tautology evaluated with two truth values, standard negation and conjunction."
+  },
+  "visualizationId": "logic-the-law-of-noncontradiction"
 }

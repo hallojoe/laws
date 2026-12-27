@@ -56,6 +56,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-309071f984397209",
+    "citation": "Stanford Encyclopedia of Philosophy. Bayes’ Theorem. Conditional probabilities, odds and evidential updating.",
+    "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-30d6f9fd306280db",
     "citation": "Zombies, Stanford Encyclopedia of Philosophy. — the zombie thought experiment, the conceivability-to-possibility argument, and the main physicalist responses.",
     "url": "https://plato.stanford.edu/entries/zombies/",
@@ -973,6 +980,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-3e674dad07c5322b",
+    "citation": "Stanford Encyclopedia of Philosophy. Aristotle on Non-contradiction. Distinguishes formulations of the principle and interpretive questions.",
+    "url": "https://plato.stanford.edu/entries/aristotle-noncontradiction/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-3e7c640ed0ea0714",
     "citation": "'Lost' Miller-Urey experiment created more of life's building blocks, ScienceDaily. — the 2008 reanalysis of Miller's preserved vials finding many more amino acids, including from a volcanic-vapour variant.",
     "url": "https://www.sciencedaily.com/releases/2008/10/081016141411.htm",
@@ -1020,6 +1034,13 @@
     "url": "https://en.wikipedia.org/wiki/Hawking_radiation",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-3efc680c3384fff6",
+    "citation": "Stanford Encyclopedia of Philosophy. Informal Logic. Argument evaluation, contextual standards, and fallacy analysis.",
+    "url": "https://plato.stanford.edu/entries/logic-informal/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-3f156e27b46b0249",

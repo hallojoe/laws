@@ -15,10 +15,12 @@
     "communication",
     "conflict"
   ],
-  "statement": "Insisting that one has won a discussion is not evidence that one has won it.",
-  "summary": "The adage warns against treating self-declared victory as proof of persuasive reasoning.",
+  "statement": "Declaring victory in a discussion does not establish that one's reasoning was sound or that an opponent conceded the substantive point.",
+  "summary": "Danth's Law, also circulated as Parker's Law, is an informal internet-discussion adage. It challenges the replacement of evaluation by a confident announcement of success. Its value lies in asking whether the criteria for a successful argument were met, rather than treating a participant's own verdict as an impartial measure.",
   "limitations": [
-    "An explicit summary of an argument's outcome is not always boastful."
+    "An explicit summary of an argument's outcome is not always boastful.",
+    "A participant can accurately report a documented agreement or a judged competition result.",
+    "The saying is folklore, not a measured predictor of persuasion or a reliable diagnosis of another person's motives."
   ],
   "origin": {
     "year": null,
@@ -40,5 +42,26 @@
   "editorial": {
     "status": "draft",
     "language": "en"
-  }
+  },
+  "mechanism": [
+    "A self-declaration supplies a social signal but not new support for the disputed proposition.",
+    "Different participants may use incompatible measures of success, such as audience approval versus evidence."
+  ],
+  "examples": [
+    {
+      "title": "Forum exchange",
+      "description": "A participant posts that the debate is over after a lengthy exchange, yet leaves a specific counterexample unanswered. The announcement does not resolve that counterexample."
+    },
+    {
+      "title": "Project review",
+      "description": "A proposal author calls a meeting a win, while the written record shows that two required tests remain pending. The tests, not the label, determine the review outcome."
+    }
+  ],
+  "applications": [
+    "Summarize agreed points, unresolved disagreements and evidence instead of announcing that a conversation has been won."
+  ],
+  "questions": [
+    "What independent record or shared criterion would show whether the disputed point was resolved?"
+  ],
+  "visualizationId": "logic-danths-law"
 }

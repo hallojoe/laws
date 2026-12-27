@@ -3,13 +3,13 @@
   "slug": "circular-reasoning",
   "name": "Circular Reasoning",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "An argument's conclusion is smuggled into its own premises, so it proves nothing beyond what it assumes.",
+  "statement": "Circular reasoning uses a chain of support that ultimately depends on the very conclusion whose justification is at issue.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-9c4a852ab473d3cc",
-    "src-552d39d98d56a167"
+    "src-552d39d98d56a167",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/circular-reasoning/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A circle can involve one premise that restates a claim or a longer cycle of dependencies. Unlike a merely valid inference, a circular defense fails to provide the independent support expected in the particular conversation. A network of mutually supportive claims is not automatically vicious if other evidence anchors it.",
+  "mechanism": [
+    "The support graph contains a path from the claim back to itself.",
+    "Independent evidence is missing or is bypassed, so every step depends on the same disputed foundation."
+  ],
+  "examples": [
+    {
+      "title": "Trusted manual",
+      "description": "A manual is said to be accurate because its author is trustworthy; the author is said to be trustworthy because the manual says so. Neither claim has independent support in this argument."
+    },
+    {
+      "title": "Team priorities",
+      "description": "A manager says the project is urgent because the priority list ranks it first, then explains that the list ranks it first because it is urgent. External deadlines could break the circle."
+    }
+  ],
+  "limitations": [
+    "Feedback processes in real systems are not automatically circular arguments.",
+    "Some coherentist theories defend mutually supporting beliefs with broader constraints rather than requiring a linear foundation."
+  ],
+  "applications": [
+    "Draw dependency arrows and identify at least one independently warranted premise for each disputed conclusion."
+  ],
+  "questions": [
+    "Where does the chain of reasons obtain support outside its own loop?"
+  ],
+  "visualizationId": "logic-circular-reasoning"
 }

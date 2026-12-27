@@ -3,13 +3,13 @@
   "slug": "moving-the-goalposts",
   "name": "Moving the Goalposts",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Moving the goalposts means changing the criteria for success partway through, after the original criteria have already been met.",
+  "statement": "Moving the goalposts is retroactively changing a success criterion after evidence meets the agreed criterion, without adequately justifying the revision.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-8a07a42603d3ca5c",
-    "src-24a3f3cd453dd217"
+    "src-24a3f3cd453dd217",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moving-the-goalposts/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The problem is not simply that requirements evolve. An unfair change makes a claim effectively immune to a promised test: meeting one target immediately triggers a new demand, reducing the ability to evaluate the original claim. Stable acceptance criteria and an explicit record of justified revisions help distinguish learning from evasion.",
+  "mechanism": [
+    "Participants agree or represent that a condition would count as success.",
+    "After it is met, an unexplained new threshold is substituted and the old success is denied."
+  ],
+  "examples": [
+    {
+      "title": "Acceptance test",
+      "description": "A prototype must load a page in under two seconds and measures 1.8 seconds. A reviewer then insists it must take under one second and says it never passed the original test."
+    },
+    {
+      "title": "Class assignment",
+      "description": "A teacher requires three cited sources, then retroactively demands five from a student who submitted three, without explaining a prior ambiguity or new requirement."
+    }
+  ],
+  "limitations": [
+    "New evidence can reveal that a criterion is too weak, unsafe or poorly specified; future requirements may legitimately change.",
+    "The fallacy depends on the argumentative role of the revision, not on all instances of changing goals."
+  ],
+  "applications": [
+    "Keep a versioned acceptance checklist and report results separately against original and revised criteria."
+  ],
+  "questions": [
+    "Was the threshold agreed before the outcome, and are we acknowledging the result under the earlier rule?"
+  ],
+  "visualizationId": "logic-moving-the-goalposts"
 }

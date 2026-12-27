@@ -12,7 +12,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "A prisoner proves a surprise hanging is impossible, then is surprised anyway, exactly as promised.",
+  "statement": "The surprise-examination version of the unexpected hanging paradox asks how a promised surprise on one of several days can seem impossible by backward reasoning yet still apparently occur unexpectedly.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-859d59d73f3ead99",
-    "src-b279802b382c1459"
+    "src-b279802b382c1459",
+    "src-4301a736b5131173"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-unexpected-hanging-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Use the nonviolent analogue of a teacher announcing a surprise quiz on one weekday. Students reason that the last day cannot be a surprise if no quiz has occurred earlier; after excluding it they try to eliminate the preceding days. Yet a quiz on an earlier day could surprise them. The puzzle concerns the meaning of surprise, knowledge and the stability of reasoning about one's future epistemic state.",
+  "mechanism": [
+    "Backward elimination begins by assuming the announcement is known to be true and derives that the last possible day would be predictable.",
+    "Iterating the argument depends on what the students may know on earlier days after previous eliminations and on the announcement's interpretation."
+  ],
+  "examples": [
+    {
+      "title": "Friday inference",
+      "description": "If Monday through Thursday pass without a quiz and the students remain certain exactly one quiz will occur, they can predict Friday. The argument then seeks to extend this inference to Thursday after excluding Friday."
+    },
+    {
+      "title": "Wednesday quiz",
+      "description": "Students who concluded that no surprise quiz is possible encounter one on Wednesday. Their prior reasoning may make the event unexpected in an ordinary sense, challenging a simple identification of subjective surprise with formal knowledge."
+    }
+  ],
+  "limitations": [
+    "Different definitions of surprise, knowledge and the truth or knowability of the announcement produce different formal puzzles.",
+    "Showing a problem with one backward-elimination step is not a universal solution to all versions.",
+    "The finite schedule animation represents the reasoning attempt rather than simulating a proof of its validity."
+  ],
+  "applications": [
+    "When a statement refers to future predictability, make the time-indexed knowledge assumptions and announcement semantics explicit."
+  ],
+  "questions": [
+    "What must the students know at each step for backward elimination to be valid, and is that knowledge stable?"
+  ],
+  "visualizationId": "logic-the-unexpected-hanging-paradox"
 }

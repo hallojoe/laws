@@ -3,13 +3,13 @@
   "slug": "post-hoc-ergo-propter-hoc",
   "name": "Post Hoc Ergo Propter Hoc",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Assuming that because event Y followed event X, X must have caused Y.",
+  "statement": "The post hoc fallacy treats the fact that one event precedes another as sufficient evidence that the first caused the second.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-6c410ac957a5dcfb",
-    "src-d0ef0cde0fc6bfec"
+    "src-d0ef0cde0fc6bfec",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/post-hoc-ergo-propter-hoc/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Temporal ordering is ordinarily necessary for an ordinary forward causal connection, but sequence alone cannot distinguish causal influence from coincidence, common causes, selection or background trends. Comparing alternative explanations and appropriate controls can clarify whether an apparent effect would have occurred anyway.",
+  "mechanism": [
+    "An earlier event and later outcome are observed together.",
+    "A causal interpretation is adopted without checking baseline frequency, confounding factors or the relevant counterfactual."
+  ],
+  "examples": [
+    {
+      "title": "Website redesign",
+      "description": "Visits increase the week after a new homepage launches, but a simultaneous publicity campaign also increases traffic. The sequence alone cannot isolate the design's effect."
+    },
+    {
+      "title": "Plant observation",
+      "description": "A plant grows quickly after being moved to a different pot, while the season also becomes sunnier. Comparing otherwise similar plants can help differentiate the contributions."
+    }
+  ],
+  "limitations": [
+    "Timing is relevant evidence, especially when supported by a mechanism and repeated controlled patterns.",
+    "Experiments are not always possible; causal inference from observational evidence requires defensible assumptions."
+  ],
+  "applications": [
+    "List plausible common causes and compare baseline and exposure groups before attributing change to an intervention."
+  ],
+  "questions": [
+    "What would have happened over the same period without the earlier event?"
+  ],
+  "visualizationId": "logic-post-hoc-ergo-propter-hoc"
 }

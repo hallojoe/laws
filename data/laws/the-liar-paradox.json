@@ -12,7 +12,7 @@
     "logic"
   ],
   "themes": [],
-  "statement": "\"This sentence is false\" is false if true and true if false.",
+  "statement": "A sentence that says of itself that it is not true creates a contradiction if unrestricted truth principles and classical bivalence are applied to it.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-db4d7ab16ece6a5b",
-    "src-b0dc3daf88cb32fd"
+    "src-b0dc3daf88cb32fd",
+    "src-d495dc10bad1c3cc"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-liar-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The liar paradox challenges a truth predicate that can apply to sentences in its own language. Let L say that L is not true. Under a naive truth schema and ordinary classical semantics, assigning truth to L entails falsity, while assigning falsity entails truth. Responses include hierarchical truth predicates, truth-value gaps, contextual accounts and dialetheist approaches; no simple wording diagnosis captures all variants.",
+  "mechanism": [
+    "A sentence refers directly or indirectly to its own truth status.",
+    "The unrestricted truth schema identifies its truth with the condition it expresses, yielding a fixed-point requirement with no classical truth-value solution."
+  ],
+  "examples": [
+    {
+      "title": "Two inscriptions",
+      "description": "Inscription A says inscription B is false, while B says A is true. Under the stipulated classical truth assignments, combining these claims produces a similar negative cycle."
+    },
+    {
+      "title": "Layered language",
+      "description": "A formal system distinguishes an object language from a metalanguage that discusses its truth. Restricting which sentences the truth predicate can describe blocks this simple self-application."
+    }
+  ],
+  "limitations": [
+    "The paradox is not merely the observation that someone can lie about other things.",
+    "Some proposed solutions block the simple liar but face strengthened versions; nonclassical semantics may qualify bivalence or consistency."
+  ],
+  "applications": [
+    "When designing a formal language, distinguish statements in the language from statements about their truth and define allowed self-reference."
+  ],
+  "questions": [
+    "Which truth principles and semantic assumptions are jointly responsible for the inconsistent assignment?"
+  ],
+  "formula": {
+    "notation": "L ↔ ¬L",
+    "description": "The naive truth conditions for this self-referential sentence reduce to a Boolean equation with no two-valued fixed point."
+  },
+  "visualizationId": "logic-the-liar-paradox"
 }

@@ -3,13 +3,13 @@
   "slug": "tu-quoque",
   "name": "Tu Quoque",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Tu quoque dismisses a claim by accusing the claimant of hypocrisy, rather than addressing whether the claim is actually true.",
+  "statement": "Tu quoque dismisses a claim or criticism by pointing to comparable behavior by its proponent rather than assessing the claim itself.",
   "origin": {
     "year": 1614,
     "yearPrecision": "reported",
@@ -23,7 +23,9 @@
   },
   "sourceIds": [
     "src-ed2dafa1c4d63f2b",
-    "src-b74d5f40e0ed6792"
+    "src-b74d5f40e0ed6792",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/tu-quoque/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Literally you too, tu quoque is commonly treated as a form of ad hominem. A speaker's inconsistency may undermine their credibility or standing in a practical dispute, but it does not automatically make their advice false or their criticism unfounded. The substantive rule and the advocate's conduct require separate evaluation.",
+  "mechanism": [
+    "An accusation of inconsistent conduct redirects attention away from the original reason or standard.",
+    "The alleged inconsistency is treated as a rebuttal to a proposition whose truth can remain independent of it."
+  ],
+  "examples": [
+    {
+      "title": "Recycling policy",
+      "description": "A colleague argues that a recycling process should be improved. Another responds that the colleague sometimes sorts materials incorrectly. Their conduct does not determine whether the proposed improvement works."
+    },
+    {
+      "title": "Meeting punctuality",
+      "description": "A manager recommends beginning meetings on time but has sometimes arrived late. That inconsistency may merit its own criticism while the reasons for punctuality remain available to evaluate."
+    }
+  ],
+  "limitations": [
+    "Hypocrisy can be relevant to trust, fairness, enforcement or the sincerity of a commitment.",
+    "An inconsistency can expose a genuine defect in a rule when the rule's application itself is the disputed claim; it is not always irrelevant."
+  ],
+  "applications": [
+    "Evaluate the criticism and the critic's conduct as separate questions, addressing each with relevant reasons."
+  ],
+  "questions": [
+    "Would the original proposition still be true or false if a perfectly consistent person made the same argument?"
+  ],
+  "visualizationId": "logic-tu-quoque"
 }

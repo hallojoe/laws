@@ -6,13 +6,13 @@
     "Argument against the person",
     "Attacking the arguer"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Attack the person making an argument instead of answering the argument itself.",
+  "statement": "An ad hominem fallacy substitutes irrelevant criticism of a person or their circumstances for an evaluation of the argument they present.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-92e18d696b3cc66f",
-    "src-27c0b48128cb023f"
+    "src-27c0b48128cb023f",
+    "src-5e645988d325726e",
+    "src-db54341ecd34f1dc"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ad-hominem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The family includes abusive attacks, some circumstantial attacks and tu quoque. It is not a ban on discussing people or credibility: a witness's ability to observe a fact and a disclosed conflict of interest may be relevant to testimony. The fallacy is inferring that the claim is false or the reasoning defective simply from an irrelevant feature of its advocate.",
+  "mechanism": [
+    "Attention moves from a proposition and its supporting reasons to a characteristic of the speaker.",
+    "The personal criticism is treated as if it refuted the substantive argument without an evidential connection."
+  ],
+  "examples": [
+    {
+      "title": "Mathematical result",
+      "description": "A student gives a correct calculation, and a classmate rejects it because the student is unpopular. The calculation can be checked independently of their reputation."
+    },
+    {
+      "title": "Witness assessment",
+      "description": "A witness reports seeing a sign from a location with no line of sight. The observation conditions are relevant to the reliability of that testimony, unlike an unrelated insult."
+    }
+  ],
+  "limitations": [
+    "Criticism of expertise, access to information, deception or incentives can be relevant when evaluating source-dependent evidence.",
+    "A bad personal motive does not by itself establish the falsity of a claim, and a good motive does not make it true."
+  ],
+  "applications": [
+    "Rewrite the argument without its author's name and assess the reasons; then separately address genuinely relevant reliability issues."
+  ],
+  "questions": [
+    "Does the criticism change the quality of the actual evidence or only my opinion of the speaker?"
+  ],
+  "visualizationId": "logic-the-ad-hominem"
 }

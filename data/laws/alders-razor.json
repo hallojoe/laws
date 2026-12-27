@@ -5,13 +5,13 @@
   "aliases": [
     "Alder's razor"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "razor",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "What cannot be settled by experiment is not worth debating.",
+  "statement": "Alder's razor recommends restricting disputes about the world to claims with observable consequences, preferably derived by precise reasoning, rather than debating claims with no agreed test.",
   "origin": {
     "year": 2004,
     "yearPrecision": "reported",
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/alders-razor/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mike Alder's deliberately provocative Newton's Flaming Laser Sword is a methodological preference for tractable disputes. Its proposed standard asks that a claim have testable implications derived through logic or mathematics. A practical adaptation is to distinguish empirical claims from differences in concepts, values or assumptions. It is not a theorem that only experimental questions have meaning.",
+  "mechanism": [
+    "A testable prediction makes rival explanations vulnerable to contrary evidence; deduction connects assumptions to observable predictions.",
+    "Explicitly identifying a disagreement over definitions or values can prevent an empirical experiment from being asked to settle a nonempirical issue."
+  ],
+  "examples": [
+    {
+      "title": "Material comparison",
+      "description": "Two students disagree over which insulating fabric retains heat better. They prepare identical containers, specify the temperature measurement and compare results rather than arguing from intuition."
+    },
+    {
+      "title": "A question about fairness",
+      "description": "A group agrees about the distribution of resources but differs over whether equal shares or equal opportunity is fair. Measurements can clarify the situation but cannot by themselves select the moral standard."
+    }
+  ],
+  "limitations": [
+    "Many fruitful questions in mathematics, history, ethics and philosophy are not settled by controlled experiments.",
+    "Experiments can be infeasible, inconclusive or ethically inappropriate; observations and reasoning remain important."
+  ],
+  "applications": [
+    "Before extending a dispute, formulate the observation, deduction or clarified assumption that could make progress."
+  ],
+  "questions": [
+    "What result would actually distinguish the two views, and would both parties accept that test?"
+  ],
+  "visualizationId": "logic-alders-razor"
 }

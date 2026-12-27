@@ -6,13 +6,13 @@
     "Straw man fallacy",
     "Straw man argument"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "fallacy",
+  "typeStatus": "editorial",
   "domains": [
     "logic"
   ],
   "themes": [],
-  "statement": "Beat a distorted, feeble version of your opponent's argument and pretend you've defeated the real one.",
+  "statement": "A straw man fallacy replaces a person's actual position with a distorted, weaker or more extreme version and attacks that substitute instead.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-2b78cac22d85d6b4",
-    "src-db54341ecd34f1dc"
+    "src-db54341ecd34f1dc",
+    "src-5e645988d325726e"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-straw-man/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Misrepresentation can arise by exaggerating quantifiers, removing qualifications, quoting selectively or confusing a background assumption with the main claim. Refuting the replacement does not refute the original unless the replacement is a genuine implication of it. Comparing propositions side by side makes the unsupported substitution visible.",
+  "mechanism": [
+    "The original argument has specific scope and qualifications.",
+    "The response substitutes a different claim that is easier to attack and treats its defeat as addressing the original."
+  ],
+  "examples": [
+    {
+      "title": "Transport planning",
+      "description": "A resident proposes reserving one street for pedestrians on weekends. An opponent replies that banning all vehicles from every road is impossible. That stronger proposition is not what the resident proposed."
+    },
+    {
+      "title": "Product testing",
+      "description": "A researcher says one trial did not establish superiority. A critic replies that the researcher believes the product never works. The trial's limited conclusion is not that sweeping claim."
+    }
+  ],
+  "limitations": [
+    "Simplifications and paraphrases can be useful when they preserve the relevant commitments.",
+    "A consequence of a claim can legitimately be challenged if the inference to that consequence is shown; misunderstanding does not necessarily reveal motive."
+  ],
+  "applications": [
+    "Quote or accurately paraphrase the original proposition, then check whether the rebuttal addresses its actual scope."
+  ],
+  "questions": [
+    "Does the claim being criticized follow from what the speaker actually committed to?"
+  ],
+  "visualizationId": "logic-the-straw-man"
 }
