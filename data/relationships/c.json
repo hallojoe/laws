@@ -463,21 +463,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-c4599b76b8b84d38",
-    "from": "law-014",
-    "to": "law-005",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "goodharts-law",
-        "toSlug": "cobra-effect",
-        "kind": "consequence"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-c4d579eaee3d0194",
     "from": "law-392",
     "to": "law-710",
@@ -1593,10 +1578,10 @@
   },
   {
     "id": "rel-cf888521ba8d515f",
-    "from": "law-289",
-    "to": "law-242",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-242",
+    "to": "law-289",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-sunk-cost-fallacy",
@@ -1604,7 +1589,12 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-2a6417d1531831bf",
+      "src-eb68855b3c53916e",
+      "src-c47ebf701dbd2ea8"
+    ],
+    "rationale": "Both concern how a perceived loss or commitment can affect choice. Loss aversion is one proposed interpretation; avoiding apparent waste, self-justification and learning can also matter. The sunk-cost effect does not establish a causal law about loss aversion."
   },
   {
     "id": "rel-cf8b40d8aa8fc1c6",

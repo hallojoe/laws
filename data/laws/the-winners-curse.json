@@ -3,12 +3,16 @@
   "slug": "the-winners-curse",
   "name": "The Winner's Curse",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "uncertainty",
+    "decision-making"
+  ],
   "statement": "In common-value auctions with uncertain estimates, winning can be informative that a bidder's estimate was relatively high, creating a risk of overvaluation if this information is ignored.",
   "origin": {
     "year": 1971,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Under uncertain common values, selection of the highest estimate creates a conditional inference problem. Rational bidding can incorporate that information; winning is not necessarily overpayment."
   },
   "sourceIds": [
+    "src-d1d82ceca69e5e64",
     "src-fc25663266279898",
     "src-0ff3a4010d8aa7c3",
     "src-a911b458ae150cee",

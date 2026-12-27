@@ -7,7 +7,7 @@
     "Throwing good money after bad"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
@@ -24,11 +24,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experiments document sensitivity to irrecoverable past costs. Rational forward-looking decisions may still account for future consequences of prior actions, including learning and obligations."
   },
   "sourceIds": [
+    "src-2a6417d1531831bf",
+    "src-eb68855b3c53916e",
     "src-acb6537fe56556bd",
     "src-65e87f2170a00d4b",
     "src-d3cb461fdc7868d9"

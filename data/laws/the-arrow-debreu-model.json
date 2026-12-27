@@ -4,11 +4,15 @@
   "name": "The Arrow–Debreu Model",
   "aliases": [],
   "type": "mental-model",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "coordination",
+    "trade-offs"
+  ],
   "statement": "Under specified regularity conditions, a competitive general-equilibrium model with complete markets admits a price and allocation equilibrium.",
   "origin": {
     "year": 1954,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "The existence theorem is formal under specified regularity conditions, not evidence that actual markets converge to a unique equilibrium."
   },
   "sourceIds": [
+    "src-30959aa8d7fbac42",
     "src-4bd3a95043461372",
     "src-bc09b42a2a3d6878",
     "src-ddacd94c912b6eba"

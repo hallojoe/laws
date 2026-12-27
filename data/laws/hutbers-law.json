@@ -3,30 +3,37 @@
   "slug": "hutbers-law",
   "name": "Hutber's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "trade-offs",
+    "critical-thinking"
+  ],
   "statement": "Hutber's law is a satirical warning that changes described as improvements can make important aspects of a product or service worse.",
   "origin": {
-    "year": 1970,
-    "yearPrecision": "reported",
+    "year": null,
+    "yearPrecision": "unknown",
     "attributionStatus": "reported",
     "contributors": [
       {
         "personId": "person-e6d16d2930e0af0f",
-        "role": "legacy-attribution"
+        "role": "attributed-to"
       }
-    ]
+    ],
+    "notes": "Hansard attests the attribution by July 1990. The imported year 1970 has not been substantiated; exact first use is unknown."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Folk-adage"
+    "type": "folklore",
+    "status": "unverified",
+    "legacyClassification": "Folk-adage",
+    "notes": "Hansard provides evidence of the attribution and circulation by 1990, not of the original date or scientific validity. Treat the phrase as satire."
   },
   "sourceIds": [
+    "src-1edcd47e989430ae",
     "src-7a85804da19c2693",
     "src-40966aa8bc934f2e"
   ],
@@ -68,7 +75,8 @@
   ],
   "limitations": [
     "Some improvements genuinely improve many dimensions; the adage is not an empirical prediction.",
-    "Users can value trade-offs differently, and one negative measure does not establish overall deterioration."
+    "Users can value trade-offs differently, and one negative measure does not establish overall deterioration.",
+    "The parliamentary reference documents the expression and attribution by 1990; it does not establish a precise date of origin or a measured deterioration pattern."
   ],
   "applications": [
     "Before and after a change, track user outcomes, accessibility and regressions alongside advertised benefits."

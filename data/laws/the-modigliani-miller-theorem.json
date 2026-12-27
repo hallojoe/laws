@@ -6,29 +6,40 @@
     "The capital structure irrelevance principle"
   ],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "trade-offs",
+    "decision-making"
+  ],
   "statement": "In a frictionless idealized capital market with specified assumptions, a firm's total value is independent of its debt-equity mix.",
   "origin": {
     "year": 1958,
-    "yearPrecision": "reported",
+    "yearPrecision": "exact",
     "attributionStatus": "reported",
     "contributors": [
       {
-        "personId": "person-cfa8ce3c19b3a816",
-        "role": "legacy-attribution"
+        "personId": "person-f547b9a2ba05fa51",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-014d7090e323a516",
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "1958 is the publication date of the original capital-structure article; later versions treat taxes and other assumptions."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Heuristic",
+    "notes": "The no-tax, frictionless capital-structure irrelevance result is conditional. Taxes, bankruptcy, agency and information costs break the benchmark."
   },
   "sourceIds": [
+    "src-e09dfb7df1ac6214",
     "src-fea94444856ca0a6",
     "src-0e05aee40cc69742"
   ],

@@ -6,11 +6,15 @@
     "The happiness-income paradox"
   ],
   "type": "paradox",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "human-behavior",
+    "expectations"
+  ],
   "statement": "The Easterlin paradox describes a debated difference between cross-sectional income–happiness relationships and long-run changes in average reported well-being.",
   "origin": {
     "year": 1974,
@@ -24,11 +28,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Easterlin et al. and Stevenson and Wolfers reach different conclusions about growth and well-being. Time horizon, samples, measures and trends matter."
   },
   "sourceIds": [
+    "src-917c5ba6e44b460c",
+    "src-3835e54b4f58d4f6",
     "src-9b8c850b2587fef1",
     "src-c93c1507dfba82bd"
   ],

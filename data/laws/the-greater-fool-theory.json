@@ -3,12 +3,16 @@
   "slug": "the-greater-fool-theory",
   "name": "The Greater Fool Theory",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "expectations",
+    "risk",
+    "feedback"
+  ],
   "statement": "A speculative price can depend on expectations of resale to later buyers rather than on the underlying stream of benefits.",
   "origin": {
     "year": null,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Resale expectations provide one possible speculative mechanism; rationality, finite horizons, supply and beliefs affect its feasibility. It is neither a reliable prediction nor a trading strategy."
   },
   "sourceIds": [
+    "src-7725794611807704",
     "src-7d40c9719087c2e3",
     "src-5f810869b153c223"
   ],

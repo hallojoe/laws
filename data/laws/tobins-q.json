@@ -7,11 +7,15 @@
     "The Brainard-Tobin q"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "decision-making",
+    "trade-offs"
+  ],
   "statement": "Tobin's q compares the market value of installed capital or a firm with its estimated replacement cost; some investment models relate marginal q to investment incentives.",
   "origin": {
     "year": 1969,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Heuristic",
+    "notes": "The average-q ratio is defined by value and replacement cost. The link between investment and marginal q requires further model assumptions; average and marginal q need not be equal."
   },
   "sourceIds": [
+    "src-9b262845b5b33358",
     "src-7007315c5352e282",
     "src-b29d48559fb462b3"
   ],

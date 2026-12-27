@@ -6,11 +6,15 @@
     "The learning curve"
   ],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "productivity",
+    "measurement"
+  ],
   "statement": "Wright's law models unit cost or labor input decreasing by a roughly constant proportion with each doubling of cumulative production in a specified learning process.",
   "origin": {
     "year": 1936,
@@ -24,13 +28,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Cross-technology data support learning-curve forecasting as an empirical model. Learning rates, scale effects and the relationship between experience and causality vary."
   },
   "sourceIds": [
-    "src-fb1a538cfaa4f46a",
-    "src-630fb22157f855c3"
+    "src-630fb22157f855c3",
+    "src-7c8a9a915c0d3ce4",
+    "src-fb1a538cfaa4f46a"
   ],
   "externalLinks": [
     {

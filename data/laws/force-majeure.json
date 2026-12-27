@@ -6,12 +6,16 @@
     "Superior force",
     "Act of God clause"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "accountability",
+    "uncertainty"
+  ],
   "statement": "An extraordinary event may excuse or suspend contractual performance when the relevant contract and applicable law provide for that consequence.",
   "origin": {
     "year": 1804,
@@ -20,13 +24,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "legal-authority",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "A recognized contract-law concept; effects depend on the wording, governing law, causation and exceptions. No particular contract outcome is established."
   },
   "sourceIds": [
-    "src-6d3f44f1fe775477",
-    "src-f15b3aabe7d8dde9"
+    "src-f15b3aabe7d8dde9",
+    "src-6d3f44f1fe775477"
   ],
   "externalLinks": [
     {

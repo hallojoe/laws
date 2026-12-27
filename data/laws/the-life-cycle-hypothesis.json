@@ -4,11 +4,15 @@
   "name": "The Life-Cycle Hypothesis",
   "aliases": [],
   "type": "hypothesis",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "time",
+    "planning",
+    "uncertainty"
+  ],
   "statement": "The life-cycle hypothesis models consumption and saving as choices over a lifetime subject to expected resources, preferences and borrowing constraints.",
   "origin": {
     "year": 1954,
@@ -16,17 +20,26 @@
     "attributionStatus": "reported",
     "contributors": [
       {
-        "personId": "person-20411abb00d9feed",
-        "role": "legacy-attribution"
+        "personId": "person-f547b9a2ba05fa51",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-cf4bc43c58ae9d99",
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "Associated with the Modigliani–Brumberg formulation in the 1950s. The 1985 Nobel lecture reviews its evolution and empirical implications."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "A model of lifetime consumption and saving; the simplest age-profile predictions are not universal because constraints, uncertainty and bequests change behavior."
   },
   "sourceIds": [
+    "src-30db3ddb4a6bb68d",
+    "src-190691c7b117337a",
+    "src-4dde1e5250797b1a",
     "src-a1bda80b60a688dd",
     "src-6a268964aec48182"
   ],
@@ -68,7 +81,8 @@
   ],
   "limitations": [
     "Uncertain income, lifespan, health costs, bequests, pensions and credit constraints alter observed behavior.",
-    "The model is explanatory; it does not prescribe a retirement or savings decision for anyone."
+    "The model is explanatory; it does not prescribe a retirement or savings decision for anyone.",
+    "Simple age-related saving predictions have often failed to describe observed savings profiles; bequests, precautionary saving and liquidity constraints can change their shape."
   ],
   "applications": [
     "Use simplified lifetime budgets to understand why observed spending may not track earnings one-for-one."

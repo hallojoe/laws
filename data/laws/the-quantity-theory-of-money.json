@@ -3,12 +3,16 @@
   "slug": "the-quantity-theory-of-money",
   "name": "The Quantity Theory of Money",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "systems-thinking",
+    "expectations"
+  ],
   "statement": "The quantity equation relates money, velocity, price level and real output; proportional inflation from money growth requires additional assumptions about velocity and output.",
   "origin": {
     "year": 1911,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The quantity equation is an identity under consistent definitions; empirical evidence on excess money growth and inflation varies by monetary regime and horizon."
   },
   "sourceIds": [
+    "src-c604f0db9ad9f03b",
     "src-858fc7f2042a1904",
     "src-38f5cfdc9a6496a6",
     "src-62adf30cac301dca"

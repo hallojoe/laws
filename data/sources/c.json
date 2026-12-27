@@ -249,7 +249,7 @@
     "citation": "Strathern, M. (1997). \"'Improving ratings': audit in the British University system.\" European Review, 5(3), 305–321.",
     "url": "https://www.cambridge.org/core/journals/european-review/article/abs/improving-ratings-audit-in-the-british-university-system/FC2EE640C0C44E3DB87C29FB666E9AAB",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c45d6699fd39c2d3",
@@ -271,6 +271,13 @@
     "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/82_Psychological_Bulletin_213_(Miller).pdf",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c47ebf701dbd2ea8",
+    "citation": "Ruggeri et al. (2020). Replicating patterns of prospect theory for decision under risk. Nature Human Behaviour, 4, 622–633.",
+    "url": "https://www.nature.com/articles/s41562-020-0886-x",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c4a1772574410063",
@@ -399,6 +406,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c604f0db9ad9f03b",
+    "citation": "The quantity theory of money: An empirical analysis for 1870–2020. Journal of Macroeconomics, 85 (2025).",
+    "url": "https://ideas.repec.org/a/eee/jmacro/v85y2025ics0164070425000187.html",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c615289f27d7e21d",
     "citation": "Michaelis-Menten kinetics, Wikipedia. — the rate equation, the two parameters, the Henri and Briggs-Haldane history, and the assumptions.",
     "url": "https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics",
@@ -448,6 +462,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c683e93b93adf778",
+    "citation": "Fama, E. F. and French, K. R. (2004). The Capital Asset Pricing Model: Theory and Evidence. Journal of Economic Perspectives, 18(3), 25–46.",
+    "url": "https://pubs.aeaweb.org/doi/10.1257/0895330042162430",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c6c81d28507047a6",
     "citation": "Fermi paradox, Wikipedia. — the contradiction, the 1950 lunch and its differing recollections, and the Hart and Tipler formalisations.",
     "url": "https://en.wikipedia.org/wiki/Fermi_paradox",
@@ -481,6 +502,13 @@
     "url": "https://www.intechopen.com/chapters/72767",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c738a904da1d4e58",
+    "citation": "Imai, T., Rutter, T. A. and Camerer, C. F. (2021). Meta-Analysis of Present-Bias Estimation using Convex Time Budgets. Economic Journal, 131(636), 1788–1814.",
+    "url": "https://authors.library.caltech.edu/records/4gfqk-0ks68",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c73b1964a7b6183a",
@@ -721,6 +749,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-ca436f6ecedbd62b",
+    "citation": "Federal Reserve Board (1995). The Lucas Critique in Practice: Theory Without Measurement. International Finance Discussion Paper 506.",
+    "url": "https://www.federalreserve.gov/pubs/ifdp/1995/506/ifdp506.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ca4e1f39c5311ee7",
     "citation": "Coupon collector's problem, Wikipedia. — the n-times-harmonic expectation, the geometric mechanism, the variance bound, and the Erdős-Rényi Gumbel limit.",
     "url": "https://en.wikipedia.org/wiki/Coupon_collector%27s_problem",
@@ -767,6 +802,13 @@
     "citation": "SETI Institute. The Drake Equation. Seven factors organizing uncertainties about communicative civilizations.",
     "url": "https://www.seti.org/research/seti-101/drake-equation",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-cb1384b0cb5fa7a8",
+    "citation": "Merton, R. C. (1997). Applications of Option-Pricing Theory: Twenty-Five Years Later. Nobel lecture.",
+    "url": "https://www.nobelprize.org/uploads/2018/06/merton-lecture.pdf#page=6",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {
@@ -831,6 +873,13 @@
     "url": "https://iep.utm.edu/gettier/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cbbde7122a358127",
+    "citation": "The Geography of Transport Systems, Reilly's Law: market-area boundary and population-distance assumptions.",
+    "url": "https://transportgeography.org/contents/methods/market-area-analysis/reilly-law-retail/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cbdca6f5d69222b9",
@@ -999,6 +1048,13 @@
     "url": "https://journals.biologists.com/dmm/article/15/10/dmm049490/278566/The-Finnish-genetic-heritage-in-2022-from",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-ce8190f1ba88f983",
+    "citation": "Do firms' growth rates depend on firm size? Small Business Economics, 39(4), 937–947 (2012).",
+    "url": "https://ideas.repec.org/a/kap/sbusec/v39y2012i4p937-947.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-ce8eba1b121b6c11",

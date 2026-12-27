@@ -4,11 +4,15 @@
   "name": "The Rybczynski Theorem",
   "aliases": [],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "productivity",
+    "systems-thinking"
+  ],
   "statement": "In the standard two-good, two-factor model at fixed goods prices with both goods produced, increasing one factor endowment expands its intensive sector and contracts the other.",
   "origin": {
     "year": 1955,
@@ -22,11 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "The fixed-goods-price, diversified two-sector comparative-static result is formal. It does not establish that actual industries must shrink after a factor-supply change."
   },
   "sourceIds": [
+    "src-27fb679720dc4187",
+    "src-2cd3ff9f9f4c3a14",
     "src-e398508f044a0dfd",
     "src-00860736f66fc2bc"
   ],

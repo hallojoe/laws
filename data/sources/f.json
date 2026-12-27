@@ -137,7 +137,7 @@
     "citation": "Force majeure, Legal Information Institute, Cornell Law School. — the clause freeing parties when an extraordinary event prevents performance and the narrow common-law interpretation.",
     "url": "https://www.law.cornell.edu/wex/force_majeure",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f1632a8f94a91055",
@@ -224,11 +224,25 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f233d390491613a3",
+    "citation": "Suranovic, S. International Trade: Theory and Policy, chapter 8, The Heckscher–Ohlin Model.",
+    "url": "https://internationalecon.com/Trade/2015Textbook/Trade%20Chapter%208.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f235fe5b16ca34b5",
     "citation": "Faraday's law of induction, Wikipedia. — the statement, the Maxwell–Faraday form, and the flux-rule exceptions.",
     "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-f25c8552158069a8",
+    "citation": "Nash, J. F. Non-Cooperative Games (1950 dissertation). Princeton University Library, existence of equilibrium points.",
+    "url": "https://library.princeton.edu/sites/g/files/toruqf6021/files/documents/Non-Cooperative_Games_Nash.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=9",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f26c171d2fdf0f43",
@@ -287,6 +301,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f365c07de26a4eef",
+    "citation": "IMF Working Paper (2006), Fundamental Determinants of the Effects of Fiscal Policy.",
+    "url": "https://www.elibrary.imf.org/view/journals/001/2006/072/article-A001-en.xml",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f3710fd91ae429e3",
     "citation": "Diffusion of innovations, Wikipedia. — Rogers’s 1962 synthesis, the five adopter categories, and the Iowa corn and Peru water-boiling cases.",
     "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
@@ -306,6 +327,13 @@
     "url": "https://en.wikipedia.org/wiki/Syntonic_comma",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-f37b5058c29631e1",
+    "citation": "Vercelli, A. (2009). A Perspective on Minsky Moments: The Core of the Financial Instability Hypothesis in Light of the Subprime Crisis. Levy Working Paper 579.",
+    "url": "https://www.levyinstitute.org/publications/a-perspective-on-minsky-moments/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f37d4baec70b2ed0",
@@ -383,6 +411,13 @@
     "url": "https://en.wikipedia.org/wiki/Minsky_moment",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-f4342b70d01c8ba9",
+    "citation": "Internet Encyclopedia of Philosophy, Game Theory, stag-hunt payoff matrix and coordination analysis.",
+    "url": "https://iep.utm.edu/game-th/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f435cf8feb8f9249",
@@ -571,7 +606,7 @@
     "citation": "Federal Reserve Bank of San Francisco, \"Finding a Soft Landing along the Beveridge Curve\" (2022). — the 2022 US unemployment/vacancy data and policy use of the curve.",
     "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/08/finding-soft-landing-along-beveridge-curve/",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f693384b3fb170a9",
@@ -726,6 +761,13 @@
     "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-f81701b9c6229928",
+    "citation": "Bagwell, L. S. and Bernheim, B. D. (1996). Veblen Effects in a Theory of Conspicuous Consumption. American Economic Review, 86(3), 349–373 (Columbia Business School research record).",
+    "url": "https://business.columbia.edu/faculty/research/veblen-effects-theory-conspicuous-consumption",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f81d6ccbe31e7c8d",
@@ -1239,6 +1281,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-ff29daaea65e343c",
+    "citation": "CSISS Classics, Johann-Heinrich von Thünen, Balancing Land-Use Allocation with Transport Cost.",
+    "url": "https://escholarship.org/uc/item/02r7z6qw",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ff2f442c8f7d860a",
     "citation": "Banach-Tarski paradox, Wikipedia. — the doubling theorem, non-measurable pieces, the Axiom of Choice, and failure in low dimensions.",
     "url": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox",
@@ -1265,6 +1314,13 @@
     "url": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-ffbe94f9da3fd751",
+    "citation": "Minsky, H. P. (1992). The Financial Instability Hypothesis. Levy Economics Institute Working Paper 74.",
+    "url": "https://www.levyinstitute.org/publications/the-financial-instability-hypothesis/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-ffc2126e06be0fcc",

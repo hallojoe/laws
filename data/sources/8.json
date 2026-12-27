@@ -98,6 +98,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-818c84ced9292a71",
+    "citation": "Autonomous demand and technical change: exploring the Kaldor–Verdoorn law on a global level (2023).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9845832/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-81978ac2581f78b8",
     "citation": "Cook, S. (1971). “The complexity of theorem-proving procedures.” Proceedings of the third annual ACM symposium on Theory of computing  - STOC '71. — the paper introducing NP-completeness.",
     "url": "https://doi.org/10.1145/800157.805047",
@@ -175,6 +182,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-82b9332010daf28a",
+    "citation": "Davis, L. W. (2008). The Effect of Driving Restrictions on Air Quality in Mexico City. Journal of Political Economy, 116(1), 38–81.",
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/529398",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-82c0a2b6df502a00",
     "citation": "\"Orbits and Kepler's Laws,\" NASA Science. — the three laws, the 1609/1619 datings, and Newton's derivation.",
     "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
@@ -215,6 +229,13 @@
     "url": "https://plato.stanford.edu/entries/grice/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-8337b819f3b01141",
+    "citation": "Nordhaus, W. D. (2006). Baumol's Diseases: A Macroeconomic Perspective. NBER Working Paper 12218.",
+    "url": "https://www.nber.org/papers/w12218",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8351993df38d3feb",
@@ -320,6 +341,13 @@
     "url": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-84d25b162e2621fa",
+    "citation": "Bordo, M. D. and McCauley, R. N. (2017). Triffin: dilemma or myth? BIS Working Paper 684.",
+    "url": "https://www.bis.org/publications/working-paper-684-triffin-dilemma-or-myth",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8533dbf31aa69555",
@@ -490,11 +518,25 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-876d57e5b59a770b",
+    "citation": "EH.net Economic History Encyclopedia, Gresham's Law.",
+    "url": "https://eh.net/encyclopedia/greshams-law/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-8792b60ef3e439c0",
     "citation": "\"Don't repeat yourself.\" Wikipedia — the canonical wording, the WET backronym, and the AHA / 'prefer duplication over the wrong abstraction' counterweights.",
     "url": "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-87f74385b48146ab",
+    "citation": "Triffin, R. (1960). Gold and the Dollar Crisis. Open Library bibliographic record.",
+    "url": "https://openlibrary.org/books/OL5795836M/Gold_and_the_dollar_crisis",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-88101cd5713f0493",
@@ -539,6 +581,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-887e6f5af3c09b15",
+    "citation": "International Encyclopedia of Geography, Central Place Theory. Summarizes Christaller's threshold and range assumptions.",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/9781118786352.wbieg0747",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-88b62ba1a156b94f",
     "citation": "Littlewood, J.E. (1953). A Mathematician's Miscellany. — the one-in-a-million coincidence threshold.",
     "url": "https://openlibrary.org/books/OL18754679M/A_mathematician's_miscellany.",
@@ -572,6 +621,13 @@
     "url": "https://en.wikipedia.org/wiki/Stephen_Toulmin",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-89176c1fc88aef0d",
+    "citation": "McKelvey, R. D. and Palfrey, T. R. (1992). An Experimental Study of the Centipede Game. Econometrica, 60(4), 803–836.",
+    "url": "https://authors.library.caltech.edu/records/s1x8m-q1f07",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-891d0ca2903c697f",
@@ -620,7 +676,7 @@
     "citation": "\"Prisoner's Dilemma,\" Stanford Encyclopedia of Philosophy. — the payoff structure, dominance, the Nash equilibrium, and the iterated game.",
     "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-898eb9516b4a6edf",
@@ -761,6 +817,13 @@
     "url": "https://en.wikipedia.org/wiki/Berry_paradox",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-8b315796aab0283f",
+    "citation": "Ostrom, E. (2009). Beyond Markets and States: Polycentric Governance of Complex Economic Systems. Nobel lecture.",
+    "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8b39da1f3c2b8199",

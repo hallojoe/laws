@@ -5,12 +5,16 @@
   "aliases": [
     "The law of increasing state activity"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "power",
+    "systems-thinking"
+  ],
   "statement": "Wagner's law hypothesizes that public expenditure grows more than proportionately with income over development, raising its share under some specifications.",
   "origin": {
     "year": 1883,
@@ -24,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Empirical",
+    "notes": "Cross-country cointegration evidence supports some long-run association; it does not establish a stable expenditure elasticity greater than one across countries, time or spending definitions."
   },
   "sourceIds": [
+    "src-2cda1dca1fce0603",
     "src-6d006a4e7e290d28",
     "src-ff1638529d29005c"
   ],

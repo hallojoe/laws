@@ -112,6 +112,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-917c5ba6e44b460c",
+    "citation": "Easterlin et al. (2010). The happiness-income paradox revisited. Proceedings of the National Academy of Sciences.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21149705/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-91a195b8257a57f2",
     "citation": "The Paradox of Fiction, Internet Encyclopedia of Philosophy. — the paradox as an inconsistent triad, Radford's 1975 paper and his conclusion that the responses are irrational, and the illusion, thought, and pretend or make-believe solutions of the illusion theorists, Lamarque and Carroll, and Walton.",
     "url": "https://iep.utm.edu/fict-par/",
@@ -369,6 +376,13 @@
     "url": "https://en.wikipedia.org/wiki/Dollo%27s_law_of_irreversibility",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-949cc55faf3b986c",
+    "citation": "International Trade: Theory and Policy, §5.9, The Heckscher–Ohlin Theorem (LibreTexts).",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Economics/International_Economics/International_Trade_-_Theory_and_Policy/05%3A_The_Heckscher-Ohlin_%28Factor_Proportions%29_Model/5.09%3A_The_Heckscher-Ohlin_Theorem",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-94aac85cf01657ce",
@@ -693,10 +707,24 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-975f6a830bbdb5c8",
+    "citation": "Stanford Encyclopedia of Philosophy, Social Choice Theory, single-peaked preferences and median voter result.",
+    "url": "https://plato.stanford.edu/entries/social-choice/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-977ed1b8519bc0c2",
     "citation": "Faber, S. M., and Jackson, R. E. (1976). Velocity dispersions and mass-to-light ratios for elliptical galaxies. Astrophysical Journal 204, 668.",
     "url": "https://articles.adsabs.harvard.edu/pdf/1976ApJ...204..668F",
     "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-97ea0110e98f9298",
+    "citation": "University of Western Ontario, Game Theory, chapter 7: Zero-Sum Games.",
+    "url": "https://www.economics.uwo.ca/faculty/zheng/teaching/undergraduate_classes/Chapter7.pdf",
+    "type": "secondary",
     "reviewStatus": "draft"
   },
   {
@@ -931,6 +959,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-9b262845b5b33358",
+    "citation": "Obstfeld, M., Economics 202B notes, Tobin's q investment theory (UC Berkeley).",
+    "url": "https://eml.berkeley.edu/~obstfeld/e202b/notesq.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-9b2d5541bf27bfe7",
     "citation": "Turing, A. M. (1936-37). \"On Computable Numbers, with an Application to the Entscheidungsproblem.\" Proceedings of the London Mathematical Society s2-42(1), 230-265 — the paper defining the machine.",
     "url": "https://doi.org/10.1112/plms/s2-42.1.230",
@@ -1099,6 +1134,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-9d09842a58a0dce1",
+    "citation": "Black, F. and Scholes, M. S. (1973). The Pricing of Options and Corporate Liabilities. Journal of Political Economy, 81(3), 637–654. RePEc bibliographic record.",
+    "url": "https://ideas.repec.org/a/ucp/jpolec/v81y1973i3p637-54.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-9d60b70d1a7e71a7",
     "citation": "Clausius, R. (1850). “Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen.” Annalen der Physik, vol. 155. — Clausius's paper, which puts Clapeyron's 1834 relation on a thermodynamic footing.",
     "url": "https://doi.org/10.1002/andp.18501550306",
@@ -1132,6 +1174,13 @@
     "url": "https://iep.utm.edu/freewill/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-9dd6839fdf8ea929",
+    "citation": "van der Ploeg, F. (2011). Natural Resources: Curse or Blessing? Journal of Economic Literature, 49(2), 366–420.",
+    "url": "https://pubs.aeaweb.org/doi/10.1257/jel.49.2.366",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9de721d7e598bbe1",

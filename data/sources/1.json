@@ -119,6 +119,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-1149bfc00f96c484",
+    "citation": "Mishkin, F. S. (1991). Is the Fisher Effect for Real? A Reexamination of the Relationship Between Inflation and Interest Rates. NBER Working Paper 3632.",
+    "url": "https://www.nber.org/papers/w3632",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-114dbe50442d6076",
     "citation": "Spiral of silence, Wikipedia. — the fear-of-isolation-driven silencing of the perceived minority, Noelle-Neumann's origin, the quasi-statistical sense and media role, the spiral feedback loop, the hard-core exception, and the cross-cultural and empirical debate.",
     "url": "https://en.wikipedia.org/wiki/Spiral_of_silence",
@@ -315,6 +322,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-143567e7ee9d9e47",
+    "citation": "Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291–303.",
+    "url": "https://econpapers.repec.org/article/aeaaecrev/v_3a64_3ay_3a1974_3ai_3a3_3ap_3a291-303.htm",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-1438c7c2d5ef16d3",
     "citation": "McDermott, J. H. et al. (2016). Indifference to dissonance in native Amazonians reveals cultural variation in music perception. Nature. Cross-cultural differences in musical interval preferences.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27409816/",
@@ -341,6 +355,13 @@
     "url": "https://thedecisionlab.com/biases/benjamin-franklin-effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1457f3b5e114ff26",
+    "citation": "Federal Reserve Bank of San Francisco (2014). Interpreting Deviations from Okun's Law.",
+    "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2014/04/okun-law-deviation-unemployment-recession/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-148225b3910518c9",
@@ -686,6 +707,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-18a400b46873ddff",
+    "citation": "IMF (2007). Equilibrium Exchange Rates: Assessment Methodologies. Discussion of the Penn effect and Balassa–Samuelson hypothesis.",
+    "url": "https://www.elibrary.imf.org/view/journals/001/2007/296/article-A001-en.xml",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-18a4d3b6e35b7c5e",
     "citation": "National Eye Institute. Types of Color Vision Deficiency. Distinct red–green, blue–yellow and complete deficiencies.",
     "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency",
@@ -747,6 +775,20 @@
     "url": "https://en.wikipedia.org/wiki/Courtier%27s_reply",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1906042a3db4e664",
+    "citation": "CORE Econ, The Economy 1.0, unit 14: Unemployment and fiscal policy, paradox of thrift.",
+    "url": "https://books.core-econ.org/the-economy-v1/book/text/14.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-190691c7b117337a",
+    "citation": "National Research Council (1996). Assessing Knowledge of Retirement Behavior, chapter 5. Empirical evidence on age-specific saving patterns.",
+    "url": "https://www.nationalacademies.org/read/5367/chapter/5",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-190dca11b7d055c7",
@@ -1071,11 +1113,25 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-1ccbf026cd3fae7a",
+    "citation": "Caltech, An Experimental Study of Constant-sum Centipede Games. A variant illustrating the importance of payoff assumptions.",
+    "url": "https://www.hss.caltech.edu/research/social-sciences-research/working-papers/an-experimental-study-of-constant-sum-centipede-games?return_url=%2Fresearch%2Fsocial-sciences-research%2Fworking-papers",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-1cd9c657c9ee9a0d",
     "citation": "Landauer's principle, Wikipedia. — the principle that erasing one bit of information dissipates at least kT ln 2 of heat, and its role in resolving the demon paradox.",
     "url": "https://en.wikipedia.org/wiki/Landauer%27s_principle",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1cda2ffaf2d8e589",
+    "citation": "Cantillon, R. (1755). Essay on the Nature of Trade in General, Part II, chs. VI–VII. Liberty Fund edition.",
+    "url": "https://dev.oll.libertyfund.org/titles/essay-on-the-nature-of-trade-in-general-lf-ed/read",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-1ce019a44a2406d6",
@@ -1197,6 +1253,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-1e4461ac19b4d03e",
+    "citation": "OpenStax, Principles of Microeconomics 2e, §6.1: Consumption Choices.",
+    "url": "https://openstax.org/books/principles-microeconomics-2e/pages/6-1-consumption-choices",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-1e47395e77c3c5a6",
     "citation": "Vallone, R. P., Ross, L., and Lepper, M. R. (1985). The hostile media phenomenon. Journal of Personality and Social Psychology. Opposing perceptions of the same coverage.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/4045697/",
@@ -1307,6 +1370,13 @@
     "url": "https://en.wikipedia.org/wiki/Ricardian_equivalence",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1edcd47e989430ae",
+    "citation": "UK House of Commons, Hansard, 5 July 1990, discussion mentioning Patrick Hutber and his law.",
+    "url": "https://publications.parliament.uk/pa/cm198990/cmhansrd/1990-07-05/Debate-2.html",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-1f012adff6855625",

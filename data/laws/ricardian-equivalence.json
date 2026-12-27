@@ -6,12 +6,16 @@
     "The Barro-Ricardo equivalence proposition",
     "Debt neutrality"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "expectations",
+    "uncertainty"
+  ],
   "statement": "Under restrictive assumptions, the timing of lump-sum taxes versus debt finance for a fixed path of government spending may not change private consumption.",
   "origin": {
     "year": 1974,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The conditional debt-tax equivalence result is a benchmark under restrictive assumptions. Full equivalence has limited empirical support under borrowing constraints and finite planning horizons."
   },
   "sourceIds": [
+    "src-f365c07de26a4eef",
     "src-433a4c5ec833124c",
     "src-1ecd0daaa6f9a634"
   ],

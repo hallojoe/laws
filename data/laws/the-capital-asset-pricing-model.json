@@ -4,24 +4,41 @@
   "name": "The Capital Asset Pricing Model",
   "aliases": [],
   "type": "mental-model",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "In the idealized CAPM equilibrium, an asset's expected excess return is proportional to its beta with respect to the market portfolio.",
+  "themes": [
+    "risk",
+    "measurement",
+    "uncertainty"
+  ],
+  "statement": "In the idealized CAPM equilibrium, an asset’s expected excess return is proportional to its beta relative to the market portfolio; empirical returns need not follow this relationship.",
   "origin": {
     "year": 1964,
-    "yearPrecision": "reported",
-    "attributionStatus": "unknown",
-    "contributors": []
+    "yearPrecision": "exact",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-26a04659b0f6c32f",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-83ec8adafcf78199",
+        "role": "formulated-by"
+      }
+    ],
+    "notes": "1964 refers to Sharpe’s article. Lintner’s 1965 contribution was an independent foundational development; the date does not imply sole authorship or exhaust later developments."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The beta relation follows in an idealized equilibrium; evidence for its empirical pricing predictions is weak or inconsistent. The model's mathematical derivation is not the same as empirical validity."
   },
   "sourceIds": [
+    "src-c683e93b93adf778",
+    "src-af9e35d29a290bfb",
     "src-43eb1859c0b561d3",
     "src-12b62100397dd8c2"
   ],
@@ -63,7 +80,8 @@
   ],
   "limitations": [
     "The model relies on idealized market and preference assumptions and inputs that are hard to observe.",
-    "Empirical return patterns can depart from the prediction; model expected return is not promised or advice to buy an asset."
+    "Empirical return patterns can depart from the prediction; model expected return is not promised or advice to buy an asset.",
+    "Fama and French’s 2004 review highlights substantial empirical departures from the single-beta model. A mathematically derived expected return is not an empirically guaranteed return."
   ],
   "applications": [
     "Interpret beta and model expected return as conditional quantities and compare alternative explanations."

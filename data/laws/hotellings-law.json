@@ -5,12 +5,16 @@
   "aliases": [
     "The principle of minimum differentiation"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "strategy",
+    "trade-offs",
+    "decision-making"
+  ],
   "statement": "In some spatial competition models, firms may locate near consumers or competitors, but clustering and equilibrium depend on pricing, transport costs and demand.",
   "origin": {
     "year": 1929,
@@ -24,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Spatial competition yields conditional location equilibria; changes to pricing and transport assumptions can reverse the clustering prediction."
   },
   "sourceIds": [
+    "src-42af910ad4fa5765",
     "src-bb263a987b747bea",
     "src-59d98df6b3b37218",
     "src-9ac9eb0163f44a4b"

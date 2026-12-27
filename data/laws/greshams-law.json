@@ -3,12 +3,16 @@
   "slug": "greshams-law",
   "name": "Gresham's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "trade-offs",
+    "systems-thinking"
+  ],
   "statement": "When monies of differing market value are required or accepted at the same official nominal value, the relatively undervalued money tends to disappear from ordinary circulation.",
   "origin": {
     "year": 1858,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Historical and theoretical discussion emphasizes the condition of a common nominal valuation. If monies exchange at market-determined rates, displacement need not occur."
   },
   "sourceIds": [
+    "src-876d57e5b59a770b",
     "src-554c4f6fe912dd99",
     "src-bc0c700f73e7ecc5",
     "src-3b3a65c0e7eba426",

@@ -7,11 +7,15 @@
     "Agency dilemma"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "accountability",
+    "ownership"
+  ],
   "statement": "Delegation can create incentive and information problems when an agent's interests or knowledge differ from those of the principal.",
   "origin": {
     "year": 1976,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Agency models formally capture incentive and information divergence. Whether an agency cost arises and its magnitude depend on contracts and monitoring."
   },
   "sourceIds": [
+    "src-6b1a51550fc594bd",
     "src-a2ff8208967e2342",
     "src-bd8a7d7e6ace4314"
   ],

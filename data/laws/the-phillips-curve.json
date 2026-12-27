@@ -4,11 +4,15 @@
   "name": "The Phillips Curve",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "expectations",
+    "uncertainty"
+  ],
   "statement": "The Phillips curve describes a conditional empirical relationship among inflation, economic slack, expectations and shocks, not a stable permanent trade-off.",
   "origin": {
     "year": 1958,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Empirical work finds conditional links with slack and considers nonlinearities and structural breaks. No permanent exploitable inflation–unemployment trade-off is established."
   },
   "sourceIds": [
+    "src-b4f40ca357ae2fcd",
     "src-4d7ae95f61a40f65",
     "src-c88e3f91bf51e7df",
     "src-893c721d58c29adf",

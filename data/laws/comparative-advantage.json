@@ -6,12 +6,16 @@
     "Comparative advantage",
     "Ricardian trade theory"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "productivity",
+    "decision-making"
+  ],
   "statement": "Specialization and exchange can create mutual gains when participants have different opportunity costs, even if one has an absolute productivity advantage in both activities.",
   "origin": {
     "year": 1817,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The opportunity-cost result follows in the simple production model. It establishes potential aggregate gains, not gains for every person or every real trade arrangement."
   },
   "sourceIds": [
+    "src-63e5109f6063f0a6",
     "src-a2dd8a387fd9a682",
     "src-109a0bbefc45ca94"
   ],

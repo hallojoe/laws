@@ -4,11 +4,15 @@
   "name": "The Nash Equilibrium",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "coordination",
+    "strategy",
+    "decision-making"
+  ],
   "statement": "A strategy profile is a Nash equilibrium if no player can increase their expected payoff by deviating unilaterally while the other strategies are held fixed.",
   "origin": {
     "year": 1951,
@@ -22,11 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Mutual best responses define the solution concept. The existence theorem for finite games with mixed strategies is separate from the definition and does not imply actual convergence."
   },
   "sourceIds": [
+    "src-3c4cf846c31d6afa",
+    "src-f25c8552158069a8",
     "src-95dd23413aa1f373",
     "src-e372dcb30cbfb1a1"
   ],

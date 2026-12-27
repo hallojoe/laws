@@ -4,7 +4,7 @@
   "name": "The Jevons Paradox",
   "aliases": [],
   "type": "paradox",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
@@ -26,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Rebound effects are documented, while economy-wide backfire is context-dependent and harder to estimate. Efficiency alone does not determine total consumption."
   },
   "sourceIds": [
+    "src-759f2a0699311c83",
     "src-584a309b238e83dd",
     "src-aeb1c5ba108d0914",
     "src-33a139de84803a10"

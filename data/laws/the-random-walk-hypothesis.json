@@ -4,11 +4,15 @@
   "name": "The Random Walk Hypothesis",
   "aliases": [],
   "type": "hypothesis",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "uncertainty",
+    "risk",
+    "measurement"
+  ],
   "statement": "A random walk model describes a price or other series as the previous value plus an unpredictable innovation, with optional drift under specified assumptions.",
   "origin": {
     "year": 1900,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The random walk is a precise stochastic benchmark; variance-ratio tests reject some strict versions. Rejection alone does not establish a profitable strategy."
   },
   "sourceIds": [
+    "src-65e5a8266c436b44",
     "src-0000ed595a7710b7",
     "src-48e8711658843b14",
     "src-370b3c1bab3d5345"

@@ -987,10 +987,10 @@
   },
   {
     "id": "rel-9ba2e8d6edf67e80",
-    "from": "law-579",
-    "to": "law-263",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
+    "from": "law-263",
+    "to": "law-579",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-brouwer-fixed-point-theorem",
@@ -998,7 +998,11 @@
         "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-3c4cf846c31d6afa",
+      "src-f25c8552158069a8"
+    ],
+    "rationale": "A fixed-point theorem is used in existence arguments for finite-game mixed-strategy equilibria. The Nash equilibrium is a mutual-best-response definition; the fixed-point result proves conditional existence rather than causing the definition or real equilibrium behavior."
   },
   {
     "id": "rel-9ba5f2384775c246",

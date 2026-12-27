@@ -8,12 +8,16 @@
     "The market for lemons",
     "Akerlof's lemons"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "incentives",
+    "decision-making"
+  ],
   "statement": "When sellers know quality better than buyers, a pooled price based on expected quality can discourage higher-quality sellers and worsen average quality offered.",
   "origin": {
     "year": 1970,
@@ -27,13 +31,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The asymmetric-information mechanism can shrink trade under adverse selection; the result depends on the information structure and alternatives such as signaling and guarantees."
   },
   "sourceIds": [
-    "src-3d453625caac06ef",
     "src-2c80384ed8dc9bb8",
+    "src-3d453625caac06ef",
     "src-38e5d23275ad41e4"
   ],
   "externalLinks": [

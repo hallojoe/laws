@@ -3,12 +3,16 @@
   "slug": "the-lucas-critique",
   "name": "The Lucas Critique",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "expectations",
+    "measurement",
+    "systems-thinking"
+  ],
   "statement": "A statistical relationship estimated under one policy regime may not remain stable under another because people's expectations and decisions respond to changed rules.",
   "origin": {
     "year": 1976,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The critique identifies a mechanism by which policy-regime changes alter estimated behavioral relationships. Empirical importance varies by equation, policy change and expectations."
   },
   "sourceIds": [
+    "src-ca436f6ecedbd62b",
     "src-5ec807b96ecf5aef",
     "src-1cfbe49074b26ec6"
   ],

@@ -969,16 +969,25 @@
     "id": "rel-6863fc781c0a5bee",
     "from": "law-005",
     "to": "law-014",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "cobra-effect",
         "toSlug": "goodharts-law",
         "kind": "cause"
+      },
+      {
+        "fromSlug": "goodharts-law",
+        "toSlug": "cobra-effect",
+        "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-82b9332010daf28a",
+      "src-c4224d64f1ec43ea"
+    ],
+    "rationale": "Both concern optimization of an imperfect objective. A perverse incentive can increase the underlying harm, while Goodhart’s principle emphasizes deterioration of a target measure’s validity. Examples can overlap without one law causing the other."
   },
   {
     "id": "rel-689e108f4885bdc9",

@@ -3,12 +3,16 @@
   "slug": "prospect-theory",
   "name": "Prospect Theory",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "risk",
+    "human-behavior"
+  ],
   "statement": "Prospect theory models decisions under risk using reference-dependent values and transformed decision weights, often with greater sensitivity to losses than equal gains.",
   "origin": {
     "year": 1979,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Cross-country replication supports core qualitative patterns in risky choice; parameter values and reference points vary."
   },
   "sourceIds": [
+    "src-c47ebf701dbd2ea8",
     "src-6fa3e2ca55b3de5c",
     "src-afc0d3708e4882ca",
     "src-45fac9e9b18f649f"

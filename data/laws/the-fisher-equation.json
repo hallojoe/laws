@@ -5,12 +5,16 @@
   "aliases": [
     "The Fisher relation"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "trade-offs",
+    "uncertainty"
+  ],
   "statement": "For a period, the realized gross real return equals the gross nominal return divided by the gross inflation factor; the additive relation is an approximation.",
   "origin": {
     "year": 1896,
@@ -24,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The ex-post gross real-return identity is algebra. The approximate ex-ante expected-inflation relationship and the Fisher effect have additional assumptions."
   },
   "sourceIds": [
+    "src-4fd3f9c005606402",
     "src-6750a98b9032d1f9",
     "src-43c65da1aaed70ab"
   ],

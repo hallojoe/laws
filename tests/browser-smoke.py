@@ -369,6 +369,20 @@ with sync_playwright() as p:
  page.goto(base+"library/?domain=economics",wait_until="networkidle")
  assert page.locator("#domain").input_value()=="economics"
  page.screenshot(path="site-screenshots/economics/library.png")
+ page.goto(base+"library/?domain=economics&evidence=status:mixed",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="economics"
+ assert page.locator("#evidence").input_value()=="status:mixed"
+ assert all(x=="Evidence: Mixed" for x in page.locator(".law-card .evidence-status").all_inner_texts())
+ for slug in ["the-capital-asset-pricing-model","the-gini-coefficient","hutbers-law"]:
+  record=next(r for r in economics if r["slug"]==slug)
+  page.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  page.locator(".evidence-note").wait_for()
+  assert page.locator(".evidence-note").inner_text()==record["evidence"]["notes"]
+  assert ("Evidence: "+record["evidence"]["status"].capitalize()) in page.locator(".detail-header .chip-row").inner_text()
+  assert "Editorial:" in page.locator(".detail-header .chip-row").inner_text()
+  assert "Imported classification:" in page.locator(".meta-list").inner_text()
+  assert page.locator(".source-list li").first.locator(".chip-row").inner_text().lower().find("draft")>=0 or "reviewed" in page.locator(".source-list li").first.locator(".chip-row").inner_text().lower() or "verified" in page.locator(".source-list li").first.locator(".chip-row").inner_text().lower()
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" evidence note overflow"
  for record in economics:
   if not record.get("visualizationId","").startswith("economics-"): continue
   slug=record["slug"]

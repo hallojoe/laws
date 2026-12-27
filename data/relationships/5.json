@@ -205,21 +205,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-51997dce0d1da6a8",
-    "from": "law-1049",
-    "to": "law-1050",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "modern-portfolio-theory",
-        "toSlug": "the-capital-asset-pricing-model",
-        "kind": "cause"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-519f866c96593702",
     "from": "law-924",
     "to": "law-926",

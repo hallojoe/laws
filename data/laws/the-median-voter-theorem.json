@@ -7,12 +7,16 @@
     "The Hotelling-Downs model"
   ],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "Under majority voting on a one-dimensional issue with single-peaked preferences and suitable tie conditions, a median ideal point is a majority winner.",
+  "themes": [
+    "group-decisions",
+    "decision-making",
+    "power"
+  ],
+  "statement": "With an odd number of voters whose preferences are single-peaked along a common one-dimensional policy space, a median voter’s ideal point is a pairwise majority winner.",
   "origin": {
     "year": 1948,
     "yearPrecision": "reported",
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "With an odd number of voters, single-peaked preferences on a common line and pairwise majority rule, a median ideal point is a majority winner. Multidimensional politics can violate the assumptions."
   },
   "sourceIds": [
+    "src-975f6a830bbdb5c8",
     "src-682926b231562f14",
     "src-0d2de82bc5f3dbad"
   ],

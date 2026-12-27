@@ -4,11 +4,15 @@
   "name": "The First Fundamental Theorem of Welfare Economics",
   "aliases": [],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "systems-thinking",
+    "coordination"
+  ],
   "statement": "Under specified competitive-market and preference assumptions, a competitive equilibrium allocation is Pareto efficient.",
   "origin": {
     "year": null,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "The theorem concerns Pareto efficiency of a competitive equilibrium under specified assumptions, not fairness, uniqueness, market existence or efficiency in the presence of missing markets."
   },
   "sourceIds": [
+    "src-317d6e4a8a832f7c",
     "src-5a8d4f6624ade384",
     "src-1b42666708ae8805"
   ],

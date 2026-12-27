@@ -7,11 +7,15 @@
     "That which is seen and that which is not seen"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "critical-thinking",
+    "decision-making"
+  ],
   "statement": "Spending on replacing destroyed property is not automatically a net economic benefit because the resources have alternative uses and an existing asset was lost.",
   "origin": {
     "year": 1850,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "philosophical-argument",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The parable identifies lost assets and forgone alternatives. It is an opportunity-cost argument, not a blanket claim about short-run GDP after destruction."
   },
   "sourceIds": [
+    "src-75a4a3b8405218c1",
     "src-a87417a7b977f8cd",
     "src-4bcb862de5ca009b"
   ],

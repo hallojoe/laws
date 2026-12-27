@@ -3,25 +3,37 @@
   "slug": "modern-portfolio-theory",
   "name": "Modern Portfolio Theory",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "trade-offs",
+    "uncertainty"
+  ],
   "statement": "In a mean–variance model, combining imperfectly correlated uncertain returns can reduce portfolio variance relative to particular concentrated combinations.",
   "origin": {
     "year": 1952,
-    "yearPrecision": "reported",
-    "attributionStatus": "unknown",
-    "contributors": []
+    "yearPrecision": "exact",
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-81141d68c0bfc02e",
+        "role": "formulated-by"
+      }
+    ],
+    "notes": "1952 refers to Markowitz’s Portfolio Selection article; subsequent work extended the framework."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "The covariance identity and constrained mean–variance optimization are mathematical results. Nothing in that classification establishes the accuracy of input estimates or suitability of any allocation."
   },
   "sourceIds": [
+    "src-ae05bb6c79a292b6",
     "src-4c19969d385c8f97",
     "src-9fc691254fa1c82b",
     "src-c85171f018c02abc"

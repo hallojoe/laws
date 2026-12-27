@@ -6,12 +6,16 @@
     "The revelation theorem",
     "Direct-mechanism equivalence"
   ],
-  "type": "principle",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "coordination",
+    "decision-making"
+  ],
   "statement": "For a mechanism outcome implementable in a specified equilibrium, an equivalent direct mechanism can implement that outcome with truthful reporting under the corresponding incentive notion.",
   "origin": {
     "year": 1973,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Equivalent direct truthful implementation follows under the specified solution concept; it does not imply every unconstrained desired outcome is implementable."
   },
   "sourceIds": [
+    "src-5e0f5624c416a815",
     "src-5a92a1c1e0b7d7f3",
     "src-64d51650faf76b6a",
     "src-2e4ec7e3ce81b9b9"

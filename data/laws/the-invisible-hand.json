@@ -5,12 +5,16 @@
   "aliases": [
     "Adam Smith's invisible hand"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "coordination",
+    "incentives"
+  ],
   "statement": "Decentralized self-interested choices can sometimes coordinate productive activity through prices, under institutions and conditions that align private and social outcomes.",
   "origin": {
     "year": 1776,
@@ -24,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "philosophical-argument",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "The metaphor concerns possible decentralized coordination. The welfare conditions are restrictive; private incentives can diverge from social outcomes."
   },
   "sourceIds": [
+    "src-da05ae724afb12b4",
     "src-f4f430fe2f902f74",
     "src-2f1f6d76469f1860"
   ],

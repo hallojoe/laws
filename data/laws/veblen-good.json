@@ -9,11 +9,15 @@
     "Veblen goods"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "conformity",
+    "incentives"
+  ],
   "statement": "A Veblen good may exhibit increased demand over a price range because a high price itself provides a status signal or prestige value.",
   "origin": {
     "year": 1950,
@@ -27,11 +31,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The signaling model shows how conspicuous prices can affect demand; high-priced products or ordinary quality-price correlations do not prove an upward-sloping demand curve."
   },
   "sourceIds": [
+    "src-f81701b9c6229928",
     "src-66b19ff38ad2f871",
     "src-f5f96991e75bac67"
   ],

@@ -3,8 +3,8 @@
   "slug": "campbells-law",
   "name": "Campbell's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "sociology",
     "management",
@@ -28,14 +28,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "professional-observation",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Campbell's evaluation research articulates the mechanism of indicator corruption under pressure; the degree depends on incentives and safeguards."
   },
   "sourceIds": [
+    "src-36154d5fade73709",
     "src-338bf295586568b3",
     "src-612a2c0a2859693c",
-    "src-36154d5fade73709",
     "src-6b9b4ccfd9a1b69d"
   ],
   "externalLinks": [

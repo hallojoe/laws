@@ -7,11 +7,15 @@
     "Pushing on a string"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "uncertainty",
+    "trade-offs"
+  ],
   "statement": "A liquidity trap describes conditions in which conventional nominal-rate reductions or exchanges of money for similar safe assets have weak effects on spending.",
   "origin": {
     "year": 1936,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "At an effective lower bound conventional rate cuts become constrained. Asset purchases, expectations and other policy channels can still matter; the concept is not absolute monetary impotence."
   },
   "sourceIds": [
+    "src-d1510e23daa1c62d",
     "src-93ac9c4712ff9b3d",
     "src-969d0f1110c96b5f"
   ],

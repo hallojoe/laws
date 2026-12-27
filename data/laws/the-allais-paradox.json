@@ -7,11 +7,15 @@
     "The certainty effect"
   ],
   "type": "paradox",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "risk",
+    "human-behavior"
+  ],
   "statement": "Certain paired choices involving known probabilities violate the independence axiom of expected utility when people prefer the common-outcome changes inconsistently.",
   "origin": {
     "year": 1953,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The common-consequence choices provide an independence-axiom counterexample when the stated preferences hold. Not every participant makes those choices."
   },
   "sourceIds": [
+    "src-e6383504579ea8c9",
     "src-7757f16422c2a136",
     "src-0e8e56ce1ae69020"
   ],

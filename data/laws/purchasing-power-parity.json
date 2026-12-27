@@ -6,12 +6,16 @@
     "PPP",
     "The purchasing-power-parity theory of exchange rates"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "trade-offs",
+    "uncertainty"
+  ],
   "statement": "Purchasing power parity compares currencies using the cost of a comparable basket; relative PPP hypothesizes that exchange-rate changes track inflation differentials over time.",
   "origin": {
     "year": 1918,
@@ -25,11 +29,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Empirical",
+    "notes": "PPP is a useful price-level benchmark, but absolute, relative and individual-good parity are distinct claims. Real exchange rates can deviate for extended periods."
   },
   "sourceIds": [
+    "src-66e2e2e2058473ce",
+    "src-41bbabe0870dff29",
     "src-e1908cefead236dd",
     "src-aa726c39b34035df",
     "src-629a6267aace8bdd",

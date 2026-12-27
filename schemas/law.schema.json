@@ -257,6 +257,8 @@
           "enum": [
             "unknown",
             "mathematical-proof",
+            "definition",
+            "theoretical-model",
             "empirical-research",
             "professional-observation",
             "legal-authority",
@@ -275,6 +277,10 @@
           ]
         },
         "legacyClassification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
           "type": "string",
           "minLength": 1
         }

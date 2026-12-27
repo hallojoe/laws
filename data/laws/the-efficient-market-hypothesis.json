@@ -4,11 +4,15 @@
   "name": "The Efficient-Market Hypothesis",
   "aliases": [],
   "type": "hypothesis",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "measurement",
+    "uncertainty"
+  ],
   "statement": "Market efficiency hypotheses propose that asset prices reflect specified information sets sufficiently that predictable excess returns are difficult to obtain under a corresponding pricing model.",
   "origin": {
     "year": 1970,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Tests of efficiency depend jointly on a model of expected returns and an information set. Empirical anomalies and informational costs prevent treating strong efficiency as settled."
   },
   "sourceIds": [
+    "src-5af869a753e66735",
     "src-c5c3e7edd42cb52f",
     "src-29291907360b8955",
     "src-b53675ad4e51971b"

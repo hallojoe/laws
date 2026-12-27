@@ -6,12 +6,16 @@
     "The Taylor principle",
     "Taylor's monetary rule"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "planning",
+    "trade-offs"
+  ],
   "statement": "A Taylor-type rule is a benchmark formula relating a central bank's nominal policy rate to inflation and economic slack using specified coefficients.",
   "origin": {
     "year": 1993,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "A benchmark policy-rate formula under stipulated objectives and coefficients. It is not a universal optimal rule or a prescription for every monetary institution."
   },
   "sourceIds": [
+    "src-39a42c481ba92147",
     "src-4a29a0712c485cdb",
     "src-39dc48fd207edcdf"
   ],

@@ -6,11 +6,15 @@
     "The dictator experiment"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "incentives",
+    "group-decisions"
+  ],
   "statement": "The dictator game measures how people divide an endowment when the recipient cannot reject the allocation; choices often reveal motives beyond narrow own-payoff maximization.",
   "origin": {
     "year": 1994,
@@ -19,13 +23,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experimental allocations frequently depart from narrow own-payoff maximization; outcomes depend on framing, anonymity, recruitment and stakes."
   },
   "sourceIds": [
-    "src-32658fe7da295ddd",
-    "src-21b7d5fdb2dcc2e3"
+    "src-21b7d5fdb2dcc2e3",
+    "src-32658fe7da295ddd"
   ],
   "externalLinks": [
     {

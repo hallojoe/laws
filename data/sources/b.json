@@ -168,6 +168,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b2e76dab9db0b22a",
+    "citation": "Reilly, W. J. (1931). The Law of Retail Gravitation. CiNii library bibliographic record.",
+    "url": "https://ci.nii.ac.jp/ncid/BA77482291?l=en",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b2ff18797b4f04fb",
     "citation": "Zorn's lemma, Wikipedia. — the precise statement, the Kuratowski/Zorn history, the equivalence to the axiom of choice, and the applications.",
     "url": "https://en.wikipedia.org/wiki/Zorn%27s_lemma",
@@ -299,6 +306,13 @@
     "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b4f40ca357ae2fcd",
+    "citation": "Federal Reserve Board (2024). Nonlinear Phillips Curves. FEDS Notes.",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/nonlinear-phillips-curves-20240904.html",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b501f8bda2f3050f",
@@ -474,6 +488,13 @@
     "url": "https://en.wikipedia.org/wiki/Hodge_conjecture",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b6672c390f8afeda",
+    "citation": "Axelrod, R. and Hamilton, W. D. (1981). The evolution of cooperation. Science, 211(4489), 1390–1396.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7466396/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b6804cc2946f4e84",
@@ -938,6 +959,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-bce22773e263b23a",
+    "citation": "Salganik, M. J., Dodds, P. S. and Watts, D. J. (2006). Experimental study of inequality and unpredictability in an artificial cultural market. Science, 311, 854–856.",
+    "url": "https://collaborate.princeton.edu/en/publications/experimental-study-of-inequality-and-unpredictability-in-an-artif/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-bcf88fdf39e05bd1",
     "citation": "Environmental Ethics, Stanford Encyclopedia of Philosophy. — Routley's 1973 last man argument, the destruction of nature harming no human interest, the challenge to anthropocentrism, and the intrinsic value of nature.",
     "url": "https://plato.stanford.edu/entries/ethics-environmental/",
@@ -1001,6 +1029,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-bdea925dabbb49d1",
+    "citation": "Balassa, B. (1964). The Purchasing-Power Parity Doctrine: A Reappraisal. Journal of Political Economy, 72(6), 584–596.",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/258965",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-be3a340b44f2e8a1",
     "citation": "Rank-size distribution, Wikipedia. — the one-over-n statement, the NYC-LA and Kinshasa examples, the King effect, and the log-normal caveat.",
     "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution",
@@ -1048,6 +1083,13 @@
     "url": "https://en.wikipedia.org/wiki/Herbert_Freundlich",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-bede595e0728262e",
+    "citation": "Kelly, J. L. Jr. (1956). A New Interpretation of Information Rate. Bell System Technical Journal, 35(4), 917–926.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1956.tb03809.x",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-bf85e66ef2fbe037",

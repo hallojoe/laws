@@ -4,29 +4,46 @@
   "name": "The Black–Scholes Model",
   "aliases": [],
   "type": "mental-model",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "uncertainty",
+    "measurement"
+  ],
   "statement": "The Black–Scholes model derives a theoretical European option value under specified continuous-time market and asset-price assumptions.",
   "origin": {
     "year": 1973,
-    "yearPrecision": "reported",
+    "yearPrecision": "exact",
     "attributionStatus": "reported",
     "contributors": [
       {
-        "personId": "person-266787ef2184160d",
-        "role": "legacy-attribution"
+        "personId": "person-cac805c53ea16d0b",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-467b77bd3e7b2ad1",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-086e9f9aa2d223de",
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "Black and Scholes published the pricing paper in 1973; Merton independently developed and extended the continuous-time no-arbitrage approach that year. The 1997 award was to Merton and Scholes; Black had died."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "The closed-form European option value is a conditional no-arbitrage result in the mathematical model. It is not empirical proof of a real market price or recommendation to trade."
   },
   "sourceIds": [
+    "src-cb1384b0cb5fa7a8",
+    "src-9d09842a58a0dce1",
+    "src-aab9dccbb563136f",
     "src-347214d714c7533d",
     "src-e551897ea9afbbf0"
   ],

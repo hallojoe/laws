@@ -193,7 +193,7 @@
     "citation": "Engel, 'Dictator games: a meta study,' Experimental Economics 14(4) (2011): 583-610. — the average gift, the tri-modal distribution, and the design sensitivities.",
     "url": "https://link.springer.com/article/10.1007/s10683-011-9283-7",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-21ea270985e27a6f",
@@ -595,6 +595,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-27fb679720dc4187",
+    "citation": "Rybczynski, T. M. (1955). Factor Endowment and Relative Commodity Prices. Economica, 22(88), 336–341. Masaryk University-hosted copy.",
+    "url": "https://is.muni.cz/el/1456/podzim2017/MPE_MEEK/um/doplnkova_literatura/kapitola_5/Rybczynski__1955_.pdf?lang=en",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2806a10cc3233c56",
     "citation": "X-inactivation, Wikipedia. — dosage compensation, the XIST mechanism, calico cats, and escape genes.",
     "url": "https://en.wikipedia.org/wiki/X-inactivation",
@@ -819,6 +826,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-2a6417d1531831bf",
+    "citation": "Arkes, H. R. and Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124–140.",
+    "url": "https://www.sciencedirect.com/science/article/pii/0749597885900494/pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2a64b4f0764764da",
     "citation": "Wikipedia's article on Bartholomae's law, giving the Indo-Iranian scope, the buddha example, and the voiced-aspirate cluster mechanism — supports the statement and examples.",
     "url": "https://en.wikipedia.org/wiki/Bartholomae%27s_law",
@@ -970,7 +984,21 @@
     "citation": "Akerlof (1970) article record, Quarterly Journal of Economics 84(3):488-500, Oxford Academic.",
     "url": "https://academic.oup.com/qje/article-abstract/84/3/488/1896241",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-2cd3ff9f9f4c3a14",
+    "citation": "Suranovic, S. International Trade Theory and Policy, §115-1: The Heckscher-Ohlin Model. Mathematical setup and factor-price/endowment comparative statics.",
+    "url": "https://internationalecon.com/Trade/Tch115/T115-1.php",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-2cda1dca1fce0603",
+    "citation": "Increasing Public Expenditure: Wagner's Law in OECD Countries. Metroeconomica (2011).",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0475.2010.00517.x",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-2cffe7c2ecc8257b",
@@ -1218,10 +1246,24 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-2fec1534d9803d10",
+    "citation": "Samuelson, W. and Zeckhauser, R. (1988). Status Quo Bias in Decision Making. Journal of Risk and Uncertainty, 1, 7–59.",
+    "url": "https://rzeckhauser.scholars.harvard.edu/publications/status-quo-bias-decision-making",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2ff0fb8da8b6d22f",
     "citation": "Ein-Dor, P. (1985). \"Economies of scale in computing: Grosch's law revisited.\" Communications of the ACM, 28(2), 142–151. — the within-class vs across-class re-examination.",
     "url": "https://dl.acm.org/doi/10.1145/2786.2787",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-2ffd6bc7a567f634",
+    "citation": "Penn State, MATH 486 Game Theory lecture notes, introduction to n-player cooperative games.",
+    "url": "https://roam.libraries.psu.edu/system/files/e-books/MATH486-Game_Theory.pdf#page=150",
+    "type": "secondary",
+    "reviewStatus": "draft"
   }
 ]

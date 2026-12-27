@@ -6,12 +6,16 @@
     "Let the buyer beware",
     "The buyer-beware principle"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "risk",
+    "accountability"
+  ],
   "statement": "Buyer beware describes a historical allocation of responsibility for inspecting purchases, subject to applicable disclosure duties, warranties and consumer protections.",
   "origin": {
     "year": null,
@@ -20,13 +24,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "legal-authority",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "A recognized common-law doctrine, not a universal rule governing purchases. The cited overview is US-focused; applicable law and consumer protections control."
   },
   "sourceIds": [
-    "src-5f83ac918ca3e5eb",
-    "src-a1bbc9ac9746eb36"
+    "src-a1bbc9ac9746eb36",
+    "src-5f83ac918ca3e5eb"
   ],
   "externalLinks": [
     {

@@ -24,6 +24,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-014d7090e323a516",
+    "name": "Merton Miller",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-0162e662ae646a50",
     "name": "Bertram Forer",
     "kind": "attribution-label",
@@ -106,6 +112,12 @@
     "name": "James Mark Baldwin",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-086e9f9aa2d223de",
+    "name": "Robert C. Merton",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-08823f73c3fc8d59",
@@ -474,6 +486,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-20bd80ea2322a2d1",
+    "name": "Wolfgang Stolper",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-20c55a4f52465f59",
     "name": "Hyman Minsky",
     "kind": "attribution-label",
@@ -562,6 +580,12 @@
     "name": "Fischer Black and Myron Scholes",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-26a04659b0f6c32f",
+    "name": "William F. Sharpe",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-26c55c16c5dc88c8",
@@ -1072,6 +1096,12 @@
     "name": "Henry Eyring",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-467b77bd3e7b2ad1",
+    "name": "Myron Scholes",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-468acdaeb4fbe4c0",
@@ -1980,6 +2010,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-81141d68c0bfc02e",
+    "name": "Harry Markowitz",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-812949414eb771bb",
     "name": "Gaetano Kanizsa",
     "kind": "attribution-label",
@@ -2032,6 +2068,12 @@
     "name": "Hyrum Wright",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-83ec8adafcf78199",
+    "name": "John Lintner",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-84d7d9f17280e6b3",
@@ -2322,6 +2364,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-9bea4a6b84954a62",
+    "name": "William John Reilly",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-9bf66f8a79cc3f18",
     "name": "Étienne-Louis Malus",
     "kind": "attribution-label",
@@ -2514,6 +2562,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-ab55d9ee44c7641e",
+    "name": "Robert Solow",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-abb6bc32ea5e2728",
     "name": "Jerry B. Harvey",
     "kind": "attribution-label",
@@ -2658,6 +2712,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-b2df92b05182e037",
+    "name": "Eli Heckscher",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-b327980f8255cf7d",
     "name": "Henry Gordon Rice",
     "kind": "attribution-label",
@@ -2686,6 +2746,12 @@
     "name": "Harry McGurk and John MacDonald",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-b6491f84d8b440ac",
+    "name": "Trevor Swan",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-b6c1c3b071b484d2",
@@ -2970,6 +3036,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-cac805c53ea16d0b",
+    "name": "Fischer Black",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-cb7100034e1bd1a5",
     "name": "John Rawls",
     "kind": "attribution-label",
@@ -2992,6 +3064,12 @@
     "name": "Isaiah Berlin",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-cc1e62f669cda24a",
+    "name": "Béla Balassa",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-cc7e282f39963745",
@@ -3052,6 +3130,12 @@
     "name": "Monty Hall",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-cf4bc43c58ae9d99",
+    "name": "Richard Brumberg",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-cf562adeb80ffce0",
@@ -3354,6 +3438,12 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "person-e00ec5aaf1ea78a9",
+    "name": "Paul Samuelson",
+    "kind": "person",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "person-e035fa209d8cb1c6",
     "name": "Camille Jordan",
     "kind": "attribution-label",
@@ -3364,6 +3454,12 @@
     "name": "Gilbert Walker and Jacob Bjerknes",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-e166260f531d3d5c",
+    "name": "Bertil Ohlin",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-e1a37ae139940d6b",
@@ -3646,6 +3742,12 @@
     "name": "Edmund Dahl",
     "kind": "attribution-label",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "person-f547b9a2ba05fa51",
+    "name": "Franco Modigliani",
+    "kind": "person",
+    "reviewStatus": "draft"
   },
   {
     "id": "person-f5644c47b7f29519",

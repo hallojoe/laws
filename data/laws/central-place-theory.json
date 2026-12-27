@@ -3,12 +3,16 @@
   "slug": "central-place-theory",
   "name": "Central Place Theory",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "planning",
+    "trade-offs"
+  ],
   "statement": "An idealized settlement hierarchy can arise from goods with different minimum viable demand and maximum consumer travel distances.",
   "origin": {
     "year": 1933,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The spatial hierarchy is a conditional model of settlement structure, not an observed geometric law for all cities."
   },
   "sourceIds": [
+    "src-887e6f5af3c09b15",
     "src-85c762112568745b",
     "src-c0183cac656bcfa6"
   ],

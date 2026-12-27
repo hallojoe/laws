@@ -6,12 +6,16 @@
     "The law of markets",
     "Supply creates its own demand"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "trade-offs",
+    "critical-thinking"
+  ],
   "statement": "Say's law emphasizes that production creates incomes and opportunities for exchange, but interpretations of aggregate demand and general overproduction remain disputed.",
   "origin": {
     "year": 1803,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "philosophical-argument",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "The historical doctrine and the claim that aggregate demand cannot fall short are distinct interpretations. The strong claim is disputed; the historical source is not an empirical test."
   },
   "sourceIds": [
+    "src-782cde2b84d45289",
     "src-86c24a07ba2cd5b9",
     "src-308743de0c4ee4cc",
     "src-e05b5c7e29b228d4"

@@ -5,12 +5,16 @@
   "aliases": [
     "Fisher hypothesis"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "expectations",
+    "measurement",
+    "uncertainty"
+  ],
   "statement": "The Fisher effect hypothesizes that sustained changes in expected inflation tend to be reflected in nominal interest rates if the equilibrium real rate is unchanged.",
   "origin": {
     "year": null,
@@ -24,11 +28,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Empirical",
+    "notes": "Evidence in this study supports long-run co-movement in some regimes but not a stable short-run adjustment. Expected inflation, real rates and risk premia complicate inference."
   },
   "sourceIds": [
+    "src-1149bfc00f96c484",
+    "src-4fd3f9c005606402",
     "src-dbebd467c0cf95c9",
     "src-2f28193cd8a74ce2"
   ],
@@ -70,7 +77,8 @@
   ],
   "limitations": [
     "Expected inflation is unobservable directly and can differ from realized inflation; real rates and risk premia vary.",
-    "Short-run policy, contracts and economic shocks can prevent full adjustment, so the effect is not a mechanical causal guarantee."
+    "Short-run policy, contracts and economic shocks can prevent full adjustment, so the effect is not a mechanical causal guarantee.",
+    "Long-run co-movement of rates and inflation in some regimes does not imply a strong short-run Fisher effect; distinguish the empirical hypothesis from the exact realized-return identity."
   ],
   "applications": [
     "Separate expected from realized inflation and verify the assumption of a stable real equilibrium rate."

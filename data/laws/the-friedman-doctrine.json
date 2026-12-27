@@ -7,12 +7,16 @@
     "Shareholder primacy",
     "The social responsibility of business is to increase its profits"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "accountability",
+    "power",
+    "trade-offs"
+  ],
   "statement": "Friedman's shareholder-oriented doctrine argues that corporate managers should pursue owners' objectives within legal and ethical constraints; it is a contested normative position.",
   "origin": {
     "year": 1970,
@@ -26,11 +30,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "philosophical-argument",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "A normative corporate-purpose argument with legal and ethical constraints, not a settled empirical law. Other theories give weight to additional stakeholder obligations."
   },
   "sourceIds": [
+    "src-eeb87813567d767d",
     "src-bc54f339e013701f",
     "src-e713f21d60c89a93"
   ],

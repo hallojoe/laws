@@ -4,11 +4,15 @@
   "name": "The Folk Theorem",
   "aliases": [],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "coordination",
+    "incentives",
+    "group-decisions"
+  ],
   "statement": "In sufficiently patient repeated games, many feasible individually rational payoffs can be supported by equilibrium strategies under specified conditions.",
   "origin": {
     "year": 1971,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Folk theorems identify sets of equilibrium payoffs under particular monitoring, feasibility, rationality and patience conditions. They do not predict universal cooperation."
   },
   "sourceIds": [
+    "src-40fd6489bf0990a6",
     "src-686ba52e73c1c9f0",
     "src-47f86df9afbe40a7"
   ],

@@ -4,11 +4,15 @@
   "name": "The Von Thünen Model",
   "aliases": [],
   "type": "mental-model",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "planning",
+    "trade-offs",
+    "systems-thinking"
+  ],
   "statement": "In a stylized isolated market with uniform land and transport costs, land-use patterns can arise from crops' different net rents as distance from market increases.",
   "origin": {
     "year": 1826,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The concentric land-use pattern follows from an isolated-market/rent model; realistic transport networks, multiple markets and land heterogeneity disrupt it."
   },
   "sourceIds": [
+    "src-ff29daaea65e343c",
     "src-7a7376ca0bd06838",
     "src-9cf6782ae6196e4c"
   ],

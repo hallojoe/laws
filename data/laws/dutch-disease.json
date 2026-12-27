@@ -6,12 +6,16 @@
     "The resource-boom curse",
     "Deindustrialization by boom"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "trade-offs",
+    "productivity"
+  ],
   "statement": "A large income or foreign-currency inflow can appreciate the real exchange rate and shift labor and capital away from other tradable industries.",
   "origin": {
     "year": 1977,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The spending and factor-reallocation mechanisms have theoretical and empirical support, but impacts differ by country, policy and the distinction between real and nominal exchange rates."
   },
   "sourceIds": [
+    "src-646e188a6b62605d",
     "src-174825925547c1c8",
     "src-5a2c440cb34f5e96",
     "src-7e852d57725eb46a"

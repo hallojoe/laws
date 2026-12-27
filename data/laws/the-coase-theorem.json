@@ -4,11 +4,15 @@
   "name": "The Coase Theorem",
   "aliases": [],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "coordination",
+    "incentives"
+  ],
   "statement": "When rights are clear and bargaining is costless with suitable assumptions, parties may negotiate an efficient allocation regardless of the initial assignment of rights, though distribution differs.",
   "origin": {
     "year": 1960,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "Efficient bargaining is an idealized result under zero transaction costs, appropriately specified rights and further conditions. It does not imply costless or distribution-neutral bargaining in practice."
   },
   "sourceIds": [
+    "src-0279bcd1b4b60638",
     "src-1db5ddfa2816e654",
     "src-0267a172804208d0",
     "src-bc377489ac89fa93"
@@ -69,7 +75,8 @@
   ],
   "limitations": [
     "Many affected parties, bargaining costs, uncertainty, wealth effects and unequal bargaining power can change outcomes.",
-    "The theorem neither eliminates the need for institutions nor determines the fair assignment of legal rights."
+    "The theorem neither eliminates the need for institutions nor determines the fair assignment of legal rights.",
+    "The distribution of surplus and the initial allocation of wealth can influence bargaining and outcomes, so efficiency and distributional invariance should not be conflated."
   ],
   "applications": [
     "Compare feasible aggregate gains, transaction costs, rights, enforceability and distribution."
