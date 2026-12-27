@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Warm air rises at the equator, sinks in the subtropics, and returns as the trade winds.",
+  "statement": "Tropical atmospheric overturning carries air upward near the region of strongest heating, poleward aloft, downward in the subtropics and equatorward near the surface.",
   "origin": {
     "year": 1735,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-18b35116139eca08",
-    "src-e773f3ba3dfbc9ac"
+    "src-e773f3ba3dfbc9ac",
+    "src-95d5389043ba2f02"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hadley-cell/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Differential heating establishes a broad tropical circulation often represented by Hadley cells on each side of the equator. Moist rising air contributes to tropical rain belts, while subtropical subsidence is associated with high pressure and often drier conditions. Earth's rotation deflects the surface return flow, helping produce the trade winds; the pattern shifts seasonally.",
+  "mechanism": [
+    "Solar heating and moist convection contribute to rising motion in the tropical convergence zone.",
+    "Poleward upper-level flow and angular-momentum constraints accompany subsidence in the subtropics.",
+    "Near-surface return flow is deflected by Earth's rotation, while radiative, eddy and moisture processes help set the cell's structure."
+  ],
+  "examples": [
+    {
+      "title": "Tropical convergence",
+      "description": "In a schematic annual mean, rising moist air near the equator accompanies clouds and precipitation, while neighboring subtropical descending branches tend to suppress deep convection."
+    },
+    {
+      "title": "Seasonal migration",
+      "description": "The tropical rain belt can shift toward the summer hemisphere as heating changes. This helps explain seasonal rainfall patterns but local monsoons and ocean conditions also influence the circulation."
+    }
+  ],
+  "limitations": [
+    "Real Hadley cells have seasonal, longitudinal and hemispheric asymmetry; they are not fixed symmetric loops at exact latitudes.",
+    "Subtropical dryness is not universal, and land–sea contrast, topography, weather systems and ocean circulation complicate local climate."
+  ],
+  "applications": [
+    "Connect large-scale atmospheric circulation with trade winds, subtropical climate bands and shifting tropical precipitation."
+  ],
+  "questions": [
+    "Why do subtropical dry belts exist despite abundant sunlight and nearby tropical oceans?"
+  ],
+  "visualizationId": "earth-science-the-hadley-cell"
 }

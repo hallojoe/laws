@@ -3,13 +3,13 @@
   "slug": "the-beaufort-scale",
   "name": "The Beaufort Scale",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "earth-science"
   ],
   "themes": [],
-  "statement": "The Beaufort scale ranks wind force from 0 (calm) to 12 (hurricane) by the observable effects of wind on sea and land conditions.",
+  "statement": "The Beaufort wind force scale assigns ordinal categories from 0 to 12 using standardized wind-speed ranges and historically observable effects on sea or land.",
   "origin": {
     "year": 1805,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-beaufort-scale/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The scale made wind reporting more consistent before anemometers were widespread. Modern tables connect familiar descriptive terms to speed bands, typically in knots or metres per second. Observed sea effects depend on how long and over what distance the wind acts, so wave appearance alone does not determine the wind category exactly.",
+  "mechanism": [
+    "The categories are ordered levels, not equal increments of wind speed.",
+    "Stronger sustained wind transfers more momentum to water, tending to develop larger waves when fetch and duration permit.",
+    "Modern instruments support speed-based reporting, while observations provide context."
+  ],
+  "examples": [
+    {
+      "title": "Wind report reading",
+      "description": "A hypothetical mean wind of 24 knots falls in force 6 (22–27 knots), known as a strong breeze in the Met Office reference table."
+    },
+    {
+      "title": "Different sea surfaces",
+      "description": "A sheltered bay and exposed open ocean can have different waves under the same measured wind. The comparison shows how fetch, swell and wind duration influence visual estimates."
+    }
+  ],
+  "limitations": [
+    "Gusts, swell, shelter and observation conditions complicate inference from sea state.",
+    "Force 12 denotes hurricane-force winds, not evidence that a specific tropical cyclone exists; categories alone are not navigational or safety guidance."
+  ],
+  "applications": [
+    "Interpret historical marine reports and communicate measured wind intensity using a consistent reference vocabulary."
+  ],
+  "questions": [
+    "Why can two observers disagree on apparent force when their anemometers report the same mean speed?"
+  ],
+  "visualizationId": "earth-science-the-beaufort-scale"
 }

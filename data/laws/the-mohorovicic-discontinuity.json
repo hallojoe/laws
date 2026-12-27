@@ -9,7 +9,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "The Moho is the seismic-velocity boundary separating Earth's crust from the underlying mantle, averaging about 35 km deep beneath continents.",
+  "statement": "The Moho is a boundary identified by a marked change in seismic wave speed at the transition between Earth's crust and mantle.",
   "origin": {
     "year": 1909,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-471a06142b7a0ada",
-    "src-e1c48d71a3e61b67"
+    "src-e1c48d71a3e61b67",
+    "src-7e2a851becb5fb28"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mohorovicic-discontinuity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Andrija Mohorovičić inferred a discontinuity from earthquake-wave arrival times consistent with faster material beneath the crust. The Moho is generally much shallower beneath ocean basins than thick continental regions, and the speed change can be sharp or gradual. It differs from the lithosphere–asthenosphere boundary, which concerns mechanical behavior deeper within or below the rigid plate.",
+  "mechanism": [
+    "P-waves usually travel faster in upper mantle rocks than in much of the crust.",
+    "At suitable source–receiver distances, waves refracted along faster material can arrive before waves traveling only in the slower crust despite the longer path.",
+    "Seismic surveys and other geophysical observations constrain depth and properties of the transition."
+  ],
+  "examples": [
+    {
+      "title": "Two travel-time paths",
+      "description": "With an ideal 35 km crust, crustal wave speed 6 km/s and mantle wave speed 8 km/s, the direct and critically refracted arrivals cross at roughly 185 km horizontal distance in a two-layer surface-source model."
+    },
+    {
+      "title": "Ocean versus continent",
+      "description": "An ideal oceanic crust might be about 7 km thick; a continental crust may have thickness of several tens of kilometers. Seismic measurements reveal variations that reflect different geological histories."
+    }
+  ],
+  "limitations": [
+    "The true Earth has layered, laterally variable and anisotropic material; simple constant-speed ray paths are idealizations.",
+    "The seismic Moho may not be identical everywhere to a sharp compositional interface, and uncertainty grows with poor data coverage."
+  ],
+  "applications": [
+    "Interpret seismic arrival patterns and distinguish crustal thickness from whole-plate thickness."
+  ],
+  "questions": [
+    "Why can a seismic wave traveling a longer path arrive first?"
+  ],
+  "formula": {
+    "notation": "Tdirect = x/vc ; Thead = x/vm + 2h√(1/vc² − 1/vm²)",
+    "description": "Ideal two horizontal layers, mantle speed vm > crust speed vc, crust depth h; head wave is drawn only beyond critical ray emergence distance."
+  },
+  "visualizationId": "earth-science-the-mohorovicic-discontinuity"
 }

@@ -9,7 +9,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Silicate minerals crystallize from cooling basaltic magma in a predictable sequence, from high-temperature mafic to low-temperature felsic phases.",
+  "statement": "Silicate minerals tend to crystallize in characteristic sequences as suitable magmas cool: iron–magnesium minerals change discontinuously while plagioclase composition changes continuously.",
   "origin": {
     "year": 1922,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3ea27ee8617bc706",
-    "src-9cdca09acf829a38"
+    "src-9cdca09acf829a38",
+    "src-966ea4a53a0e9323"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bowens-reaction-series/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bowen's experiments made the mineral composition of igneous rocks intelligible as a product of temperature and melt chemistry. In the idealized discontinuous branch, olivine, pyroxene, amphibole and biotite appear in that approximate order. Calcium-rich plagioclase evolves toward more sodium-rich compositions in a parallel branch. Potassium feldspar, muscovite and quartz can form from suitable evolved melts at lower temperatures.",
+  "mechanism": [
+    "Different mineral structures are thermodynamically favored over different ranges of temperature and composition.",
+    "Early crystals consume selected elements; if separated from the melt, they change the composition available to later crystals.",
+    "Remaining crystals can react with melt instead of simply accumulating, and plagioclase can develop compositional zoning."
+  ],
+  "examples": [
+    {
+      "title": "A zoned feldspar",
+      "description": "A plagioclase crystal with a calcium-rich interior and more sodium-rich outer zones records a changing growth environment. This may indicate cooling and melt evolution, although other processes can produce zoning too."
+    },
+    {
+      "title": "Comparing basalt and granite",
+      "description": "Basalt commonly contains pyroxene and calcium-bearing plagioclase, whereas many granites contain quartz and potassium feldspar. The contrasting assemblages illustrate different melt compositions and crystallization conditions rather than a universal parent magma."
+    }
+  ],
+  "limitations": [
+    "Pressure, dissolved water, oxygen fugacity and original melt chemistry change mineral stability ranges.",
+    "Rapid cooling, crystal removal, magma mixing and reaction kinetics can interrupt the ideal sequence; a rock need not contain every listed mineral."
+  ],
+  "applications": [
+    "Interpret igneous mineral assemblages and crystallization histories alongside textures and chemical analyses."
+  ],
+  "questions": [
+    "What observations would distinguish crystals that formed early from minerals inherited from an older rock?"
+  ],
+  "visualizationId": "earth-science-bowens-reaction-series"
 }

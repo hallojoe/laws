@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Earth's crust floats in balance on the denser mantle, riding higher where it is thicker or lighter.",
+  "statement": "In approximate buoyant equilibrium, lithospheric columns of different thickness or density can exert similar pressure at depth; thick low-density crust commonly has a compensating root.",
   "origin": {
     "year": 1882,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ad593e6b8fa78b45",
-    "src-df47b8f9271aaa2b"
+    "src-df47b8f9271aaa2b",
+    "src-8f4baf94213585cf",
+    "src-f47cd5cb300da433"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/isostasy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Airy's idealization treats crust of uniform density as floating on denser mantle that can deform over geological time. Added crustal thickness raises the surface but also extends the crust downward. Other models permit lateral density differences or flexure. Isostatic adjustment helps explain elevation patterns and uplift after removal of ice or rock loads.",
+  "mechanism": [
+    "At a common compensation depth, idealized columns have equal overburden mass per unit area.",
+    "Adding a height h of crust replaces mantle with a deeper root r; the density difference determines its size.",
+    "Over time the mantle can redistribute material after loading or unloading even though it is largely solid."
+  ],
+  "examples": [
+    {
+      "title": "A hypothetical mountain root",
+      "description": "With crust density 2,700 kg/m³ and mantle density 3,300 kg/m³, a 2 km topographic excess requires a root of 9 km in simple local Airy balance."
+    },
+    {
+      "title": "Postglacial uplift",
+      "description": "Following retreat of a large ice sheet, formerly loaded land can continue rising for thousands of years as mantle material slowly redistributes. The uplift pattern carries information about past ice load and mantle viscosity."
+    }
+  ],
+  "limitations": [
+    "The lithosphere supports loads by flexure over regional scales; not every column is independently compensated.",
+    "Mantle flow, changing density, tectonic forces and incomplete adjustment can make observed elevation differ from Airy predictions."
+  ],
+  "applications": [
+    "Interpret gravity anomalies, crustal thickness and glacial isostatic adjustment together with independent observations."
+  ],
+  "questions": [
+    "If the crust were denser and all else unchanged, what would happen to the root required for the same topographic excess?"
+  ],
+  "formula": {
+    "notation": "r = ρc h / (ρm − ρc)",
+    "description": "Local Airy compensation of a height h above a common reference; ρm > ρc. Root r is additional depth below reference crust, not the total crustal thickness."
+  },
+  "visualizationId": "earth-science-isostasy"
 }

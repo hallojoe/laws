@@ -133,6 +133,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-517e445b05867987",
+    "citation": "Revisiting the greatness of Earth's great oxidation (2026). Communications Earth & Environment. Synthesis of proxy records and protracted oxygenation and deoxygenation.",
+    "url": "https://www.nature.com/articles/s43247-026-03518-8",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-519e8872a898788c",
     "citation": "When Prophecy Fails, Wikipedia. — Festinger, Riecken, and Schachter’s 1956 study, the 21 December 1954 prediction, and belief persistence among committed members.",
     "url": "https://en.wikipedia.org/wiki/When_Prophecy_Fails",
@@ -180,6 +187,13 @@
     "url": "https://books.core-econ.org/the-economy/macroeconomics/05-macroeconomic-policy-08-government-austerity.html",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-52a4ee78d5432a72",
+    "citation": "NOAA Boulder. Greenhouse Gases by the Numbers: CO₂, annual average carbon dioxide table, Mauna Loa, Hawaii (1959–2020). Fixed historical values used by the teaching chart; early observations by Scripps.",
+    "url": "https://www.boulder.noaa.gov/wp-content/uploads/2021/11/Greenhouse-Gases-by-the-Numbers-CO2-1.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-52beb7fea2ba5bb8",

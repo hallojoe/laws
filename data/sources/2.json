@@ -427,6 +427,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-252589090e3f6aad",
+    "citation": "U.S. Geological Survey (2020). Geologic evidence for an icehouse Earth before the Sturtian global glaciation. Research on antecedent climate conditions.",
+    "url": "https://www.usgs.gov/publications/geologic-evidence-icehouse-earth-sturtian-global-glaciation",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-253fcc62516a78a0",
     "citation": "Joule-Thomson effect, Wikipedia. — the throttling at constant enthalpy, that most gases cool while hydrogen and helium warm, the inversion temperature, the ideal-gas-no-effect point, and the Linde liquefaction application.",
     "url": "https://en.wikipedia.org/wiki/Joule%E2%80%93Thomson_effect",
@@ -887,6 +894,13 @@
     "url": "https://academic.oup.com/qje/article-abstract/84/3/488/1896241",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-2cffe7c2ecc8257b",
+    "citation": "b-Bayesian: The Full Probabilistic Estimate of b-Value Temporal Variations for Non-Truncated Catalogs (2025). Journal of Geophysical Research: Solid Earth. Completeness and uncertainty of fitted b-values.",
+    "url": "https://doi.org/10.1029/2024JB029973",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-2d263a13a649f73d",

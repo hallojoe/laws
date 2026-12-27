@@ -301,6 +301,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-33d7ba54e1882dcd",
+    "citation": "U.S. Geological Survey (2024). Onset of aftershocks: Constraints on the Rate-and-State model. Omori–Utsu parameters and short-time catalog incompleteness.",
+    "url": "https://www.usgs.gov/publications/onset-aftershocks-constraints-rate-and-state-model",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-33d83de4a9c22422",
     "citation": "\"Pearson’s Hard-Soft Acid-Base Concept,\" Chemistry LibreTexts. — the 1963 citation, the definitions, and the hard-hard/soft-soft preference.",
     "url": "https://chem.libretexts.org/Courses/Northern_Michigan_University/CH_215%3A_Chemistry_of_the_Elements_Fall_2023/02%3A_Acid-Base_and_Donor-Acceptor_Chemistry/2.07%3A_The_Hard-Soft_Acid-Base_Concept/2.7.02%3A_Pearson's_Hard-Soft_Acid-Base_Concept",
@@ -311,6 +318,13 @@
     "id": "src-33ed0e38a0407874",
     "citation": "Stanford Encyclopedia of Philosophy. Dutch Book Arguments. Sleeping Beauty and debated decision-theoretic responses.",
     "url": "https://plato.stanford.edu/entries/dutch-book/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-3400c81c92b4ba48",
+    "citation": "Kirchner, J. W. (1989). The Gaia hypothesis: Can it be tested? Reviews of Geophysics 27, 223–235. Distinct testable and speculative versions.",
+    "url": "https://doi.org/10.1029/RG027i002p00223",
     "type": "secondary",
     "reviewStatus": "draft"
   },

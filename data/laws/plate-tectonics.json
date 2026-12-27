@@ -11,7 +11,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Earth's rigid outer shell is broken into moving plates, and the geology happens where they meet.",
+  "statement": "Earth's rigid lithosphere is divided into moving plates whose divergence, convergence and lateral slip explain much of the distribution of earthquakes, volcanism and mountains.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -19,13 +19,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2122168e9a493a58",
-    "src-3005b9d441eba196"
+    "src-3005b9d441eba196",
+    "src-1c01d544dcda5f74"
   ],
   "externalLinks": [
     {
@@ -45,7 +46,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/plate-tectonics/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Modern plate tectonics unifies continental drift, creation and cooling of oceanic lithosphere, deformation at plate margins and recycling of oceanic slabs. Plates include crust and uppermost mantle. Motion is governed by gravity and mantle–lithosphere dynamics, particularly forces associated with sinking slabs, rather than continents plowing independently through ocean floor.",
+  "mechanism": [
+    "At divergent boundaries new oceanic crust typically forms by decompression melting and solidification.",
+    "Where plates converge, one oceanic plate may descend beneath another plate or continental collision may thicken crust.",
+    "At transform boundaries plates move laterally relative to each other; elastic strain and fault slip can produce earthquakes."
+  ],
+  "examples": [
+    {
+      "title": "Mid-Atlantic Ridge",
+      "description": "New basaltic crust forms along the spreading system, and the age of seafloor generally increases outward. Iceland provides a prominent above-sea-level part of this oceanic ridge system."
+    },
+    {
+      "title": "Collision and subduction",
+      "description": "The Himalaya records continental convergence and crustal thickening; many volcanic arcs instead form above subducting oceanic slabs as water released from the slab affects mantle melting. These are distinct convergent environments."
+    }
+  ],
+  "limitations": [
+    "Plate boundaries may be broad deforming zones rather than sharp lines; continental interiors can also experience earthquakes and volcanism.",
+    "Ridge, slab, mantle and collision dynamics change over time, and some phenomena need additional models."
+  ],
+  "applications": [
+    "Connect geological maps, seafloor ages, earthquake locations and measurements of current deformation to reconstruct plate history."
+  ],
+  "questions": [
+    "How could a plate boundary be identified even when it lies beneath an ocean?"
+  ],
+  "formula": {
+    "notation": "D = v t",
+    "description": "Distance traveled at constant relative speed v over elapsed time t; 1 cm/yr for 1 million years equals 10 km. Real rates and directions change."
+  },
+  "visualizationId": "earth-science-plate-tectonics"
 }

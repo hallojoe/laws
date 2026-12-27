@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Slow changes in Earth's orbit and tilt pace the ice ages by redistributing sunlight.",
+  "statement": "Long-period changes in orbital eccentricity, axial tilt and precession redistribute sunlight by latitude and season, pacing glacial cycles through climate feedbacks.",
   "origin": {
     "year": 1941,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-31d1ac2d38d00ca7",
-    "src-12ee45e4ee07b05a"
+    "src-12ee45e4ee07b05a",
+    "src-bafb8d83157e1205"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/milankovitch-cycles/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Eccentricity modifies Earth's orbital shape, obliquity changes the tilt of its axis, and precession changes the seasonal timing of orbital position. Typical timescales are about 100,000 and 405,000 years for major eccentricity components, about 41,000 years for tilt, and about 19,000–23,000 years for climatic precession. Summer energy at high northern latitudes can influence ice-sheet survival while ocean, ice and carbon feedbacks amplify or modify the response.",
+  "mechanism": [
+    "Orbital geometry changes the seasonal intensity and duration of sunlight, rather than producing a comparable change in global annual average energy.",
+    "Lower high-latitude summer insolation can favor persistence of winter snow in a suitable climate.",
+    "Ice reflectivity, greenhouse-gas variation and circulation connect local seasonal forcing with longer-term global climate change."
+  ],
+  "examples": [
+    {
+      "title": "A tilted planet",
+      "description": "At latitude 65° N, the simplified summer-solstice noon solar elevation rises from 47.1° to 49.5° if axial tilt goes from 22.1° to 24.5°. This is geometry, not daily or annual radiation."
+    },
+    {
+      "title": "Ice cores and marine sediments",
+      "description": "Researchers compare astronomical calculations of past summer insolation with independently dated climate indicators such as oxygen isotope records. Alignment at characteristic periods supports orbital pacing, but the timing and amplitude need climate feedbacks."
+    }
+  ],
+  "limitations": [
+    "Orbital forcing alone cannot reproduce every glaciation or explain the rapid modern greenhouse-driven warming.",
+    "Orbital cycles overlap; actual local insolation also depends on Earth–Sun distance, day length, seasons and latitude."
+  ],
+  "applications": [
+    "Study paleoclimate timing and evaluate how external forcing interacts with Earth-system feedbacks."
+  ],
+  "questions": [
+    "Why might northern summer sunlight be important even if total yearly sunlight changes little?"
+  ],
+  "formula": {
+    "notation": "α = 90° − abs(φ − δ)",
+    "description": "Solar elevation α at local noon for latitude φ and solar declination δ; at northern summer solstice δ equals axial tilt in this simplified geometry."
+  },
+  "visualizationId": "earth-science-milankovitch-cycles"
 }

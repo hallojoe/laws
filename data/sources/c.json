@@ -119,6 +119,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c228759dafb613ce",
+    "citation": "NOAA. Definitions of El Niño, La Niña and ENSO. Pacific Marine Environmental Laboratory; coupled ocean and atmospheric variations.",
+    "url": "https://pmel.noaa.gov/elnino/definitions/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c22a04b1482c53c7",
     "citation": "Eldredge, N. & Gould, S. J. (1972). \"Punctuated Equilibria: An Alternative to Phyletic Gradualism\" — the chapter that proposed it, deposited by the American Museum of Natural History.",
     "url": "https://doi.org/10.5531/sd.paleo.7",
@@ -313,6 +320,13 @@
     "url": "https://www.simplypsychology.org/cultivation-theory.html",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c578a2b08023b786",
+    "citation": "NOAA National Ocean Service. What is the Atlantic Meridional Overturning Circulation (AMOC)? Overview of Atlantic overturning and uncertainty.",
+    "url": "https://oceanservice.noaa.gov/facts/amoc.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c58478eefff9eaf8",
@@ -908,6 +922,13 @@
     "url": "https://en.wikipedia.org/wiki/Harmonic_series_(music)",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-ce385cf2cde2c1ea",
+    "citation": "Lovelock, J. E. (1989). Geophysiology, the science of Gaia. Reviews of Geophysics. Original account of tightly coupled Earth-system regulation proposals.",
+    "url": "https://www.jameslovelock.org/geophysiology-the-science-of-gaia/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-ce76ffb684eb37e0",

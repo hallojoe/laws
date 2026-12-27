@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Density differences from heat and salt drive a slow, globe-spanning overturning of the oceans.",
+  "statement": "Temperature and salinity influence seawater density and contribute to large-scale ocean overturning, together with winds, mixing and other circulation processes.",
   "origin": {
     "year": 1991,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2e60543b4afc0ded",
-    "src-08fc123adc321798"
+    "src-08fc123adc321798",
+    "src-0c2ff595c7a505b4",
+    "src-c578a2b08023b786"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-thermohaline-circulation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cooling and increased salinity generally increase seawater density, allowing some high-latitude waters to sink or form deep water. Overturning redistributes heat, salt, carbon and nutrients. The familiar conveyor-belt illustration is a simplification: the real interconnected circulation has multiple pathways and is influenced by surface forcing, wind-driven upwelling, eddies and mixing.",
+  "mechanism": [
+    "Thermal contraction and dissolved salt change seawater density; buoyancy depends on density relative to surrounding water.",
+    "Dense waters can spread at depth, while surface and subsurface pathways supply compensating transport.",
+    "Wind stress, turbulence, basin geometry and mixing help sustain the global overturning pathways."
+  ],
+  "examples": [
+    {
+      "title": "A density comparison",
+      "description": "In a linear illustrative model around a seawater reference, cooling by 5°C raises density by about 1.0 kg/m³ at fixed salinity, while adding 1 g/kg salt raises density by about 0.8 kg/m³ at fixed temperature."
+    },
+    {
+      "title": "Freshwater influence",
+      "description": "Freshwater from precipitation or ice melt can reduce surface seawater density and increase stratification. The effect on an actual overturning system depends on location, mixing, winds and other processes."
+    }
+  ],
+  "limitations": [
+    "Seawater density is nonlinear and depends on temperature, salinity and pressure; the simple coefficients are local approximations.",
+    "Density contrasts cannot by themselves determine the strength, future evolution or timing of a real ocean circulation or AMOC change."
+  ],
+  "applications": [
+    "Interpret water-mass formation and study how ocean circulation interacts with climate and biogeochemical cycles."
+  ],
+  "questions": [
+    "Why can a warm salty water parcel have similar density to a cooler fresher one?"
+  ],
+  "formula": {
+    "notation": "Δρ ≈ −0.2 ΔT + 0.8 ΔS",
+    "description": "Local linear teaching approximation in kg/m³ with ΔT in °C and ΔS in g/kg, at fixed pressure. Not a seawater equation of state or circulation model."
+  },
+  "visualizationId": "earth-science-the-thermohaline-circulation"
 }

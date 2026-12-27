@@ -9,7 +9,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "After a mainshock, aftershock frequency decays hyperbolically with time following n(t) = k/(c + t).",
+  "statement": "Aftershock occurrence rates often decline approximately as K/(c + t)ᵖ after a mainshock, with the original Omori law corresponding to p = 1.",
   "origin": {
     "year": 1894,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a1dfed42b2923310",
-    "src-7cf655cbaa4e01cd"
+    "src-7cf655cbaa4e01cd",
+    "src-9cb63da922a83b40",
+    "src-33d7ba54e1882dcd"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/omoris-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Omori's relationship describes the average rate of aftershocks through elapsed time, not the occurrence time of any particular event. The later Omori–Utsu model introduces a fitted exponent p. Initial seismicity can be difficult to observe and the model parameters depend on the sequence, region, minimum counted magnitude and fitted time interval.",
+  "mechanism": [
+    "Stress redistribution after a larger event can trigger additional fault activity; aftershock populations commonly show decaying rates.",
+    "The offset c prevents a mathematical singularity at zero when positive, and p sets the decay rate.",
+    "Catalog completeness and triggering by secondary earthquakes affect apparent decay patterns."
+  ],
+  "examples": [
+    {
+      "title": "Original reciprocal model",
+      "description": "For an illustrative K = 20 events and c = 1 day, p = 1 gives 20 events per day at elapsed time zero and 5 events per day at day 3. These are modeled rates, not promises of actual counts."
+    },
+    {
+      "title": "Two decay shapes",
+      "description": "With c = 1 day and the same normalized initial rate, a model with p = 1.4 falls more steeply than one with p = 0.8. The comparison explains why fitting the exponent changes the estimated relative shape of activity."
+    }
+  ],
+  "limitations": [
+    "Real aftershock rates can fluctuate, include secondary sequences and merge into background seismicity.",
+    "Fitted parameters and catalog detection vary; this is not a prediction of individual events, local risk or a statement that danger has ended."
+  ],
+  "applications": [
+    "Understand statistical aftershock models and distinguish an ensemble rate from an actual sequence."
+  ],
+  "questions": [
+    "What would incomplete detection just after a mainshock do to a fitted early-time curve?"
+  ],
+  "formula": {
+    "notation": "R(t) = R₀ [c/(c+t)]ᵖ",
+    "description": "Here t and c are in days, R₀ is the ideal rate at t = 0, and p is dimensionless; equivalent to K/(c+t)ᵖ with K = R₀cᵖ."
+  },
+  "visualizationId": "earth-science-omoris-law"
 }

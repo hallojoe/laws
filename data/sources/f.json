@@ -63,6 +63,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f0b9bd11bc51d9fa",
+    "citation": "The Archean-Proterozoic Boundary and the Great Oxidation Event (2018). Geological and isotope proxies for oxygenation in a transitional interval.",
+    "url": "https://doi.org/10.1002/9781119382508.ch3",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f0b9fac7371d70b1",
     "citation": "Neyman–Pearson lemma, Wikipedia. — the most-powerful likelihood-ratio result and the 1933 founding paper.",
     "url": "https://en.wikipedia.org/wiki/Neyman%E2%80%93Pearson_lemma",
@@ -390,6 +397,13 @@
     "url": "https://www.britannica.com/science/anthropic-principle/Forms-of-the-anthropic-principle",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-f47cd5cb300da433",
+    "citation": "Earle, S. Physical Geology §9.4 Isostasy. Buoyant balance and adjustment of the lithosphere.",
+    "url": "https://opentextbc.ca/geology/chapter/9-4-isostasy/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f495f2537ed8331d",
@@ -745,6 +759,13 @@
     "id": "src-f8c0f85fa36b50fc",
     "citation": "Manning, Raghavan & Schütze, Introduction to Information Retrieval (2008), §5.1.1 — vocabulary-growth model.",
     "url": "https://nlp.stanford.edu/IR-book/pdf/irbookonlinereading.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-f8d0b7799e820d2b",
+    "citation": "Hoffman, P. F. et al. (2017). Snowball Earth climate dynamics and Cryogenian geology-geobiology. Science Advances. Smithsonian repository; low-latitude glaciation evidence and model interpretation.",
+    "url": "https://repository.si.edu/items/8934548b-1d42-438f-996a-59bbf20b5f05",
     "type": "secondary",
     "reviewStatus": "draft"
   },

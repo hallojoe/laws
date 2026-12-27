@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Around 2.4 billion years ago, oxygen from photosynthesis first built up in the air, transforming the planet.",
+  "statement": "Around 2.4 billion years ago, atmospheric oxygen began a major, prolonged increase, documented by changes in redox-sensitive rocks and isotope records.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-816a2c8592a8d48f",
-    "src-ac39cce57b1397e3"
+    "src-ac39cce57b1397e3",
+    "src-517e445b05867987",
+    "src-f0b9bd11bc51d9fa"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-great-oxidation-event/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Great Oxidation Event (GOE) was a transition during the early Paleoproterozoic, not an instant switch to modern breathable air. Oxygen-producing photosynthesis likely evolved before atmospheric buildup. Reduced minerals, dissolved iron, volcanic gases and other sinks could consume oxygen; changes in production and consumption eventually allowed persistent atmospheric oxygenation, with subsequent fluctuations.",
+  "mechanism": [
+    "Oxygenic photosynthesis releases molecular oxygen while geological and biological sinks consume it.",
+    "When the balance of sources and sinks shifts, oxygen can persist in the atmosphere; new oxidation reactions alter the chemistry of oceans and land.",
+    "Sulfur isotope patterns and redox-sensitive minerals preserve evidence for changed atmospheric chemistry."
+  ],
+  "examples": [
+    {
+      "title": "Sulfur isotope record",
+      "description": "Ancient sediments with atypical mass-independent sulfur isotope signatures become much less common across the transition, consistent with altered photochemistry when oxygen rises. Multiple dated sections constrain the chronology."
+    },
+    {
+      "title": "Iron and oxidative weathering",
+      "description": "Changes in redox-sensitive minerals and the occurrence of oxidized continental sediment help reconstruct a changing surface environment. Iron formations alone do not specify a precise global atmospheric oxygen concentration."
+    }
+  ],
+  "limitations": [
+    "The timing varies with the chosen proxy and region; oxygen levels fluctuated and oceans remained heterogeneous.",
+    "Oxygenic photosynthesis preceded persistent oxygenation; neither one cause nor an exact atmospheric concentration follows from a single proxy."
+  ],
+  "applications": [
+    "Reconstruct the coevolution of organisms, atmosphere, oceans and rocks using multiple independent geochemical indicators."
+  ],
+  "questions": [
+    "Why might oxygen-producing microbes exist long before oxygen accumulates in air?"
+  ],
+  "visualizationId": "earth-science-the-great-oxidation-event"
 }

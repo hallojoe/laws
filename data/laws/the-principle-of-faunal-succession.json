@@ -12,7 +12,7 @@
     "earth-science"
   ],
   "themes": [],
-  "statement": "Fossils follow one another through the rock record in a fixed, recognizable order, so strata can be dated by what they contain.",
+  "statement": "Fossil assemblages change in a recognizable temporal order, allowing relative correlation of sedimentary strata using their biological content.",
   "origin": {
     "year": 1799,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-adfc4f56732546c4",
-    "src-a624cc66c2123eb8"
+    "src-a624cc66c2123eb8",
+    "src-778c6db92ea79f2e"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-principle-of-faunal-succession/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "William Smith recognized that particular fossil assemblages characterize parts of the stratigraphic record. Evolution, extinction and changing species distributions generate recognizable intervals. An index fossil useful for correlation typically has a comparatively short geological range, occurs widely and is identifiable. Combining multiple taxa, rock observations and absolute ages strengthens interpretation.",
+  "mechanism": [
+    "New biological forms appear and others go extinct, creating stratigraphic ranges.",
+    "Overlapping fossil ranges can constrain a layer to an interval where the represented taxa coexisted.",
+    "Correlation compares assemblages and their context, even when equivalent-age rocks differ in composition."
+  ],
+  "examples": [
+    {
+      "title": "Two fossil-bearing outcrops",
+      "description": "A shale in one exposure and a limestone in another contain the same distinctive widespread short-ranging fossil assemblage. This supports relative correlation although their sedimentary environments differed."
+    },
+    {
+      "title": "Intersecting ranges",
+      "description": "In a hypothetical stratigraphic zonation, fossil A occurs in zones 1–3 and fossil B in zones 3–4. A layer containing both in place is consistent with zone 3, assuming the ranges apply locally."
+    }
+  ],
+  "limitations": [
+    "Fossilization, sampling, ecology and migration can cause local first and last appearances to differ from global ones.",
+    "Reworked older fossils and taxonomic uncertainty can mislead; fossil correlation alone rarely supplies an exact numerical date."
+  ],
+  "applications": [
+    "Correlate sedimentary sequences, reconstruct biological change and select intervals for further age dating."
+  ],
+  "questions": [
+    "How would one recognize a fossil eroded from an older bed and redeposited into younger sediments?"
+  ],
+  "visualizationId": "earth-science-the-principle-of-faunal-succession"
 }

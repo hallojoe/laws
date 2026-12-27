@@ -462,6 +462,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-778c6db92ea79f2e",
+    "citation": "U.S. National Park Service. Geologic Principles—Faunal Succession. William Smith's stratigraphic correlation and the fossil record.",
+    "url": "https://www.nps.gov/articles/geologic-principles-faunal-succession.htm",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-77974269cc85c34b",
     "citation": "Helmholtz resonance, Wikipedia. — the resonance of air in a cavity with an open neck modelled as the neck air (a mass) on the cavity air (a spring), the blown-bottle example, the frequency formula and its dependence on neck area, volume, and length, the Helmholtz attribution, and applications from bass-reflex speakers to instrument bodies.",
     "url": "https://en.wikipedia.org/wiki/Helmholtz_resonance",
@@ -777,6 +784,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-7af4a7c3b5ff6292",
+    "citation": "NOAA Global Monitoring Laboratory. Trends: Mauna Loa annual mean CO₂. Dry-air mole fraction dataset, early measurements by C. David Keeling/Scripps; NOAA public-domain dedication CC0.",
+    "url": "https://erddap.gml.noaa.gov/erddap/tabledap/greenhouse_gases_co2_trends_annual_mean_mlo.html",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-7b2b83a327c7ede5",
     "citation": "\"The van ’t Hoff Equation,\" Chemistry LibreTexts. — the derivation from ΔG° = −RT ln K and the Gibbs–Helmholtz relation.",
     "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(LibreTexts)/26:_Chemical_Equilibrium/26.07:_The_van_'t_Hoff_Equation",
@@ -966,6 +980,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-7dd0045079ca2861",
+    "citation": "The Story of Earth: An Observational Guide, §5.3 Facies and Lithostratigraphy. Geosciences LibreTexts. Walther's law and conformable sedimentary sequences.",
+    "url": "https://geo.libretexts.org/Bookshelves/Geography_%28Physical%29/The_Story_of_Earth_-_An_Observational_Guide_%28Hauptvogel_and_Sisson%29/01%253A_Labs/1.06%253A_Stratigraphy",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-7df5de59c69364cf",
     "citation": "Hanson, 'The Great Filter - Are We Almost Past It?' (1998). — the filter, the chain of steps, and the past-versus-future logic.",
     "url": "http://mason.gmu.edu/~rhanson/greatfilter.html",
@@ -985,6 +1006,13 @@
     "url": "https://plato.stanford.edu/entries/structural-realism/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-7e2a851becb5fb28",
+    "citation": "Mooney, W. D., Prodehl, C. and Pavlenkova, N. (2002). Seismic velocity structure of the continental lithosphere from controlled source data. International Geophysics; U.S. Geological Survey publication.",
+    "url": "https://pubs.usgs.gov/publication/70210151",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-7e2c64837bf6e2e5",
