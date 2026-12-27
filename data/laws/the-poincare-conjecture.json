@@ -6,13 +6,13 @@
     "Poincaré conjecture",
     "The only solved Millennium Problem"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "Any closed 3D space with no holes is topologically a sphere; proved by Perelman.",
+  "statement": "Every closed, simply connected three-dimensional manifold is homeomorphic to the three-sphere S³; the formerly conjectural statement is now a theorem.",
   "origin": {
     "year": 1904,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8f41e234b57a19c2",
-    "src-be8692870dc95d6d"
+    "src-be8692870dc95d6d",
+    "src-dfc21f4681be8734"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-poincare-conjecture/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Poincaré's conjecture characterizes the three-sphere intrinsically through topology, not through an embedding in ordinary three-dimensional Euclidean space. Grigori Perelman resolved it as part of the proof of Thurston's geometrization conjecture using Ricci flow with surgery, building on Richard Hamilton's program.",
+  "mechanism": [
+    "Simply connected means the space is path connected and every loop can be continuously contracted to a point.",
+    "Ricci flow evolves geometric metrics, and controlled treatment of singularities allows the topological structures of three-manifolds to be analyzed."
+  ],
+  "examples": [
+    {
+      "title": "Two-dimensional analogy",
+      "description": "On the ordinary sphere S², every loop can be contracted to a point, but some closed loops around a torus cannot. This is a lower-dimensional visual analogy, not the proof of the three-dimensional theorem."
+    },
+    {
+      "title": "Three-sphere",
+      "description": "S³ may be represented as points in ℝ⁴ whose four coordinate squares sum to one. It is a three-dimensional manifold without boundary, unlike the usual two-dimensional surface of a ball."
+    }
+  ],
+  "limitations": [
+    "Closed means compact without boundary, and simple connectivity is essential; other closed three-manifolds need not be three-spheres.",
+    "The two-dimensional sphere-versus-torus analogy is only a conceptual aid.",
+    "The result does not say all hole-free solid objects in Euclidean space have the same topology."
+  ],
+  "applications": [
+    "Use the theorem as a starting point for studying three-manifold topology and geometric evolution methods."
+  ],
+  "questions": [
+    "Why is the three-sphere a three-dimensional manifold even though its usual coordinate representation is in four dimensions?"
+  ],
+  "formula": {
+    "notation": "M closed simply connected 3-manifold ⇒ M ≅ S³",
+    "description": "Here ≅ denotes homeomorphism in the topological statement; S³ is the unit sphere in ℝ⁴."
+  },
+  "visualizationId": "mathematics-the-poincare-conjecture"
 }

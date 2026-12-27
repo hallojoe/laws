@@ -6,13 +6,13 @@
     "Cauchy-Bunyakovsky-Schwarz inequality",
     "CBS inequality"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "The inner product of two vectors can never exceed the product of their lengths.",
+  "statement": "In an inner product space, the absolute value of the inner product of two vectors does not exceed the product of their norms.",
   "origin": {
     "year": 1821,
     "yearPrecision": "reported",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cauchy-schwarz-inequality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Cauchy–Schwarz inequality relates directional alignment to vector length. It holds for real and complex inner product spaces, including function spaces with appropriately defined inner products. Equality occurs exactly when the two vectors are linearly dependent, including the zero-vector case.",
+  "mechanism": [
+    "Nonnegativity of the squared norm of u−λv yields a constraint on the inner product.",
+    "Choosing the scalar that removes the projection of u onto v gives the bound and characterizes equality."
+  ],
+  "examples": [
+    {
+      "title": "Real vectors",
+      "description": "For u=(3,4) and v=(4,0), the dot product is 12, while their lengths are 5 and 4. Thus 12≤20."
+    },
+    {
+      "title": "Opposite directions",
+      "description": "For u=(1,2) and v=(−2,−4), the dot product is −10, with absolute value 10 equal to the product of the lengths. Linear dependence, not merely equal direction, gives equality."
+    }
+  ],
+  "limitations": [
+    "The norm must be induced by the inner product for this form; an arbitrary pairing and norm need not satisfy the relation.",
+    "For complex vectors, use the modulus of the Hermitian inner product rather than an ordering on complex numbers."
+  ],
+  "applications": [
+    "Use the inequality to bound correlations, projections and errors, and to establish norm properties."
+  ],
+  "questions": [
+    "What happens to the ratio of the absolute inner product to the product of norms when vectors are parallel or orthogonal?"
+  ],
+  "formula": {
+    "notation": "abs(⟨u,v⟩) ≤ ‖u‖‖v‖",
+    "description": "For vectors u,v in an inner product space, with equality exactly for linear dependence."
+  },
+  "visualizationId": "mathematics-the-cauchy-schwarz-inequality"
 }

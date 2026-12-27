@@ -3,13 +3,13 @@
   "slug": "eulers-identity",
   "name": "Euler's Identity",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "Raise e to the power of i times pi, add one, and you get exactly zero.",
+  "statement": "Euler's identity states that e raised to iπ, plus one, equals zero.",
   "origin": {
     "year": 1748,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/eulers-identity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Euler's identity follows from Euler's formula for real angle θ, e^(iθ) = cos θ + i sin θ. The complex exponential travels around the unit circle as θ varies. At π radians, the point is −1 on the real axis, yielding the identity.",
+  "mechanism": [
+    "The power series of the complex exponential separates into the cosine and sine series for imaginary inputs.",
+    "Multiplication by the complex exponential rotates a complex number by θ radians, preserving its modulus."
+  ],
+  "examples": [
+    {
+      "title": "Half turn",
+      "description": "At θ = π, cos π = −1 and sin π = 0, so e^(iπ) = −1; adding 1 yields zero."
+    },
+    {
+      "title": "Quarter turn",
+      "description": "At θ = π/2, the point is i. Multiplying a complex number by i rotates it through a right angle counterclockwise about the origin."
+    }
+  ],
+  "limitations": [
+    "Angles in the formula are in radians; numerical calculations may return tiny roundoff residuals for sin π.",
+    "The identity is an exact theorem of complex analysis, not a claim that real-valued exponents alone yield negative numbers."
+  ],
+  "applications": [
+    "Use Euler's formula to reason about rotations, oscillations, phase and complex-number representations."
+  ],
+  "questions": [
+    "What point on the complex unit circle corresponds to an angle of π radians?"
+  ],
+  "formula": {
+    "notation": "e^(iθ) = cos θ + i sin θ; e^(iπ) + 1 = 0",
+    "description": "Euler's formula in radians; the special case θ = π is Euler's identity."
+  },
+  "visualizationId": "mathematics-eulers-identity"
 }

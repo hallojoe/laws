@@ -445,3 +445,9 @@ h1+p,h2+p,h3+p{margin-top:12px}
 .logic-truth-table tbody th{font-weight:500}
 .logic-truth-table .logic-selected{outline:2px solid #4b8969;outline-offset:-2px;background:var(--bg);font-weight:700;color:var(--ink)}
 @media(max-width:500px){.logic-truth-table table{font-size:.78rem}.logic-truth-table th,.logic-truth-table td{padding:7px 3px}}
+
+/* Mathematics: responsive original diagrams and argument comparisons. */
+.math-interactive-cards{margin-bottom:16px}
+.math-diagram figure{overflow:hidden}
+.math-diagram canvas{height:auto;aspect-ratio:48/25;border-radius:6px;min-height:0}
+.math-diagram figcaption{font-size:.875rem;line-height:1.55;color:var(--muted);padding:10px 2px 0}

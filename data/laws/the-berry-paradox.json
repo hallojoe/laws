@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "The smallest number not describable in under sixty letters is just described, in under sixty letters.",
+  "statement": "The Berry paradox exposes a conflict in unrestricted informal descriptions such as the least positive integer not describable in fewer than a specified number of words.",
   "origin": {
     "year": 1908,
     "yearPrecision": "reported",
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-berry-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Only finitely many strings can have length below a fixed limit in a finite alphabet. If each suitable description uniquely names a number, some integers are not named by those short strings, and a least such integer exists. Yet an apparently short phrase can describe that very integer, creating tension around the notion of definability.",
+  "mechanism": [
+    "A language with finitely many admissible short strings can describe only finitely many numbers uniquely.",
+    "The proposed least-unnameable expression refers to the collection of allowable descriptions, making self-reference and language level crucial."
+  ],
+  "examples": [
+    {
+      "title": "Toy dictionary",
+      "description": "Suppose a fixed language contains only the short names one, two and five. Three is the smallest unnamed positive integer relative to that dictionary; a longer metalanguage can name it without changing the dictionary."
+    },
+    {
+      "title": "Formal description system",
+      "description": "A programming-language description of a natural number has a precise syntax and semantics. A phrase about the shortest possible descriptions may belong to a richer metalanguage rather than the system being counted."
+    }
+  ],
+  "limitations": [
+    "Natural-language descriptions may be ambiguous and depend on context and background knowledge.",
+    "The paradox does not show that integers or syntax are inconsistent; it reveals problems with an unrestricted notion of definability and the required expressive assumptions."
+  ],
+  "applications": [
+    "Distinguish object-language descriptions from metalinguistic statements about their own limitations."
+  ],
+  "questions": [
+    "Is the expression identifying the least unnamed integer itself an allowed short description in the stipulated system?"
+  ],
+  "visualizationId": "mathematics-the-berry-paradox"
 }

@@ -3,13 +3,13 @@
   "slug": "zorns-lemma",
   "name": "Zorn's Lemma",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "Zorn's lemma states that every nonempty partially ordered set in which every chain has an upper bound contains a maximal element.",
+  "statement": "Zorn's lemma states that if every chain in a nonempty partially ordered set has an upper bound in the set, then the set contains at least one maximal element.",
   "origin": {
     "year": 1935,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/zorns-lemma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A maximal element has no strictly larger comparable element, but it need not be a greatest element above all elements. Zorn's lemma is equivalent to the axiom of choice over ZF set theory and is used in nonconstructive existence proofs, often by ordering partial candidate objects and extending chains of them.",
+  "mechanism": [
+    "Order the candidate objects by inclusion or extension, and show that every totally ordered subcollection has a common upper bound within the poset.",
+    "Zorn's lemma then ensures a maximal candidate, which can often be shown to satisfy the desired property by arguing that any deficiency permits a further extension."
+  ],
+  "examples": [
+    {
+      "title": "Finite illustration",
+      "description": "The subsets {a}, {b} and the empty set under inclusion have two different maximal elements, {a} and {b}. Each chain has an upper bound, but there is no greatest element in this poset."
+    },
+    {
+      "title": "Vector space bases",
+      "description": "Order linearly independent subsets of a vector space by inclusion. The union of a chain remains linearly independent, so a maximal independent set exists under choice; if it did not span, a new vector could be added."
+    }
+  ],
+  "limitations": [
+    "Maximal does not mean greatest, unique or maximum by a numerical size measure.",
+    "Providing an upper bound outside the partially ordered set does not satisfy the hypothesis.",
+    "The result is nonconstructive in general and depends on a choice-equivalent axiom."
+  ],
+  "applications": [
+    "Use it to prove maximal-object existence after checking chain closure, such as existence of bases or maximal ideals under their hypotheses."
+  ],
+  "questions": [
+    "Why must a chain's upper bound itself belong to the poset under consideration?"
+  ],
+  "formula": {
+    "notation": "Every chain C⊆P has upper bound u∈P ⇒ ∃m∈P with no x∈P satisfying m<x",
+    "description": "Zorn's lemma for nonempty partially ordered P (equivalent to choice over ZF)."
+  },
+  "visualizationId": "mathematics-zorns-lemma"
 }

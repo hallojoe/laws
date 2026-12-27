@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Any continuous way of stirring a disc back into itself must leave at least one point exactly where it started.",
+  "statement": "Every continuous function from a nonempty compact convex subset of finite-dimensional Euclidean space into itself has at least one fixed point.",
   "origin": {
     "year": 1911,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-brouwer-fixed-point-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Brouwer's fixed-point theorem guarantees existence of a point x with f(x)=x even when the map is nonlinear. The intuitive disk version allows continuous rearrangement or distortion that sends the closed disk into itself. Its hypotheses constrain both the domain and where the function takes its values.",
+  "mechanism": [
+    "Continuous self-maps cannot displace every point of a compact convex body without a topological obstruction.",
+    "In one dimension, f(a)≥a and f(b)≤b for a map of [a,b] into itself; the intermediate value theorem yields a zero of f(x)−x."
+  ],
+  "examples": [
+    {
+      "title": "Interval map",
+      "description": "For f(x)=0.5x+0.2 on [0,1], f maps into [0.2,0.7]. Solving f(x)=x gives x=0.4."
+    },
+    {
+      "title": "Disk rotation",
+      "description": "A nontrivial rotation of a closed disk about its center leaves the central point fixed, even though other points move. More general continuous self-maps need not be rotations."
+    }
+  ],
+  "limitations": [
+    "The theorem guarantees at least one point, not uniqueness or convergence of iteration to it.",
+    "Compactness, convexity and continuity matter: rotation of a circle can lack a fixed point, and x↦x/2 on (0,1) lacks a fixed point in that interval."
+  ],
+  "applications": [
+    "Use fixed-point existence arguments in equilibrium and nonlinear analysis, while applying stronger conditions if uniqueness or a convergent algorithm is needed."
+  ],
+  "questions": [
+    "Which point is fixed when the graph of a continuous interval self-map crosses the identity line?"
+  ],
+  "formula": {
+    "notation": "∃x ∈ K: f(x)=x",
+    "description": "If K is nonempty, compact and convex in finite-dimensional Euclidean space and f:K→K is continuous."
+  },
+  "visualizationId": "mathematics-the-brouwer-fixed-point-theorem"
 }

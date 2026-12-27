@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "The symmetries of a field's roots mirror its subfields exactly, larger symmetry groups matching smaller fields.",
+  "statement": "For a finite Galois field extension L/K, intermediate fields correspond bijectively and inclusion-reversingly to subgroups of its Galois group Gal(L/K).",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-galois-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theorem relates field extension structure to symmetries of algebraic elements. An intermediate field F corresponds to the subgroup fixing F pointwise; a subgroup H corresponds to its fixed field. Larger subfields require more elements to be fixed, hence yield smaller groups. Normal subgroups characterize intermediate extensions that are Galois over the base.",
+  "mechanism": [
+    "Field automorphisms preserving the base field form the Galois group.",
+    "Each subgroup has a fixed field; for finite Galois extensions these operations invert each other and subgroup index gives the intermediate field degree."
+  ],
+  "examples": [
+    {
+      "title": "Quadratic example",
+      "description": "For ℚ(√2)/ℚ, the identity and the automorphism √2↦−√2 form a group of order two. The whole group fixes ℚ, while only the identity fixes the full extension."
+    },
+    {
+      "title": "Biquadratic example",
+      "description": "For L=ℚ(√2,√3), independent sign changes form a four-element group. The subgroup flipping only √3 fixes ℚ(√2); flipping both fixes ℚ(√6)."
+    }
+  ],
+  "limitations": [
+    "The standard bijection requires a finite Galois extension; arbitrary nonnormal or inseparable extensions need different treatment.",
+    "Correspondence with quotient groups requires normality of the subgroup, not just any subgroup.",
+    "Choosing sign changes must respect field relations."
+  ],
+  "applications": [
+    "Use Galois correspondence to translate field questions into group theory and organize possible intermediate fields."
+  ],
+  "questions": [
+    "Why does demanding that more field elements be fixed shrink the corresponding subgroup?"
+  ],
+  "formula": {
+    "notation": "F ↦ Gal(L/F), H ↦ Lᴴ; [F:K]=[G:H]",
+    "description": "For a finite Galois extension L/K with G=Gal(L/K) and matching intermediate field F and subgroup H."
+  },
+  "visualizationId": "mathematics-the-fundamental-theorem-of-galois-theory"
 }

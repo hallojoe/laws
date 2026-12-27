@@ -9,7 +9,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Any map can be coloured with just four colours so no two neighbours match.",
+  "statement": "Every finite planar map can be colored with at most four colors so that regions sharing a boundary segment receive different colors; equivalently, every finite planar graph is four-colorable.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-four-color-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theorem translates map coloring into vertex coloring of a planar adjacency graph. Kenneth Appel and Wolfgang Haken announced a computer-assisted proof in 1976, and subsequent proofs and formal verification improved confidence and exposition. Four colors suffice universally, and some planar examples require four.",
+  "mechanism": [
+    "Map regions can be represented as vertices joined when they share a boundary segment, under the usual connected-region convention.",
+    "The proof rules out a minimal counterexample through unavoidable configurations that can be reduced, with extensive finite checks."
+  ],
+  "examples": [
+    {
+      "title": "Four necessary",
+      "description": "Draw a triangle with a vertex inside connected to all three corners. This planar K₄ graph has every pair of its four vertices adjacent, forcing four distinct colors."
+    },
+    {
+      "title": "Fewer suffice",
+      "description": "A simple cycle of four vertices can be properly colored using two alternating colors, showing that the bound of four is a maximum requirement, not always the optimum."
+    }
+  ],
+  "limitations": [
+    "Regions touching only at a point need not have different colors under the usual map-coloring definition.",
+    "Nonplanar adjacency graphs may require more than four colors; a proper coloring of one map does not prove the universal theorem.",
+    "Disconnected regions treated as one named territory can alter the adjacency interpretation."
+  ],
+  "applications": [
+    "Use graph coloring to model conflicting assignments, while checking planarity before applying the four-color bound."
+  ],
+  "questions": [
+    "Why does a planar drawing of K₄ show that three colors cannot always suffice?"
+  ],
+  "formula": {
+    "notation": "χ(G) ≤ 4",
+    "description": "For every finite planar graph G; χ(G) denotes its chromatic number."
+  },
+  "visualizationId": "mathematics-the-four-color-theorem"
 }

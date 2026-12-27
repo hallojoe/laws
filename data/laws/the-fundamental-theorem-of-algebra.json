@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Every polynomial equation of degree one or more has a root among the complex numbers.",
+  "statement": "Every nonconstant polynomial with complex coefficients has at least one complex root; counting multiplicities, a polynomial of degree n has exactly n complex roots.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fundamental-theorem-of-algebra/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theorem says that the complex numbers are algebraically closed. Factoring out a linear term at an existing root lowers the polynomial's degree. Repeating this gives complete factorization into linear factors over the complex numbers, though finding numerical or symbolic roots can still be difficult.",
+  "mechanism": [
+    "Existence of a complex zero can be proved using complex analysis or topology.",
+    "Polynomial division removes each linear factor, and induction accounts for all roots with multiplicity."
+  ],
+  "examples": [
+    {
+      "title": "No real roots",
+      "description": "The polynomial x²+1 has no real roots but has the complex roots i and −i; over ℂ it factors as (x−i)(x+i)."
+    },
+    {
+      "title": "Multiplicity",
+      "description": "The polynomial (z−2)²(z+1) has distinct roots 2 and −1; counting the repeated root 2 twice gives exactly three roots for a degree-three polynomial."
+    }
+  ],
+  "limitations": [
+    "A nonzero constant polynomial has no roots; the zero polynomial has infinitely many roots and no ordinary degree.",
+    "Existence does not imply a formula by radicals for all degrees, nor does it ensure roots are numerically easy to compute."
+  ],
+  "applications": [
+    "Use the theorem to reason about complex polynomial factorization, spectra of complex matrices and algebraic equations."
+  ],
+  "questions": [
+    "How does factoring out one linear root reduce the remaining degree?"
+  ],
+  "formula": {
+    "notation": "p(z)=aₙ∏ⱼ₌₁ⁿ(z−rⱼ), aₙ≠0",
+    "description": "For a complex polynomial of positive degree n, roots rⱼ are listed with multiplicity."
+  },
+  "visualizationId": "mathematics-the-fundamental-theorem-of-algebra"
 }

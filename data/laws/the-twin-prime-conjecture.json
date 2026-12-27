@@ -6,13 +6,13 @@
     "Twin primes",
     "Polignac's conjecture (k=2)"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "There are infinitely many pairs of primes that differ by 2.",
+  "statement": "The twin prime conjecture proposes that infinitely many primes p have p+2 also prime.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,9 @@
   },
   "sourceIds": [
     "src-f7e854d9a820971f",
-    "src-4270416884e4172a"
+    "src-4270416884e4172a",
+    "src-e09c45b31db704cb",
+    "src-891d0ca2903c697f"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-twin-prime-conjecture/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Twin primes represent the smallest possible positive gap between distinct odd primes. Examples and finite searches give evidence, while modern bounded-gap theorems establish infinitely many prime pairs with some fixed bounded separation. Those results are substantial but do not by themselves establish that the separation can always be two infinitely often.",
+  "mechanism": [
+    "A prime sieve identifies candidates p and checks primality of p+2.",
+    "Sieve-theoretic and probabilistic methods study correlations among primes and intervals containing more than one prime."
+  ],
+  "examples": [
+    {
+      "title": "Small twins",
+      "description": "The pairs (3,5), (5,7), (11,13) and (17,19) are examples. The overlapping pairs involving 5 are allowed under the definition."
+    },
+    {
+      "title": "Congruence restriction",
+      "description": "Aside from (3,5), twin prime candidates have the form (6k−1,6k+1), since other odd residue pairs encounter a multiple of 3. Many such pairs are composite, so this is not a sufficient test."
+    }
+  ],
+  "limitations": [
+    "No finite search proves infinitude; prime pairs can become sparse and gaps can be large.",
+    "A theorem proving infinitely many gaps at most a bound greater than two does not identify which fixed gap occurs infinitely often or prove it is two."
+  ],
+  "applications": [
+    "Use twin primes and modular sieves to study the difference between local arithmetic restrictions and global existence results."
+  ],
+  "questions": [
+    "Why is excluding multiples of two and three insufficient to guarantee that both candidate numbers are prime?"
+  ],
+  "formula": {
+    "notation": "∃ infinitely many primes p such that p+2 is prime",
+    "description": "The conjecture concerns exact gap two, not merely a bounded gap."
+  },
+  "visualizationId": "mathematics-the-twin-prime-conjecture"
 }

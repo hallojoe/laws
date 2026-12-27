@@ -6,13 +6,13 @@
     "The 3n+1 problem",
     "The hailstone conjecture"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "Halve it if even, triple it and add one if odd, and every number falls back to one.",
+  "statement": "Starting from any positive integer, the Collatz conjecture claims that repeatedly halving even values and replacing odd values by three times the value plus one eventually reaches 1.",
   "origin": {
     "year": 1937,
     "yearPrecision": "reported",
@@ -51,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-collatz-conjecture/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rule defines a deterministic integer sequence. Although many tested starts reach the cycle 1→4→2→1, the general behavior remains a conjecture: there is no universally accepted proof covering every positive integer. Its simple rule hides complicated trajectories that can rise far above their initial value before descending.",
+  "mechanism": [
+    "Parity determines the next value exactly.",
+    "Repeated application can alternate between sharp increases and multiple divisions by two, making long-term behavior difficult to establish."
+  ],
+  "examples": [
+    {
+      "title": "Starting at 6",
+      "description": "The sequence 6, 3, 10, 5, 16, 8, 4, 2, 1 reaches 1 after eight transitions, with a peak of 16."
+    },
+    {
+      "title": "Starting at 27",
+      "description": "The much longer trajectory beginning at 27 reaches a peak of 9232 and takes 111 steps to first reach 1, demonstrating that a small starting value need not descend quickly."
+    }
+  ],
+  "limitations": [
+    "Testing any finite range cannot rule out a larger counterexample or a different cycle.",
+    "The original statement is for positive integers; other starting domains can behave differently.",
+    "Stopping time must be defined precisely, such as steps until first reaching 1."
+  ],
+  "applications": [
+    "Explore iteration, stopping times and the limits of computational evidence without treating experimental success as a proof."
+  ],
+  "questions": [
+    "What property would need to be established for all positive integers to rule out both nontrivial cycles and unbounded trajectories?"
+  ],
+  "formula": {
+    "notation": "T(n)=n/2 if n is even; T(n)=3n+1 if n is odd",
+    "description": "The conjecture asserts that for every positive integer n some iterate Tᵏ(n) equals 1."
+  },
+  "visualizationId": "mathematics-the-collatz-conjecture"
 }

@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "List all the real numbers you like; a new one built from the diagonal is always missing.",
+  "statement": "Given a proposed enumeration of all infinite binary sequences, changing the nth bit of the nth listed sequence constructs a sequence absent from the entire list.",
   "origin": {
     "year": 1891,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cantors-diagonal-argument/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cantor's diagonal method proves uncountability by constructing an object that disagrees with each indexed candidate at its own designated position. Applied to subsets of natural numbers or to suitable representations of reals, it shows that no list indexed by natural numbers can contain every object in the specified collection.",
+  "mechanism": [
+    "Assume the infinite sequences are listed as rows indexed by positive integers.",
+    "Define a new sequence by complementing each diagonal bit, so it differs from row n at position n."
+  ],
+  "examples": [
+    {
+      "title": "Finite demonstration",
+      "description": "For rows 000, 011 and 101, the selected diagonal is 011, yielding 100 after flipping every bit. The result is absent from those three rows."
+    },
+    {
+      "title": "Subsets of integers",
+      "description": "Given a proposed list S₁, S₂ and so on of all subsets of positive integers, take D = {n : n is not in Sₙ}. D differs from every Sₙ on membership of n."
+    }
+  ],
+  "limitations": [
+    "A finite grid demonstrates missing from a finite list, not uncountability by itself; the proof quantifies over every natural-number index.",
+    "Decimal expansions can be nonunique, so real-number proofs must address the duplicate-representation issue or use unambiguous encodings."
+  ],
+  "applications": [
+    "Use diagonal constructions to refute proposed complete enumerations and study limitations of formal representations."
+  ],
+  "questions": [
+    "At index n, exactly which position prevents the constructed object from being the nth item?"
+  ],
+  "formula": {
+    "notation": "dₙ = 1 − aₙₙ",
+    "description": "For an alleged enumeration of infinite binary rows aₙ, the diagonal complement d differs from each row at its own index."
+  },
+  "visualizationId": "mathematics-cantors-diagonal-argument"
 }

@@ -6,13 +6,13 @@
     "Yang-Mills existence and mass gap",
     "The mass gap problem"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "Prove the quantum theory behind the strong force exists and that its lightest particle is massive.",
+  "statement": "The Yang–Mills Millennium problem asks for a mathematically rigorous nontrivial quantum Yang–Mills theory on four-dimensional Euclidean space for any compact simple gauge group, with a strictly positive mass gap.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,8 @@
   },
   "sourceIds": [
     "src-e9b216134d8334b9",
-    "src-8b8207d558dceb77"
+    "src-8b8207d558dceb77",
+    "src-dfc21f4681be8734"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-yang-mills-mass-gap/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Classical Yang–Mills theory generalizes gauge field equations. The prize question requires constructing the corresponding four-dimensional quantum field theory meeting strong axiomatic requirements and proving a positive gap above the vacuum in its energy spectrum. Physical and numerical evidence informs the expectation, but Clay's current listing classifies the problem as unsolved.",
+  "mechanism": [
+    "Nonabelian gauge fields interact through the structure of their gauge group.",
+    "A rigorous construction must control the continuum quantum theory and show that the spectrum above the vacuum is separated from zero by a positive energy scale."
+  ],
+  "examples": [
+    {
+      "title": "Schematic spectrum",
+      "description": "A model with vacuum energy zero and next allowed spectral energies starting at Δ>0 has a positive gap. A sequence of excited energies tending to zero instead has no positive gap."
+    },
+    {
+      "title": "Discrete approximations",
+      "description": "Lattice gauge models can be simulated with finite degrees of freedom to study behavior related to a mass scale. Passing to the required continuum field theory and a rigorous nonzero gap is a separate mathematical difficulty."
+    }
+  ],
+  "limitations": [
+    "A toy spectral ladder is not a construction of Yang–Mills theory.",
+    "A finite lattice or simulation cannot alone establish the requisite continuum QFT axioms or the infinite-volume gap.",
+    "The problem is not simply to show that one familiar elementary particle has nonzero mass."
+  ],
+  "applications": [
+    "Use the problem to understand why physical predictive success and rigorous construction of quantum field theories are different objectives."
+  ],
+  "questions": [
+    "What must be proved about the spectrum and the mathematical theory before a mass gap is established?"
+  ],
+  "formula": {
+    "notation": "Spec(H) ⊆ {0} ∪ [Δ,∞), Δ>0",
+    "description": "Schematic spectral-gap condition for a normalized vacuum Hamiltonian H, in addition to the precise quantum field theory construction requirements."
+  },
+  "visualizationId": "mathematics-the-yang-mills-mass-gap"
 }

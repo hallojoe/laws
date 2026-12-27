@@ -6,13 +6,13 @@
     "The Navier-Stokes problem",
     "Do fluid equations blow up"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "Do the equations of fluid flow always have smooth solutions, or can they blow up?",
+  "statement": "The Millennium problem for incompressible three-dimensional Navier–Stokes equations asks whether suitable smooth initial velocity data yield global smooth solutions, or whether a breakdown example satisfying the official conditions can be established.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,7 +26,10 @@
   },
   "sourceIds": [
     "src-06040248b32aacb2",
-    "src-d06097dba84e3ac5"
+    "src-d06097dba84e3ac5",
+    "src-f805a46f8df62abe",
+    "src-25dbe578b7862fdd",
+    "src-dfc21f4681be8734"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-navier-stokes-existence-and-smoothness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Navier–Stokes equations model viscous incompressible fluid motion with nonlinear transport, pressure and diffusion, together with a divergence-free constraint. Global smoothness in three dimensions is the central mathematical difficulty, distinct from existence of weak solutions or practical simulations. The Clay Mathematics Institute acknowledged an apparent resolution in its September 2026 announcement and, as checked 27 December 2026, lists the problem as active rather than solved.",
+  "mechanism": [
+    "The nonlinearity couples velocity components and can transfer structure across spatial scales.",
+    "Viscosity dissipates kinetic energy, but a general bound that controls all necessary derivatives for all time is the difficult issue."
+  ],
+  "examples": [
+    {
+      "title": "Exact shear flow",
+      "description": "On a periodic domain, u(x,y,z,t)=(A e^(−νt)sin y,0,0) is a smooth divergence-free solution with constant pressure for viscosity ν>0. Its nonlinear transport vanishes, and diffusion gives the exponential decay."
+    },
+    {
+      "title": "Numerical fluid model",
+      "description": "A discretized flow simulation may remain smooth through a finite simulated interval and match selected experiments. That is not by itself a proof of global regularity for arbitrary admissible continuum initial data."
+    }
+  ],
+  "limitations": [
+    "The official problem imposes domain, smoothness, divergence and energy or periodicity conditions; casual descriptions of a fluid blowing up may not meet them.",
+    "Exact special solutions and two-dimensional results do not settle the general three-dimensional problem.",
+    "The active proof development is dated and not independently audited here."
+  ],
+  "applications": [
+    "Use exact solutions and energy estimates as benchmarks for numerical methods and to understand the difference between computational behavior and continuum proofs."
+  ],
+  "questions": [
+    "Why does a shear flow with zero nonlinear transport avoid the central difficulty of the general equation?"
+  ],
+  "formula": {
+    "notation": "∂ₜu+(u·∇)u=−∇p+νΔu+f; ∇·u=0",
+    "description": "Incompressible velocity u, normalized pressure p, kinematic viscosity ν and forcing f; official problem specifies admissible cases."
+  },
+  "visualizationId": "mathematics-the-navier-stokes-existence-and-smoothness"
 }

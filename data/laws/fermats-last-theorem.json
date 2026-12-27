@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "No three positive whole numbers can satisfy a to the n plus b to the n equals c to the n for any power above two.",
+  "statement": "There are no positive integers a, b and c satisfying aⁿ + bⁿ = cⁿ for any integer exponent n greater than two.",
   "origin": {
     "year": 1637,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fermats-last-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Fermat's last theorem generalizes the equation for Pythagorean triples but excludes all integer exponents above two. Andrew Wiles, with Richard Taylor, completed a proof in the 1990s using modularity of semistable elliptic curves and its connection to the Frey curve associated with a hypothetical counterexample.",
+  "mechanism": [
+    "It suffices to rule out exponent four and odd prime exponents because solutions for composite exponents reduce to these cases.",
+    "The modern proof connects a hypothetical solution to a semistable elliptic curve whose properties conflict with the modularity result."
+  ],
+  "examples": [
+    {
+      "title": "Square exception",
+      "description": "3² + 4² = 5² satisfies the equation at exponent two. This explains why the restriction n greater than two is essential."
+    },
+    {
+      "title": "Finite check",
+      "description": "For exponent three and a = 3, b = 4, the sum is 91, which lies between 4³ = 64 and 5³ = 125. This is a checked example, not a proof over all triples."
+    }
+  ],
+  "limitations": [
+    "The exclusion applies to positive integer variables and integer exponents above two, not arbitrary real numbers or zero-valued variables.",
+    "Exhaustively testing any finite range cannot establish the universal theorem."
+  ],
+  "applications": [
+    "Use this case to distinguish Diophantine equations, computational checks and proofs connecting different areas of mathematics."
+  ],
+  "questions": [
+    "Why does a finite list of unsuccessful trials fail to settle a statement about all positive integers?"
+  ],
+  "formula": {
+    "notation": "aⁿ + bⁿ ≠ cⁿ for a,b,c ∈ ℤ₊, n ∈ ℤ, n > 2",
+    "description": "The theorem excludes every positive-integer triple for integer exponents exceeding two."
+  },
+  "visualizationId": "mathematics-fermats-last-theorem"
 }

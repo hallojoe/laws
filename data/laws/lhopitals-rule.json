@@ -6,13 +6,13 @@
     "L'Hospital's rule",
     "The Bernoulli-l'Hopital rule"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "When a limit collapses to nothing over nothing, differentiate top and bottom and try again.",
+  "statement": "Under suitable differentiability and limiting assumptions, a quotient tending to 0/0 or an indeterminate infinity-over-infinity form has the same limit as the quotient of derivatives if the latter limit exists in the required sense.",
   "origin": {
     "year": 1696,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lhopitals-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "L'Hôpital's rule is a theorem for certain indeterminate quotient limits, not permission to differentiate numerator and denominator of any fraction. In a standard one-sided version, both functions are differentiable near the limit point away from it, the denominator derivative does not vanish there, and the derivative quotient tends to a finite or appropriately infinite limit.",
+  "mechanism": [
+    "The Cauchy mean value theorem connects ratios of function increments with ratios of derivatives.",
+    "The indeterminate endpoint behavior and limiting assumptions allow the resulting comparison to determine the original quotient limit."
+  ],
+  "examples": [
+    {
+      "title": "Sine ratio",
+      "description": "As x tends to zero, sin x and x both tend to zero. The derivative quotient cos x/1 tends to 1, so sin x/x tends to 1 when the derivative of sine is already available independently."
+    },
+    {
+      "title": "Exponential versus power",
+      "description": "As x tends to positive infinity, x²/eˣ is an infinity-over-infinity form. Two justified applications give 2/eˣ, which tends to zero."
+    }
+  ],
+  "limitations": [
+    "Not every indeterminate expression is a quotient; rewrite other forms before applying the rule.",
+    "Even if the original quotient has a limit, the derivative quotient need not have one. The rule cannot replace evaluating ordinary nonindeterminate fractions.",
+    "Avoid circular reasoning when the needed derivative was itself proved using the limit being evaluated."
+  ],
+  "applications": [
+    "Check the indeterminate form and differentiability hypotheses, then compare the simpler derivative-quotient limit."
+  ],
+  "questions": [
+    "What condition fails if the denominator derivative is zero arbitrarily close to the limiting point?"
+  ],
+  "formula": {
+    "notation": "lim f(x)/g(x) = lim f′(x)/g′(x)",
+    "description": "Subject to the applicable L'Hôpital hypotheses, including 0/0 or infinity-over-infinity behavior and existence of the derivative-quotient limit."
+  },
+  "visualizationId": "mathematics-lhopitals-rule"
 }

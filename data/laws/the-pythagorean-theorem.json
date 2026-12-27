@@ -9,7 +9,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "In a right triangle, the square of the longest side equals the sum of the squares of the other two.",
+  "statement": "In Euclidean geometry, the square of a right triangle's hypotenuse equals the sum of the squares of its legs, and the converse characterizes right triangles among nondegenerate Euclidean triangles.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pythagorean-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theorem relates lengths in perpendicular directions through the Euclidean metric. Geometric area dissections, similarity arguments and vector norms all provide proofs. It underlies coordinate-distance calculations and extends naturally to orthogonal components in Euclidean spaces.",
+  "mechanism": [
+    "Squares constructed on the sides have areas equal to the squared side lengths.",
+    "For perpendicular legs, geometric rearrangement or dot-product orthogonality establishes the equality between the hypotenuse square and the two leg squares."
+  ],
+  "examples": [
+    {
+      "title": "Classic triple",
+      "description": "A triangle with perpendicular legs of lengths 3 and 4 has hypotenuse √(9+16)=5. The square areas are 9, 16 and 25."
+    },
+    {
+      "title": "Coordinate distance",
+      "description": "Points (1,2) and (7,10) differ by 6 horizontally and 8 vertically. Their straight-line distance is √(36+64)=10 units."
+    }
+  ],
+  "limitations": [
+    "The formula requires a right angle and Euclidean lengths. For other triangles use the cosine rule, and for curved geometries appropriate alternatives are needed.",
+    "Perpendicular distances must be expressed in consistent units."
+  ],
+  "applications": [
+    "Use squared-length sums to calculate diagonal distances, check right angles and analyze orthogonal components."
+  ],
+  "questions": [
+    "How does changing the angle between two fixed sides change their relation to the opposite side?"
+  ],
+  "formula": {
+    "notation": "a²+b²=c²",
+    "description": "For perpendicular legs a,b and hypotenuse c in a Euclidean right triangle."
+  },
+  "visualizationId": "mathematics-the-pythagorean-theorem"
 }

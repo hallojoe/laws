@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "A solid ball can be cut into a few pieces and rearranged into two balls of the same size.",
+  "statement": "In three-dimensional Euclidean space, a ball can be partitioned into finitely many sets of points and reassembled using rigid motions into two balls congruent to the original, in standard set theory with choice.",
   "origin": {
     "year": 1924,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/banach-tarski-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Banach–Tarski theorem is a result about nonmeasurable sets, not a way to duplicate a physical object. Unlike ordinary pieces of material, the point sets used in its construction cannot all be assigned Lebesgue volume. The theorem exploits the structure of rotations in three dimensions and a form of the axiom of choice.",
+  "mechanism": [
+    "A suitable group of rotations has free-subgroup behavior enabling paradoxical decompositions of its orbits.",
+    "Choice selects representatives of many orbits, producing sets for which ordinary additive volume is not defined."
+  ],
+  "examples": [
+    {
+      "title": "Volume bookkeeping",
+      "description": "If every piece of a unit-volume ball were measurable, additivity and preservation under rigid motion would force the reassembled total to remain one unit of volume. Two unit balls would contradict that premise."
+    },
+    {
+      "title": "Countable analogy",
+      "description": "The natural numbers split into even and odd positive integers, each in bijection with all positive integers. That illustrates surprising infinite-set equivalence, but not the stronger rigid-motion construction."
+    }
+  ],
+  "limitations": [
+    "No finite physical cutting or material replication is implied; the pieces are highly nonconstructive sets of points.",
+    "The theorem depends on the specified dimension, permitted transformations and set-theoretic assumptions. Ordinary measurable pieces preserve volume."
+  ],
+  "applications": [
+    "Use it to distinguish cardinality, measure and the requirements for measure-preserving geometric decompositions."
+  ],
+  "questions": [
+    "Which assumption about assigning volume to arbitrary subsets fails in the paradox?"
+  ],
+  "visualizationId": "mathematics-banach-tarski-paradox"
 }

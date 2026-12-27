@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Near a point, a smooth function is closely mirrored by a polynomial built from its derivatives.",
+  "statement": "A sufficiently differentiable real function can be represented near a point by a polynomial formed from its derivatives at that point, plus a controlled remainder under appropriate hypotheses.",
   "origin": {
     "year": 1715,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/taylors-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Taylor's theorem gives a finite approximation with an error term. It should not be conflated with the stronger claim that every smooth function equals its infinite Taylor series. The remainder depends on the interval, approximation order and bounds on higher derivatives.",
+  "mechanism": [
+    "Matching derivatives through order n gives the Taylor polynomial at the expansion point.",
+    "A remainder theorem, such as the Lagrange form under its regularity conditions, quantifies the discrepancy using a higher derivative at some intermediate point."
+  ],
+  "examples": [
+    {
+      "title": "Exponential approximation",
+      "description": "Near zero, eˣ is approximately 1 + x + x²/2. At x = 0.1 this equals 1.105, while e^0.1 is about 1.10517."
+    },
+    {
+      "title": "Sine approximation",
+      "description": "At x = 0.2 radians, x − x³/6 is approximately 0.198667, close to sin(0.2) ≈ 0.198669. Increasing polynomial order can reduce local error."
+    }
+  ],
+  "limitations": [
+    "Smoothness alone does not ensure the infinite Taylor series converges to the function.",
+    "The remainder guarantee depends on sufficient differentiability and an interval on which the required derivative behavior holds.",
+    "An approximation can deteriorate away from its expansion center."
+  ],
+  "applications": [
+    "Use finite Taylor polynomials and remainder estimates in numerical analysis, local modeling and approximation."
+  ],
+  "questions": [
+    "How does changing the interval or polynomial degree affect a rigorous remainder bound?"
+  ],
+  "formula": {
+    "notation": "f(x) = ∑ₖ₌₀ⁿ f⁽ᵏ⁾(a)(x−a)ᵏ/k! + Rₙ; Rₙ = f⁽ⁿ⁺¹⁾(ξ)(x−a)ⁿ⁺¹/(n+1)!",
+    "description": "Lagrange remainder under the standard Taylor hypotheses, with ξ between a and x."
+  },
+  "visualizationId": "mathematics-taylors-theorem"
 }

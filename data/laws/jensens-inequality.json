@@ -6,13 +6,13 @@
     "Jensen inequality",
     "The convexity inequality"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "For a convex function, the function of the average is at most the average of the function.",
+  "statement": "For a convex function f and nonnegative weights summing to one, f of the weighted mean is at most the weighted mean of f; for concave functions the inequality reverses.",
   "origin": {
     "year": 1906,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/jensens-inequality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Jensen's inequality formalizes the effect of nonlinear curvature on averaging. A convex graph lies below its chords. Mixing inputs and then evaluating a convex function yields a result no greater than mixing their function values, with an analogous expectation result under appropriate integrability conditions.",
+  "mechanism": [
+    "Convexity gives the two-point weighted chord inequality.",
+    "Repeated application extends it to finite weighted means and, under suitable hypotheses, to expectations."
+  ],
+  "examples": [
+    {
+      "title": "Squares",
+      "description": "For inputs 2 and 6 with equal weights, the square of the mean is 4² = 16, while the mean of the squares is (4 + 36)/2 = 20."
+    },
+    {
+      "title": "Concave square root",
+      "description": "For nonnegative inputs 1 and 9 with equal weights, the square root of the mean is √5, which exceeds the average (1 + 3)/2 = 2."
+    }
+  ],
+  "limitations": [
+    "The inequality requires convexity on the relevant domain and nonnegative normalized weights; concavity reverses it.",
+    "Equality conditions depend on strict convexity, whether inputs coincide and which weights are positive.",
+    "Expectations must be appropriately defined; the inequality is not a universal rule that every nonlinear average increases."
+  ],
+  "applications": [
+    "Assess discrepancies between model predictions at average inputs and averages of predictions in optimization and probability."
+  ],
+  "questions": [
+    "Where does the chord joining two input points lie relative to a convex graph?"
+  ],
+  "formula": {
+    "notation": "f(∑ᵢ wᵢxᵢ) ≤ ∑ᵢ wᵢf(xᵢ), wᵢ ≥ 0, ∑ᵢ wᵢ = 1",
+    "description": "For a convex function on a convex domain. For a concave function the direction reverses."
+  },
+  "visualizationId": "mathematics-jensens-inequality"
 }

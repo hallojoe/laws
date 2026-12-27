@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Potatoes that are 99 percent water, dried to 98 percent water, lose half their weight, not one percent.",
+  "statement": "If an object made partly of water loses only water, a small change in its water percentage can produce a large change in total mass when its dry fraction is initially very small.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-potato-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The potato paradox is a simple mass-conservation calculation. The percentage of water is measured relative to the changing total mass, so a change from 99% water to 98% doubles the dry fraction of the remaining mass. If the dry material stays fixed, the total mass must halve.",
+  "mechanism": [
+    "Initial dry mass equals total mass multiplied by one minus the initial water fraction.",
+    "After pure water removal, divide the unchanged dry mass by the new dry fraction to determine the final total mass."
+  ],
+  "examples": [
+    {
+      "title": "Classical figures",
+      "description": "A 100 kg batch at 99% water contains 1 kg dry material. At 98% water the same kilogram is 2% of the total, so the final mass is 50 kg."
+    },
+    {
+      "title": "Another mixture",
+      "description": "A 40 kg batch at 90% water has 4 kg dry material. If water alone is removed until the batch is 80% water, its new mass is 20 kg."
+    }
+  ],
+  "limitations": [
+    "The calculation assumes all removed mass is water and the dry material remains unchanged.",
+    "Real drying can also remove other substances or alter composition; different percentage conventions require different formulas.",
+    "The final water fraction must be below or equal to the initial fraction for water-only removal."
+  ],
+  "applications": [
+    "Use the calculation to understand denominators, concentration and material-balance problems rather than infer an absolute amount from a percentage-point change."
+  ],
+  "questions": [
+    "Which quantity stays fixed while the water percentage and total mass change?"
+  ],
+  "formula": {
+    "notation": "M_final = M_initial(1−w_initial)/(1−w_final)",
+    "description": "Water fractions w are fractions of total mass; dry mass conserved; 0≤w_final≤w_initial<1."
+  },
+  "visualizationId": "mathematics-the-potato-paradox"
 }

@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "A vast web of conjectures linking number theory, geometry, and representation theory.",
+  "statement": "The Langlands program is a network of correspondences and conjectures linking representations of arithmetic symmetry groups, automorphic forms and related geometric structures.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -31,7 +31,8 @@
   },
   "sourceIds": [
     "src-b3cf8543df43a619",
-    "src-92cfe385b58d730b"
+    "src-92cfe385b58d730b",
+    "src-067b48abc1e4be40"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-langlands-program/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "It seeks systematic bridges between number theory and harmonic analysis, with extensions into algebraic geometry and mathematical physics. Rather than being a single conjecture, the program includes different local, global, arithmetic and geometric statements, many with precise theorems and others still conjectural. The unramified geometric Langlands conjecture was the subject of a major 2024 proof series led by Dennis Gaitsgory and Sam Raskin with collaborators.",
+  "mechanism": [
+    "Galois representations encode arithmetic symmetries and Hecke operators encode automorphic information.",
+    "Correspondences aim to match compatible invariants, such as L-functions or representation-theoretic parameters, across those settings."
+  ],
+  "examples": [
+    {
+      "title": "Modularity",
+      "description": "The modularity theorem connects elliptic curves over the rationals with weight-two modular forms, a concrete landmark related to the wider arithmetic Langlands vision."
+    },
+    {
+      "title": "Geometric analogue",
+      "description": "The geometric Langlands setting connects local systems on a curve and sheaf-theoretic objects on moduli spaces of bundles; the 2024 proof addresses a specified geometric correspondence, not every Langlands question."
+    }
+  ],
+  "limitations": [
+    "One correspondence cannot be used to claim all parts of the program are proved.",
+    "The arithmetic, geometric, local and global formulations have different objects and assumptions; the analogies are not literal identities of all structures."
+  ],
+  "applications": [
+    "Use the program as a map of connections between arithmetic, symmetry and analysis rather than one formula with a plug-in solution."
+  ],
+  "questions": [
+    "What invariant or structural information is supposed to correspond on the two sides of a particular Langlands statement?"
+  ],
+  "visualizationId": "mathematics-the-langlands-program"
 }

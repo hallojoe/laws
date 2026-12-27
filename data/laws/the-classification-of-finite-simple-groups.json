@@ -6,13 +6,13 @@
     "CFSG",
     "The enormous theorem"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "mathematics"
   ],
   "themes": [],
-  "statement": "A complete list of the building blocks of all finite groups, proved across tens of thousands of pages.",
+  "statement": "Every finite simple group belongs to the recognized families of cyclic groups of prime order, alternating groups of degree at least five, finite groups of Lie type, or the 26 sporadic groups, up to standard isomorphism conventions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-classification-of-finite-simple-groups/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Finite simple groups have no normal subgroups other than the trivial group and themselves, so they are the composition factors of finite groups. Their classification is a major collective theorem completed through a long series of papers and subsequent work consolidating the proof. Classification of simple factors is not classification of every possible finite group extension.",
+  "mechanism": [
+    "The Jordan–Hölder theorem identifies the multiset of simple composition factors of a finite group independently of the chosen composition series.",
+    "The classification narrows the possible simple factors to explicitly described families and exceptions."
+  ],
+  "examples": [
+    {
+      "title": "Cyclic factor",
+      "description": "A cyclic group of prime order p has no nontrivial proper subgroup, so it is simple. A cyclic group of composite order has a proper nontrivial normal subgroup."
+    },
+    {
+      "title": "Alternating example",
+      "description": "The alternating group A₅ consists of the 60 even permutations of five symbols and is nonabelian simple. It is an example of one infinite family, not a sporadic group."
+    }
+  ],
+  "limitations": [
+    "Groups can share composition factors without being isomorphic, since extensions matter.",
+    "Some small-degree and small-field descriptions overlap or have exceptions; the full precise classification uses conventions about simple quotients.",
+    "The theorem relies on a large body of proofs rather than one elementary calculation."
+  ],
+  "applications": [
+    "Use the classification to reduce questions about finite simple groups to recognized families and check exceptional cases."
+  ],
+  "questions": [
+    "Why is having the same composition factors not enough to determine the entire structure of a group?"
+  ],
+  "visualizationId": "mathematics-the-classification-of-finite-simple-groups"
 }

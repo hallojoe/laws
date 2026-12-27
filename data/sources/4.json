@@ -98,6 +98,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-41132da2691b31b1",
+    "citation": "Rubinstein, M. (2026). Alpöge/Claude proof of the Generalized Riemann Hypothesis. Expository notes and checks of released Lean proofs. University of Waterloo.",
+    "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-4123d19c675e3eb6",
     "citation": "Jean Jacques Rousseau, Stanford Encyclopedia of Philosophy. — the general will in The Social Contract, its aim at the common good, the distinction from the will of all, the compatibility with freedom, the forced to be free passage in Book I chapter 7, and the interpretive debates over the concept.",
     "url": "https://plato.stanford.edu/entries/rousseau/",

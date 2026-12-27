@@ -12,7 +12,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "In any large enough structure, complete disorder is impossible; some orderly pattern must appear.",
+  "statement": "For any fixed finite number of colors and desired homogeneous subset sizes, sufficiently large finite complete graphs contain a monochromatic clique of one of those sizes.",
   "origin": {
     "year": 1930,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/ramseys-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ramsey's theorem formalizes the inevitability of certain patterns in sufficiently large combinatorial structures. In the two-color graph formulation, R(s,t) is the smallest number of vertices forcing either a first-color clique of size s or a second-color clique of size t, regardless of how edges are colored.",
+  "mechanism": [
+    "Every pair of vertices in a complete graph receives a specified color.",
+    "As the graph grows, iterative pigeonhole-style arguments force subsets whose internal pair relationships are uniform."
+  ],
+  "examples": [
+    {
+      "title": "Six-person example",
+      "description": "If every pair among six people is classified as acquainted or not acquainted, some three people are pairwise acquainted or pairwise unacquainted under the symmetric binary model. This is R(3,3) = 6."
+    },
+    {
+      "title": "Five-vertex exception",
+      "description": "A five-cycle with its cycle edges red and its remaining edges blue has no monochromatic triangle. Both color subgraphs are five-cycles, so five vertices do not force the pattern."
+    }
+  ],
+  "limitations": [
+    "The theorem guarantees specified patterns under precise complete-graph and coloring assumptions, not meaningful order in every noisy dataset.",
+    "Ramsey numbers can be extremely large and many exact values are difficult or unknown."
+  ],
+  "applications": [
+    "Use the theorem to identify unavoidable substructures in graphs and combinatorial proofs."
+  ],
+  "questions": [
+    "Why does a counterexample with five vertices not contradict the guarantee for six?"
+  ],
+  "formula": {
+    "notation": "R(3,3) = 6",
+    "description": "The smallest complete graph size such that any red/blue edge coloring contains a monochromatic triangle."
+  },
+  "visualizationId": "mathematics-ramseys-theorem"
 }

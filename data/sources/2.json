@@ -434,6 +434,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-25dbe578b7862fdd",
+    "citation": "Clay Mathematics Institute (23 December 2026). Millennium Prize Problems Update. Report of recent proof announcements and continuing evaluation; distinguishes correctness and broad mathematical acceptance.",
+    "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-25eca6f6cde7e198",
     "citation": "Learned helplessness, Wikipedia. — Seligman and Maier's ~1967 dog experiments with inescapable shock and the shuttle-box escape failure, the expectation of uncontrollability, the yoked-control design, the depression model, the 1978 attributional reformulation, and the 2016 Maier and Seligman revision that passivity is the default and control is learned.",
     "url": "https://en.wikipedia.org/wiki/Learned_helplessness",
@@ -782,6 +789,13 @@
     "url": "https://en.wikipedia.org/wiki/Second-system_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-2b4e8f630d61d7f5",
+    "citation": "Weisstein, E. W. MathWorld. Goldbach Conjecture. Strong and weak versions and finite verification.",
+    "url": "https://mathworld.wolfram.com/GoldbachConjecture.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-2b78cac22d85d6b4",

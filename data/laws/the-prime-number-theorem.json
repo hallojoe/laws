@@ -9,7 +9,7 @@
     "mathematics"
   ],
   "themes": [],
-  "statement": "Primes thin out predictably: near a number, about one in its natural-log-many is prime.",
+  "statement": "The prime-counting function π(x), the number of primes not exceeding x, is asymptotic to x divided by the natural logarithm of x as x tends to infinity.",
   "origin": {
     "year": 1896,
     "yearPrecision": "reported",
@@ -17,8 +17,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -43,7 +43,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-prime-number-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The prime number theorem gives the average distribution of primes rather than their exact positions. The ratio π(x)/(x/log x) tends to one as x grows; the logarithmic integral provides another asymptotically equivalent approximation that often improves finite estimates. The theorem links prime distribution with the analytic properties of the zeta function.",
+  "mechanism": [
+    "π(x) counts primes cumulatively, smoothing irregular local gaps.",
+    "The logarithmic scale captures the average decreasing prime density; analytic proofs exploit nonvanishing of the zeta function on the line Re(s)=1."
+  ],
+  "examples": [
+    {
+      "title": "Moderate scale",
+      "description": "There are 168 primes up to 1000, while 1000/log(1000)≈144.76. The approximation is imperfect but reflects the correct growth scale."
+    },
+    {
+      "title": "Larger scale",
+      "description": "Up to 100000 there are 9592 primes, compared with about 8685.89 from x/log x. The ratio becomes closer to one, though not monotonically guaranteed for each x."
+    }
+  ],
+  "limitations": [
+    "The asymptotic claim does not imply a precise probability for every individual integer or fixed short interval.",
+    "The approximation is not exact, and the theorem alone does not give the finest error estimates.",
+    "It does not settle exact prime gaps or the stronger Riemann hypothesis."
+  ],
+  "applications": [
+    "Use π(x) and its approximations to estimate the density of primes across large scales and compare algorithms with asymptotic theory."
+  ],
+  "questions": [
+    "Why does the ratio tending to one not require the absolute difference to tend to zero?"
+  ],
+  "formula": {
+    "notation": "π(x) ∼ x/log x; limₓ→∞ π(x)log(x)/x=1",
+    "description": "The asymptotic ratio, with natural logarithm, holds for the cumulative prime-counting function."
+  },
+  "visualizationId": "mathematics-the-prime-number-theorem"
 }
