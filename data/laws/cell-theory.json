@@ -5,13 +5,13 @@
   "aliases": [
     "The cell doctrine"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "All living things are made of cells, the basic unit of life, and every cell comes from a cell.",
+  "statement": "Organisms consist of one or more cells, cells are fundamental units of biological organization, and existing cells arise from other cells under ordinary biological conditions.",
   "origin": {
     "year": 1839,
     "yearPrecision": "reported",
@@ -19,8 +19,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -45,7 +45,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cell-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cell theory provides a common framework for microbes, plants and animals. It integrates cellular boundaries, inherited information, metabolism and division, while allowing specialized cells, multinucleate tissue and dependent biological entities to differ substantially.",
+  "mechanism": [
+    "Cell membranes and internal molecular processes organize and maintain cellular functions.",
+    "Cell division transmits biological organization and genetic material to resulting cells."
+  ],
+  "examples": [
+    {
+      "title": "Single-celled organism",
+      "description": "A unicellular alga performs metabolism and reproduction within one cellular unit; it does not need differentiated organs."
+    },
+    {
+      "title": "Multicellular tissue",
+      "description": "A plant leaf contains differently specialized cells whose collective organization enables photosynthesis, transport and structural support."
+    }
+  ],
+  "limitations": [
+    "Viruses are acellular and depend on cellular hosts; their classification as living is debated.",
+    "The principle of present-day cell division does not explain the origin of the first cellular life; syncytia and organelles complicate simplistic boundaries."
+  ],
+  "applications": [
+    "Connect microscopic cellular organization to organism-level function and inheritance."
+  ],
+  "questions": [
+    "Why do cells remain fundamental even when a tissue contains many nuclei in one shared cytoplasm?"
+  ],
+  "visualizationId": "biology-cell-theory"
 }

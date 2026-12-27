@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "The number of species on an island settles where the rate of new arrivals balances the rate of extinctions.",
+  "statement": "In the classic equilibrium model, island species richness reflects the intersection of declining immigration and increasing extinction rates as the number of resident species rises.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-cd9e85d535fc5bd3",
-    "src-9efe26d803cb9222"
+    "src-9efe26d803cb9222",
+    "src-80ac23240e761e60"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/island-biogeography/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "MacArthur and Wilson's theory explains how area and isolation can affect the balance of colonization and extinction. Richness may be approximately stationary even while species identities change through ongoing turnover.",
+  "mechanism": [
+    "As more of the mainland species pool is represented, fewer new species remain available to immigrate.",
+    "Small or isolated populations can have high extinction risk; island area, isolation and habitat diversity influence the rates."
+  ],
+  "examples": [
+    {
+      "title": "Worked equilibrium",
+      "description": "For a pool of 100 species with immigration I=10(1−S/100) and extinction E=5S/100 per year, equality occurs near S=66.7."
+    },
+    {
+      "title": "Isolation comparison",
+      "description": "If maximum immigration falls from 10 to 5 while the pool and maximum extinction remain fixed at 100 and 5, predicted equilibrium richness decreases to 50."
+    }
+  ],
+  "limitations": [
+    "Real rates can be nonlinear and depend on species identity, in situ speciation, habitat, rescue and environmental change.",
+    "A steady richness is not a fixed species list or proof that a real assemblage is in equilibrium."
+  ],
+  "applications": [
+    "Compare habitat fragments or islands using fitted arrival and extinction models rather than static species counts alone."
+  ],
+  "questions": [
+    "How could two islands have the same species richness but different turnover rates?"
+  ],
+  "formula": {
+    "notation": "I(S)=I₀(1−S/P); E(S)=E₀S/P; S*=PI₀/(I₀+E₀)",
+    "description": "Linear teaching model with regional pool P and maximum rates I₀,E₀."
+  },
+  "visualizationId": "biology-island-biogeography"
 }

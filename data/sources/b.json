@@ -329,6 +329,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b563ee7a0c5b4b23",
+    "citation": "Janicke, T. et al. (2016). Darwinian sex roles confirmed across the animal kingdom. Science Advances 2, e1500983. Comparative meta-analysis of sexual selection measures.",
+    "url": "https://www.reed.edu/biology/342/assets/readings/Janicke_etal_2016.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b567639e98c0d0e4",
     "citation": "Computing Machinery and Intelligence, Wikipedia. — Turing's 1950 paper, the imitation game, the ~30 percent by 2000 prediction, and the significance and objections to the test.",
     "url": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence",
@@ -425,6 +432,13 @@
     "url": "https://en.wikipedia.org/wiki/Hodge_conjecture",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b6804cc2946f4e84",
+    "citation": "Vincze, O. et al. (2022). Cancer risk across mammals. Nature 601, 263–267. Comparative age-controlled cancer mortality.",
+    "url": "https://www.nature.com/articles/s41586-021-04224-5",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b6863af805fe4132",

@@ -3,13 +3,13 @@
   "slug": "the-price-equation",
   "name": "The Price Equation",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "theorem",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Any change in a trait splits into a part from selection and a part from transmission.",
+  "statement": "The Price equation decomposes the change in a population mean trait into a covariance term associated with differential reproductive representation and a transmission-change term.",
   "origin": {
     "year": 1970,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e83153fafc91ca48",
     "src-420a8201412896eb",
-    "src-aa5ec455dba3d907"
+    "src-aa5ec455dba3d907",
+    "src-38c080a362de9332",
+    "src-cf7cfe198307c0da"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-price-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The equation is an exact accounting identity for defined ancestor–descendant associations and weights. It unifies many descriptions of selection by distinguishing which ancestors contribute more from how trait values change in their descendants.",
+  "mechanism": [
+    "Ancestors with greater descendant representation influence the descendant population mean through covariance between trait and reproductive weight.",
+    "Differences between each ancestor's trait and the mean of its associated descendants contribute a separate weighted transmission term."
+  ],
+  "examples": [
+    {
+      "title": "Selection-only example",
+      "description": "For equal-weight ancestors with traits 0 and 1 and descendant counts 1 and 2, mean trait rises from 0.5 to 2/3 with no transmission change."
+    },
+    {
+      "title": "Transmission offset",
+      "description": "If descendants associated with the second ancestor instead have trait 0.75, the descendant mean is 0.5; its positive covariance component is exactly offset by transmission change."
+    }
+  ],
+  "limitations": [
+    "The covariance is descriptive unless added assumptions justify a causal interpretation of selection.",
+    "The equation does not itself predict fitnesses, inheritance, environmental shifts or future trait distributions; grouping choices can affect interpretation."
+  ],
+  "applications": [
+    "Decompose observed trait changes and state the ancestor–descendant mapping explicitly."
+  ],
+  "questions": [
+    "Could positive covariance between a trait and reproductive success coexist with no net change in that trait?"
+  ],
+  "formula": {
+    "notation": "w̄ Δz̄=Cov(w,z)+E[wΔz]",
+    "description": "Population-weighted Price identity with reproductive weights w and within-lineage transmission change Δz."
+  },
+  "visualizationId": "biology-the-price-equation"
 }

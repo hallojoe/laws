@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "How fast an organism burns energy, set by its size and temperature, may govern the pace of ecology from cells to ecosystems.",
+  "statement": "Metabolic theory of ecology proposes quantitative links between organism size, temperature-dependent metabolism and ecological processes, with specific scaling assumptions.",
   "origin": {
     "year": 2004,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-44550231d5966ad3",
-    "src-f74c6e2590722ed7"
+    "src-f74c6e2590722ed7",
+    "src-a860f1d77a847136"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-metabolic-theory-of-ecology/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The framework uses allometric and thermally sensitive rates to connect individual physiology with population, community and ecosystem patterns. Its predictions and mechanisms are actively evaluated, with slopes and activation energies differing across contexts.",
+  "mechanism": [
+    "Metabolic demand and resource processing can scale nonlinearly with body mass.",
+    "Temperature affects biochemical reaction rates within limited regimes, but organismal regulation, acclimation and thermal performance curves modify them."
+  ],
+  "examples": [
+    {
+      "title": "Size model",
+      "description": "At fixed temperature and exponent 0.75, a 16-fold increase in body mass gives an eightfold model increase in total rate."
+    },
+    {
+      "title": "Temperature model",
+      "description": "For an illustrative activation energy of 0.65 eV, a fixed-mass model's rate at 300 K is about 2.38 times its rate at 290 K when using the simple Boltzmann factor."
+    }
+  ],
+  "limitations": [
+    "Scaling exponents and activation energies vary and thermal response cannot be extrapolated beyond a suitable physiological regime.",
+    "Population and ecosystem dynamics also depend on interactions, resource supply and history; the model is not a prediction of personal metabolic needs."
+  ],
+  "applications": [
+    "Evaluate competing quantitative ecological scaling models across taxa and environments."
+  ],
+  "questions": [
+    "Why might the same temperature change affect different species differently despite similar model body masses?"
+  ],
+  "formula": {
+    "notation": "B∝M^b exp(−E/(k_BT))",
+    "description": "Idealized allometric–Boltzmann relation within a stipulated regime, T in kelvin."
+  },
+  "visualizationId": "biology-the-metabolic-theory-of-ecology"
 }

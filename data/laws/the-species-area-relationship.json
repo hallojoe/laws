@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "The larger the area you look at, the more species you find.",
+  "statement": "Species richness typically increases with sampled or habitat area, often approximated over a specified range by a power-law relationship.",
   "origin": {
     "year": 1921,
     "yearPrecision": "reported",
@@ -17,8 +17,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -44,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-species-area-relationship/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The species–area relationship is a scaling pattern in ecology, not a universal count of species. Larger areas may contain more individuals, habitats and colonization opportunities, and the estimated relationship depends on sampling design and whether areas are nested or isolated.",
+  "mechanism": [
+    "Sampling a larger region often detects additional individuals and rare species.",
+    "Habitat diversity, immigration, extinction and evolutionary history can also increase richness with area."
+  ],
+  "examples": [
+    {
+      "title": "Area scaling",
+      "description": "For toy S=10A^0.25, area 1 gives richness 10 and area 16 gives richness 20 in consistent area units."
+    },
+    {
+      "title": "Exponent comparison",
+      "description": "With the same reference richness but exponent 0.5, increasing area 16-fold predicts a fourfold rather than twofold richness increase."
+    }
+  ],
+  "limitations": [
+    "The coefficient depends on units, sampling, taxon and region; the exponent may vary with scale.",
+    "Extrapolation across fragmentation, habitat change or extinction debt can be misleading; the equation alone cannot forecast exact species losses."
+  ],
+  "applications": [
+    "Compare richness across area using consistent methods and explicitly fitted scale ranges."
+  ],
+  "questions": [
+    "Why might nested plots and isolated islands yield different species–area exponents?"
+  ],
+  "formula": {
+    "notation": "S=cA^z",
+    "description": "Empirical power law with area-dependent units of c and fitted exponent z."
+  },
+  "visualizationId": "biology-the-species-area-relationship"
 }

@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "By covering some meat and leaving other meat open, Redi showed maggots come from flies, not from rot itself.",
+  "statement": "Francesco Redi's historical experiments linked the appearance of maggots on meat to access by flies rather than routine spontaneous generation from decaying matter.",
   "origin": {
     "year": 1668,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/redis-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Redi compared observations of exposed and protected material to test whether insects arose from pre-existing insects. The case is an example of a control that isolates access by a candidate cause while distinguishing it from decay itself.",
+  "mechanism": [
+    "Adult flies deposit eggs or larvae that develop into visible maggots under suitable conditions.",
+    "A barrier can distinguish exposure to flies from the surrounding environment, generating contrasting observations."
+  ],
+  "examples": [
+    {
+      "title": "Observed contrast",
+      "description": "Historically, exposed material developed maggots in association with flies, while protected material did not develop maggots in the same way."
+    },
+    {
+      "title": "Interpretation of barriers",
+      "description": "A barrier permitting some air exchange while excluding flies separates the role of air from physical access by adult insects."
+    }
+  ],
+  "limitations": [
+    "The historical result concerns insect reproduction under the studied circumstances, not all microbiological processes or the origin of life.",
+    "This description is not a food decomposition activity or a procedure for raising organisms; modern biological work uses appropriate safety controls."
+  ],
+  "applications": [
+    "Explain how a comparison group can isolate a causal factor and challenge an alternative hypothesis."
+  ],
+  "questions": [
+    "What alternative explanation is weakened when air can enter but flies cannot?"
+  ],
+  "visualizationId": "biology-redis-experiment"
 }

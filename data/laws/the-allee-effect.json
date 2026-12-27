@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Below a certain sparseness, individuals fare worse and the population can spiral to extinction.",
+  "statement": "An Allee effect occurs when some component of individual fitness or per-capita population growth increases with density at low population density.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2900e82da8b645d3",
     "src-f81d6ccbe31e7c8d",
-    "src-956362c4e5b7e41e"
+    "src-956362c4e5b7e41e",
+    "src-80ac23240e761e60"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-allee-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "At low density, individuals may face difficulty finding mates, maintaining collective defenses or modifying habitat. A weak effect reduces growth without making it negative; a strong Allee effect creates a threshold below which the deterministic model predicts decline.",
+  "mechanism": [
+    "Density-dependent encounters or cooperative benefits can increase success as sparse groups grow.",
+    "When low-density limitations outweigh reproduction, a strong feedback can make per-capita growth negative below a threshold."
+  ],
+  "examples": [
+    {
+      "title": "Model threshold",
+      "description": "For r=0.5, K=100 and threshold A=20, the model per-capita rate at N=10 is negative and at N=40 positive."
+    },
+    {
+      "title": "Mate limitation",
+      "description": "A dispersed animal population may have abundant food but low reproductive success because mature individuals rarely encounter compatible mates."
+    }
+  ],
+  "limitations": [
+    "Individual-level effects need not produce a population-level threshold; demographic and environmental stochasticity alter outcomes.",
+    "Threshold estimates depend on species, habitat, time and model; a toy curve cannot establish conservation policy."
+  ],
+  "applications": [
+    "Investigate density dependence, prioritize empirical threshold estimates and distinguish weak from strong effects."
+  ],
+  "questions": [
+    "How can a small population decline even when competition for resources is low?"
+  ],
+  "formula": {
+    "notation": "dN/dt=rN(1−N/K)(N/A−1)",
+    "description": "Illustrative strong Allee model with positive r and 0<A<K."
+  },
+  "visualizationId": "biology-the-allee-effect"
 }

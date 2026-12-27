@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "You must keep evolving just to hold your ground against everything evolving back.",
+  "statement": "Red Queen hypotheses propose that ongoing reciprocal evolution can maintain relative adaptation as interacting organisms continually change one another's selective environments.",
   "origin": {
     "year": 1973,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-red-queen-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The metaphor captures coevolutionary feedback among competitors, predators and prey, hosts and parasites, or other interactors. Some versions predict maintenance of diversity or a benefit of sexual reproduction under particular conditions; others concern macroevolutionary turnover.",
+  "mechanism": [
+    "Adaptation by one interacting lineage can change the relative fitness landscape of the other lineage.",
+    "Counteradaptation or changing genotype frequencies can maintain selection without producing indefinite improvement against a fixed benchmark."
+  ],
+  "examples": [
+    {
+      "title": "Antagonistic example",
+      "description": "If a prey defensive trait becomes common, predator traits that overcome that defense may gain an advantage, subsequently changing selection on prey."
+    },
+    {
+      "title": "Frequency-dependent variation",
+      "description": "In some coevolving systems, a rare genotype may gain an advantage when interacting organisms are adapted toward the common genotype, potentially altering frequencies cyclically."
+    }
+  ],
+  "limitations": [
+    "Not every ecological interaction is an arms race or yields cycles; outcomes may stabilize, diversify or end in extinction.",
+    "Feedback strength, timescale and genetic architecture differ, and specific Red Queen hypotheses require distinct tests."
+  ],
+  "applications": [
+    "Analyze reciprocal selection with explicit interacting populations and distinguish it from adaptation to a static environment."
+  ],
+  "questions": [
+    "Can both lineages change genetically while neither becomes better at its interaction relative to the other?"
+  ],
+  "visualizationId": "biology-the-red-queen-hypothesis"
 }

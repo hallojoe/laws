@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Optimal foraging theory holds that natural selection favors foraging strategies that maximize net energy gain per unit time spent searching for and handling food.",
+  "statement": "Optimal foraging models test whether foraging choices approximate the strategies that maximize a specified fitness-related currency within ecological constraints.",
   "origin": {
     "year": 1966,
     "yearPrecision": "reported",
@@ -17,13 +17,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-cc7ca336da0cefb0",
-    "src-0d6b32db6c7f80e9"
+    "src-0d6b32db6c7f80e9",
+    "src-db3207834e785419"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/optimal-foraging-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Many models use net energy gained per time as a tractable currency, comparing searching, handling and opportunity costs. Real fitness also depends on nutrients, risks, reproductive state, learning and information, so optimal behavior is conditional rather than universal.",
+  "mechanism": [
+    "Food items differ in yield, handling cost and probability of encounter.",
+    "Time spent exploiting one item or patch prevents searching for other opportunities, producing tradeoffs between alternatives."
+  ],
+  "examples": [
+    {
+      "title": "Yield-rate comparison",
+      "description": "A hypothetical food item yielding 20 energy units in 4 time units gives rate 5; an item yielding 15 in 2 gives 7.5 if all other costs are equal."
+    },
+    {
+      "title": "Risk-sensitive choice",
+      "description": "A lower-energy patch may be favored if visiting the high-energy patch increases predation risk; energy alone would then be an incomplete currency."
+    }
+  ],
+  "limitations": [
+    "Animals need not calculate explicit optima or have perfect information; constraints, uncertainty and learning matter.",
+    "A strategy that maximizes short-term energy intake may not maximize lifetime reproductive success; this is animal-behavior modeling, not dietary advice."
+  ],
+  "applications": [
+    "Construct testable models of resource choice and compare predictions with observed animal behavior."
+  ],
+  "questions": [
+    "What changes if the most energy-rich food also takes much longer to locate?"
+  ],
+  "formula": {
+    "notation": "R=E_net/(t_search+t_handle)",
+    "description": "Simplified average return rate for a stipulated foraging bout."
+  },
+  "visualizationId": "biology-optimal-foraging-theory"
 }

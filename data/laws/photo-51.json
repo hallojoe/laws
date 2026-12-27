@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "A single X-ray image of DNA revealed its telltale helical cross, a key clue to the double helix.",
+  "statement": "Photo 51 is an X-ray diffraction pattern produced by Rosalind Franklin and Raymond Gosling in 1952 that provided crucial structural evidence for the helical B form of DNA.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-293411f47906a61e",
-    "src-47e6ede7b761ea5d"
+    "src-47e6ede7b761ea5d",
+    "src-46b3ee50e5f7393e",
+    "src-43f9ca327a17f8c9"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/photo-51/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The diffraction image contains an X-like pattern and spacing relationships associated with periodic molecular arrangement. Interpreting these observations alongside other evidence helped constrain the double-helix model, rather than directly photographing individual atoms.",
+  "mechanism": [
+    "Scattered X-rays interfere according to the ordered positions and periodicities within a fibrous sample.",
+    "Helical arrangement produces characteristic diffraction relationships that constrain models of spacing, pitch and symmetry."
+  ],
+  "examples": [
+    {
+      "title": "Helical constraint",
+      "description": "The cross-shaped diffraction arrangement helped support a helical interpretation of B-form DNA alongside quantitative measurements of periodicity."
+    },
+    {
+      "title": "Combined evidence",
+      "description": "Chargaff's base-composition relationships and structural modeling complemented diffraction data, contributing to a model of complementary double-stranded DNA."
+    }
+  ],
+  "limitations": [
+    "A diffraction image is a reciprocal-space measurement, not a literal photograph of a DNA molecule.",
+    "The double-helix discovery drew on multiple researchers and data; Franklin and Gosling's contribution should not be reduced to an anonymous image."
+  ],
+  "applications": [
+    "Understand how indirect structural measurements constrain molecular models and credit the people responsible."
+  ],
+  "questions": [
+    "Why does an X-shaped diffraction pattern provide structural information without directly showing the helix?"
+  ],
+  "visualizationId": "biology-photo-51"
 }

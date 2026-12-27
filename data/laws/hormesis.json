@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Hormesis is a biphasic dose-response in which low exposure to a stressor or toxin produces a beneficial effect while high exposure to the same agent is harmful.",
+  "statement": "Hormesis describes some nonmonotonic biological response curves in which a low-level perturbation has an effect opposite in direction to a larger perturbation relative to a chosen baseline.",
   "origin": {
     "year": 1943,
     "yearPrecision": "reported",
@@ -17,8 +17,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -43,7 +43,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hormesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hormesis is an empirical dose–response pattern, not a general claim that small amounts of harmful agents improve health. Responses depend on the organism, endpoint, exposure context and measurement time; apparent stimulation in one endpoint may coincide with harm in another.",
+  "mechanism": [
+    "Some adaptive responses can compensate for limited perturbations, producing an endpoint shift relative to baseline.",
+    "At larger perturbations, damage or disruption may overwhelm compensation, reversing the response in that endpoint."
+  ],
+  "examples": [
+    {
+      "title": "Conceptual curve",
+      "description": "A hypothetical cellular response marker might increase slightly after a small perturbation and decline under larger disruption; the marker is not a measure of whole-organism benefit."
+    },
+    {
+      "title": "Endpoint dependence",
+      "description": "In an experiment, one measured stress-response protein might increase while another indicator of cellular function worsens, so a single curve can misrepresent the net effect."
+    }
+  ],
+  "limitations": [
+    "Not all agents, endpoints or populations show hormesis; apparent curves can reflect sampling, measurement or model selection.",
+    "This is not evidence that toxic exposure is safe, nor a basis for dose selection, self-experimentation or treatment."
+  ],
+  "applications": [
+    "Evaluate studies of nonmonotonic response with clear endpoints, controls and uncertainty."
+  ],
+  "questions": [
+    "Why might an increase in a stress-response marker be mistaken for an overall health benefit?"
+  ],
+  "visualizationId": "biology-hormesis"
 }

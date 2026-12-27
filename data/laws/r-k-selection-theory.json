@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Some species bet on many cheap offspring in a boom-and-bust world; others on a few well-tended ones near the limit.",
+  "statement": "The historical r/K selection framework contrasts life-history strategies associated with rapid population growth and performance under density-dependent limitation.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/r-k-selection-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The framework emerged from logistic population models and helped organize life-history tradeoffs, but modern ecology uses richer models of mortality, age, resources and reproduction. Species do not fall into two immutable categories.",
+  "mechanism": [
+    "Investment in offspring number, size, survival and reproductive timing creates tradeoffs under limited resources.",
+    "The effect of density dependence on fitness varies with the life stage and environmental conditions experienced."
+  ],
+  "examples": [
+    {
+      "title": "Contrasting traits",
+      "description": "Many annual plants produce numerous small seeds and reproduce quickly, while some long-lived trees invest in longer development and large persistent structures."
+    },
+    {
+      "title": "Counterexample",
+      "description": "A long-lived species may produce vast numbers of offspring with high juvenile mortality, showing why a single fast-versus-slow label can fail."
+    }
+  ],
+  "limitations": [
+    "The logistic parameters r and K are population-model parameters, not universal measurable traits of species.",
+    "Density dependence, environmental variation and age-specific mortality complicate simple dichotomies; avoid applying the labels to human populations."
+  ],
+  "applications": [
+    "Use life-history tradeoffs as hypotheses rather than rigid taxonomic categories."
+  ],
+  "questions": [
+    "Can a species have both high fecundity and long adult lifespan, and what would that mean for the dichotomy?"
+  ],
+  "formula": {
+    "notation": "dN/dt=rN(1−N/K)",
+    "description": "Logistic population equation motivating the historical terminology, not a complete life-history model."
+  },
+  "visualizationId": "biology-r-k-selection-theory"
 }

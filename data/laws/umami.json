@@ -13,7 +13,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Beyond sweet, sour, salty, and bitter lies a fifth taste: the savoury depth of broth and cheese.",
+  "statement": "Umami is a recognized basic taste elicited notably by glutamate, with certain nucleotides enhancing the response.",
   "origin": {
     "year": 1908,
     "yearPrecision": "reported",
@@ -21,8 +21,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/umami/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Umami describes a gustatory quality distinct from sweet, sour, salty and bitter, often associated with savory foods. Taste receptors detect relevant chemical ligands, while perception depends on concentration, interactions, olfaction, texture and individual variation.",
+  "mechanism": [
+    "Taste receptor signaling can respond to glutamate and be modulated by some ribonucleotides.",
+    "Multiple sensory channels interact, so the experienced flavor of a complex food is broader than any single basic taste."
+  ],
+  "examples": [
+    {
+      "title": "Natural food example",
+      "description": "Ripe tomatoes and aged cheeses can contain free glutamate that contributes to savory taste alongside many other flavor compounds."
+    },
+    {
+      "title": "Sensory distinction",
+      "description": "Two foods can have similar umami intensity yet smell entirely different, illustrating the distinction between a taste quality and complete flavor perception."
+    }
+  ],
+  "limitations": [
+    "Sensory responses vary with mixtures, context, adaptation and individuals; taste intensity is not an objective measure of food quality or nutritional suitability.",
+    "Basic tastes and flavor interactions cannot be reduced to the concentration of one molecule across all foods."
+  ],
+  "applications": [
+    "Explain the distinction between gustatory receptor responses and multimodal flavor perception."
+  ],
+  "questions": [
+    "Why does smelling a food contribute to its flavor even though umami is classified as a taste?"
+  ],
+  "visualizationId": "biology-umami"
 }

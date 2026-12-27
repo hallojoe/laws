@@ -42,6 +42,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-30780aa94af6d50c",
+    "citation": "The link between body size, colouration and thermoregulation and their integration into ecogeographical rules: a critical appraisal in light of climate change. Oikos (2022).",
+    "url": "https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/oik.09152",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-307e0c6820d1bd32",
     "citation": "Moore's Moral Philosophy, Stanford Encyclopedia of Philosophy. — Moore's naturalistic fallacy from Principia Ethica, the claim that good is simple and non-natural, the open question argument, the distinction from Hume, and the criticisms including the concept-property distinction.",
     "url": "https://plato.stanford.edu/entries/moore-moral/",
@@ -677,6 +684,13 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/12594072/",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-38c080a362de9332",
+    "citation": "OpenStax. Biology 2e, §19.2 Population Genetics. Mechanisms of evolution, drift and population sampling.",
+    "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-38e5d23275ad41e4",

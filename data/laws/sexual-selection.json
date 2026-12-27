@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Traits can evolve because they win mates rather than aid survival, which is why the peacock has its tail.",
+  "statement": "Sexual selection is differential reproductive success arising from variation in obtaining mates or fertilizations.",
   "origin": {
     "year": 1871,
     "yearPrecision": "reported",
@@ -25,14 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-c256ef9561acb493",
     "src-a0f12cc5674eb3f3",
-    "src-a18b360360f66189"
+    "src-a18b360360f66189",
+    "src-96d3ed95efe1c753",
+    "src-b563ee7a0c5b4b23"
   ],
   "externalLinks": [
     {
@@ -52,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sexual-selection/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Sexual selection can favor traits that enhance competition, attraction or fertilization success even if they reduce some aspects of survival. It operates alongside other forms of natural selection and can affect any sex depending on the reproductive system.",
+  "mechanism": [
+    "Heritable traits can influence access to mates, choice, competition or fertilization success.",
+    "Fitness outcomes reflect tradeoffs among reproductive advantages, survival costs, energetic costs and parental investment."
+  ],
+  "examples": [
+    {
+      "title": "Peacock display",
+      "description": "Elaborate male peafowl displays can affect mate choice and may also impose costs; understanding the trait requires measuring both reproductive and survival consequences."
+    },
+    {
+      "title": "Illustrative tradeoff",
+      "description": "A display variant with reproductive multiplier 1.5 and survival multiplier 0.8 has combined relative expected output 1.2 in a simple multiplicative model."
+    }
+  ],
+  "limitations": [
+    "Not every ornamental or dimorphic trait is due to sexual selection; alternatives include ecological selection and genetic correlation.",
+    "Traits, preferences and mating systems vary greatly; the theory is not a normative account of human behavior."
+  ],
+  "applications": [
+    "Compare reproductive and viability components when investigating trait evolution."
+  ],
+  "questions": [
+    "Could a trait improve mating success and nonetheless be selected against overall?"
+  ],
+  "formula": {
+    "notation": "W_rel=S_rel×R_rel",
+    "description": "Illustrative multiplicative survival and reproduction components, not a complete fitness model."
+  },
+  "visualizationId": "biology-sexual-selection"
 }

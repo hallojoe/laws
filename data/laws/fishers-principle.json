@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Natural selection pushes the sex ratio toward an even split.",
+  "statement": "Under suitable conditions, frequency-dependent selection favors equal parental investment in offspring of the two sexes, implying equal numbers when their production costs are equal.",
   "origin": {
     "year": 1930,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fishers-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rarer sex can have higher average reproductive opportunities when every offspring has one genetic parent of each sex. Parents producing the rarer sex may gain more descendants until marginal reproductive returns per unit investment balance.",
+  "mechanism": [
+    "When mating generates offspring through contributions from both sexes, total reproductive output attributable to each sex is linked.",
+    "Frequency-dependent reproductive value can favor parents investing in the currently rarer or cheaper-to-produce sex."
+  ],
+  "examples": [
+    {
+      "title": "Equal cost illustration",
+      "description": "If males are 25% of a hypothetical mating population, their average genetic-parent contribution per individual can be three times that of females under equal total contribution."
+    },
+    {
+      "title": "Unequal costs",
+      "description": "If one sex costs twice as much to produce, equal parental expenditure can correspond to producing fewer individuals of that sex rather than a 1:1 numerical ratio."
+    }
+  ],
+  "limitations": [
+    "Local mate competition, sex allocation, sex-changing organisms, unequal costs and nonrandom mating can alter predictions.",
+    "This is an evolutionary model of sex allocation, not an ethical prescription or an estimate of individual prospects."
+  ],
+  "applications": [
+    "Distinguish equality of investment from equality of numerical sex ratio when analyzing reproduction."
+  ],
+  "questions": [
+    "How would unequal offspring production costs alter the equilibrium numerical ratio?"
+  ],
+  "formula": {
+    "notation": "n_m c_m=n_f c_f",
+    "description": "Equal-investment condition in the simple symmetrical allocation model."
+  },
+  "visualizationId": "biology-fishers-principle"
 }

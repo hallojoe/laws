@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Predator and prey numbers chase each other in endless linked cycles.",
+  "statement": "The classic Lotka–Volterra predator–prey equations describe coupled population growth and decline, with idealized cycles under specific assumptions.",
   "origin": {
     "year": 1926,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b28807732347e461",
-    "src-586ad63dae497f63"
+    "src-586ad63dae497f63",
+    "src-80ac23240e761e60"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lotka-volterra-equations/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model links prey growth and predator decline in isolation to encounters that remove prey and support predator reproduction. Its positive equilibria and closed ideal orbits illustrate feedback but do not imply that actual populations oscillate perpetually.",
+  "mechanism": [
+    "Prey growth is assumed proportional to prey abundance in the absence of predators, with predation proportional to the product of both abundances.",
+    "Predator abundance grows through prey encounters and declines proportionally in the absence of prey."
+  ],
+  "examples": [
+    {
+      "title": "Equilibrium example",
+      "description": "With α=1, β=0.1, γ=0.5 and δ=0.05 in consistent units, the positive equilibrium is 10 prey and 10 predators in model abundance units."
+    },
+    {
+      "title": "Direction example",
+      "description": "At prey abundance 20 and predator abundance 5, the same parameters yield prey growth 10 and predator growth 2.5 abundance units per time unit."
+    }
+  ],
+  "limitations": [
+    "The classic model omits prey carrying capacity, satiation, refuges, age structure, stochasticity and external environmental changes.",
+    "Its cycles are neutrally stable ideal trajectories, not a generic prediction of stable cycles for real ecosystems."
+  ],
+  "applications": [
+    "Investigate the timing and signs of predator–prey feedback in illustrative ecological models."
+  ],
+  "questions": [
+    "Why may predator numbers peak after prey numbers rather than at exactly the same time?"
+  ],
+  "formula": {
+    "notation": "dx/dt=αx−βxy; dy/dt=δxy−γy",
+    "description": "Classic positive-parameter continuous predator–prey model, equilibrium x*=γ/δ, y*=α/β."
+  },
+  "visualizationId": "biology-lotka-volterra-equations"
 }

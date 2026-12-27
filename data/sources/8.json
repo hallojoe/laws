@@ -35,6 +35,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-80ac23240e761e60",
+    "citation": "OpenStax. Biology 2e, §45.6 Community Ecology. Competition and ecological interactions.",
+    "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-80ce4d0b203a5819",
     "citation": "Olbers's paradox, Wikipedia. — the equal-shells argument, the finite-age resolution, and the secondary role of redshift.",
     "url": "https://en.wikipedia.org/wiki/Olbers%27s_paradox",
@@ -201,6 +208,13 @@
     "url": "https://en.wikipedia.org/wiki/Von_Restorff_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-83916d44f027a2d4",
+    "citation": "Kimura, M. (1983). The Neutral Theory of Molecular Evolution, Introduction. Cambridge University Press.",
+    "url": "https://www.cambridge.org/core/books/abs/neutral-theory-of-molecular-evolution/introduction/9A769877D7DBD80B2FA8648A9D50AF0B",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-83dd8ad66e3baf94",

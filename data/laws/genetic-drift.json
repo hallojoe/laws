@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Allele frequencies wander by pure chance, and in small populations they wander far.",
+  "statement": "Allele frequencies fluctuate through random sampling of reproduction, with stronger relative effects in populations of smaller effective size.",
   "origin": {
     "year": 1931,
     "yearPrecision": "reported",
@@ -24,15 +24,18 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4878a645ccd60fbf",
     "src-d72127ca6efa9fa8",
     "src-337fd3c341259f09",
-    "src-08f95c19b2571bb7"
+    "src-08f95c19b2571bb7",
+    "src-7a71ab5f57a8369e",
+    "src-38c080a362de9332",
+    "src-96d3ed95efe1c753"
   ],
   "externalLinks": [
     {
@@ -52,7 +55,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/genetic-drift/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Drift is stochastic evolution. Neutral alleles can be lost or fixed even when no variant has a fitness advantage; fluctuations reflect the finite number of copies contributing to the next generation rather than directional improvement.",
+  "mechanism": [
+    "Random segregation and finite reproductive sampling produce variation in descendant allele frequencies.",
+    "The effective population size governs typical sampling variance and the rate at which genetic diversity is lost in idealized models."
+  ],
+  "examples": [
+    {
+      "title": "Small population",
+      "description": "At allele frequency 0.5 and 20 diploid breeding individuals, ideal Wright–Fisher sampling gives a one-generation frequency standard deviation of about 0.079."
+    },
+    {
+      "title": "Larger population",
+      "description": "With frequency 0.5 and 200 diploid breeding individuals, the corresponding standard deviation is 0.025, illustrating smaller typical fluctuations."
+    }
+  ],
+  "limitations": [
+    "Effective population size may differ greatly from census size because of reproductive skew and population history.",
+    "Selection, migration, mutation and linkage can act alongside drift; one trajectory cannot prove neutrality."
+  ],
+  "applications": [
+    "Quantify random allele-frequency variation and evaluate neutral null explanations for genetic differences."
+  ],
+  "questions": [
+    "Why can neutral alleles become fixed without giving an organism any advantage?"
+  ],
+  "formula": {
+    "notation": "Var(p′ given p)=p(1−p)/(2N_e)",
+    "description": "One-generation ideal diploid Wright–Fisher sampling variance."
+  },
+  "visualizationId": "biology-genetic-drift"
 }

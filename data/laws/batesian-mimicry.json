@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "A harmless species evolves to look like a dangerous one, borrowing a warning it never earned.",
+  "statement": "An undefended or less-defended species can benefit by resembling a defended model that shared predators tend to avoid.",
   "origin": {
     "year": 1862,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4fa6e46db4c2476b",
-    "src-16838dcd89f39453"
+    "src-16838dcd89f39453",
+    "src-80ac23240e761e60"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/batesian-mimicry/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Batesian mimicry can make a warning signal informative enough for predators to avoid both model and mimic. The advantage depends on predator learning and the abundance of defended versus palatable organisms; it is not conscious deception by the mimic.",
+  "mechanism": [
+    "Predators associate a recognizable signal with an unfavorable encounter and generalize to similar signals.",
+    "When undefended mimics become common, encounters may make the warning signal less reliable, reducing protection."
+  ],
+  "examples": [
+    {
+      "title": "Hoverflies",
+      "description": "Some harmless hoverflies resemble stinging bees or wasps in coloration and behavior, so predators may hesitate to attack them."
+    },
+    {
+      "title": "Frequency dependence",
+      "description": "In a hypothetical set of 80 defended models and 20 undefended mimics with the same signal, only one fifth of equally likely encounters are undefended; reversing abundance changes that reliability."
+    }
+  ],
+  "limitations": [
+    "Resemblance alone does not prove that predators recognize or avoid it; field and behavioral evidence are needed.",
+    "Multiple models, variable defenses, predator species and learned versus innate avoidance complicate simple frequency models."
+  ],
+  "applications": [
+    "Compare mimic and model abundance when studying the effectiveness of warning coloration."
+  ],
+  "questions": [
+    "Why might successful mimicry become less effective when mimics become more abundant?"
+  ],
+  "formula": {
+    "notation": "f_defended=M/(M+m)",
+    "description": "Illustrative encounter fraction with equal detectability, not a calibrated attack probability."
+  },
+  "visualizationId": "biology-batesian-mimicry"
 }

@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Without disturbing forces, gene frequencies stay put from one generation to the next.",
+  "statement": "At a diploid two-allele locus, random union of gametes gives genotype frequencies p², 2pq and q²; allele frequencies remain unchanged in the ideal equilibrium absent evolutionary forces.",
   "origin": {
     "year": 1908,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-34d8de07f4b0e855",
-    "src-d7d19d182ef884da"
+    "src-d7d19d182ef884da",
+    "src-7a71ab5f57a8369e"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hardy-weinberg-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Hardy–Weinberg principle is a null model separating allele frequency from expected genotype frequency. Random mating gives the expected distribution in one generation under the standard assumptions, and the absence of mutation, migration, selection and drift preserves it.",
+  "mechanism": [
+    "Each gamete independently contributes allele A with probability p and a with probability q.",
+    "Combining two independent gametes produces the squared and cross-product genotype probabilities."
+  ],
+  "examples": [
+    {
+      "title": "Worked locus",
+      "description": "When p=0.7 and q=0.3, expected AA, Aa and aa frequencies are 0.49, 0.42 and 0.09, respectively."
+    },
+    {
+      "title": "Null-model comparison",
+      "description": "A sample with allele frequencies 0.5 and 0.5 but fewer than 50% heterozygotes may motivate investigation of inbreeding, population subdivision or sampling."
+    }
+  ],
+  "limitations": [
+    "Finite samples fluctuate, and population structure, nonrandom mating and genotyping error may cause deviations.",
+    "Agreement with expected proportions does not establish that no evolution is occurring; particular forces can preserve approximate equilibrium."
+  ],
+  "applications": [
+    "Compute genotype expectations and assess assumptions before interpreting deviations."
+  ],
+  "questions": [
+    "If p and q remain unchanged but mating is nonrandom, must genotype frequencies remain unchanged?"
+  ],
+  "formula": {
+    "notation": "p+q=1; p²+2pq+q²=1",
+    "description": "Diploid biallelic autosomal locus, random gamete union; equilibrium requires additional assumptions."
+  },
+  "visualizationId": "biology-hardy-weinberg-principle"
 }

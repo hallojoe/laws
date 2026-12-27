@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Two genuinely dangerous species come to look alike, sharing the cost of teaching predators to stay away.",
+  "statement": "Multiple genuinely defended species can converge on similar warning signals, sharing predator learning and recognition costs.",
   "origin": {
     "year": 1878,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-63c378cc25d487b2",
-    "src-4dc714608e66dd32"
+    "src-4dc714608e66dd32",
+    "src-80ac23240e761e60"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mullerian-mimicry/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Müllerian mimicry differs from Batesian mimicry because each participant contributes a genuinely adverse encounter for predators. Shared signals can reduce the burden of learning across defended species, although differences in defense complicate the mutual benefit.",
+  "mechanism": [
+    "Predators learn or recognize aversive signals and generalize among similar-looking defended organisms.",
+    "A shared signal aggregates informative encounters across species, potentially reducing attacks on each participant."
+  ],
+  "examples": [
+    {
+      "title": "Butterfly patterns",
+      "description": "Some defended Heliconius butterflies share local warning patterns even across species, consistent with Müllerian mimicry and regional selection."
+    },
+    {
+      "title": "Illustrative encounters",
+      "description": "If a predator encounters 30 defended individuals of species A and 20 of species B with the same warning pattern, both reinforce that signal rather than creating separate categories."
+    }
+  ],
+  "limitations": [
+    "Not every resemblance reflects mimicry, and predator perception and defense intensity can differ.",
+    "Some systems lie on a continuum between Müllerian and Batesian mimicry when participants differ substantially in defense."
+  ],
+  "applications": [
+    "Compare signaling networks using predator behavior, chemical defense and local frequency data."
+  ],
+  "questions": [
+    "Why might an uncommon defended species benefit from resembling a common defended species?"
+  ],
+  "visualizationId": "biology-mullerian-mimicry"
 }

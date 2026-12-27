@@ -749,6 +749,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-cbdca6f5d69222b9",
+    "citation": "Lessard, S. (1997). Fisher's Fundamental Theorem of Natural Selection Revisited. Theoretical Population Biology 52, 119–136. Partial fitness change.",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0040580997913241",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-cbe1144307f4dc45",
     "citation": "Davisson-Germer experiment, Wikipedia. — the 1927 experiment at Bell Labs firing electrons at a nickel crystal, the diffraction peaks confirming the wave nature of electrons, the match to de Broglie's 1924 matter-wave hypothesis, the accidental recrystallization of the nickel, and Davisson's shared 1937 Nobel Prize with George Paget Thomson.",
     "url": "https://en.wikipedia.org/wiki/Davisson%E2%80%93Germer_experiment",
@@ -854,6 +861,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-cd71d97766f930b1",
+    "citation": "American Chemical Society. Deciphering the Genetic Code. Historical context of sequence and protein synthesis.",
+    "url": "https://www.acs.org/education/whatischemistry/landmarks/geneticcode.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-cd9ab48885a61256",
     "citation": "Danziger, Levav & Avnaim-Pesso, Extraneous factors in judicial decisions, PNAS (2011). — the parole-decisions study showing favourable rulings declining through a session.",
     "url": "https://www.pnas.org/doi/10.1073/pnas.1018033108",
@@ -955,6 +969,13 @@
     "id": "src-cf566c3d1f3d51f3",
     "citation": "Scobell, A. (2022). Review of Steve Chan, Thucydides’s Trap? Political Science Quarterly, 137(2), 405–406. Discusses an alternative interpretation of the metaphor.",
     "url": "https://www.psqonline.org/article.cfm?IDArticle=20313",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-cf7cfe198307c0da",
+    "citation": "Frank, S. A. (2012). Natural selection. III. Selection versus transmission and the levels of selection. Journal of Evolutionary Biology. Price decomposition and error threshold.",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2011.02431.x",
     "type": "secondary",
     "reviewStatus": "draft"
   },

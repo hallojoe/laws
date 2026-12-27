@@ -3,13 +3,13 @@
   "slug": "glogers-rule",
   "name": "Gloger's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Within a species, more heavily pigmented forms tend to live in more humid places.",
+  "statement": "In many endotherm groups, darker pigmentation tends to occur in more humid environments; associations with temperature and pigmentation type vary.",
   "origin": {
     "year": 1833,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4092e8709aef6b7e",
     "src-5a2e58c7bbc338c5",
-    "src-ac93126e3d6796b0"
+    "src-ac93126e3d6796b0",
+    "src-30780aa94af6d50c"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/glogers-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gloger's rule describes a pattern of geographically varying integument coloration. Humidity, background matching, thermoregulation, microbial degradation and other factors have been proposed as explanations, but different pigment systems and taxa may respond differently.",
+  "mechanism": [
+    "Local ecological conditions can alter the relative effectiveness of camouflage, feather durability and thermal properties.",
+    "Melanin production is affected by genetic variation and developmental environment, potentially generating geographical correlations."
+  ],
+  "examples": [
+    {
+      "title": "Bird plumage",
+      "description": "Some bird groups show darker plumage in wetter environments, consistent with the basic humidity association after accounting for ancestry."
+    },
+    {
+      "title": "Alternative mechanism",
+      "description": "Two sites could differ in background coloration as well as humidity, so a pigmentation gradient could reflect camouflage rather than a direct moisture effect."
+    }
+  ],
+  "limitations": [
+    "The rule is empirically variable, with temperature effects and different melanin types complicating interpretation.",
+    "A correlation with humidity is not proof of a particular selective mechanism or a prediction about an individual animal."
+  ],
+  "applications": [
+    "Investigate pigmentation–climate associations using comparative and experimental evidence."
+  ],
+  "questions": [
+    "How could you distinguish camouflage from an effect of humidity on plumage durability?"
+  ],
+  "visualizationId": "biology-glogers-rule"
 }

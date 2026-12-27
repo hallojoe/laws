@@ -14,7 +14,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Two species living the exact same way cannot coexist; one wins out.",
+  "statement": "Species competing for the same limiting resources under constant homogeneous conditions generally cannot maintain stable coexistence unless differences or other mechanisms permit it.",
   "origin": {
     "year": 1960,
     "yearPrecision": "reported",
@@ -27,15 +27,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-18baf25f5611d121",
     "src-886e30b0c9da4a7a",
     "src-b5f03bc1e5f72987",
-    "src-6a21d432d462877c"
+    "src-6a21d432d462877c",
+    "src-80ac23240e761e60"
   ],
   "externalLinks": [
     {
@@ -55,7 +56,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-competitive-exclusion-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Competitive exclusion explains why identical ecological resource requirements and persistent fitness differences can prevent stable coexistence. Real coexistence often depends on partitioning resources, niche differences, fluctuations, dispersal, natural enemies or interactions across scales.",
+  "mechanism": [
+    "A competitor that depresses a limiting resource below another's maintenance requirement can exclude the latter in a simple model.",
+    "Stabilizing niche differences can allow each species to recover when rare, enabling coexistence despite competition."
+  ],
+  "examples": [
+    {
+      "title": "Classical ecology",
+      "description": "Gause's historical observations of two competing Paramecium species in a shared resource environment illustrated exclusion under those particular conditions."
+    },
+    {
+      "title": "Niche separation",
+      "description": "Two bird species may coexist by foraging in different portions of the same tree, reducing overlap in their limiting resources."
+    }
+  ],
+  "limitations": [
+    "Identical niches are difficult to establish empirically; neutral drift or long transients can resemble coexistence.",
+    "Environmental variability, spatial heterogeneity and other interactions can maintain coexistence; the principle is not universal exclusion whenever species compete."
+  ],
+  "applications": [
+    "Assess which resource constraints and stabilizing mechanisms may determine coexistence."
+  ],
+  "questions": [
+    "Why does coexistence in a forest not prove that the two species never compete?"
+  ],
+  "visualizationId": "biology-the-competitive-exclusion-principle"
 }

@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "By weighing DNA made with heavy then light nitrogen, the experiment showed each new helix keeps one old strand.",
+  "statement": "Meselson and Stahl's 1958 study provided evidence that DNA replication is semiconservative: each descendant double helix contains one parental and one newly synthesized strand.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-99a837a5cd04fc6b",
-    "src-1268fa632df6c5b1"
+    "src-1268fa632df6c5b1",
+    "src-d826e3e9d7493398"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-meselson-stahl-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The experiment distinguished conservative, semiconservative and dispersive explanations of how DNA is copied by comparing their predicted distributions of labeled molecular material over successive replication rounds. The observed patterns supported semiconservative replication.",
+  "mechanism": [
+    "Complementary DNA strands can separate and function as templates for synthesis of partner strands.",
+    "After repeated replication, conservation of original strands creates predictable changes in the proportions of duplexes containing parental material."
+  ],
+  "examples": [
+    {
+      "title": "Round one",
+      "description": "Starting with a modeled population of fully labeled duplexes, semiconservative copying into a new label state gives only mixed parental–new duplexes after one round."
+    },
+    {
+      "title": "Round two",
+      "description": "After a second ideal round, half the modeled duplexes contain one originally labeled strand and half contain none, unlike the all-intermediate prediction of simple dispersive copying."
+    }
+  ],
+  "limitations": [
+    "The toy model assumes synchronized ideal copying and a change in labeling state; actual distributions require instrument and sample interpretation.",
+    "The historical inference concerns DNA replication, not every kind of genetic transmission; no experimental preparation or laboratory procedure is supplied."
+  ],
+  "applications": [
+    "Compare logically distinct predictions of molecular replication models."
+  ],
+  "questions": [
+    "Why did comparing more than one replication round help distinguish semiconservative and dispersive models?"
+  ],
+  "formula": {
+    "notation": "f_mixed=2^(1−g), g≥1",
+    "description": "Ideal fraction of duplexes containing one original strand after g complete semiconservative replication rounds."
+  },
+  "visualizationId": "biology-the-meselson-stahl-experiment"
 }

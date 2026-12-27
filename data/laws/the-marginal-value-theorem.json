@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "A forager should quit a depleting patch the moment its return rate falls to the average for the whole habitat.",
+  "statement": "In Charnov's basic patch-foraging model, an optimal forager leaves a diminishing-return patch when its instantaneous gain rate falls to the best achievable average gain rate including travel.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-marginal-value-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The marginal value theorem derives a departure condition by maximizing mean gain per total time spent in identical replenished patches and traveling among them. Longer travel costs generally favor longer residence in a patch under the standard diminishing-return assumptions.",
+  "mechanism": [
+    "As a patch is exploited, cumulative gains may continue increasing while marginal gain declines.",
+    "Maximizing the ratio of cumulative gain to travel plus residence time gives a tangent condition at an interior optimum."
+  ],
+  "examples": [
+    {
+      "title": "Worked toy patch",
+      "description": "For G(t)=20√t and travel time T=4, the average G(t)/(t+T) is maximized at residence t=4; instantaneous and average rates both equal 5."
+    },
+    {
+      "title": "Longer journey",
+      "description": "With travel time T=9 and the same gain curve, the optimal residence shifts to t=9 and the optimal average gain falls to about 3.33 units per time."
+    }
+  ],
+  "limitations": [
+    "The theorem assumes a specified currency, known deterministic gains and consistent travel costs; risk and patch heterogeneity complicate it.",
+    "An optimum may lie on a boundary rather than at a tangent; the model is about ecological foraging, not human diet guidance."
+  ],
+  "applications": [
+    "Analyze diminishing returns and departure decisions with explicit travel opportunity costs."
+  ],
+  "questions": [
+    "Why does a longer trip to the next patch change how long it is worth staying in the current one?"
+  ],
+  "formula": {
+    "notation": "G′(t*)=G(t*)/(T+t*)",
+    "description": "Interior optimum of average gain in the simple patch model."
+  },
+  "visualizationId": "biology-the-marginal-value-theorem"
 }

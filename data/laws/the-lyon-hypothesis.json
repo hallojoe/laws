@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "In female mammals, one X chromosome in each cell is switched off, making females genetic mosaics.",
+  "statement": "In many female therian mammals, one X chromosome is largely inactivated in somatic cells early in development, contributing to dosage compensation and mosaic expression.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lyon-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mary Lyon's hypothesis explains how many XX mammalian cells regulate expression of X-linked genes. Different cell lineages can retain different active X chromosomes; the silencing is not complete, and patterns vary by tissue, species and developmental context.",
+  "mechanism": [
+    "Epigenetic mechanisms silence much of one X chromosome in cells and maintain that state through many descendant divisions.",
+    "Clonal expansion produces patches of cells with different active X copies when the initial choices differ."
+  ],
+  "examples": [
+    {
+      "title": "Calico cats",
+      "description": "X-linked coat-color alleles and mosaic X inactivation contribute to characteristic differently colored patches in many female calico cats."
+    },
+    {
+      "title": "Illustrative mosaic",
+      "description": "A toy population with 60 out of 100 cell lineages active for one X and 40 for the other shows skewed proportions, even though each ordinary illustrative cell has one active copy."
+    }
+  ],
+  "limitations": [
+    "Some genes escape inactivation, patterns can be skewed or imprinted, and mammals vary in mechanism.",
+    "Germline reactivation and unusual chromosome complements complicate the simple model; this is not a clinical interpretation or prediction of an individual's traits."
+  ],
+  "applications": [
+    "Explain mosaic gene expression and dosage compensation in mammalian development."
+  ],
+  "questions": [
+    "Why can cells from the same XX organism express different X-linked alleles?"
+  ],
+  "visualizationId": "biology-the-lyon-hypothesis"
 }

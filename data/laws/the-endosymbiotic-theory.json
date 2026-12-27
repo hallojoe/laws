@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Mitochondria and chloroplasts were once free-living bacteria that came to live inside other cells.",
+  "statement": "Mitochondria and plastids descend from bacteria that became integrated into ancestral eukaryotic cells through endosymbiosis.",
   "origin": {
     "year": 1967,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -52,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-endosymbiotic-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Organelles retain molecular and structural traces of bacterial ancestry, although they now depend extensively on their host nuclear genomes. Mitochondria and primary plastids have different bacterial origins; later secondary endosymbioses further diversified plastids.",
+  "mechanism": [
+    "A once-independent cellular partner became metabolically and reproductively integrated within a host lineage.",
+    "Gene transfer to the host nucleus and evolution of protein targeting contributed to organelle dependence and coordination."
+  ],
+  "examples": [
+    {
+      "title": "Mitochondria",
+      "description": "Mitochondrial genomes and phylogenetic relationships support ancestry within bacteria, while many mitochondrial proteins are now encoded by nuclear genes."
+    },
+    {
+      "title": "Chloroplasts",
+      "description": "Plastids of plants and algae retain genomic and molecular evidence of cyanobacterial ancestry, consistent with the integration of a photosynthetic partner."
+    }
+  ],
+  "limitations": [
+    "The evidence strongly supports bacterial origins, but precise timings, ancestral host relationships and the early sequence of events remain research questions.",
+    "Not all organelles originated this way; modern organelles are not simply free-living bacteria inside cells."
+  ],
+  "applications": [
+    "Integrate genetic, structural and phylogenetic evidence when studying organelle evolution."
+  ],
+  "questions": [
+    "Why can an organelle contain bacterial-derived genes while depending on many genes in the host nucleus?"
+  ],
+  "visualizationId": "biology-the-endosymbiotic-theory"
 }

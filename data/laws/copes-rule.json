@@ -5,13 +5,13 @@
   "aliases": [
     "The Cope–Depéret rule"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Lineages tend to evolve toward larger body size over geological time.",
+  "statement": "Some evolutionary lineages show a long-term tendency toward larger body size, but increases are neither inevitable nor universal.",
   "origin": {
     "year": 1948,
     "yearPrecision": "reported",
@@ -24,14 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-a50830a6183c61f0",
     "src-3d520ca49ea01c0a",
-    "src-f38a331619c85738"
+    "src-f38a331619c85738",
+    "src-96d3ed95efe1c753"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/copes-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cope's rule concerns statistical patterns across fossil lineages or clades rather than a direction built into evolution. Size changes can reflect selection within lineages, diversification, extinction, changing environments and how fossil records are sampled.",
+  "mechanism": [
+    "Larger size may confer advantages in some ecological contexts, including resource use or defense.",
+    "Differential origination and extinction across body-size classes can change the average size of a clade even without universal within-lineage increases."
+  ],
+  "examples": [
+    {
+      "title": "Fossil horse relatives",
+      "description": "Some branches of equid evolution became larger across millions of years, while other branches persisted at smaller sizes or declined."
+    },
+    {
+      "title": "Contrasting lineage",
+      "description": "Island dwarfing demonstrates that selection can favor decreased body size when resources and ecological conditions change, contrary to a universal increase."
+    }
+  ],
+  "limitations": [
+    "Fossil preservation, taxonomic sampling and phylogeny can distort observed size trends.",
+    "No inherent evolutionary goal favors increasing size, and different clades show different trajectories."
+  ],
+  "applications": [
+    "Assess body-size evolution using lineage-level data and alternative mechanisms."
+  ],
+  "questions": [
+    "How could a clade become larger on average even if no individual lineage increased in size?"
+  ],
+  "visualizationId": "biology-copes-rule"
 }

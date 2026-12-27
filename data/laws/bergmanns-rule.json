@@ -3,13 +3,13 @@
   "slug": "bergmanns-rule",
   "name": "Bergmann's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Within a related group, animals in colder climates tend to be larger.",
+  "statement": "Within some related groups of endotherms, body size tends to increase toward colder climates, but the pattern is taxon- and context-dependent.",
   "origin": {
     "year": 1847,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-178732638c6e0171",
     "src-f09235bc66cf06d6",
-    "src-fb1de9190314b343"
+    "src-fb1de9190314b343",
+    "src-96d3ed95efe1c753",
+    "src-30780aa94af6d50c"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bergmanns-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bergmann's rule concerns geographical variation in body size. A larger geometrically similar animal has less external area per unit volume, which can reduce relative heat loss; size is also affected by energy supply, phylogeny, seasonality and reproduction.",
+  "mechanism": [
+    "At fixed shape, surface area grows with length squared and volume with length cubed, so area-to-volume ratio falls with size.",
+    "Physiological and ecological tradeoffs determine whether larger size is favored in a given environment."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative cubes",
+      "description": "A cube of side 2 cm has 24 cm² area and 8 cm³ volume, compared with 6 cm² and 1 cm³ for a 1 cm cube; area per volume halves."
+    },
+    {
+      "title": "Population comparison",
+      "description": "Comparisons of related birds from different climates can test whether colder populations tend to have greater mass after accounting for sex, ancestry and resources."
+    }
+  ],
+  "limitations": [
+    "Not universal across birds, mammals or ectotherms; size can increase, decrease or show no association with latitude.",
+    "Geometric similarity, equal insulation and equal thermal conditions are simplifying assumptions, not actual energy-balance measurements."
+  ],
+  "applications": [
+    "Interpret climate–body-size relationships using comparative data and explicit confounders."
+  ],
+  "questions": [
+    "What might make a larger-bodied animal lose heat faster despite a lower area-to-volume ratio?"
+  ],
+  "formula": {
+    "notation": "A/V∝1/L",
+    "description": "Surface-to-volume scaling for geometrically similar bodies; an idealized geometric mechanism."
+  },
+  "visualizationId": "biology-bergmanns-rule"
 }

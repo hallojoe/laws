@@ -742,6 +742,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-a860f1d77a847136",
+    "citation": "Brown, J. H. et al. (2004). Toward a metabolic theory of ecology. Ecology 85, 1771–1789.",
+    "url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1890/03-9000",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-a87417a7b977f8cd",
     "citation": "Bastiat, 'That Which Is Seen, and That Which Is Not Seen' (1850), Section 1, 'The Broken Window' (Econlib translation). — the parable, the glazier, and the seen and the unseen.",
     "url": "https://www.econlib.org/library/Bastiat/basEss1.html",
@@ -852,6 +859,13 @@
     "url": "https://en.wikipedia.org/wiki/IKEA_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-a9e0203e9a902d00",
+    "citation": "OpenStax. Biology 2e, §6.5 Enzymes. Catalysis, interactions and regulation.",
+    "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-a9fcc8e6682ccd88",
@@ -1174,6 +1188,13 @@
     "url": "https://en.wikipedia.org/wiki/Isostasy",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-ad69cf17124740ae",
+    "citation": "Stanford Encyclopedia of Philosophy. Philosophy of Macroevolution. Historical and theoretical discussion of punctuated equilibria.",
+    "url": "https://plato.stanford.edu/entries/macroevolution/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-ad7f1d53c3ffb849",

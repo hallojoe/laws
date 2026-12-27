@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "By destroying each candidate molecule in turn, they showed the substance that carries heredity is DNA.",
+  "statement": "Avery, MacLeod and McCarty's 1944 research identified DNA as the material responsible for the studied heritable bacterial transformation.",
   "origin": {
     "year": 1944,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8de120181ea415de",
     "src-f37d4baec70b2ed0",
-    "src-5e1d8ea2bc4963ac"
+    "src-5e1d8ea2bc4963ac",
+    "src-46b3ee50e5f7393e"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-avery-macleod-mccarty-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Their evidence connected a purified transforming fraction with DNA and assessed competing explanations involving other molecular classes. It strengthened the case that DNA carries genetic information in cells and built on earlier observations of transformation.",
+  "mechanism": [
+    "Different molecular classes can be distinguished through chemical and biochemical evidence.",
+    "Persistence of a heritable phenotype in descendants supports transmission of information rather than a transient physiological response."
+  ],
+  "examples": [
+    {
+      "title": "Historical conclusion",
+      "description": "The investigators found that evidence for transforming activity tracked DNA rather than the major alternative candidate molecules in the studied system."
+    },
+    {
+      "title": "Conceptual comparison",
+      "description": "If loss of a candidate information-bearing molecule eliminates a heritable phenotype while unrelated candidates do not, that pattern supports a specific molecular role alongside independent controls."
+    }
+  ],
+  "limitations": [
+    "The study established DNA's role in the particular transformation system and contributed to broader conclusions; some viruses use RNA genomes.",
+    "This is a nonprocedural historical account: no pathogen handling, transformation methods, materials or experimental instructions are provided."
+  ],
+  "applications": [
+    "Trace how converging molecular evidence distinguished DNA from competing heredity hypotheses."
+  ],
+  "questions": [
+    "Why does identifying a material require more than observing that a phenotype changed?"
+  ],
+  "visualizationId": "biology-the-avery-macleod-mccarty-experiment"
 }

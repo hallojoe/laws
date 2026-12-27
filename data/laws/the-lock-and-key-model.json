@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "An enzyme fits its substrate like a lock fits one specific key.",
+  "statement": "The historical lock-and-key model describes enzyme–substrate recognition through complementary shape and chemical interactions, but binding is often dynamic rather than rigid.",
   "origin": {
     "year": 1894,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8e922ae9f093266b",
-    "src-e0e9f997023c9d81"
+    "src-e0e9f997023c9d81",
+    "src-a9e0203e9a902d00"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lock-and-key-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Emil Fischer's model introduced the idea that enzyme specificity depends on a compatible substrate and active site. Modern accounts include induced fit, conformational selection and stabilization of transition states, rather than requiring an inflexible lock and a single perfect key.",
+  "mechanism": [
+    "Active sites provide geometrical and chemical interactions that favor some substrates over others.",
+    "Conformational changes of enzyme and substrate, together with transition-state stabilization, can contribute to specificity and catalysis."
+  ],
+  "examples": [
+    {
+      "title": "Shape recognition",
+      "description": "A substrate's arrangement of interacting groups can fit an active site better than a structurally different molecule, leading to different binding probabilities."
+    },
+    {
+      "title": "Dynamic complementarity",
+      "description": "An enzyme may shift its conformation as a substrate binds, illustrating why static geometric matching cannot fully describe recognition or catalytic rate."
+    }
+  ],
+  "limitations": [
+    "Binding strongly is not equivalent to catalyzing efficiently; transition-state interactions and release matter.",
+    "Many enzymes accept multiple substrates and change conformation; rigid-lock imagery is a teaching simplification."
+  ],
+  "applications": [
+    "Distinguish shape-based recognition, catalytic activity and dynamic enzyme conformations."
+  ],
+  "questions": [
+    "Why might a molecule bind tightly to an active site yet fail to undergo the intended reaction?"
+  ],
+  "visualizationId": "biology-the-lock-and-key-model"
 }

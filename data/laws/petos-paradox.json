@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Whales have vastly more cells than mice, yet no more cancer.",
+  "statement": "Across species, cancer risk does not scale with body size and longevity nearly as simply as a constant per-cell risk model would predict.",
   "origin": {
     "year": 1977,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e37ddcd67e4ec184",
-    "src-12c1d1da2d715f7c"
+    "src-12c1d1da2d715f7c",
+    "src-b6804cc2946f4e84"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/petos-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Peto's paradox arises because larger, long-lived animals generally experience many more cell lifetimes and divisions, yet comparative cancer mortality does not increase in straightforward proportion. Evolution of cancer suppression and differences in tissue organization may help reconcile the discrepancy.",
+  "mechanism": [
+    "More susceptible cell lineages and longer time can increase opportunities for somatic changes in a naive independent-risk model.",
+    "Selection can favor evolved mechanisms that suppress cancer risk in large or long-lived species, along with altered tissue and life-history traits."
+  ],
+  "examples": [
+    {
+      "title": "Naive calculation",
+      "description": "In a toy independent-event model, 100 times as many susceptible units would give approximately 100 times the expected rare events if per-unit risk stayed constant."
+    },
+    {
+      "title": "Comparative mammals",
+      "description": "Large studies of age-controlled cancer mortality in zoo mammals found weak relationships with adult body mass and lifespan across taxa, motivating analysis of evolved defenses."
+    }
+  ],
+  "limitations": [
+    "Cancer incidence, mortality and detection differ across species and data sources; large animals are not cancer-proof.",
+    "A naive cell model is not a clinical risk calculator; mechanisms vary across taxa and research remains active."
+  ],
+  "applications": [
+    "Compare evolutionary hypotheses about cancer prevention using phylogenetically controlled data."
+  ],
+  "questions": [
+    "Why is a within-species body-size association compatible with a weak association across species?"
+  ],
+  "formula": {
+    "notation": "E(events)=Np",
+    "description": "Toy expected count of rare events at fixed per-unit probability p; not a model of actual cancer risk."
+  },
+  "visualizationId": "biology-petos-paradox"
 }

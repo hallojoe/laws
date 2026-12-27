@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "A protein's native three-dimensional structure is determined entirely by its amino acid sequence.",
+  "statement": "For suitable proteins under specified conditions, the amino acid sequence contains the information needed to reach the native folded state.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-fdaa577f3dfd6265",
-    "src-6baec4ea8f154358"
+    "src-6baec4ea8f154358",
+    "src-a9e0203e9a902d00",
+    "src-0e922b8bab15ad9c"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/anfinsens-dogma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Anfinsen's thermodynamic hypothesis connects primary sequence to folding free energy. His ribonuclease studies demonstrated recovery of activity and native structure after reversible denaturation, but this does not mean every protein folds autonomously in every environment.",
+  "mechanism": [
+    "Sequence-dependent interactions among residues and solvent influence the accessible conformational free-energy landscape.",
+    "Folding pathways, molecular chaperones, ligands, modifications and cellular conditions influence which conformations actually form."
+  ],
+  "examples": [
+    {
+      "title": "Ribonuclease",
+      "description": "Anfinsen's historical work showed that a denatured enzyme could regain catalytic activity and native structure when suitable conditions were restored."
+    },
+    {
+      "title": "Context-dependent protein",
+      "description": "An intrinsically disordered protein may occupy many conformations and adopt a more ordered state upon binding a partner, rather than possess one rigid fold."
+    }
+  ],
+  "limitations": [
+    "Some proteins aggregate, use chaperones, contain cofactors or have kinetically trapped states.",
+    "Native-state ensembles may depend on pH, solvent, modifications and interaction partners; sequence alone does not specify a structure independently of conditions."
+  ],
+  "applications": [
+    "Interpret folding experiments and assess predictions of protein structure with cellular context in mind."
+  ],
+  "questions": [
+    "How can the sequence encode folding information while the cellular environment still matters?"
+  ],
+  "visualizationId": "biology-anfinsens-dogma"
 }

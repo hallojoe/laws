@@ -3,13 +3,13 @@
   "slug": "willistons-law",
   "name": "Williston's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Repeated body parts tend, over evolution, to grow fewer and more specialized.",
+  "statement": "In some evolutionary lineages, repeated serial structures tend to become fewer, more differentiated or more specialized in function.",
   "origin": {
     "year": 1914,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-cb7cf8a238e2b900",
     "src-aa70bef164522437",
-    "src-287ec0437383f639"
+    "src-287ec0437383f639",
+    "src-96d3ed95efe1c753"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/willistons-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Williston's law is a historical morphological tendency associated with serially repeated structures. Repeated segments can become regionally specialized or fused, but evolutionary change can also increase part counts or preserve repetition for functional reasons.",
+  "mechanism": [
+    "Developmental patterning can assign distinct identities to repeated structures, enabling regional specialization.",
+    "Fusion, loss, duplication and changes in function can alter the number and roles of homologous repeated parts."
+  ],
+  "examples": [
+    {
+      "title": "Arthropod segments",
+      "description": "In many arthropods, repeated segments have distinct identities and appendage functions, illustrating specialization within a segmented body."
+    },
+    {
+      "title": "Vertebrate contrast",
+      "description": "Vertebrae can differentiate into regions with varying functions, but some lineages evolve more vertebrae rather than fewer, contradicting a universal reduction rule."
+    }
+  ],
+  "limitations": [
+    "The pattern is not a mathematical law or inevitable trend toward complexity, and different traits can follow opposing directions.",
+    "Counting parts depends on definitions of homology, fusion and specialization; phylogeny is needed to establish evolutionary direction."
+  ],
+  "applications": [
+    "Analyze repeated structures using comparative anatomy, developmental patterning and phylogeny."
+  ],
+  "questions": [
+    "Can specialization increase while the number of repeated structures stays constant or increases?"
+  ],
+  "visualizationId": "biology-willistons-law"
 }

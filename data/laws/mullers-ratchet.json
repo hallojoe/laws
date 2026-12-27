@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Without sex to reset it, a genome can only accumulate damage, never shed it.",
+  "statement": "In finite asexual or weakly recombining populations, stochastic loss of the least deleteriously mutated class can drive irreversible accumulation in models without compensating processes.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mullers-ratchet/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Muller's ratchet describes how drift and mutation can interact when recombination is insufficient to regenerate low-mutation genotypes. In a finite population the least-loaded class may disappear even when purifying selection preserves it on average.",
+  "mechanism": [
+    "Deleterious mutation creates additional load classes, while selection favors classes with fewer harmful variants.",
+    "Random loss of the least-loaded class produces a ratchet click when lower-load genotypes cannot be restored by recombination or reverse changes."
+  ],
+  "examples": [
+    {
+      "title": "Toy population",
+      "description": "If the only two individuals with no harmful mutations leave no descendants, the minimum represented mutation count may rise from zero to one in a nonrecombining model."
+    },
+    {
+      "title": "Large class comparison",
+      "description": "A population with thousands of least-loaded individuals may have a much lower chance of losing the entire class by sampling than a small population."
+    }
+  ],
+  "limitations": [
+    "Back mutation, compensatory mutation, recombination and population structure can slow or reverse simple accumulation.",
+    "Not all mutations reduce fitness, and asexual lineages can persist; the ratchet is not an unavoidable rate of deterioration."
+  ],
+  "applications": [
+    "Analyze how drift, mutation, selection and recombination interact in finite populations."
+  ],
+  "questions": [
+    "Why can selection against deleterious mutations fail to preserve the least-loaded class indefinitely?"
+  ],
+  "visualizationId": "biology-mullers-ratchet"
 }

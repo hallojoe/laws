@@ -3,13 +3,13 @@
   "slug": "allens-rule",
   "name": "Allen's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Animals in colder climates tend to have shorter limbs and appendages.",
+  "statement": "In many related endothermic animals, populations or species in colder climates have relatively shorter exposed appendages than those in warmer climates.",
   "origin": {
     "year": 1877,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-b56b051aaaeaf974",
     "src-5046d7b46669e8c2",
-    "src-338debbf94d2f9a5"
+    "src-338debbf94d2f9a5",
+    "src-96d3ed95efe1c753",
+    "src-30780aa94af6d50c"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/allens-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Allen's rule is an ecogeographical tendency about body proportions, not a law that fixes individual anatomy. A compact body and shorter exposed appendages can reduce heat exchange per unit body volume, whereas long appendages can facilitate heat dissipation.",
+  "mechanism": [
+    "Exposed appendages contribute surface area and may act as thermal windows through blood flow.",
+    "Selection and developmental plasticity can both alter appendage proportions in response to environmental conditions."
+  ],
+  "examples": [
+    {
+      "title": "Fox ears",
+      "description": "Compared with an Arctic fox, the desert-adapted fennec has conspicuously large ears that can help dissipate heat; hearing and ecology also matter."
+    },
+    {
+      "title": "Geometric model",
+      "description": "A cylindrical appendage of fixed radius with half the length has roughly half the lateral surface area, although blood flow and insulation determine actual heat transfer."
+    }
+  ],
+  "limitations": [
+    "Comparisons must account for body size, ancestry, insulation, behavior and local climate.",
+    "Not every taxon follows the trend; appendages also serve sensory, locomotor and display functions."
+  ],
+  "applications": [
+    "Compare relative appendage lengths across related endotherms while controlling for body size and ancestry."
+  ],
+  "questions": [
+    "Why would two equally long ears differ in their ability to exchange heat?"
+  ],
+  "formula": {
+    "notation": "A_lateral=2πrL",
+    "description": "Cylindrical geometry illustrates area only, not a complete physiological heat-balance model."
+  },
+  "visualizationId": "biology-allens-rule"
 }

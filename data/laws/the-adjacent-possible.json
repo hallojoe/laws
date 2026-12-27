@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "At any moment a system can only reach what lies one step away, and each step taken opens up new steps that did not exist before.",
+  "statement": "The adjacent possible is the set of outcomes accessible by a next step from an existing system state under specified constraints; new states can create new reachable opportunities.",
   "origin": {
     "year": 2000,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-adjacent-possible/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Originally developed in discussions of evolutionary and chemical innovation, this concept emphasizes path dependence and combinatorial opportunity. It does not assert that every transition is equally probable or that systems have a predetermined destiny.",
+  "mechanism": [
+    "Existing components, capabilities and constraints limit the transitions available from the current state.",
+    "A transition can alter the state space itself, generating new combinations and reachable paths."
+  ],
+  "examples": [
+    {
+      "title": "Evolutionary opportunity",
+      "description": "An existing anatomical structure may be modified for a different function, opening later possible modifications that were unavailable from the earlier organization."
+    },
+    {
+      "title": "Abstract network",
+      "description": "In a toy graph A connects to B and C, and B connects to D; moving from A to B makes D immediately reachable without implying it was one step from A."
+    }
+  ],
+  "limitations": [
+    "The boundaries depend on how a state and transition are defined; long jumps, recombination and environmental change can alter the possibilities.",
+    "The framework is not a predictive probability law and does not guarantee continual expansion of options."
+  ],
+  "applications": [
+    "Map plausible next-step innovations and identify prerequisites that change reachable states."
+  ],
+  "questions": [
+    "How might a new transition close some possibilities while opening others?"
+  ],
+  "formula": {
+    "notation": "N⁺(x)={y:(x,y)∈E}",
+    "description": "One-step outgoing neighbors of state x in a stipulated directed graph."
+  },
+  "visualizationId": "biology-the-adjacent-possible"
 }

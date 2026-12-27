@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Agents coordinate not by talking but by leaving traces in a shared environment that prompt the next action.",
+  "statement": "Stigmergy is indirect coordination through modifications of a shared environment that influence subsequent actions by other agents.",
   "origin": {
     "year": 1959,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/stigmergy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "An individual leaves a trace or changes a structure, and later agents respond to the altered environment. Local feedback can generate organized collective patterns without requiring a centralized plan or intentional communication; signals can also decay or be overwritten.",
+  "mechanism": [
+    "Local environmental traces bias the probability or character of subsequent actions.",
+    "Reinforcement and decay create positive and negative feedback, enabling patterns to accumulate or dissipate."
+  ],
+  "examples": [
+    {
+      "title": "Ant paths",
+      "description": "Some ants follow and reinforce environmental chemical trails, allowing routes to emerge from repeated local decisions rather than a colony-wide map."
+    },
+    {
+      "title": "Collaborative artifact",
+      "description": "An annotated shared document can guide later contributors toward unresolved work; the artifact coordinates actions without direct messages between every pair."
+    }
+  ],
+  "limitations": [
+    "Not every shared-environment interaction is stigmergy; the trace must causally guide subsequent action.",
+    "Positive feedback can lock in inefficient patterns; decay, exploration and other communication channels influence outcomes."
+  ],
+  "applications": [
+    "Design and study decentralized coordination using persistent shared artifacts and feedback."
+  ],
+  "questions": [
+    "Why might traces that fade over time produce more adaptable coordination than permanent ones?"
+  ],
+  "formula": {
+    "notation": "T_(t+1)=(1−d)T_t+a",
+    "description": "Toy trace accumulation with decay fraction d and new contribution a per step."
+  },
+  "visualizationId": "biology-stigmergy"
 }

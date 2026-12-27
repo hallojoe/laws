@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "By tagging a virus's DNA and protein separately, Hershey and Chase showed it is the DNA that carries heredity.",
+  "statement": "Hershey and Chase's 1952 study provided evidence that DNA, rather than most viral protein, carried the inherited information in their studied bacteriophage system.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a8a879a631a7f39c",
-    "src-6330f3e05091c2ea"
+    "src-6330f3e05091c2ea",
+    "src-46b3ee50e5f7393e"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hershey-chase-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Their research distinguished genetic-information transmission from structural components of a virus using different molecular labels and observations about which material was associated with infection and progeny. It complemented other evidence establishing nucleic acids as hereditary material.",
+  "mechanism": [
+    "Different molecular constituents can be tracked conceptually and compared to downstream hereditary outcomes.",
+    "Association of DNA with the inherited production of progeny supported its genetic role in the specific system."
+  ],
+  "examples": [
+    {
+      "title": "Historical inference",
+      "description": "The results indicated that the component associated most closely with the inherited production of new viral particles was DNA rather than the bulk of the viral protein."
+    },
+    {
+      "title": "Broader comparison",
+      "description": "Other research on cellular heredity and the existence of RNA viruses shows that the information-bearing nucleic acid need not always be DNA."
+    }
+  ],
+  "limitations": [
+    "The result applies to the specific phage system and does not mean proteins play no essential role in reproduction or infection.",
+    "This entry does not reconstruct labeling, infection, separation or propagation methods or give instructions for biological work."
+  ],
+  "applications": [
+    "Explain how molecular discrimination provided evidence about hereditary information."
+  ],
+  "questions": [
+    "Why is showing that one molecular component is associated with inheritance more informative than simply identifying all viral components?"
+  ],
+  "visualizationId": "biology-the-hershey-chase-experiment"
 }

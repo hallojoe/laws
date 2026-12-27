@@ -3,13 +3,13 @@
   "slug": "rapoports-rule",
   "name": "Rapoport's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Species near the poles tend to have wider ranges than those near the equator.",
+  "statement": "In some taxa and regions, species at higher latitudes tend to have broader latitudinal geographic ranges than species nearer the equator.",
   "origin": {
     "year": 1989,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/rapoports-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rapoport's rule proposes a geographic range-size gradient. Climatic variability and tolerance breadth have been suggested as mechanisms, but the observed pattern is affected by spatial geometry, sampling, taxonomic choices and geography.",
+  "mechanism": [
+    "Species exposed to stronger seasonal variability may evolve or possess broader tolerated environmental conditions.",
+    "Range boundaries depend on habitat, dispersal, geographical barriers and historical biogeography as well as climatic tolerance."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative ranges",
+      "description": "A species occurring from 10° to 20° latitude spans 10°, while one from 40° to 65° spans 25°; these examples alone cannot establish a general latitude trend."
+    },
+    {
+      "title": "Regional contrast",
+      "description": "Different continents and marine taxa may show distinct range-size patterns despite similar latitude, motivating comparisons that account for available habitat."
+    }
+  ],
+  "limitations": [
+    "Results vary across taxa and sampling methods; midpoint latitude and range width can be mathematically coupled.",
+    "Latitudinal span is not total geographical range area or ecological tolerance; range boundaries can be underestimated."
+  ],
+  "applications": [
+    "Analyze geographic range data using appropriate null models and sampling-aware taxonomic comparisons."
+  ],
+  "questions": [
+    "How could the geometry of a bounded continent create an apparent range-size gradient?"
+  ],
+  "formula": {
+    "notation": "L=φ_max−φ_min",
+    "description": "Latitudinal range breadth in degrees; an observation metric rather than a causal law."
+  },
+  "visualizationId": "biology-rapoports-rule"
 }

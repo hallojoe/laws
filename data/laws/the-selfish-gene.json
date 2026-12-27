@@ -6,13 +6,13 @@
     "The gene's-eye view",
     "Gene-centred evolution"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Look at evolution from the gene's point of view, and organisms are survival machines built to copy their genes.",
+  "statement": "The gene-centered perspective describes evolution through differential persistence of heritable variants, including variants influencing organism-level cooperation.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-ebb9d2a4ed63a8be",
     "src-0f80a87b2ea6ebdd",
-    "src-d5d5efc2e9c81628"
+    "src-d5d5efc2e9c81628",
+    "src-96d3ed95efe1c753"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-selfish-gene/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Popularized by Richard Dawkins, the metaphor highlights how genes can spread through effects on their own transmission or on copies carried by relatives. It does not imply conscious intention, moral selfishness, genetic determinism or that selection acts in only one useful explanatory framework.",
+  "mechanism": [
+    "Heritable variant frequencies change when variants differ in transmission or effects on reproductive success.",
+    "Organismal phenotypes and social interactions can influence the propagation of variants, with context-dependent effects on fitness."
+  ],
+  "examples": [
+    {
+      "title": "Cooperation example",
+      "description": "A variant influencing care of relatives can be favored if benefits to genetically associated recipients outweigh costs in the relevant inclusive-fitness model."
+    },
+    {
+      "title": "Transmission contrast",
+      "description": "A hypothetical variant transmitted to 60% of descendants would differ in transmission from a competing 40% variant; effects on survival and fertility still matter."
+    }
+  ],
+  "limitations": [
+    "Genes do not have intentions, motives or literal goals, and neither trait expression nor selection is independent of environments.",
+    "Gene-centered, organism-centered and multilevel descriptions can provide complementary accounts when their assumptions and mappings are clear."
+  ],
+  "applications": [
+    "Use the gene-level perspective to analyze inheritance and selection without anthropomorphizing molecules."
+  ],
+  "questions": [
+    "How can a metaphor describing gene transmission be compatible with kind or cooperative organism behavior?"
+  ],
+  "visualizationId": "biology-the-selfish-gene"
 }

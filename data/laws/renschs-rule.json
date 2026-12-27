@@ -3,13 +3,13 @@
   "slug": "renschs-rule",
   "name": "Rensch's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "As related species get bigger, the size gap between the sexes widens where males are larger.",
+  "statement": "In some related animal groups, sexual size dimorphism increases with overall body size when males are larger, and may decrease when females are larger.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/renschs-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rensch's rule is a comparative allometric relationship, often tested as the slope of log male size against log female size. A slope greater than one is consistent with the classical pattern when species are compared using appropriate phylogenetic methods.",
+  "mechanism": [
+    "Sex-specific selection and developmental constraints can cause body size to evolve at different rates between sexes.",
+    "Shared ancestry and ecological differences influence both male and female size and must be considered in comparisons."
+  ],
+  "examples": [
+    {
+      "title": "Slope illustration",
+      "description": "If male size scales as female size to the power 1.2, a fourfold increase in female size predicts about 5.28-fold male size increase."
+    },
+    {
+      "title": "Equal scaling",
+      "description": "With a slope of one, a fourfold female size change predicts a fourfold male size change and the size ratio stays constant at a fixed intercept."
+    }
+  ],
+  "limitations": [
+    "The pattern is taxon-dependent, often weak or absent in female-larger groups; regression convention and phylogeny matter.",
+    "An overall cross-species scaling slope does not predict an individual's size or imply a universal explanation of sex differences."
+  ],
+  "applications": [
+    "Test comparative size dimorphism using log-scale regression and phylogenetic controls."
+  ],
+  "questions": [
+    "Why is the slope of male on female size more informative than simply comparing absolute size differences?"
+  ],
+  "formula": {
+    "notation": "M=aFᵇ; M/F=aF^(b−1)",
+    "description": "Illustrative male (M) versus female (F) body-size allometry."
+  },
+  "visualizationId": "biology-renschs-rule"
 }

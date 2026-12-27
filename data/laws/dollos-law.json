@@ -3,13 +3,13 @@
   "slug": "dollos-law",
   "name": "Dollo's Law of Irreversibility",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Evolution does not retrace its steps: a lost complex structure is essentially never regained exactly.",
+  "statement": "Complex traits lost during evolution are unlikely to reappear through exactly the same historical developmental and genetic pathways.",
   "origin": {
     "year": 1893,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-948d7b78df4bc432",
     "src-f949029d859cea2f",
-    "src-548f24461efe99d8"
+    "src-548f24461efe99d8",
+    "src-96d3ed95efe1c753"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/dollos-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Dollo's law captures the asymmetry of evolutionary history: when a complex structure is lost, the interacting developmental machinery may change or decay. Similar forms can evolve again, and apparent reversals may occur, so the principle should not be read as an absolute prohibition.",
+  "mechanism": [
+    "Mutations, regulatory changes and developmental dependencies accumulate after a trait is lost.",
+    "The chance of reassembling the same historical combination of interacting components can decline as lineages diverge."
+  ],
+  "examples": [
+    {
+      "title": "Whale limbs",
+      "description": "Modern whales evolved modified forelimbs and reduced hind limbs; a reappearance of a similar limb feature would not recreate the exact ancestral organism."
+    },
+    {
+      "title": "Apparent regain",
+      "description": "A lineage may retain underlying developmental capacity after losing an external feature, allowing a similar character to reappear without restoring every ancestral molecular detail."
+    }
+  ],
+  "limitations": [
+    "Reversals, retained genetic circuitry and convergent evolution can produce apparent exceptions.",
+    "The outcome depends on definition of loss and regain, time scale and phylogenetic inference."
+  ],
+  "applications": [
+    "Evaluate claims of trait regain by separating morphology from developmental and genetic history."
+  ],
+  "questions": [
+    "When would an apparent reversal be evidence against a strict version of Dollo's law?"
+  ],
+  "visualizationId": "biology-dollos-law"
 }

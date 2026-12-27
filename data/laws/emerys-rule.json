@@ -3,13 +3,13 @@
   "slug": "emerys-rule",
   "name": "Emery's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Social parasites tend to prey on their own close relatives.",
+  "statement": "Socially parasitic species, especially in ants, often exploit closely related host species.",
   "origin": {
     "year": 1909,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7e9e8eaa5317526c",
-    "src-c621096d575c05f7"
+    "src-c621096d575c05f7",
+    "src-74aec6c08fceba88"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/emerys-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Emery's rule is a comparative pattern about host and parasite ancestry. The loose form predicts close relatives, while the strict form predicts sister species; these are distinct phylogenetic hypotheses rather than a general rule about all parasitism.",
+  "mechanism": [
+    "Related social insects may share recognition cues, colony behavior and developmental compatibility.",
+    "Parasites can arise from host-associated ancestors or shift among related hosts over evolutionary time."
+  ],
+  "examples": [
+    {
+      "title": "Loose rule",
+      "description": "A hypothetical parasite and host may belong to the same genus but not be each other's closest living relatives, consistent with the loose version."
+    },
+    {
+      "title": "Strict rule",
+      "description": "A phylogeny in which a host and parasite form a sister pair supports the strict version for that pair, subject to sampling and uncertainty."
+    }
+  ],
+  "limitations": [
+    "Not every social parasite has a closely related host, and strict sister relationships are more restrictive than loose relatedness.",
+    "A host association and similar behavior alone cannot establish evolutionary history; molecular phylogeny and broader sampling are needed."
+  ],
+  "applications": [
+    "Use host and parasite phylogenies to test social parasitism origin hypotheses."
+  ],
+  "questions": [
+    "What observations would distinguish host shifts from a strictly sister-species origin?"
+  ],
+  "visualizationId": "biology-emerys-rule"
 }

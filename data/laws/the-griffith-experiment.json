@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Dead virulent bacteria could turn live harmless ones deadly, revealing that heredity can pass between organisms.",
+  "statement": "Griffith's 1928 observations established that a heritable property could be transferred between bacterial lineages, providing early evidence of transformation.",
   "origin": {
     "year": 1928,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-griffith-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The work helped show that inherited characteristics were not necessarily confined to the descendants of a single parent lineage. It did not establish the chemical identity of the information-bearing material, which later research addressed.",
+  "mechanism": [
+    "Biological information can be acquired from external genetic material in some cellular systems.",
+    "A persistent inherited phenotype is distinguishable from a temporary change in cellular physiology."
+  ],
+  "examples": [
+    {
+      "title": "Historical significance",
+      "description": "The reported hereditary change in Griffith's observations motivated a search for a molecular substance capable of transformation."
+    },
+    {
+      "title": "Later evidence",
+      "description": "Avery, MacLeod and McCarty's subsequent work linked the relevant transforming material to DNA, addressing a question Griffith's study had left unresolved."
+    }
+  ],
+  "limitations": [
+    "The experiment alone did not identify DNA, explain every form of gene transfer or generalize to all organisms.",
+    "This is a nonprocedural historical account with no organism preparation, pathogen handling or transformation steps."
+  ],
+  "applications": [
+    "Explain the difference between discovery of a hereditary phenomenon and identification of its molecular basis."
+  ],
+  "questions": [
+    "Why was later molecular evidence needed after Griffith had documented transformation?"
+  ],
+  "visualizationId": "biology-the-griffith-experiment"
 }
