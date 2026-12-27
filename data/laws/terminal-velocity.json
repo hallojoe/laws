@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A falling body speeds up only until drag matches gravity, then falls at a steady maximum speed.",
+  "statement": "A falling or rising body approaches a terminal speed when the net driving force balances speed-dependent drag.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-218b56676ae3eee1",
-    "src-0ce8149849de3b7e"
+    "src-0ce8149849de3b7e",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/terminal-velocity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "As relative speed increases, resistive forces generally increase until the acceleration vanishes. The terminal speed depends on mass, buoyancy, fluid density, body geometry and drag regime; it is an equilibrium relative to the fluid.",
+  "mechanism": [
+    "Gravity and buoyancy determine the net driving force.",
+    "Drag depending on relative velocity balances the driving force at steady speed."
+  ],
+  "examples": [
+    {
+      "title": "Quadratic drag",
+      "description": "Neglecting buoyancy, a 0.1 kg object with drag area C_dA=0.01 m² in air of density 1.2 kg/m³ has ideal terminal speed about 12.8 m/s."
+    },
+    {
+      "title": "Viscous settling",
+      "description": "For a small rigid sphere in creeping flow, doubling radius quadruples terminal settling speed at a fixed density contrast, because weight scales with r³ and linear drag coefficient with r."
+    }
+  ],
+  "limitations": [
+    "A constant drag coefficient assumes a limited speed and orientation regime; turbulent wakes or shape changes alter it.",
+    "Terminal speed may not be reached in finite falling distance, and changing density or flow changes the equilibrium."
+  ],
+  "applications": [
+    "Estimate settling speeds and compare linear versus quadratic drag models."
+  ],
+  "questions": [
+    "Why is terminal speed not necessarily a universal maximum speed if an object starts faster than equilibrium?"
+  ],
+  "formula": {
+    "notation": "v_t=√[2(mg−F_b)/(ρ C_d A)]",
+    "description": "Quadratic drag equilibrium for a downward net driving force with constant fluid and drag parameters."
+  },
+  "visualizationId": "physics-terminal-velocity"
 }

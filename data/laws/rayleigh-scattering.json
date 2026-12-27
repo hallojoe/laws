@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Small particles scatter short blue light far more than long red light, so the sky is blue.",
+  "statement": "For small scatterers compared with the relevant wavelength, elastic scattering intensity has an approximate inverse-fourth-power wavelength dependence under fixed conditions.",
   "origin": {
     "year": 1871,
     "yearPrecision": "reported",
@@ -24,14 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-56b71d754ea1f6d7",
     "src-53ce2ecedf89abd0",
-    "src-da1f8fbbf11008c9"
+    "src-da1f8fbbf11008c9",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/rayleigh-scattering/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rayleigh scattering arises from induced dipole oscillations driven by an incident electromagnetic wave. Shorter wavelengths drive greater scattered intensity for sufficiently small particles; molecules in the atmosphere are an important example.",
+  "mechanism": [
+    "The electromagnetic field induces oscillating dipoles in small dielectric scatterers.",
+    "Dipole radiation power scales with fourth power of frequency for a fixed induced dipole amplitude."
+  ],
+  "examples": [
+    {
+      "title": "Blue versus red",
+      "description": "For wavelengths 450 nm and 650 nm under the same incident intensity and fixed polarizability, the shorter wavelength scatters about (650/450)⁴≈4.35 times as strongly."
+    },
+    {
+      "title": "Sky color",
+      "description": "Molecular scattering redirects a larger share of shorter visible wavelengths into lines of sight away from the Sun, while the perceived sky color also depends on the spectrum and visual response."
+    }
+  ],
+  "limitations": [
+    "Particles comparable with the wavelength need other scattering treatments, including Mie scattering.",
+    "Absorption, polarizability dispersion, optical depth, angular response and perception complicate the simple ratio."
+  ],
+  "applications": [
+    "Estimate how scattered intensity changes with wavelength in the small-particle regime."
+  ],
+  "questions": [
+    "Why does the inverse-fourth-power scaling not by itself predict the exact color of the sky?"
+  ],
+  "formula": {
+    "notation": "I_scattered ∝ λ⁻⁴",
+    "description": "Fixed incident intensity, polarizability, geometry and small-particle Rayleigh regime."
+  },
+  "visualizationId": "physics-rayleigh-scattering"
 }

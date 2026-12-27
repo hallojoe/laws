@@ -5,13 +5,13 @@
   "aliases": [
     "Conservation of linear momentum"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "In a closed system, total momentum never changes.",
+  "statement": "The total momentum of a system is constant when its net external impulse is zero, with all relevant matter and field momentum included.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -19,13 +19,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3d3c18020b24b254",
-    "src-dcb40ce23400de48"
+    "src-dcb40ce23400de48",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -45,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-conservation-of-momentum/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Momentum is a vector bookkeeping quantity. Internal interactions redistribute momentum among parts of a system without changing the total, while external forces can change it over time.",
+  "mechanism": [
+    "Newtonian internal force pairs cancel in the total force balance.",
+    "Integrating only the net external force yields the change in total momentum; field momentum must be included where relevant."
+  ],
+  "examples": [
+    {
+      "title": "Inelastic carts",
+      "description": "A 2 kg cart moving at 3 m/s sticks to a stationary 1 kg cart; in the absence of external impulse the combined speed is 2 m/s, although kinetic energy decreases."
+    },
+    {
+      "title": "Recoil",
+      "description": "Two initially stationary interacting bodies acquire opposite momenta; a lighter body can move more quickly while total momentum remains zero."
+    }
+  ],
+  "limitations": [
+    "Momentum is vector-valued and external impulse matters; kinetic-energy conservation additionally requires elastic interaction.",
+    "For relativity or electromagnetic fields, use the appropriate relativistic and field momentum contributions."
+  ],
+  "applications": [
+    "Solve collision and recoil problems while defining the system boundary."
+  ],
+  "questions": [
+    "Why can momentum be conserved in a collision that does not conserve kinetic energy?"
+  ],
+  "formula": {
+    "notation": "P = Σp_i; ΔP = ∫F_ext dt",
+    "description": "Total momentum and impulse balance."
+  },
+  "visualizationId": "physics-the-conservation-of-momentum"
 }

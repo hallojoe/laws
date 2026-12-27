@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "When a material turns superconducting, it actively pushes the magnetic field out of its interior.",
+  "statement": "In the superconducting Meissner state, magnetic flux is expelled from the bulk when a material enters the superconducting phase, apart from finite penetration depth.",
   "origin": {
     "year": 1933,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-meissner-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Superconductivity is distinguished from perfect conductivity by its equilibrium magnetic response. Screening supercurrents arise so that the interior field decays near the surface; the allowable Meissner state depends on field, temperature and material type.",
+  "mechanism": [
+    "Phase-coherent superconducting currents screen applied magnetic fields.",
+    "In the London approximation, field decays over a penetration depth from the surface of a thick sample."
+  ],
+  "examples": [
+    {
+      "title": "Penetration",
+      "description": "For an ideal planar sample with penetration depth 50 nm, the field at depth 100 nm is e⁻²≈13.5% of its surface value."
+    },
+    {
+      "title": "Type-II distinction",
+      "description": "A type-II superconductor above the lower critical field can admit quantized flux vortices while remaining superconducting until its upper critical field; total bulk exclusion is not general."
+    }
+  ],
+  "limitations": [
+    "Critical fields and temperatures bound the Meissner state; geometry, demagnetization and flux pinning affect measurements.",
+    "The London exponential assumes an appropriate local model and simple boundary geometry."
+  ],
+  "applications": [
+    "Distinguish equilibrium superconductivity from zero resistivity and interpret magnetic screening."
+  ],
+  "questions": [
+    "How can a type-II superconductor carry current while admitting magnetic flux in part of its phase diagram?"
+  ],
+  "formula": {
+    "notation": "B(x)=B₀e^(−x/λ_L)",
+    "description": "London screening in a semi-infinite planar Meissner-state superconductor."
+  },
+  "visualizationId": "physics-the-meissner-effect"
 }

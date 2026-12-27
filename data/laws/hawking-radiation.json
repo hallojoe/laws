@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Quantum effects near a black hole's event horizon cause it to emit thermal radiation and slowly lose mass.",
+  "statement": "Quantum field theory on a black-hole spacetime predicts approximately thermal radiation at a temperature inversely proportional to mass for a nonrotating uncharged black hole.",
   "origin": {
     "year": 1974,
     "yearPrecision": "reported",
@@ -23,12 +23,14 @@
   },
   "evidence": {
     "type": "unknown",
-    "status": "unreviewed",
+    "status": "unverified",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-23b206c0e707b48a",
-    "src-3edc7bd7f3252e95"
+    "src-3edc7bd7f3252e95",
+    "src-eb4ca8d4a7b88022",
+    "src-2c7d0a2115074965"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hawking-radiation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hawking radiation arises from the relationship between quantum field modes in curved spacetime and a distant observer's particle definition. Energy carried away reduces the black hole's mass in the semiclassical description; the horizon is not a classical hot surface.",
+  "mechanism": [
+    "Quantum fields on a forming black-hole geometry yield nontrivial particle populations at infinity.",
+    "Surface gravity determines the characteristic temperature, with frequency-dependent transmission modifying the spectrum."
+  ],
+  "examples": [
+    {
+      "title": "Solar mass",
+      "description": "For a nonrotating uncharged black hole of one solar mass, T_H≈6.17×10⁻⁸ K, far below the present cosmic microwave background temperature."
+    },
+    {
+      "title": "Mass scaling",
+      "description": "A hypothetical black hole of 10¹² kg would have a predicted temperature about 1.23×10¹¹ K; this is a theoretical estimate, not an observed object."
+    }
+  ],
+  "limitations": [
+    "No direct astronomical detection of the predicted thermal Hawking flux is established; analog demonstrations test related physics.",
+    "The semiclassical result is not a full quantum-gravity theory of the final evaporation stage; spin, charge and greybody factors matter."
+  ],
+  "applications": [
+    "Compare theoretical temperatures and discuss the intersection of quantum fields, gravity and thermodynamics."
+  ],
+  "questions": [
+    "Why is Hawking radiation from stellar-mass black holes so difficult to distinguish from background radiation?"
+  ],
+  "formula": {
+    "notation": "T_H = ℏc³/(8πGMk_B)",
+    "description": "Schwarzschild black-hole temperature measured at infinity in the semiclassical approximation."
+  },
+  "visualizationId": "physics-hawking-radiation"
 }

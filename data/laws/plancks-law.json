@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A hot body's glow follows a fixed spectrum set only by its temperature.",
+  "statement": "The spectral radiance of an ideal blackbody in thermal equilibrium has a universal distribution determined by absolute temperature.",
   "origin": {
     "year": 1900,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-df01d4ac0a9dfb6a",
     "src-a9fcc8e6682ccd88",
-    "src-eac56ce34c355759"
+    "src-eac56ce34c355759",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/plancks-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Planck's spectrum incorporates quantized electromagnetic modes and their thermal occupation. At short wavelengths emitted energy falls exponentially, while at long wavelengths it approaches the classical Rayleigh–Jeans behavior; hotter bodies have greater radiance and shorter wavelength peaks.",
+  "mechanism": [
+    "The density of electromagnetic modes supplies the frequency-dependent prefactor.",
+    "Bose–Einstein occupation of photon modes introduces the exponential thermal factor."
+  ],
+  "examples": [
+    {
+      "title": "Room-temperature body",
+      "description": "A blackbody at 300 K peaks in spectral radiance per wavelength near 9.66 µm, within the thermal infrared."
+    },
+    {
+      "title": "Hot emitter",
+      "description": "At 5,800 K the per-wavelength peak is near 500 nm, but emission spans a broad range and is not a single color."
+    }
+  ],
+  "limitations": [
+    "Real surfaces have wavelength-dependent emissivity and can be out of equilibrium.",
+    "Peak wavelength and peak frequency representations are not related simply by ν=c/λ because spectral density changes with variable."
+  ],
+  "applications": [
+    "Compare thermal spectra and explain optical versus infrared emission."
+  ],
+  "questions": [
+    "Why is the peak of B_ν not obtained simply by converting the peak of B_λ?"
+  ],
+  "formula": {
+    "notation": "B_λ(T)=2hc²/[λ⁵(exp(hc/(λk_BT))−1)]",
+    "description": "Spectral radiance per unit wavelength of an ideal blackbody."
+  },
+  "visualizationId": "physics-plancks-law"
 }

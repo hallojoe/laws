@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Fine suspended particles scatter a light beam sideways, making its path glow visibly through the haze.",
+  "statement": "Suspended particles or refractive-index fluctuations can scatter incident light sideways, making a beam path visible in a colloid or haze.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tyndall-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Light traveling through a mixture can be redirected by suspended objects whose optical properties differ from the host. Observers away from the beam see scattered light; the wavelength dependence ranges from Rayleigh-like to more complex particle-size-dependent scattering.",
+  "mechanism": [
+    "Particles or inhomogeneities perturb the electromagnetic field and redistribute optical power.",
+    "A side-looking observer detects some scattered light rather than the unscattered beam."
+  ],
+  "examples": [
+    {
+      "title": "Colloid comparison",
+      "description": "A dilute suspension can make a narrow beam visible from the side, whereas a clear reference solution with much weaker side scattering may show little beam path under the same geometry."
+    },
+    {
+      "title": "Atmospheric haze",
+      "description": "Small airborne particles scatter light into a side observer's line of sight; changing concentration can change beam visibility and eventually attenuate the beam."
+    }
+  ],
+  "limitations": [
+    "Scattering strength depends on particle number, size, wavelength, refractive contrast and viewing angle.",
+    "A visible beam is not a universal test separating every colloid from every solution; multiple scattering and absorption may complicate the observation."
+  ],
+  "applications": [
+    "Compare optical clarity and reason about suspended particles using calibrated scattering measurements."
+  ],
+  "questions": [
+    "Why can beam visibility increase with particle concentration up to a point and then become difficult to see through the sample?"
+  ],
+  "formula": {
+    "notation": "I_trans = I₀e^(−αL)",
+    "description": "Illustrative single-pass extinction model with effective coefficient α; side scattering requires separate angular information."
+  },
+  "visualizationId": "physics-the-tyndall-effect"
 }

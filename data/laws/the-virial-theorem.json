@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "In a stable, gravitationally bound system, the average kinetic energy is exactly half the magnitude of the potential energy.",
+  "statement": "For a bound classical system with suitable long-time averaging, twice the mean kinetic energy is related to the mean position–force virial; inverse-distance gravity yields 2⟨K⟩+⟨U⟩=0.",
   "origin": {
     "year": 1870,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5f31a9d9eab33ba3",
-    "src-183867765cb0b064"
+    "src-183867765cb0b064",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-virial-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The virial theorem follows from averaging the time derivative of position dotted with momentum. When the relevant boundary term vanishes over time, it connects global kinetic motion with interaction forces, independent of the detailed orbit history.",
+  "mechanism": [
+    "Differentiate Σr·p to obtain 2K+Σr·F for ordinary kinetic energy.",
+    "For an inverse-distance potential, Σr·F=U, and the long-time average derivative vanishes in the bound regime."
+  ],
+  "examples": [
+    {
+      "title": "Circular orbit",
+      "description": "For a Newtonian test mass in a circular orbit, K=GMm/(2r) and U=−GMm/r, so the relationship holds instantaneously."
+    },
+    {
+      "title": "Bound cluster",
+      "description": "If an approximately virialized gravitational cluster has mean potential energy −10⁴⁰ J, the ideal inferred mean kinetic energy is 5×10³⁹ J, not a statement about every star individually."
+    }
+  ],
+  "limitations": [
+    "Instantaneous equality need not hold for eccentric trajectories or nonvirialized collapses; surface-pressure and external terms may matter.",
+    "Other potential forms give different factors, and observations require assumptions about mass distribution and velocity anisotropy."
+  ],
+  "applications": [
+    "Estimate dynamical masses and check whether simulated bound systems approach virial balance."
+  ],
+  "questions": [
+    "Why does a recently disturbed gravitational system not necessarily obey 2K+U=0 at one instant?"
+  ],
+  "formula": {
+    "notation": "2⟨K⟩ = −⟨Σr_i·F_i⟩",
+    "description": "Bound or stationary time-averaged virial; for Newtonian inverse-distance gravity 2⟨K⟩=−⟨U⟩."
+  },
+  "visualizationId": "physics-the-virial-theorem"
 }

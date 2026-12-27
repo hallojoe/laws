@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The force on a charged particle equals q(E + v × B), combining electric attraction or repulsion with a magnetic force perpendicular to its velocity.",
+  "statement": "A charge in electromagnetic fields experiences force equal to charge times the electric field plus charge times the velocity cross magnetic field.",
   "origin": {
     "year": 1895,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2af2a14cd358d36a",
-    "src-898eb9516b4a6edf"
+    "src-898eb9516b4a6edf",
+    "src-24dce3b968d7c75d",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lorentz-force/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The electric term can change kinetic energy, whereas the magnetic term is perpendicular to velocity and directly changes direction rather than speed. Combined fields govern classical charged-particle trajectories.",
+  "mechanism": [
+    "Electric field exerts force qE independently of particle velocity.",
+    "Magnetic force qv×B gives a perpendicular force with magnitude abs(q)vB sinθ; it vanishes for motion parallel to B."
+  ],
+  "examples": [
+    {
+      "title": "Electron at right angle",
+      "description": "For an electron moving at 10⁶ m/s perpendicular to a 0.01 T magnetic field, force magnitude is about 1.60×10⁻¹⁵ N and nonrelativistic circular radius about 0.569 mm."
+    },
+    {
+      "title": "Parallel motion",
+      "description": "If the same electron moves parallel to the field, its magnetic force is zero, though an electric field could still accelerate it."
+    }
+  ],
+  "limitations": [
+    "The formula uses instantaneous local fields and relativistic momentum when appropriate; radiation reaction can matter in accelerated-particle regimes.",
+    "Particles in varying fields or materials can have more complicated trajectories and collective behavior."
+  ],
+  "applications": [
+    "Predict force direction and curvature of charged-particle motion in fields."
+  ],
+  "questions": [
+    "Why does a static magnetic field alone do no work on a point charge?"
+  ],
+  "formula": {
+    "notation": "F = q(E + v×B)",
+    "description": "Classical electromagnetic force; magnetic term has zero dot product with v."
+  },
+  "visualizationId": "physics-the-lorentz-force"
 }

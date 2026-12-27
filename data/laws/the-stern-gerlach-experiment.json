@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A beam of atoms passing through an uneven magnetic field split into two discrete spots, revealing quantized angular momentum.",
+  "statement": "A beam of particles with quantized magnetic moments can split into discrete spatial components in a nonuniform magnetic field.",
   "origin": {
     "year": 1922,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a0d3f13e90cf18e4",
-    "src-1acedf0d9310529b"
+    "src-1acedf0d9310529b",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stern-gerlach-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Stern–Gerlach experiment couples magnetic moment components to a field gradient, converting quantum state properties into measurable beam deflections. The original silver atom beam split into two components, interpreted in modern quantum mechanics through spin-related magnetic moments.",
+  "mechanism": [
+    "A field gradient exerts different forces for different allowed projections of magnetic moment.",
+    "Measurement outcomes are discrete according to the quantum state and chosen measurement axis."
+  ],
+  "examples": [
+    {
+      "title": "Unpolarized ensemble",
+      "description": "An ideal spin-½ state with equal populations of both measurement outcomes produces two beams of roughly equal intensity in an appropriate analyzer."
+    },
+    {
+      "title": "Successive analyzers",
+      "description": "After selecting +z, an ideal analyzer along a direction 60° from z gives probabilities cos²30°=0.75 for + and 0.25 for −; repeating z immediately gives + with certainty."
+    }
+  ],
+  "limitations": [
+    "Neutral atoms with appropriate magnetic moments are used; charged-particle deflection also involves Lorentz forces.",
+    "Real beams have finite width and field gradients; the model idealizes projective measurements and ignores other atomic structure."
+  ],
+  "applications": [
+    "Explore quantized observable outcomes and how probabilities depend on measurement basis."
+  ],
+  "questions": [
+    "Why do randomly oriented classical dipoles predict a continuous spread rather than two ideal components?"
+  ],
+  "formula": {
+    "notation": "P(+ along n after +z)=cos²(θ/2)",
+    "description": "Ideal spin-½ projective measurement with analyzer rotated by angle θ."
+  },
+  "visualizationId": "physics-the-stern-gerlach-experiment"
 }

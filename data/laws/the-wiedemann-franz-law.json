@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The ratio of a metal's electronic thermal conductivity to its electrical conductivity is proportional to temperature, κ/σ = LT.",
+  "statement": "For many ordinary metals in the appropriate transport regime, the ratio of electronic thermal conductivity to electrical conductivity is approximately proportional to absolute temperature.",
   "origin": {
     "year": 1853,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8c593194842f5d7e",
-    "src-2406c194b9e1b962"
+    "src-2406c194b9e1b962",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-wiedemann-franz-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Electrons carry both charge and heat in metals. Under conditions where similar scattering processes govern both currents, the ratio is described by a Lorenz number near the Sommerfeld value; deviations reveal different transport mechanisms.",
+  "mechanism": [
+    "Mobile electrons contribute both charge transport and energy transport.",
+    "Degenerate-electron transport with suitable elastic scattering gives a nearly universal ratio κ_e/(σT)."
+  ],
+  "examples": [
+    {
+      "title": "Metal estimate",
+      "description": "At 300 K and electrical conductivity 5.8×10⁷ S/m, using L₀≈2.44×10⁻⁸ WΩ/K² yields electronic thermal conductivity about 424.6 W/(m·K)."
+    },
+    {
+      "title": "Conductivity comparison",
+      "description": "Halving electrical conductivity at fixed T and L halves the predicted electronic thermal conductivity; lattice thermal transport need not follow."
+    }
+  ],
+  "limitations": [
+    "The relation concerns electronic thermal conductivity, not automatically total conductivity including lattice and other carriers.",
+    "Inelastic scattering, correlations and low-dimensional or unusual materials can yield substantial deviations."
+  ],
+  "applications": [
+    "Compare measured charge and heat transport and identify regimes with anomalous Lorenz ratios."
+  ],
+  "questions": [
+    "Why might a solid with significant phonon thermal conduction appear to violate a naive total-conductivity comparison?"
+  ],
+  "formula": {
+    "notation": "κ_e/(σT) ≈ L₀; L₀=π²k_B²/(3e²)",
+    "description": "Sommerfeld Lorenz number for the conventional electronic transport regime."
+  },
+  "visualizationId": "physics-the-wiedemann-franz-law"
 }

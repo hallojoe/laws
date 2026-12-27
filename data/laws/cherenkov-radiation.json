@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "When a charged particle moves through a transparent medium faster than light does there, it emits Cherenkov radiation as a cone of blue light.",
+  "statement": "A charged particle emits Cherenkov radiation when its speed exceeds the phase velocity of light in a dielectric medium at a relevant frequency.",
   "origin": {
     "year": 1934,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7060a5de8941b9e4",
-    "src-9910d3f7c205ce11"
+    "src-9910d3f7c205ce11",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cherenkov-radiation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A charged particle's electromagnetic disturbance polarizes the medium. Above the phase-speed threshold, radiation from successive positions adds coherently along a characteristic cone, without exceeding the vacuum speed of light.",
+  "mechanism": [
+    "The medium's refractive index reduces light phase velocity to c/n.",
+    "Constructive interference fixes the emission angle through the particle speed and index."
+  ],
+  "examples": [
+    {
+      "title": "Water detector",
+      "description": "For n≈1.33 and β=v/c=0.99, cosθ≈0.759, giving a cone angle near 40.6°."
+    },
+    {
+      "title": "Threshold",
+      "description": "With n=1.5, β must exceed 2/3 for emission in the simplified nondispersive description; β=0.60 is below threshold."
+    }
+  ],
+  "limitations": [
+    "The refractive index varies with wavelength, and absorption and dispersion affect the emission spectrum and geometry.",
+    "The threshold involves phase velocity in the medium, not a violation of relativity."
+  ],
+  "applications": [
+    "Identify fast charged particles in suitable optical detectors."
+  ],
+  "questions": [
+    "Why can a particle traveling at 0.99c emit light in water but not Cherenkov radiation in vacuum?"
+  ],
+  "formula": {
+    "notation": "cosθ = 1/(nβ), nβ>1",
+    "description": "Cone half-angle relative to particle direction, for a transparent isotropic medium at a given frequency."
+  },
+  "visualizationId": "physics-cherenkov-radiation"
 }

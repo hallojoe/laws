@@ -6,13 +6,13 @@
     "Maxwell's sorting demon",
     "The finite being"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "paradox",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "A tiny gatekeeper sorting fast molecules from slow ones seems able to create order from disorder and cheat the second law of thermodynamics.",
+  "statement": "A hypothetical molecular sorter seems to reduce entropy using information, but a complete thermodynamic account includes the information-processing apparatus and its environment.",
   "origin": {
     "year": 1867,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-4649934a4b5fab00",
-    "src-1cd9c657c9ee9a0d"
+    "src-1cd9c657c9ee9a0d",
+    "src-24dce3b968d7c75d",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/maxwells-demon/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Maxwell's demon is a thought experiment about the connection between information and thermodynamics. A controller observing microscopic states can condition interventions on those states; closing the cycle requires accounting for measurement, memory, feedback and reset.",
+  "mechanism": [
+    "Information can permit feedback to extract work from thermal fluctuations.",
+    "Logically irreversible erasure of an unbiased bit has a minimum average heat cost k_BT ln2 in an ideal isothermal reset."
+  ],
+  "examples": [
+    {
+      "title": "One-bit memory",
+      "description": "At 300 K, the ideal Landauer erasure cost for an unbiased bit is about 2.87×10⁻²¹ J, not a fixed cost per observation."
+    },
+    {
+      "title": "Feedback experiment",
+      "description": "A controller can select fluctuations to perform work in a small system; including the memory and operating cycle prevents unlimited work extraction from a single equilibrium bath."
+    }
+  ],
+  "limitations": [
+    "The cost is a bound for specified erasure assumptions, not a claim that every measurement dissipates k_BT ln2.",
+    "Actual feedback systems may exploit preexisting nonequilibrium resources and dissipate more than the ideal minimum."
+  ],
+  "applications": [
+    "Audit information, entropy and work flows in cyclic feedback systems."
+  ],
+  "questions": [
+    "Which part of the controller's operation is left out if you only count work extracted from the gas?"
+  ],
+  "formula": {
+    "notation": "Q_erase ≥ k_BT ln 2",
+    "description": "Ideal average heat dissipation for resetting an unbiased bit isothermally without other resources."
+  },
+  "visualizationId": "physics-maxwells-demon"
 }

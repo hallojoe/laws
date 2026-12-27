@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A body loses heat at a rate proportional to how much hotter it is than its surroundings.",
+  "statement": "Under suitable lumped thermal conditions, the rate of temperature change is proportional to the difference between object temperature and constant ambient temperature.",
   "origin": {
     "year": 1701,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4e2dab4d7f942aeb",
-    "src-8c000397bedb7b99"
+    "src-8c000397bedb7b99",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/newtons-law-of-cooling/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Newton's cooling model gives exponential relaxation toward ambient temperature if heat transfer coefficient, heat capacity and exposed area are approximately constant. It can describe warming as well as cooling.",
+  "mechanism": [
+    "Heat transfer is approximately proportional to the temperature difference.",
+    "A lumped heat capacity converts net heat transfer into temperature change, leading to first-order exponential decay."
+  ],
+  "examples": [
+    {
+      "title": "Cooling mug",
+      "description": "An initially 80 °C object at ambient 20 °C with time constant 10 min reaches about 42.1 °C after 10 min in the ideal model."
+    },
+    {
+      "title": "Half difference",
+      "description": "With the same time constant, excess temperature halves after τ ln2≈6.93 min, independent of the starting difference."
+    }
+  ],
+  "limitations": [
+    "Large internal gradients, evaporation, radiation and variable convection can invalidate a constant time constant.",
+    "Ambient temperature and object heat capacity may change during the process."
+  ],
+  "applications": [
+    "Fit measured cooling curves and estimate equilibration times in lumped systems."
+  ],
+  "questions": [
+    "Why does the model approach ambient temperature asymptotically rather than reach it at a finite time?"
+  ],
+  "formula": {
+    "notation": "T(t)=T_a+(T₀−T_a)e^(−t/τ)",
+    "description": "Constant ambient temperature and thermal time constant τ."
+  },
+  "visualizationId": "physics-newtons-law-of-cooling"
 }

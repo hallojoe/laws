@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A liquid's surface behaves like a stretched elastic skin, pulling itself to the smallest possible area.",
+  "statement": "A fluid interface has an energy cost per unit area, which produces a tensile force per unit length along the interface.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-50e2a960eb0041e2",
-    "src-b5419e03ec23bef1"
+    "src-b5419e03ec23bef1",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/surface-tension/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Molecular interactions make a liquid interface energetically distinct from its bulk. At fixed volume, unconstrained droplets tend toward shapes with lower interfacial energy; curvature creates a pressure difference across the interface.",
+  "mechanism": [
+    "Interfacial free energy increases with area if surface tension is constant.",
+    "Curved interfaces balance tension with pressure, while wetting and gravity determine the overall shape."
+  ],
+  "examples": [
+    {
+      "title": "Water droplet",
+      "description": "At radius 1 mm and γ=0.072 N/m, the Young–Laplace pressure jump across a spherical water–air interface is 144 Pa."
+    },
+    {
+      "title": "Film force",
+      "description": "A 5 cm straight boundary of a single interface with γ=0.072 N/m experiences a surface tension force of 3.6 mN along that surface direction; a two-sided film doubles it."
+    }
+  ],
+  "limitations": [
+    "Surfactants, temperature and composition can change tension or drive surface flows.",
+    "Gravity, contact angle and constraints can prevent a minimum-area sphere; surface tension is not literally an elastic membrane."
+  ],
+  "applications": [
+    "Estimate droplet pressures and analyze wetting and capillary effects."
+  ],
+  "questions": [
+    "Why does a smaller spherical droplet need a larger internal pressure excess?"
+  ],
+  "formula": {
+    "notation": "Δp = γ(1/R₁+1/R₂)",
+    "description": "Young–Laplace relation with signed principal curvatures; for a sphere Δp=2γ/r."
+  },
+  "visualizationId": "physics-surface-tension"
 }

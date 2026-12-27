@@ -6,13 +6,13 @@
     "The cat paradox",
     "Schrodinger's cat"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "paradox",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "A cat in a sealed box, its fate tied to a quantum event, is somehow both alive and dead until observed.",
+  "statement": "Schrödinger's cat is a thought experiment exposing the tension between coherent quantum superpositions and definite macroscopic observations.",
   "origin": {
     "year": 1935,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-7daec91ee9ca2b20",
-    "src-f91732f81f871d72"
+    "src-f91732f81f871d72",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/schrodingers-cat/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The scenario links a microscopic quantum event to distinguishable macroscopic outcomes. A unitary description can produce an entangled superposition of system and apparatus; the thought experiment highlights questions about measurement, records and the emergence of classical behavior.",
+  "mechanism": [
+    "Interaction correlates microscopic alternatives with macroscopic pointer states.",
+    "Environmental entanglement suppresses observable interference in the reduced subsystem, a process called decoherence."
+  ],
+  "examples": [
+    {
+      "title": "Two-state model",
+      "description": "An ideal microscopic state with equal amplitudes can become correlated with two distinguishable pointer records, each with Born-rule probability one half on measurement."
+    },
+    {
+      "title": "Decoherence",
+      "description": "If environmental records of the alternatives become effectively orthogonal, interference between pointer alternatives is inaccessible to measurements of the pointer alone."
+    }
+  ],
+  "limitations": [
+    "Different interpretations account for single outcomes differently; decoherence alone is not a universally agreed solution to the measurement problem.",
+    "The thought experiment is not a recommendation to use animals or a claim that observation requires human consciousness."
+  ],
+  "applications": [
+    "Explore measurement, entanglement and the distinction between coherent superposition and classical mixtures."
+  ],
+  "questions": [
+    "What information would distinguish a coherent superposition from an incoherent mixture?"
+  ],
+  "formula": {
+    "notation": "ψ = α ket(0,A) + β ket(1,B)",
+    "description": "Ideal entangled state with normalized amplitudes and distinguishable apparatus records."
+  },
+  "visualizationId": "physics-schrodingers-cat"
 }

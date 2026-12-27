@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A supercurrent of Cooper pairs can tunnel between two superconductors separated by a thin barrier, even with zero applied voltage.",
+  "statement": "A coherent phase difference between two superconductors separated by a weak link can drive a supercurrent, with a constant voltage producing phase evolution at a precisely related frequency.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-61e27c1c6f7c1822",
-    "src-0ae1e2102bc73ede"
+    "src-0ae1e2102bc73ede",
+    "src-eb4ca8d4a7b88022",
+    "src-fc26d33570c0a843"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-josephson-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A Josephson junction couples the quantum phases of superconducting condensates. In a simple tunnel junction, the current depends sinusoidally on phase difference; under a voltage, that phase evolves according to the Josephson relation.",
+  "mechanism": [
+    "Coherent Cooper-pair transfer depends on the condensate phase difference.",
+    "A voltage changes relative phase at rate 2eV/ℏ, giving an oscillating supercurrent for constant voltage."
+  ],
+  "examples": [
+    {
+      "title": "DC junction",
+      "description": "With critical current 10 µA and phase difference π/6, the ideal supercurrent is 5 µA at zero constant voltage."
+    },
+    {
+      "title": "AC frequency",
+      "description": "A constant voltage of 1 µV corresponds to Josephson frequency about 483.6 MHz, based on the exact SI ratio 2e/h."
+    }
+  ],
+  "limitations": [
+    "Real junctions have capacitance, quasiparticle current, noise and potentially nonsinusoidal current–phase relations.",
+    "The ideal phase relations do not alone predict switching, heating or circuit stability."
+  ],
+  "applications": [
+    "Relate voltage and frequency in junction physics and superconducting circuit models."
+  ],
+  "questions": [
+    "Why can a nonzero supercurrent exist with zero voltage across a Josephson junction?"
+  ],
+  "formula": {
+    "notation": "I_s=I_c sinφ; f=2eV/h",
+    "description": "Ideal sinusoidal current–phase relation and magnitude of frequency at constant voltage (use abs(V) for frequency)."
+  },
+  "visualizationId": "physics-the-josephson-effect"
 }

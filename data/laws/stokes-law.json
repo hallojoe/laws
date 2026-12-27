@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Drag on a tiny sphere creeping through a viscous fluid grows in proportion to its speed.",
+  "statement": "For a rigid sphere moving slowly through a Newtonian fluid at very low Reynolds number, the drag force is proportional to viscosity, radius and relative speed.",
   "origin": {
     "year": 1851,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3185a1c7dc3bbf11",
     "src-aa2453d8db3a5766",
-    "src-66efee948a1b646e"
+    "src-66efee948a1b646e",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/stokes-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In creeping flow around a sphere, viscous resistance dominates inertial effects. The exact ideal Stokes solution yields a linear drag coefficient, useful for small settling particles and diffusion mobility.",
+  "mechanism": [
+    "Viscous stresses act over the spherical boundary and surrounding fluid.",
+    "Neglecting fluid inertia reduces the governing equations to linear creeping-flow equations."
+  ],
+  "examples": [
+    {
+      "title": "Small sphere",
+      "description": "A sphere of radius 10 µm moving at 1 mm/s in water with μ=0.001 Pa·s experiences ideal drag about 1.88×10⁻¹⁰ N; Reynolds number based on diameter is about 0.02."
+    },
+    {
+      "title": "Viscosity comparison",
+      "description": "Doubling viscosity at fixed radius and relative speed doubles viscous drag while reducing Reynolds number."
+    }
+  ],
+  "limitations": [
+    "Requires low particle Reynolds number, no-slip boundary and sufficiently distant boundaries.",
+    "Non-Newtonian media, rarefied gas effects and neighboring particles can modify the drag."
+  ],
+  "applications": [
+    "Estimate drag and settling in microfluidic or fine-particle contexts."
+  ],
+  "questions": [
+    "Why does the same linear drag law fail for a ball moving quickly through air?"
+  ],
+  "formula": {
+    "notation": "F_d = 6πμrv",
+    "description": "Drag magnitude for an isolated rigid sphere in creeping continuum flow."
+  },
+  "visualizationId": "physics-stokes-law"
 }

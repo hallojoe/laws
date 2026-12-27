@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A charged particle's quantum phase is altered by an electromagnetic potential even in a region where both the magnetic and electric fields are exactly zero.",
+  "statement": "A charged quantum particle's relative interference phase can depend on electromagnetic flux enclosed by alternative paths even when the magnetic field vanishes along those paths.",
   "origin": {
     "year": 1959,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f435cf8feb8f9249",
-    "src-752fae30d2077ca6"
+    "src-752fae30d2077ca6",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-aharonov-bohm-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The magnetic Aharonov–Bohm effect illustrates the gauge-invariant role of electromagnetic potentials in quantum interference. An inaccessible magnetic flux can change the relative phase accumulated on paths surrounding it, shifting an interference pattern.",
+  "mechanism": [
+    "Minimal electromagnetic coupling modifies path phase by the vector-potential line integral.",
+    "The difference around a closed path is proportional to enclosed magnetic flux; gauge-dependent individual phases cancel in the difference."
+  ],
+  "examples": [
+    {
+      "title": "Electron interferometer",
+      "description": "A flux increase of h/e≈4.14×10⁻¹⁵ Wb changes an electron's phase difference in magnitude by 2π, restoring the ideal interference pattern."
+    },
+    {
+      "title": "Half flux quantum",
+      "description": "Threading half that flux produces a phase shift of magnitude π, exchanging ideal interference maxima and minima at fixed detection positions."
+    }
+  ],
+  "limitations": [
+    "No classical magnetic force need act along the ideal paths; field leakage and coherence must be controlled experimentally.",
+    "The observable is a gauge-invariant relative phase, not an absolute local vector potential measurement."
+  ],
+  "applications": [
+    "Explore phase-sensitive interference and geometric effects in mesoscopic quantum systems."
+  ],
+  "questions": [
+    "Why is the phase periodic in enclosed flux despite a continuous change of flux?"
+  ],
+  "formula": {
+    "notation": "Δφ = qΦ_B/ℏ",
+    "description": "Signed relative magnetic phase for oriented paths encircling flux."
+  },
+  "visualizationId": "physics-the-aharonov-bohm-effect"
 }

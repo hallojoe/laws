@@ -6,13 +6,13 @@
     "Navier-Stokes",
     "The equations of fluid motion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "law",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "A set of equations describes how every viscous fluid flows, yet proving they always behave remains unsolved.",
+  "statement": "The Navier–Stokes equations express momentum conservation for viscous continua; in the incompressible Newtonian constant-property case they couple velocity and pressure with inertial, viscous and body-force terms.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-navier-stokes-equations/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Fluid velocities evolve through advection, pressure gradients, viscosity and external forcing. The incompressibility constraint enforces volume conservation; solving the equations requires appropriate initial and boundary conditions, often numerically.",
+  "mechanism": [
+    "Momentum transport by fluid motion is nonlinear through u·∇u.",
+    "Pressure enforces incompressible mass conservation, while viscous diffusion smooths velocity gradients."
+  ],
+  "examples": [
+    {
+      "title": "Shear diffusion",
+      "description": "For a periodic velocity field u_x=A sin(ky) with no forcing and kinematic viscosity ν, amplitude decays as e^(−νk²t) in an exact incompressible special case."
+    },
+    {
+      "title": "Pipe flow",
+      "description": "When steady laminar fully developed conditions suppress advection, the equations yield the parabolic Hagen–Poiseuille velocity profile."
+    }
+  ],
+  "limitations": [
+    "Different constitutive laws and compressibility require other forms; the continuum assumption may break down.",
+    "An elementary solution or a numerical simulation does not establish general three-dimensional existence and smoothness; see the separately maintained Mathematics entry for dated status."
+  ],
+  "applications": [
+    "Model continuum flows, test numerical schemes against exact special solutions and compare relevant dimensionless scales."
+  ],
+  "questions": [
+    "Which term introduces nonlinearity, and why is an exact shear solution not a general regularity proof?"
+  ],
+  "formula": {
+    "notation": "∂u/∂t+(u·∇)u=−∇p/ρ+ν∇²u+f; ∇·u=0",
+    "description": "Incompressible constant-density Newtonian equations, f acceleration from body forces."
+  },
+  "visualizationId": "physics-the-navier-stokes-equations"
 }

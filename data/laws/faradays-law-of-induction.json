@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A changing magnetic field through a loop induces a voltage in it.",
+  "statement": "Changing magnetic flux through a circuit induces an electromotive force equal to the negative time rate of change of linked flux.",
   "origin": {
     "year": 1831,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-c65219f6610ea7b0",
     "src-f235fe5b16ca34b5",
-    "src-618c567f317b824d"
+    "src-618c567f317b824d",
+    "src-24dce3b968d7c75d",
+    "src-77aad3c4205849ad"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/faradays-law-of-induction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Induction connects time-varying fields and motion with electrical energy conversion. Flux depends on field, area and orientation, and the negative sign corresponds to the response that opposes the change under the chosen orientation.",
+  "mechanism": [
+    "Time-varying magnetic fields create circulating electric fields.",
+    "For a moving closed conducting loop, motional and transformer contributions can be expressed through change in linked flux."
+  ],
+  "examples": [
+    {
+      "title": "Coil example",
+      "description": "A 100-turn coil experiences a flux decrease of 0.002 Wb per turn over 0.1 s, giving an average emf magnitude of 2 V."
+    },
+    {
+      "title": "Rotating loop",
+      "description": "A loop turning in a uniform magnetic field has periodically changing flux and sinusoidal emf for constant angular speed."
+    }
+  ],
+  "limitations": [
+    "Flux change is a rate, not flux magnitude; the circuit need not conduct current for emf to be defined.",
+    "Real coils include resistance, inductance, nonuniform fields and mechanical coupling."
+  ],
+  "applications": [
+    "Predict induced voltages in generators, pickups and transformers under stated assumptions."
+  ],
+  "questions": [
+    "At which part of a flux-versus-time curve is the induced emf largest?"
+  ],
+  "formula": {
+    "notation": "ε = −N dΦ_B/dt",
+    "description": "For N turns with equal flux linkage; sign follows orientation and Lenz's law."
+  },
+  "visualizationId": "physics-faradays-law-of-induction"
 }

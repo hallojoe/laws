@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Where two fluids slide past each other at different speeds, the boundary curls into breaking waves.",
+  "statement": "Velocity shear across an interface or within a fluid can amplify perturbations into interfacial waves and vortical structures.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kelvin-helmholtz-instability/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kelvin–Helmholtz instability involves transfer of energy from relative flow into growing disturbances. Shear can destabilize a density interface, while gravity, surface tension, viscosity and finite shear-layer thickness modify which modes grow.",
+  "mechanism": [
+    "A displaced interface perturbs pressure and momentum exchange between adjacent flows.",
+    "Under suitable conditions, shear-driven growth exceeds stabilizing effects and nonlinear roll-up develops."
+  ],
+  "examples": [
+    {
+      "title": "Ideal interface",
+      "description": "For equal-density inviscid fluids with no tension or gravity, a vortex sheet with velocity difference 2 m/s and wavelength 1 m has linear growth rate π×2≈6.28 s⁻¹."
+    },
+    {
+      "title": "Atmosphere",
+      "description": "Wind shear between layers can create characteristic billow clouds; stable stratification can suppress growth unless shear is sufficient."
+    }
+  ],
+  "limitations": [
+    "The ideal vortex-sheet growth rate exaggerates short wavelengths; real shear thickness and dissipation provide cutoffs.",
+    "Stratification, surface tension, compressibility and boundaries change stability criteria."
+  ],
+  "applications": [
+    "Analyze shear-layer instability and interpret atmospheric or laboratory flow patterns."
+  ],
+  "questions": [
+    "Why is velocity difference alone insufficient to predict whether a stratified interface will become unstable?"
+  ],
+  "formula": {
+    "notation": "γ = k abs(U₁−U₂)/2",
+    "description": "Linear growth rate for equal-density ideal inviscid vortex sheet with no gravity or surface tension."
+  },
+  "visualizationId": "physics-the-kelvin-helmholtz-instability"
 }

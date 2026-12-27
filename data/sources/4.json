@@ -210,6 +210,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-42941fa2cc090c30",
+    "citation": "Royal Swedish Academy of Sciences (2022). Nobel Prize in Physics 2022 popular information. Entanglement and experimental tests of Bell inequalities.",
+    "url": "https://www.nobelprize.org/uploads/2022/10/popular-physicsprize2022-3.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-429ae9e991762d43",
     "citation": "Tversky & Kahneman, \"Availability: A heuristic for judging frequency and probability,\" Cognitive Psychology 5(2):207-232 (1973).",
     "url": "https://www.sciencedirect.com/science/article/abs/pii/0010028573900339",
@@ -742,6 +749,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-4920944b6e1489c6",
+    "citation": "Luo, Z. et al. (2026). Experimental demonstration of the timelike Unruh effect with a trapped-ion system. Physical Review Letters, accepted 6 October 2026. Stationary time-dependent detector analogue; distinguishes this response from direct uniform-acceleration observation.",
+    "url": "https://journals.aps.org/prl/accepted/10.1103/fckc-3kbv",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-496f9ecec037d2ec",
     "citation": "French, Bryant & Bryant, 'Pattern regulation in epimorphic fields,' Science 193:969-981 (1976). — the polar coordinate model explaining mirror-symmetric supernumerary limbs.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/948762/",
@@ -985,6 +999,13 @@
     "url": "https://en.wikipedia.org/wiki/Ben_Franklin_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-4caf0c6d32e6345f",
+    "citation": "Kondo, J. (1964). Resistance Minimum in Dilute Magnetic Alloys. Progress of Theoretical Physics 32(1), 37–49. Perturbative exchange-scattering logarithmic resistivity.",
+    "url": "https://academic.oup.com/ptp/article-pdf/32/1/37/5193092/32-1-37.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-4cbcc402a378ded0",

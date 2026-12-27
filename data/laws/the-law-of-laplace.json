@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "In a pressurised sphere or tube, wall tension rises with the radius.",
+  "statement": "For a thin curved interface or membrane, pressure difference is related to tension per unit length and principal curvatures.",
   "origin": {
     "year": 1806,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-laplace/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Young–Laplace balance expresses how curvature converts tension into a pressure jump. A thin pressurized spherical membrane has two equal curvatures, whereas an ideal cylindrical membrane has one; stress calculations must distinguish surface tension from material stress.",
+  "mechanism": [
+    "Tensile forces along a curved surface have inward normal components.",
+    "Balancing normal forces with pressure gives curvature-dependent pressure difference."
+  ],
+  "examples": [
+    {
+      "title": "Spherical interface",
+      "description": "A water droplet of radius 1 mm and surface tension 0.072 N/m has pressure difference 144 Pa; at radius 2 mm the difference halves."
+    },
+    {
+      "title": "Thin cylindrical membrane",
+      "description": "A cylinder of radius 0.05 m under 10 kPa gauge pressure requires hoop tension per unit axial length T=pr=500 N/m in an ideal membrane model."
+    }
+  ],
+  "limitations": [
+    "A soap film has two interfaces, and thick or anisotropic walls require a stress analysis rather than a simple tension law.",
+    "Biological structures and inflatable materials can have radius-dependent tension, nonlinear elasticity and external constraints."
+  ],
+  "applications": [
+    "Relate shape, pressure and tension while specifying membrane geometry and units."
+  ],
+  "questions": [
+    "Why do cylindrical and spherical membranes with the same radius and pressure require different tensions?"
+  ],
+  "formula": {
+    "notation": "Δp = T(1/R₁+1/R₂)",
+    "description": "Uniform isotropic membrane tension T; spherical Δp=2T/r, cylindrical Δp=T/r."
+  },
+  "visualizationId": "physics-the-law-of-laplace"
 }

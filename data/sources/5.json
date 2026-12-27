@@ -287,6 +287,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-54555244e5896ed8",
+    "citation": "OpenStax. University Physics Volume 1, Chapter 5 Summary. Newton's laws of motion and inertial forces.",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/5-summary",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-545a7e6e5cd7bed0",
     "citation": "\"Poe's Law.\" Know Your Meme. — the 11 August 2005 thread, the original wording, and the corollary and paradox.",
     "url": "https://knowyourmeme.com/memes/poes-law",
@@ -1006,6 +1013,13 @@
     "url": "https://en.wikipedia.org/wiki/Two_New_Sciences",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-5f07ef0915123eae",
+    "citation": "Lever, J. H. et al. Evidence that abrasion can govern snow kinetic friction. Journal of Glaciology. Section 4.2 discusses Archard contact model and empirical wear coefficient.",
+    "url": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/evidence-that-abrasion-can-govern-snow-kinetic-friction/422BB7D46CE00CFE99C584D32B596CC2",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-5f17737e08c538b0",

@@ -924,6 +924,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-fc26d33570c0a843",
+    "citation": "NIST. CODATA value of the Josephson constant (2e/h): exact relation in the SI.",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?kjos%7Csearch_for=elecmag_in",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-fc283b68d033a302",
     "citation": "Foucault pendulum, Wikipedia. — Léon Foucault's 1851 demonstration at the Paris Observatory and the Panthéon, the swing plane rotating relative to the ground as the Earth turns beneath it, the sine-of-latitude rate, the roughly 32-hour Paris period, and the Coriolis-force description.",
     "url": "https://en.wikipedia.org/wiki/Foucault_pendulum",

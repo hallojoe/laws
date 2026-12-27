@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "No physical theory based on local hidden variables can reproduce all the statistical predictions of quantum mechanics.",
+  "statement": "Correlations allowed by quantum mechanics can violate bounds satisfied by locally causal hidden-variable models with independent measurement settings.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-c80d97cacce24be8",
     "src-4b8a3634372af58e",
-    "src-7fdff876fb8c0eec"
+    "src-7fdff876fb8c0eec",
+    "src-42941fa2cc090c30"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bells-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bell's theorem converts assumptions about local causation and statistically independent measurement choices into inequalities on observed correlations. Entangled systems can exceed those bounds, and carefully controlled experiments have found violations consistent with quantum predictions.",
+  "mechanism": [
+    "Local hidden-variable outcomes factor conditionally on a shared state and each local setting.",
+    "Quantum entangled states can produce correlations that do not admit such a factorization under measurement independence."
+  ],
+  "examples": [
+    {
+      "title": "CHSH bound",
+      "description": "For ±1 outcomes with two settings per party, a locally causal model under the standard assumptions obeys absolute CHSH value at most 2."
+    },
+    {
+      "title": "Singlet correlations",
+      "description": "For a spin singlet and optimal coplanar analyzer settings, the quantum prediction reaches 2√2≈2.828; experimental estimates involve uncertainty and imperfections."
+    }
+  ],
+  "limitations": [
+    "The theorem excludes a specified class of models, not every possible hidden-variable interpretation.",
+    "Bell violations do not enable controllable faster-than-light signaling; experiments must address sampling, locality and setting assumptions."
+  ],
+  "applications": [
+    "Use Bell tests to distinguish locally causal models and characterize entanglement resources."
+  ],
+  "questions": [
+    "Which assumptions besides the observed outcome correlations are used to derive a CHSH inequality?"
+  ],
+  "formula": {
+    "notation": "S = E(a,b)+E(a,b′)+E(a′,b)−E(a′,b′); abs(S) ≤ 2",
+    "description": "CHSH local bound under the standard assumptions; the quantum bound is 2√2."
+  },
+  "visualizationId": "physics-bells-theorem"
 }

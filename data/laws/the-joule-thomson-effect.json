@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Let a real gas expand through a valve without adding heat, and most gases cool.",
+  "statement": "A real fluid can cool or warm during a steady throttling process at approximately constant enthalpy, with the sign determined by its state-dependent Joule–Thomson coefficient.",
   "origin": {
     "year": 1852,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-253fcc62516a78a0",
-    "src-654bc2ab12d8aa89"
+    "src-654bc2ab12d8aa89",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-joule-thomson-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A throttling valve converts flow through a pressure drop without extracting shaft work. In the ideal steady adiabatic approximation with negligible kinetic and potential energy changes, specific enthalpy is constant; nonideal molecular interactions make temperature respond to pressure.",
+  "mechanism": [
+    "Steady-flow energy accounting gives h_in≈h_out for a throttle under the stated assumptions.",
+    "The derivative μ_JT=(∂T/∂p)_h determines the local temperature response to pressure change."
+  ],
+  "examples": [
+    {
+      "title": "Cooling example",
+      "description": "For an illustrative constant μ_JT=0.25 K/bar and pressure change −10 bar, the predicted temperature change is −2.5 K."
+    },
+    {
+      "title": "Warming regime",
+      "description": "If μ_JT=−0.10 K/bar at the chosen state, the same pressure reduction yields a local approximation of +1 K instead, showing that cooling is not universal."
+    }
+  ],
+  "limitations": [
+    "The coefficient varies with gas, temperature and pressure; large pressure drops require real-fluid enthalpy tables or equations of state.",
+    "An ideal gas has zero Joule–Thomson temperature change; free expansion and turbine expansion are different processes."
+  ],
+  "applications": [
+    "Interpret real-fluid throttling and the importance of inversion conditions in refrigeration."
+  ],
+  "questions": [
+    "Why does a pressure drop alone not guarantee cooling?"
+  ],
+  "formula": {
+    "notation": "μ_JT=(∂T/∂p)_h; ΔT≈μ_JTΔp",
+    "description": "Local constant-enthalpy derivative and small-pressure-change approximation."
+  },
+  "visualizationId": "physics-the-joule-thomson-effect"
 }

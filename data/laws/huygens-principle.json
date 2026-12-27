@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Every point on a wavefront is itself the source of a new wavelet.",
+  "statement": "A propagating wavefront can be constructed as the envelope of secondary wavelets emitted from points of an earlier wavefront.",
   "origin": {
     "year": 1690,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6cb57b9c6cea074e",
-    "src-343dffd37e537be9"
+    "src-343dffd37e537be9",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/huygens-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Huygens' construction offers a geometric way to reason about propagation and refraction. Its wavelet picture is extended by Huygens–Fresnel interference contributions to account for diffraction and amplitudes.",
+  "mechanism": [
+    "Each point on a wavefront acts mathematically as a local source of secondary waves.",
+    "The forward envelope in a uniform medium gives the next wavefront; phase-weighted superposition addresses interference."
+  ],
+  "examples": [
+    {
+      "title": "Plane wave",
+      "description": "In a homogeneous medium, wavelets of equal radius emitted from a flat front have a new parallel envelope displaced by speed times elapsed time."
+    },
+    {
+      "title": "Refraction",
+      "description": "When one portion of a front enters a slower medium before another, its shorter advance rotates the envelope, consistent with the direction given by Snell's law."
+    }
+  ],
+  "limitations": [
+    "The elementary envelope alone does not determine intensity or phase accurately in diffraction.",
+    "The form of wave propagation depends on geometry, dimensionality, dispersion and boundary conditions."
+  ],
+  "applications": [
+    "Construct ray directions and introduce wavefront methods before detailed diffraction analysis."
+  ],
+  "questions": [
+    "Why does a wavefront rotate as it enters a slower material obliquely?"
+  ],
+  "formula": {
+    "notation": "r = vΔt",
+    "description": "Radius of a secondary wavelet in a homogeneous isotropic nondispersive medium after elapsed time Δt."
+  },
+  "visualizationId": "physics-huygens-principle"
 }

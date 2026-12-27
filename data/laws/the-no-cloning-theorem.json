@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "An arbitrary unknown quantum state cannot be copied exactly, because the linearity of quantum mechanics forbids any universal cloning device.",
+  "statement": "No physical quantum operation can perfectly copy every arbitrary unknown pure quantum state into an independent blank system.",
   "origin": {
     "year": 1982,
     "yearPrecision": "reported",
@@ -17,8 +17,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -43,7 +43,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-no-cloning-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Universal perfect cloning is incompatible with preserving quantum-state inner products and with linear evolution. A device can copy a specified set of mutually orthogonal states, but cannot apply the same exact cloning map to arbitrary nonorthogonal states.",
+  "mechanism": [
+    "Unitary evolution of system, blank and auxiliaries preserves inner products.",
+    "Hypothetical cloning maps an input overlap s to a squared output-state overlap s², which cannot preserve intermediate overlap magnitudes."
+  ],
+  "examples": [
+    {
+      "title": "Orthogonal inputs",
+      "description": "A controlled-NOT with a target initialized to zero copies the computational basis values 0 and 1, demonstrating that copying known orthogonal alternatives is allowed."
+    },
+    {
+      "title": "Superposition example",
+      "description": "Applying that same operation to an equal superposition on the first qubit yields an entangled state, not two independent equal-superposition copies."
+    }
+  ],
+  "limitations": [
+    "Approximate cloning and probabilistic exact cloning of restricted known sets are not forbidden in the same way.",
+    "Classical descriptions and known-state preparation can be duplicated; the restriction concerns unknown quantum states under one universal operation."
+  ],
+  "applications": [
+    "Understand why quantum information processing differs from ordinary classical data copying."
+  ],
+  "questions": [
+    "Which property of nonorthogonal state pairs prevents a universal exact clone operation?"
+  ],
+  "formula": {
+    "notation": "abs(⟨ψ,φ⟩) = abs(⟨ψ,φ⟩)²",
+    "description": "Necessary inner-product magnitude condition for ideal pure-state cloning (only 0 or 1 satisfies it)."
+  },
+  "visualizationId": "physics-the-no-cloning-theorem"
 }

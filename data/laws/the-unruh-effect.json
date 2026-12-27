@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The Unruh effect predicts that a uniformly accelerating observer in vacuum perceives a thermal bath of particles at a temperature set by their acceleration.",
+  "statement": "Quantum field theory predicts that an ideal uniformly accelerated detector in the Minkowski vacuum has a thermal response at a temperature proportional to proper acceleration.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -23,12 +23,14 @@
   },
   "evidence": {
     "type": "unknown",
-    "status": "unreviewed",
+    "status": "unverified",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-af221037282c8161",
-    "src-f4455b8faf7d8b81"
+    "src-f4455b8faf7d8b81",
+    "src-eb4ca8d4a7b88022",
+    "src-4920944b6e1489c6"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-unruh-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The concept of particles and detector responses depends on motion in quantum field theory. An eternally or sufficiently uniformly accelerated detector samples vacuum correlations differently from an inertial detector, giving the Unruh temperature in the idealized case.",
+  "mechanism": [
+    "Uniform acceleration defines a noninertial trajectory and Rindler-time description.",
+    "Quantum field correlations along that trajectory satisfy a thermal response relation under ideal assumptions."
+  ],
+  "examples": [
+    {
+      "title": "Earth-scale acceleration",
+      "description": "At 9.81 m/s², predicted temperature is about 4×10⁻²⁰ K, far too small for ordinary thermometry."
+    },
+    {
+      "title": "Extreme theoretical scale",
+      "description": "At 10²⁰ m/s², predicted Unruh temperature is about 0.405 K, illustrating the enormous proper accelerations needed for appreciable temperature."
+    }
+  ],
+  "limitations": [
+    "Direct unambiguous observation of the ideal uniform-acceleration effect remains challenging. A 2026 trapped-ion study demonstrates a related timelike detector response, not direct detection with the enormous uniform proper acceleration of this model.",
+    "Finite acceleration durations, detector coupling and nonuniform motion change response; this is not ordinary heating by motion."
+  ],
+  "applications": [
+    "Explore observer-dependent quantum detector response and links to horizon thermodynamics."
+  ],
+  "questions": [
+    "Why is even very strong everyday acceleration predicted to generate negligible Unruh temperature?"
+  ],
+  "formula": {
+    "notation": "T_U = ℏa/(2πck_B)",
+    "description": "Ideal Unruh temperature for uniform proper acceleration a."
+  },
+  "visualizationId": "physics-the-unruh-effect"
 }

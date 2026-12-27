@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The hotter a body, the shorter the wavelength at which it glows most brightly.",
+  "statement": "The wavelength at which ideal blackbody spectral radiance per unit wavelength is maximal is inversely proportional to absolute temperature.",
   "origin": {
     "year": 1893,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a6eea80409aafe56",
     "src-aa06275482d6d68a",
-    "src-c58478eefff9eaf8"
+    "src-c58478eefff9eaf8",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wiens-displacement-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wien displacement follows by finding the maximum of Planck's wavelength spectrum. As temperature increases, the wavelength-density peak moves toward shorter wavelengths, while the entire emission distribution increases and extends across many wavelengths.",
+  "mechanism": [
+    "Planck's wavelength spectrum depends on the dimensionless ratio hc/(λk_BT).",
+    "The maximization condition fixes λT at a constant for the per-wavelength representation."
+  ],
+  "examples": [
+    {
+      "title": "Thermal body",
+      "description": "At 300 K, wavelength peak is about 9.66 µm; at 600 K it shifts to 4.83 µm."
+    },
+    {
+      "title": "Stellar illustration",
+      "description": "An ideal blackbody at 5,800 K peaks near 0.50 µm in visible light, while a cooler 3,000 K blackbody peaks near 0.97 µm."
+    }
+  ],
+  "limitations": [
+    "Real objects have spectral emissivity and line features that may shift or obscure maxima.",
+    "The peak per unit frequency is different from the converted wavelength peak; the law does not say all emitted light is at the peak."
+  ],
+  "applications": [
+    "Relate temperature to characteristic thermal-emission bands and choose appropriate spectral measurements."
+  ],
+  "questions": [
+    "Why does converting the maximum wavelength to frequency not give the maximum of B_ν?"
+  ],
+  "formula": {
+    "notation": "λ_max T ≈ 2.8978×10⁻³ m·K",
+    "description": "Wavelength maximum of ideal Planck spectral radiance per wavelength."
+  },
+  "visualizationId": "physics-wiens-displacement-law"
 }

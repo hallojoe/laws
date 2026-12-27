@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A wave's pitch or colour shifts up as its source approaches and down as it recedes.",
+  "statement": "Relative motion of source and observer changes the frequency of waves measured by the observer, with the relation depending on wave type and reference frame.",
   "origin": {
     "year": 1842,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3fd3753a633c9978",
-    "src-5dea1cfa93a7c524"
+    "src-5dea1cfa93a7c524",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-doppler-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For sound in a stationary medium, source motion changes spacing between wavefronts and observer motion changes encounter rate. Light has no material medium and follows a relativistic Doppler relation; wavelength and frequency shifts encode relative motion.",
+  "mechanism": [
+    "Moving emitters change wavefront spacing relative to the propagation medium.",
+    "Moving receivers sample arriving phase at altered intervals; for light use Lorentz transformations."
+  ],
+  "examples": [
+    {
+      "title": "Sound source",
+      "description": "A 500 Hz source approaching a stationary observer at 20 m/s in still air with sound speed 343 m/s is heard at about 531 Hz, neglecting other effects."
+    },
+    {
+      "title": "Light receding",
+      "description": "A source receding directly at 0.1c has received frequency about 0.9045 of emitted frequency in special relativity; its spectral lines are redshifted."
+    }
+  ],
+  "limitations": [
+    "Source and observer motion are not interchangeable for waves propagating in a medium; wind and geometry matter.",
+    "Near-sonic sources and shocks exceed the simple steady subsonic sound model; cosmological redshift has broader interpretations."
+  ],
+  "applications": [
+    "Infer motion using frequency shifts with the correct wave and geometry model."
+  ],
+  "questions": [
+    "Why do sound and light require different Doppler formulas?"
+  ],
+  "formula": {
+    "notation": "f_obs=f_s(c_s+v_o)/(c_s−v_s)",
+    "description": "Classical sound for velocities defined positive toward each other along the line of sight."
+  },
+  "visualizationId": "physics-the-doppler-effect"
 }

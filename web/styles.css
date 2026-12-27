@@ -451,3 +451,8 @@ h1+p,h2+p,h3+p{margin-top:12px}
 .math-diagram figure{overflow:hidden}
 .math-diagram canvas{height:auto;aspect-ratio:48/25;border-radius:6px;min-height:0}
 .math-diagram figcaption{font-size:.875rem;line-height:1.55;color:var(--muted);padding:10px 2px 0}
+
+/* Physics supplementary diagrams use a shared geometrical canvas frame. */
+.physics-diagram figure { margin: 0; min-width: 0; }
+.physics-diagram canvas { display: block; width: 100%; height: auto; aspect-ratio: 480 / 250; min-height: 180px; border-radius: 12px; }
+.physics-diagram figcaption { margin-top: .6rem; color: var(--muted); font-size: .86rem; line-height: 1.5; }

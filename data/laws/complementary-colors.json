@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Opposite each other on the colour wheel, complements cancel to grey and, side by side, intensify.",
+  "statement": "Two color stimuli are additive complements relative to a chosen white if suitable positive mixtures produce that white chromaticity.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-69c6e07c4483707a",
-    "src-3351d47cae9feb6a"
+    "src-3351d47cae9feb6a",
+    "src-93e5f68243e5b82f"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/complementary-colors/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Complementarity depends on the color model, white point and mixing rules. In a simple linear RGB system, red complements cyan, green complements magenta and blue complements yellow; pigment complements use different spectral absorption.",
+  "mechanism": [
+    "Additive primary contributions can balance to the chosen neutral stimulus.",
+    "Opponent-color perception and the selected white point affect language about complementary hues."
+  ],
+  "examples": [
+    {
+      "title": "RGB design",
+      "description": "Linear RGB red (1,0,0) plus cyan (0,1,1) equals the display's reference white (1,1,1), before any scaling or display limits."
+    },
+    {
+      "title": "Lighting",
+      "description": "An amber light and an appropriately chosen bluish light can combine near white even though their individual spectra differ; intensities must be adjusted."
+    }
+  ],
+  "limitations": [
+    "Complementarity is not a universal mapping independent of model, illuminant or observer.",
+    "Perceptual complement, additive complement and subtractive pigment complement are distinct ideas."
+  ],
+  "applications": [
+    "Select contrasting hues and reason about color balance in a specified color space."
+  ],
+  "questions": [
+    "What assumptions are needed before we can call red and cyan complementary?"
+  ],
+  "formula": {
+    "notation": "C_comp = W − C",
+    "description": "Componentwise complement for a bounded linear RGB stimulus C relative to a white vector W."
+  },
+  "visualizationId": "physics-complementary-colors"
 }

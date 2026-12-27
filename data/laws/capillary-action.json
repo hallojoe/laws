@@ -13,7 +13,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Liquid climbs a narrow tube on its own, drawn up by its attraction to the walls.",
+  "statement": "A liquid can rise or fall in a narrow tube because interfacial tension and wetting balance the hydrostatic pressure difference.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0c683b2a0e3d3294",
-    "src-e39bfda6027c22a0"
+    "src-e39bfda6027c22a0",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/capillary-action/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Curved liquid interfaces generate a pressure difference. Wetting liquids with contact angle below 90° tend to rise in a capillary, while nonwetting liquids can be depressed; smaller radii amplify the effect.",
+  "mechanism": [
+    "Surface tension produces a vertical force component along the wetted perimeter.",
+    "The equilibrium column adjusts until hydrostatic weight balances that vertical component."
+  ],
+  "examples": [
+    {
+      "title": "Water in glass",
+      "description": "With γ=0.072 N/m, contact angle 0°, radius 0.5 mm and density 1,000 kg/m³, the ideal rise is about 29.4 mm."
+    },
+    {
+      "title": "Nonwetting tube",
+      "description": "At contact angle 120°, cosθ=−0.5: the same radius and properties give a depression about 14.7 mm rather than a rise."
+    }
+  ],
+  "limitations": [
+    "Contact angle hysteresis and contamination affect predictions; real porous materials have distributed geometry.",
+    "The static cylindrical-tube relation does not determine absorption speed or flow resistance."
+  ],
+  "applications": [
+    "Estimate capillary rise in small tubes, porous material and microfluidic structures."
+  ],
+  "questions": [
+    "Why does decreasing the tube radius raise the equilibrium height yet possibly slow equilibration?"
+  ],
+  "formula": {
+    "notation": "h = 2γ cosθ/(ρgr)",
+    "description": "Static rise relative to reservoir in a uniform circular capillary with negligible gas density."
+  },
+  "visualizationId": "physics-capillary-action"
 }

@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "In a moving fluid, where the flow speeds up the pressure drops.",
+  "statement": "Along a streamline in steady incompressible inviscid flow, pressure, kinetic energy density and gravitational potential energy density sum to a constant.",
   "origin": {
     "year": 1738,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5c77027ce5f1b6ee",
-    "src-7fc5ed9c2b7fe706"
+    "src-7fc5ed9c2b7fe706",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/bernoullis-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bernoulli's equation is a mechanical energy balance per unit volume. Flow can speed up through a constriction as pressure falls, provided height and relevant losses are accounted for; speed alone does not determine pressure in every flow.",
+  "mechanism": [
+    "Steady fluid acceleration exchanges pressure work and kinetic energy.",
+    "Gravity contributes an elevation term; absent dissipation, mechanical energy along a streamline is conserved."
+  ],
+  "examples": [
+    {
+      "title": "Horizontal nozzle",
+      "description": "Water speeds from 2 to 4 m/s in ideal horizontal flow, giving a pressure drop of 6 kPa for density 1,000 kg/m³."
+    },
+    {
+      "title": "Reservoir outlet",
+      "description": "An outlet 5 m below a large free surface has ideal exit speed about 9.9 m/s if both exposed to atmospheric pressure."
+    }
+  ],
+  "limitations": [
+    "Viscosity, pumps, turbines and shocks require extended energy balances.",
+    "Comparing unrelated streamlines is not justified unless the constants agree; compressible gases need a different treatment."
+  ],
+  "applications": [
+    "Estimate ideal pressure and velocity changes in pipes and nozzles before accounting for losses."
+  ],
+  "questions": [
+    "When does increasing speed not imply a corresponding decrease in pressure?"
+  ],
+  "formula": {
+    "notation": "p + ½ρv² + ρgz = constant",
+    "description": "Mechanical energy density along a streamline with the specified ideal assumptions."
+  },
+  "visualizationId": "physics-bernoullis-principle"
 }

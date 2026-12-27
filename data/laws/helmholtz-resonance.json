@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Blow across a bottle and the air in its neck bounces on the air within like a spring.",
+  "statement": "Air in a narrow opening coupled to a cavity can oscillate at a resonance set principally by opening area, effective neck length and cavity volume.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-77974269cc85c34b",
-    "src-f4e8865f068a762d"
+    "src-f4e8865f068a762d",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/helmholtz-resonance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A cavity resonator behaves approximately like an acoustic mass on a spring. Air in the neck moves collectively, while compression and expansion of air in the cavity supplies restoring stiffness; geometry controls the resonant frequency.",
+  "mechanism": [
+    "The neck's air provides oscillating inertia.",
+    "Cavity air compressibility supplies an effective spring; losses broaden the resonance."
+  ],
+  "examples": [
+    {
+      "title": "Bottle example",
+      "description": "A 0.5 L cavity with neck area 2 cm², effective length 3 cm and sound speed 343 m/s has predicted resonance about 199 Hz."
+    },
+    {
+      "title": "Fill level",
+      "description": "Reducing air volume to 0.125 L with the same neck doubles the ideal resonant frequency to about 399 Hz."
+    }
+  ],
+  "limitations": [
+    "Neck end corrections contribute to effective length; complex openings and damping alter the result.",
+    "The lumped model requires cavity dimensions small relative to the acoustic wavelength."
+  ],
+  "applications": [
+    "Design acoustic resonators and interpret container tones."
+  ],
+  "questions": [
+    "Why does increasing the cavity air volume lower the resonance frequency?"
+  ],
+  "formula": {
+    "notation": "f = (c_s/(2π)) √(A/(VL_eff))",
+    "description": "Lumped Helmholtz mode for neck area A, volume V and effective neck length."
+  },
+  "visualizationId": "physics-helmholtz-resonance"
 }

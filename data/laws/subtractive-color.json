@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Pigments make colour by absorbing light, so mixing them all darkens toward black.",
+  "statement": "Colorants change reflected or transmitted light by preferentially absorbing parts of its spectrum, so ideal subtractive mixtures remove wavelength bands.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-963eff2ec7a91490",
-    "src-49faeea90b481993"
+    "src-49faeea90b481993",
+    "src-93e5f68243e5b82f"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/subtractive-color/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Unlike superimposed emitted light, layered filters and pigments selectively remove spectral energy. Cyan, magenta and yellow are useful ideal printing primaries because they reduce different broad bands; real inks require color calibration.",
+  "mechanism": [
+    "Light interacts with absorbing or scattering materials along its path.",
+    "Stacked ideal filters multiply spectral transmittances, reducing the common transmitted bands."
+  ],
+  "examples": [
+    {
+      "title": "Ideal filters",
+      "description": "An ideal cyan filter transmits green and blue; an ideal yellow filter transmits red and green; stacking them transmits only green in the three-band model."
+    },
+    {
+      "title": "Printing",
+      "description": "Combining real cyan, magenta and yellow inks often yields a muddy dark color rather than neutral black; separate black ink improves density and control."
+    }
+  ],
+  "limitations": [
+    "Pigment mixing includes scattering, concentration and substrate effects, not just multiplication of RGB channels.",
+    "The result depends on illumination, colorant spectra and the printing process; CMY swatches are conceptual."
+  ],
+  "applications": [
+    "Reason about filters and printing color while using measured color profiles for real materials."
+  ],
+  "questions": [
+    "Why do equal quantities of different real pigments not necessarily make neutral black?"
+  ],
+  "formula": {
+    "notation": "T_total(λ)=T₁(λ)T₂(λ)",
+    "description": "Independent ideal stacked spectral filters, ignoring interreflections and scattering."
+  },
+  "visualizationId": "physics-subtractive-color"
 }

@@ -13,7 +13,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Shake a mix of grains and the biggest pieces climb to the top, like Brazil nuts in the tin.",
+  "statement": "Under some vibration and flow conditions, large particles segregate toward the top of a granular mixture.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,8 +21,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -47,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-brazil-nut-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Granular mixtures can sort by size and density under shaking rather than behave like well-mixed equilibrium liquids. Small grains may percolate into voids beneath larger grains, and circulation or inertia can influence segregation.",
+  "mechanism": [
+    "Repeated agitation creates and fills gaps within the packing.",
+    "Size-, density- and friction-dependent motion can move populations to different regions over repeated rearrangements."
+  ],
+  "examples": [
+    {
+      "title": "Mixed nuts",
+      "description": "Shaking a mixed container can make small pieces migrate downward through gaps, leaving larger pieces enriched near the top under suitable conditions."
+    },
+    {
+      "title": "Industrial grains",
+      "description": "A vibrating hopper holding grains of two sizes may deliver a composition different from the original mix if segregation develops during handling."
+    }
+  ],
+  "limitations": [
+    "Reverse Brazil-nut segregation can occur depending on density, acceleration, friction and geometry.",
+    "No universal height-versus-time law follows; the mechanism differs across regimes."
+  ],
+  "applications": [
+    "Diagnose unwanted segregation during granular storage and transport."
+  ],
+  "questions": [
+    "What would happen if the larger particles were much denser than the smaller ones under the same vibration?"
+  ],
+  "visualizationId": "physics-the-brazil-nut-effect"
 }

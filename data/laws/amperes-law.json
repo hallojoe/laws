@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "An electric current is wrapped by a magnetic field proportional to the current enclosed.",
+  "statement": "The circulation of the magnetic field around a closed path is related to enclosed electric current and, in time-varying fields, changing electric flux.",
   "origin": {
     "year": 1826,
     "yearPrecision": "reported",
@@ -25,14 +25,17 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0f2aae45c40135b7",
     "src-ad06a87fa1876945",
-    "src-f2b0715cacef440e"
+    "src-f2b0715cacef440e",
+    "src-24dce3b968d7c75d",
+    "src-eb4ca8d4a7b88022",
+    "src-a35a56b0b18aabad"
   ],
   "externalLinks": [
     {
@@ -52,7 +55,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/amperes-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ampère's relation connects magnetic field circulation to the source crossing a surface bounded by the chosen loop. In magnetostatics current alone suffices; Maxwell's correction makes the relation consistent with charge conservation and electromagnetic waves.",
+  "mechanism": [
+    "Each current contribution is signed according to the loop orientation.",
+    "For symmetric geometries, the integral reduces to field magnitude times a path length; displacement current accounts for changing electric flux."
+  ],
+  "examples": [
+    {
+      "title": "Straight wire",
+      "description": "A long straight wire carrying 10 A has magnetic field approximately 20 µT at 0.1 m from its axis, using μ₀I/(2πr)."
+    },
+    {
+      "title": "Solenoid",
+      "description": "A long ideal solenoid with 500 turns per metre at 2 A produces an interior field about 1.26 mT, ignoring end effects."
+    }
+  ],
+  "limitations": [
+    "The current-only law assumes steady currents; use the Ampère–Maxwell law for time-varying fields.",
+    "The integral holds without symmetry, but the simple wire or solenoid formulas need their ideal geometry."
+  ],
+  "applications": [
+    "Estimate fields in wiring and coils and check electromagnetic boundary conditions."
+  ],
+  "questions": [
+    "Why does a capacitor charging between plates require the displacement-current term?"
+  ],
+  "formula": {
+    "notation": "∮ B·dl = μ₀ I_enc + μ₀ε₀ dΦ_E/dt",
+    "description": "Magnetic circulation in vacuum includes conduction current and displacement-current contribution."
+  },
+  "visualizationId": "physics-amperes-law"
 }

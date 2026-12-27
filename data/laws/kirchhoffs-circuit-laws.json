@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Currents balance at every junction and voltages sum to zero around every loop.",
+  "statement": "In the lumped-circuit approximation, signed currents at a node balance and signed potential rises and drops around a closed loop balance.",
   "origin": {
     "year": 1845,
     "yearPrecision": "reported",
@@ -24,14 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b3362be018808692",
     "src-1e86a9505746b4da",
-    "src-37956bdbb90e7605"
+    "src-37956bdbb90e7605",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kirchhoffs-circuit-laws/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kirchhoff's current law follows charge conservation when nodes do not accumulate appreciable charge. Kirchhoff's voltage law expresses potential balance for lumped circuits with changing magnetic flux represented appropriately as emf elements.",
+  "mechanism": [
+    "Charge conservation requires current entering a node to equal leaving current in the ideal node model.",
+    "Energy balance around a loop relates sources, circuit elements and induced emfs."
+  ],
+  "examples": [
+    {
+      "title": "Parallel branches",
+      "description": "A 3 A incoming current splits into 1 A and 2 A outgoing currents at a node; the signed total is zero."
+    },
+    {
+      "title": "Series loop",
+      "description": "A 12 V ideal source driving 2 Ω and 4 Ω resistors in series supplies 2 A, producing 4 V and 8 V drops whose sum equals 12 V."
+    }
+  ],
+  "limitations": [
+    "High-frequency distributed effects, radiation and time-varying magnetic linkage can invalidate naive lumped assumptions.",
+    "Actual nodes may store charge; circuit models must represent capacitance and induction where relevant."
+  ],
+  "applications": [
+    "Solve linear networks, check node balance and build consistent circuit equations."
+  ],
+  "questions": [
+    "Why is an independent voltage equation needed in addition to node current balance?"
+  ],
+  "formula": {
+    "notation": "ΣI = 0; ΣΔV = 0",
+    "description": "Signed ideal-node currents and signed lumped-loop voltage changes, with emfs modeled explicitly."
+  },
+  "visualizationId": "physics-kirchhoffs-circuit-laws"
 }

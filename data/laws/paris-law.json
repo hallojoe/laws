@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "In the stable regime, a fatigue crack's growth rate per cycle scales as a power of the stress-intensity range: da/dN = C(ΔK)^m.",
+  "statement": "During an intermediate stable fatigue-crack-growth regime, crack advance per load cycle is empirically related to a power of the stress-intensity-factor range.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/paris-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Paris' law models fatigue crack propagation in terms of repeated stress intensity variation, not simply cycle count. Material and environment determine empirical constants fitted to measured growth data.",
+  "mechanism": [
+    "Cyclic crack-tip loading produces incremental irreversible deformation or damage.",
+    "In the Paris regime, log crack growth rate varies approximately linearly with log stress-intensity range."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative fit",
+      "description": "For C=10⁻¹² m/cycle per (MPa√m)³ and m=3, a range ΔK=10 MPa√m gives 10⁻⁹ m of crack advance per cycle."
+    },
+    {
+      "title": "Higher loading",
+      "description": "With that fitted model, doubling ΔK from 10 to 20 MPa√m increases the estimated growth rate eightfold to 8×10⁻⁹ m/cycle."
+    }
+  ],
+  "limitations": [
+    "Threshold and near-fracture regimes depart from this power law; load ratio and environment also matter.",
+    "ΔK changes as a crack grows; lifetime calculations require geometry, load histories and measured properties, not extrapolation of one fixed rate."
+  ],
+  "applications": [
+    "Interpret fatigue-test curves and sensitivity of propagation rate to stress range."
+  ],
+  "questions": [
+    "Why is the exponent important when extrapolating fatigue data across different loads?"
+  ],
+  "formula": {
+    "notation": "da/dN = C(ΔK)^m",
+    "description": "Empirical intermediate stable-growth rate, with consistent ΔK units for fitted C."
+  },
+  "visualizationId": "physics-paris-law"
 }

@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Two neutral plates held a whisker apart in a vacuum feel a faint force pushing them together.",
+  "statement": "Quantum and thermal electromagnetic fluctuations can generate forces between closely separated material boundaries, including an attractive force between ideal parallel conducting plates in vacuum.",
   "origin": {
     "year": 1948,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-aa4926e17579e6b7",
-    "src-7f880523191d7a11"
+    "src-7f880523191d7a11",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-casimir-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Changing boundary conditions changes electromagnetic field modes and their energy or stress relative to a reference configuration. Casimir interactions are measured at small separations and are sensitive to geometry and material electromagnetic response.",
+  "mechanism": [
+    "Boundary conditions modify allowed field correlations and mode structure.",
+    "The derivative of the interaction energy with respect to separation gives force, including material and temperature corrections in realistic systems."
+  ],
+  "examples": [
+    {
+      "title": "Ideal plates",
+      "description": "At separation 100 nm, the zero-temperature perfect-conductor pressure magnitude π²ℏc/(240a⁴) is approximately 13 Pa."
+    },
+    {
+      "title": "Separation comparison",
+      "description": "At 200 nm, ideal pressure drops by a factor of 16 to about 0.81 Pa; this strong scaling explains the need for precise spacing control."
+    }
+  ],
+  "limitations": [
+    "The ideal result ignores finite conductivity, roughness, temperature and finite geometry.",
+    "For other material combinations or geometries the force need not have the same sign or scaling; it is not a free energy source."
+  ],
+  "applications": [
+    "Estimate when Casimir interactions may become relevant in nanoscale devices."
+  ],
+  "questions": [
+    "Why is a small error in plate separation consequential for the ideal force estimate?"
+  ],
+  "formula": {
+    "notation": "P = −π²ℏc/(240a⁴)",
+    "description": "Zero-temperature pressure for infinite perfectly conducting parallel plates in vacuum."
+  },
+  "visualizationId": "physics-the-casimir-effect"
 }

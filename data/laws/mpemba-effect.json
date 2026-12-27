@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Hot water is sometimes claimed to freeze faster than cold, but the effect may not be real.",
+  "statement": "Under some definitions and experimental conditions, initially warmer samples have been reported to reach a freezing-related endpoint sooner than initially cooler samples; the effect is contested for ordinary water cooling.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mpemba-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Mpemba effect is not a general law that hotter water freezes faster. Evaporation, convection, supercooling, container contact and endpoint definitions can change observed ordering. Controlled studies challenge claims of an intrinsic faster cooling process for warmer water.",
+  "mechanism": [
+    "Samples with different thermal histories may develop different mass, flow, nucleation or boundary conditions.",
+    "When both samples obey the same first-order cooling equation with identical parameters and boundary temperature, their temperature ordering cannot cross."
+  ],
+  "examples": [
+    {
+      "title": "Controlled cooling",
+      "description": "Identical τ=10 min samples initially at 60 °C and 20 °C in a −10 °C environment cross 0 °C at about 19.46 and 10.99 min respectively; the hotter sample remains hotter at every finite time."
+    },
+    {
+      "title": "Different conditions",
+      "description": "If one sample evaporates substantially or supercools less before nucleation, the time to visible ice might change relative to another; this is a hypothesis requiring specified experimental controls."
+    }
+  ],
+  "limitations": [
+    "Endpoint choices (first ice, reaching 0 °C, fully frozen) are not interchangeable; cooling and phase-change times differ.",
+    "The effect is not reliably universal, and evidence must distinguish thermal histories and controls from an intrinsic temperature-order reversal."
+  ],
+  "applications": [
+    "Design blind controlled tests with predefined endpoints, replicate runs and measured conditions."
+  ],
+  "questions": [
+    "What observation would actually distinguish a Mpemba-like crossing from ordinary supercooling variability?"
+  ],
+  "formula": {
+    "notation": "T(t)=T_a+(T₀−T_a)e^(−t/τ)",
+    "description": "Common-parameter ideal cooling model predicts no crossing; not a model proving or disproving every freezing experiment."
+  },
+  "visualizationId": "physics-mpemba-effect"
 }

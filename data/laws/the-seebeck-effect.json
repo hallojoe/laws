@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A temperature difference across a material generates a voltage, turning heat straight into electricity.",
+  "statement": "A temperature difference in a circuit of materials with different thermoelectric response generates an open-circuit voltage related to the integral of their Seebeck coefficient difference.",
   "origin": {
     "year": 1821,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-seebeck-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Charge and heat transport are coupled. In a material with a temperature gradient, carrier diffusion and electrochemical potential balance can generate a voltage. A practical thermocouple measures relative thermopower between materials and a reference junction.",
+  "mechanism": [
+    "Carriers transport entropy and respond to temperature gradients.",
+    "Under open-circuit conditions, an electric field balances net charge transport, producing the thermoelectric voltage."
+  ],
+  "examples": [
+    {
+      "title": "Thermocouple example",
+      "description": "For a constant differential Seebeck coefficient of 40 µV/K across 100 K, open-circuit emf magnitude is approximately 4 mV."
+    },
+    {
+      "title": "Reversed gradient",
+      "description": "Reversing the temperature difference reverses the predicted voltage sign for unchanged coefficients and orientation."
+    }
+  ],
+  "limitations": [
+    "Coefficients depend on temperature, composition and reference material; real thermocouples need calibration and reference-junction compensation.",
+    "Open-circuit voltage does not determine delivered power; electrical and thermal resistances and conversion efficiency matter."
+  ],
+  "applications": [
+    "Estimate thermoelectric voltage and understand temperature sensing or energy-conversion tradeoffs."
+  ],
+  "questions": [
+    "Why can a temperature sensor require a reference-junction temperature?"
+  ],
+  "formula": {
+    "notation": "V_oc ≈ (S_A−S_B)ΔT",
+    "description": "Constant differential Seebeck coefficient approximation; sign depends on orientation convention."
+  },
+  "visualizationId": "physics-the-seebeck-effect"
 }

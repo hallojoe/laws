@@ -3,13 +3,13 @@
   "slug": "archards-wear-equation",
   "name": "Archard's Wear Equation",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "law",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "The volume of material worn away in sliding contact is proportional to the normal load and sliding distance, and inversely proportional to hardness.",
+  "statement": "For many sliding contacts in a mild wear regime, removed volume scales with normal load and sliding distance and inversely with hardness.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8dbee9924d099ca4",
     "src-399486e4173723f6",
-    "src-10d661b7099b79e5"
+    "src-10d661b7099b79e5",
+    "src-5f07ef0915123eae"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/archards-wear-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Archard's model estimates material loss in tribological contact. The dimensionless wear coefficient summarizes the fraction of microscopic contact events that remove material; it is calibrated rather than universal.",
+  "mechanism": [
+    "Real contacting asperities carry load over a small effective area related to hardness.",
+    "Repeated sliding detaches material with a probability represented by the wear coefficient."
+  ],
+  "examples": [
+    {
+      "title": "Load comparison",
+      "description": "With K=10⁻⁴, load 100 N, travel 100 m and hardness 1 GPa, estimated removed volume is 1 mm³; doubling load gives 2 mm³."
+    },
+    {
+      "title": "Material choice",
+      "description": "Under the same assumed coefficient and travel, raising hardness from 1 to 2 GPa halves predicted wear volume."
+    }
+  ],
+  "limitations": [
+    "Wear coefficients can change by orders of magnitude with lubrication, surface state, temperature or wear mechanism.",
+    "Severe wear, fatigue, corrosion and changing contact conditions may invalidate linear scaling."
+  ],
+  "applications": [
+    "Compare candidate bearing materials using measured coefficients from representative tests."
+  ],
+  "questions": [
+    "Why is hardness alone insufficient for predicting lifetime?"
+  ],
+  "formula": {
+    "notation": "V = KWL/H",
+    "description": "Wear volume V from dimensionless K, normal force W, distance L and hardness H in pascals."
+  },
+  "visualizationId": "physics-archards-wear-equation"
 }

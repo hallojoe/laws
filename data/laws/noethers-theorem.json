@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Every continuous symmetry of a physical system yields a conserved quantity.",
+  "statement": "A continuous differentiable symmetry of the action of a variational physical system corresponds to a conserved quantity, subject to the theorem's assumptions.",
   "origin": {
     "year": 1918,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/noethers-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Noether's first theorem connects invariance under continuous transformations to conservation laws along solutions of the equations of motion. Time translations, spatial translations and rotations yield energy, momentum and angular momentum respectively in familiar isolated systems.",
+  "mechanism": [
+    "An infinitesimal continuous transformation leaves the action invariant up to a boundary term.",
+    "Applying the variational equations yields a conserved current or quantity along physical trajectories."
+  ],
+  "examples": [
+    {
+      "title": "Time symmetry",
+      "description": "An isolated system whose Lagrangian has no explicit time dependence has a conserved energy-like Noether charge; a frictionless time-independent oscillator is a simple example."
+    },
+    {
+      "title": "Spatial symmetry",
+      "description": "A freely moving particle in a translationally invariant region has constant momentum; an external position-dependent potential can break the symmetry."
+    }
+  ],
+  "limitations": [
+    "The theorem needs an appropriate action and symmetry, with boundary conditions and possible total derivative terms handled.",
+    "Local gauge symmetries invoke related but distinct identities; explicitly driven or open systems may exchange conserved quantities with their surroundings."
+  ],
+  "applications": [
+    "Identify conservation laws and use symmetry to simplify physical models."
+  ],
+  "questions": [
+    "What conservation law is associated with rotational invariance, and what could break that invariance?"
+  ],
+  "formula": {
+    "notation": "dQ/dt = 0",
+    "description": "Conserved Noether charge Q along solutions for a continuous action symmetry."
+  },
+  "visualizationId": "physics-noethers-theorem"
 }

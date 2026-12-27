@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A hydrogen line's wavelength comes from the difference of two inverse squares.",
+  "statement": "Wavenumbers of spectral lines of hydrogen and hydrogen-like ions are determined approximately by differences of inverse squares of integer principal quantum numbers.",
   "origin": {
     "year": 1888,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4fef1c75c4dc0c1b",
     "src-df1a251ff7c164f5",
-    "src-01295e9e01d74084"
+    "src-01295e9e01d74084",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rydberg-formula/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Quantized Coulomb-bound energy levels give discrete transition energies. The Rydberg formula expresses those energies as reciprocal wavelengths, with each lower level defining a spectral series.",
+  "mechanism": [
+    "Bound energy levels scale approximately as −Z²/n².",
+    "Photon energy equals the difference between initial and final level energies, giving wavenumber proportional to the inverse-square difference."
+  ],
+  "examples": [
+    {
+      "title": "Balmer Hα",
+      "description": "For hydrogen n_i=3 and n_f=2, using R_H≈1.09678×10⁷ m⁻¹ gives wavelength near 656.5 nm in vacuum."
+    },
+    {
+      "title": "Lyman α",
+      "description": "The n_i=2 to n_f=1 hydrogen transition gives wavelength near 121.6 nm in the ultraviolet."
+    }
+  ],
+  "limitations": [
+    "Reduced mass, relativistic, fine-structure and quantum-electrodynamic corrections affect precision values.",
+    "The simple formula describes hydrogen-like one-electron systems; multi-electron spectra require additional structure."
+  ],
+  "applications": [
+    "Identify spectral series and calculate leading transition wavelengths."
+  ],
+  "questions": [
+    "Why do high-n transitions toward a fixed lower level accumulate near a series limit?"
+  ],
+  "formula": {
+    "notation": "1/λ=R Z²(1/n_f²−1/n_i²)",
+    "description": "Leading emission wavenumber for n_i>n_f in a hydrogen-like ion with appropriate R."
+  },
+  "visualizationId": "physics-the-rydberg-formula"
 }

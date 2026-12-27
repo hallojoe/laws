@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Send particles one at a time through two slits and they still build an interference pattern, as if each passed through both.",
+  "statement": "Coherent quantum amplitudes associated with two alternatives can interfere, producing detection statistics different from an incoherent mixture of those alternatives.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1e604def1ee12e2d",
-    "src-a5a90718f75a7ef2"
+    "src-a5a90718f75a7ef2",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-double-slit-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In a double-slit arrangement, individual localized detections accumulate into an interference distribution when path coherence is maintained. Acquiring distinguishing path information entangles the alternatives with other degrees of freedom and reduces observed fringe visibility.",
+  "mechanism": [
+    "Amplitudes from indistinguishable paths add before taking their squared magnitude.",
+    "Relative phase varies across the detector; distinguishing records reduce the cross term."
+  ],
+  "examples": [
+    {
+      "title": "Light fringes",
+      "description": "For λ=500 nm, slit spacing 0.5 mm and screen distance 1 m, small-angle fringe spacing is approximately 1 mm."
+    },
+    {
+      "title": "Single-particle detections",
+      "description": "Low-rate electron or photon detections can form a fringe pattern over repeated trials even when arrivals are spatially localized; resolving the path can suppress interference."
+    }
+  ],
+  "limitations": [
+    "Far-field small-angle formulas assume geometry and coherence; finite slit width supplies a diffraction envelope.",
+    "Loss of interference need not involve a conscious observer; partial path distinguishability can reduce visibility continuously."
+  ],
+  "applications": [
+    "Connect coherent amplitudes to observable distributions and explore interference geometry."
+  ],
+  "questions": [
+    "Why does adding probabilities from two separate single-slit experiments fail to predict the coherent two-slit pattern?"
+  ],
+  "formula": {
+    "notation": "I ∝ abs(ψ₁+ψ₂)²; Δy≈λL/d",
+    "description": "Born-rule interference and ideal far-field small-angle fringe spacing."
+  },
+  "visualizationId": "physics-the-double-slit-experiment"
 }

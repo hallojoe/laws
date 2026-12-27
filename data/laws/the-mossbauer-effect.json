@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Atomic nuclei bound in a crystal lattice emit or absorb gamma rays without energy loss to nuclear recoil, enabling extremely sharp resonance.",
+  "statement": "A nucleus bound in a solid can emit or absorb a gamma photon recoillessly when the lattice remains in the same vibrational state, enabling very narrow resonances.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-990d0fa000d5995e",
-    "src-5ce5d9a04ea57816"
+    "src-5ce5d9a04ea57816",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-mossbauer-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A freely recoiling nucleus transfers part of transition energy to kinetic recoil. In a solid, a fraction of emission or absorption events occur without phonon excitation, with momentum effectively taken by the whole lattice; this enables precise resonant spectroscopy.",
+  "mechanism": [
+    "A free nucleus has recoil energy approximately E_γ²/(2Mc²).",
+    "Coupling to lattice vibrational states permits a zero-phonon fraction whose resonance shift from lattice recoil is negligible for a macroscopic solid."
+  ],
+  "examples": [
+    {
+      "title": "Iron-57 example",
+      "description": "For a 14.4 keV photon and approximate nucleus mass 57 u, free recoil energy is about 1.95 meV, far larger than the natural linewidth of the narrow transition."
+    },
+    {
+      "title": "Doppler spectroscopy",
+      "description": "A relative speed of 1 mm/s shifts a 14.4 keV photon energy by about 48 neV in the low-speed approximation, allowing fine resonance scanning."
+    }
+  ],
+  "limitations": [
+    "The recoilless fraction depends on lattice stiffness, temperature and transition energy; other events excite vibrations.",
+    "Hyperfine interactions, chemical shifts and linewidth effects require detailed spectral fitting."
+  ],
+  "applications": [
+    "Interpret narrow-line nuclear spectroscopy and why embedding nuclei in solids matters."
+  ],
+  "questions": [
+    "Why does a solid allow a resonance that free emission and absorption can miss by recoil energies?"
+  ],
+  "formula": {
+    "notation": "E_R≈E_γ²/(2Mc²)",
+    "description": "Free-nucleus recoil energy in the nonrelativistic recoil approximation."
+  },
+  "visualizationId": "physics-the-mossbauer-effect"
 }

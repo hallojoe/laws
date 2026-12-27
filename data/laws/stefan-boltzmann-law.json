@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A body radiates energy in proportion to the fourth power of its absolute temperature.",
+  "statement": "The total radiant power emitted per unit area by an ideal blackbody is proportional to the fourth power of its absolute temperature.",
   "origin": {
     "year": 1879,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-84a8a96fa5a1e995",
     "src-6f9ee1cf0dd9b2a1",
-    "src-71fcddf706abd879"
+    "src-71fcddf706abd879",
+    "src-24dce3b968d7c75d",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/stefan-boltzmann-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Integrating Planck's spectral radiance over wavelength and outward directions gives total hemispherical exitance σT⁴. Real approximately gray surfaces multiply this by emissivity; net exchange also depends on incoming radiation and geometry.",
+  "mechanism": [
+    "Thermal mode populations rise strongly with temperature and the spectral distribution shifts.",
+    "Integrating the blackbody distribution over all wavelengths yields the T⁴ dependence."
+  ],
+  "examples": [
+    {
+      "title": "Temperature comparison",
+      "description": "At 300 K, a blackbody emits approximately 459 W/m²; at 600 K it emits about 7,348 W/m², sixteen times as much."
+    },
+    {
+      "title": "Net exchange",
+      "description": "A gray surface at 400 K with emissivity 0.8 surrounded by large 300 K black surroundings has ideal net outward radiant flux about 794 W/m²."
+    }
+  ],
+  "limitations": [
+    "Use absolute kelvin, not Celsius in the power law; real spectral and directional emissivity may not be gray.",
+    "Net exchange depends on surroundings, view factors and reflection, not only emitted power."
+  ],
+  "applications": [
+    "Estimate radiative heat transfer and compare it with conduction and convection."
+  ],
+  "questions": [
+    "Why can a room-temperature object emit substantial radiation while losing little net radiant heat to equally warm surroundings?"
+  ],
+  "formula": {
+    "notation": "M=σT⁴; q_net≈εσ(T⁴−T_sur⁴)",
+    "description": "Blackbody exitance and gray surface exchange with large isothermal black surroundings."
+  },
+  "visualizationId": "physics-stefan-boltzmann-law"
 }

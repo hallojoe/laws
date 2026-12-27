@@ -6,13 +6,13 @@
     "The order-chaos boundary",
     "Life at the edge of chaos"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "Poised between rigid order and pure randomness, a system finds the narrow band where rich, adaptive behaviour is possible.",
+  "statement": "Some models show complex or computationally interesting behavior near a transition between ordered and chaotic regimes, but this is not a universal optimization law.",
   "origin": {
     "year": 1988,
     "yearPrecision": "reported",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-edge-of-chaos/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The edge-of-chaos idea concerns a balance between persistent structure and sensitivity to perturbations in certain dynamical systems. It is an influential modeling hypothesis rather than an established principle that all adaptive or intelligent systems must tune to one critical point.",
+  "mechanism": [
+    "Ordered dynamics often damp perturbations and preserve limited patterns.",
+    "Chaotic dynamics amplify disturbances; transition regions may combine persistence and information propagation in specific models."
+  ],
+  "examples": [
+    {
+      "title": "Logistic map",
+      "description": "As parameter r changes from 2.8 to 3.2 and then 4, typical iterates can show a stable fixed point, a period-two cycle and chaotic behavior respectively; the transition has a specific mathematical structure."
+    },
+    {
+      "title": "Boolean network",
+      "description": "Changing connectivity or update-rule bias can change how a small perturbation spreads; information processing may differ between frozen and highly sensitive regimes."
+    }
+  ],
+  "limitations": [
+    "Useful computation or adaptation need not be maximal at a critical point; definitions of order and complexity differ.",
+    "Finite systems, noise and model selection can obscure transitions; real-system claims require measurable predictions and controls."
+  ],
+  "applications": [
+    "Compare perturbation propagation and task performance across dynamical regimes."
+  ],
+  "questions": [
+    "What measurable outcome, beyond visually complex behavior, would substantiate an edge-of-chaos claim?"
+  ],
+  "formula": {
+    "notation": "D(t+1)≈sD(t)",
+    "description": "Illustrative small-perturbation sensitivity model; s≈1 marks neutral propagation under that model only."
+  },
+  "visualizationId": "physics-the-edge-of-chaos"
 }

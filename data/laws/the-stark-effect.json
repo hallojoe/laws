@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The Stark effect is the shifting and splitting of atomic and molecular spectral lines caused by an external electric field.",
+  "statement": "External electric fields shift or split quantum energy levels and hence spectral lines, with leading dependence on field determined by state symmetry and degeneracy.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-47702701a2193af7",
-    "src-2f797f7ba15ef89d"
+    "src-2f797f7ba15ef89d",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-stark-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "An applied electric field couples to a system's electric dipole or induces a response. Degenerate levels may split linearly in field; nondegenerate states without a permanent dipole often have leading quadratic shifts.",
+  "mechanism": [
+    "The perturbation Hamiltonian contains the electric dipole interaction.",
+    "Quantum perturbation theory and symmetry determine level shifts and mixing, changing transition energy differences."
+  ],
+  "examples": [
+    {
+      "title": "Linear example",
+      "description": "Two states with differential effective dipole moment 1 debye in a 10⁶ V/m field have a shift magnitude about 3.34×10⁻²⁴ J, equivalent to about 5.0 GHz in frequency for aligned dipoles."
+    },
+    {
+      "title": "Quadratic example",
+      "description": "For a weak-field nondegenerate state with zero permanent dipole, doubling applied field quadruples its leading quadratic energy correction if polarizability is constant."
+    }
+  ],
+  "limitations": [
+    "Strong fields require higher-order or nonperturbative models and may ionize atoms.",
+    "A shift of a spectral transition is the difference of the two states' shifts, not necessarily either shift alone; orientation and tensor structure matter."
+  ],
+  "applications": [
+    "Use calibrated spectral shifts to characterize electric fields or molecular structure."
+  ],
+  "questions": [
+    "Why can one atomic state have a linear Stark shift and another a predominantly quadratic one?"
+  ],
+  "formula": {
+    "notation": "ΔE≈−d·E−½αE²",
+    "description": "Permanent aligned dipole and scalar induced-polarizability contributions in a simplified weak-field model."
+  },
+  "visualizationId": "physics-the-stark-effect"
 }

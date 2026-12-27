@@ -13,7 +13,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A vibrating string sounds not one note but a whole ladder of integer-multiple frequencies at once.",
+  "statement": "For an ideal periodic oscillation, harmonic components have frequencies that are integer multiples of its fundamental; an ideal string with fixed ends supports such normal modes.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-cdfc9146ea0fa8ac",
-    "src-1b607db1d821497f"
+    "src-1b607db1d821497f",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-harmonic-series/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In acoustics the harmonic series describes frequencies, not the mathematical reciprocal series. Equal wave-speed conditions and fixed-end boundaries require standing waves with integral numbers of half wavelengths along a string; the excited mode strengths determine its timbre.",
+  "mechanism": [
+    "Reflections at fixed ends establish nodes at the boundaries.",
+    "Constructive standing-wave conditions give wavelength 2L/n and frequency n times the fundamental."
+  ],
+  "examples": [
+    {
+      "title": "String modes",
+      "description": "An ideal string with fundamental 100 Hz has modes at 100, 200, 300 and 400 Hz; the third harmonic has three half-wave sections along the length."
+    },
+    {
+      "title": "Different excitation",
+      "description": "Plucking a string near the center suppresses even harmonics in an ideal symmetric excitation, while plucking off-center can excite a different spectrum."
+    }
+  ],
+  "limitations": [
+    "Stiff strings, dispersion and different boundary conditions can yield inharmonic or missing modes.",
+    "An arbitrary sound need not be periodic, and integer harmonic frequencies do not specify amplitudes or perceived timbre."
+  ],
+  "applications": [
+    "Analyze resonant frequencies and spectra without assuming all overtones have equal strength."
+  ],
+  "questions": [
+    "Why can two sources have the same fundamental yet sound different?"
+  ],
+  "formula": {
+    "notation": "f_n = n v/(2L) = nf₁",
+    "description": "Ideal uniform fixed-end string, n=1,2,3,… with wave speed v."
+  },
+  "visualizationId": "physics-the-harmonic-series"
 }

@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "One dimensionless ratio of inertia to viscosity tells whether a flow will be smooth or turbulent.",
+  "statement": "The Reynolds number compares inertial momentum transport with viscous momentum diffusion for a specified fluid velocity and length scale.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-59227624890a0102",
     "src-1eae169fa547dfa9",
-    "src-85985d653d746ef7"
+    "src-85985d653d746ef7",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/reynolds-number/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "This dimensionless ratio helps classify flow regimes and establish dynamic similarity in geometrically similar systems. High Reynolds number often allows complex inertial behavior, while low Reynolds number favors creeping flow; transition thresholds depend on geometry and disturbance.",
+  "mechanism": [
+    "Nondimensionalizing the Navier–Stokes equations makes the relative weight of viscosity depend on Re.",
+    "Velocity, characteristic dimension, density and viscosity determine the ratio."
+  ],
+  "examples": [
+    {
+      "title": "Water pipe",
+      "description": "For ρ=1,000 kg/m³, μ=0.001 Pa·s, mean velocity 0.1 m/s and diameter 0.02 m, Re=2,000, near the usual lower pipe transition range."
+    },
+    {
+      "title": "Microflow",
+      "description": "For water moving at 0.001 m/s over a 100 µm length scale, Re=0.1, so viscous effects dominate inertia on that scale."
+    }
+  ],
+  "limitations": [
+    "No universal Reynolds threshold separates laminar and turbulent flows; geometry, inlet disturbances and definitions matter.",
+    "Dynamic similarity may also require matching other dimensionless groups such as Mach or Froude number."
+  ],
+  "applications": [
+    "Compare flow regimes and determine whether low-Re approximations are appropriate."
+  ],
+  "questions": [
+    "Why must the selected characteristic length be stated when reporting Re?"
+  ],
+  "formula": {
+    "notation": "Re = ρUL/μ = UL/ν",
+    "description": "Inertial-to-viscous ratio using characteristic velocity U and length L."
+  },
+  "visualizationId": "physics-reynolds-number"
 }

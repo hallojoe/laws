@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Twelve pure fifths overshoot seven octaves by a tiny gap that no keyboard can hide.",
+  "statement": "Twelve exact frequency ratios of 3:2 differ slightly from seven exact ratios of 2:1, so a cyclic system of pure fifths and octaves cannot close exactly.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pythagorean-comma/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Pythagorean comma is an arithmetic mismatch in tuning ratios, independent of how any instrument is played. Twelve stacked pure fifths span more than seven octaves; temperaments distribute or concentrate that small discrepancy.",
+  "mechanism": [
+    "Repeated interval ratios multiply, not add in frequency space.",
+    "A logarithmic cents scale converts products into sums and exposes the difference between the two cycles."
+  ],
+  "examples": [
+    {
+      "title": "Ratio comparison",
+      "description": "The ratio (3/2)¹² / 2⁷ equals 531441/524288≈1.01364, corresponding to an excess of about 23.46 cents over seven octaves."
+    },
+    {
+      "title": "Equal temperament",
+      "description": "A 12-tone equal-tempered fifth has ratio 2^(7/12) and is 700 cents; a pure 3:2 fifth is about 701.955 cents, so twelve differences total approximately the comma."
+    }
+  ],
+  "limitations": [
+    "The comma is a specific ratio mismatch, not a claim that one temperament is objectively preferable.",
+    "Tuning systems may prioritize different intervals; acoustical perception also depends on timbre and context."
+  ],
+  "applications": [
+    "Compare tuning systems numerically and understand why incompatible pure-ratio cycles need compromises."
+  ],
+  "questions": [
+    "Why do twelve tempered fifths close exactly after seven octaves while pure fifths do not?"
+  ],
+  "formula": {
+    "notation": "C = (3/2)^12/2^7 = 531441/524288",
+    "description": "Pythagorean comma ratio; cents = 1200 log₂ C."
+  },
+  "visualizationId": "physics-the-pythagorean-comma"
 }

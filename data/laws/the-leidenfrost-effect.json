@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "On a surface far hotter than boiling, a water droplet rides its own vapor and lingers.",
+  "statement": "A liquid droplet on a sufficiently hot surface can be separated from it by a supporting vapor layer that changes heat transfer and motion.",
   "origin": {
     "year": 1756,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-leidenfrost-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rapid vapor generation beneath a droplet can create a vapor cushion, reducing direct liquid–solid contact. Compared with contact boiling, the vapor layer may substantially reduce heat transfer despite the greater surface temperature.",
+  "mechanism": [
+    "Vapor forms between the droplet and surface and flows outward.",
+    "Vapor pressure supports the droplet while its low thermal conductivity and limited contact affect evaporation."
+  ],
+  "examples": [
+    {
+      "title": "Qualitative droplet behavior",
+      "description": "A drop in a film-boiling regime may hover or move across a hot surface and evaporate differently from an otherwise similar drop in nucleate boiling."
+    },
+    {
+      "title": "Boiling curve",
+      "description": "As a heated surface moves from nucleate to transition to film boiling, heat flux can decline over part of the range even as surface temperature increases; the thresholds depend on conditions."
+    }
+  ],
+  "limitations": [
+    "The Leidenfrost temperature depends on liquid, surface texture, pressure, impact and contamination.",
+    "This is not a universal safe-temperature indicator; quantitative predictions need multiphase heat-transfer models."
+  ],
+  "applications": [
+    "Interpret boiling-regime transitions and why film boiling can degrade heat transfer."
+  ],
+  "questions": [
+    "Why may a hotter surface transfer heat less efficiently during part of the boiling transition?"
+  ],
+  "visualizationId": "physics-the-leidenfrost-effect"
 }

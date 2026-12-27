@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "In a chaotic system, a difference too small to measure grows until it swamps any long-range prediction.",
+  "statement": "In chaotic dynamics, sufficiently close initial states can separate rapidly, limiting the predictability of individual long-term trajectories.",
   "origin": {
     "year": 1963,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-butterfly-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Deterministic equations can generate strong sensitivity to initial conditions. Positive Lyapunov exponents quantify exponential separation in suitable regimes until finite-scale saturation; the effect is not simply randomness or a claim that every small action causes a large event.",
+  "mechanism": [
+    "Nonlinear state evolution can amplify tiny differences along unstable directions.",
+    "Once differences become large, local exponential approximations cease to describe separation."
+  ],
+  "examples": [
+    {
+      "title": "Logistic map",
+      "description": "At parameter r=4, trajectories initialized at 0.200000 and 0.200001 can diverge substantially after repeated iterations, despite using precisely the same deterministic rule."
+    },
+    {
+      "title": "Prediction horizon",
+      "description": "For local Lyapunov exponent 0.5 per time unit, an initial discrepancy grows by e⁵≈148 under an idealized ten-unit linearized evolution."
+    }
+  ],
+  "limitations": [
+    "Not every nonlinear system is chaotic; regular or contracting regimes can reduce perturbations.",
+    "A positive local exponent does not guarantee unbounded growth or impossibility of useful statistical forecasts."
+  ],
+  "applications": [
+    "Assess sensitivity and probabilistic forecast horizons rather than claiming precise long-range trajectories."
+  ],
+  "questions": [
+    "How can a deterministic rule make long-term state prediction difficult without making statistical prediction impossible?"
+  ],
+  "formula": {
+    "notation": "δ(t) ≈ δ₀e^(λt)",
+    "description": "Local separation in an unstable direction with Lyapunov exponent λ before saturation."
+  },
+  "visualizationId": "physics-the-butterfly-effect"
 }

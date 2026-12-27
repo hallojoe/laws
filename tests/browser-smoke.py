@@ -604,6 +604,43 @@ with sync_playwright() as p:
   if slug in {"cantors-diagonal-argument","eulers-identity","ramseys-theorem","taylors-theorem","the-coastline-paradox","the-four-color-theorem","the-fundamental-theorem-of-algebra","the-birch-and-swinnerton-dyer-conjecture","the-fundamental-theorem-of-calculus","the-hairy-ball-theorem","the-inclusion-exclusion-principle","the-jordan-curve-theorem","the-millennium-prize-problems","the-navier-stokes-existence-and-smoothness","the-potato-paradox","the-pythagorean-theorem","the-riemann-hypothesis","zorns-lemma"}:
    panel.screenshot(path=f"site-screenshots/mathematics/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ # Physics: verify complete scope, every panel, control updates, and rendered chart accessibility.
+ physics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "physics" in r["domains"]]
+ assert len(physics)==129
+ Path("site-screenshots/physics").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=physics",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="physics"
+ page.screenshot(path="site-screenshots/physics/library.png")
+ for record in physics:
+  slug=record["slug"]
+  assert (record.get("visualizationId") or "").startswith("physics-"),slug
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  panel=page.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+  controls=panel.locator("[data-tech-control]")
+  if controls.count():
+   assert panel.locator(".tech-metric").count()>=1
+   before=panel.locator(".tech-metrics").inner_text()
+   first=controls.first
+   first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+   first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   canvas=panel.locator(".tech-chart canvas")
+   if not canvas.is_visible(): canvas=panel.locator("[data-physics-canvas]")
+   if canvas.is_visible():
+    page.wait_for_function("""() => { const c=Array.from(document.querySelectorAll('[data-technology-visual] canvas')).find(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().height>0); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+    assert canvas.get_attribute("aria-label"),slug+" missing accessible canvas description"
+   else:
+    assert panel.locator(".tech-bar").count()>=1,slug+" no chart, diagram, or bar visual"
+  else:
+   assert panel.locator(".tech-diagram-card").count()==3
+  if slug in {"additive-color","archimedes-principle","beats","bells-theorem","brewsters-angle","capillary-action","cherenkov-radiation","heisenbergs-uncertainty-principle","huygens-principle","lenzs-law","metamerism","noethers-theorem","plancks-law","self-organized-criticality","snells-law","the-butterfly-effect","the-casimir-effect","the-double-slit-experiment","the-equivalence-principle","the-hagen-poiseuille-equation","the-law-of-reflection","the-pauli-exclusion-principle","the-stern-gerlach-experiment","the-twin-paradox","mpemba-effect","the-unruh-effect"}:
+   panel.screenshot(path=f"site-screenshots/physics/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
@@ -730,6 +767,17 @@ with sync_playwright() as p:
   if canvas.is_visible():
    assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390
   panel.screenshot(path=f"site-screenshots/mathematics/mobile-{slug}.png")
+ for slug in ["additive-color","beats","bells-theorem","brewsters-angle","huygens-principle","metamerism","plancks-law","self-organized-criticality","snells-law","the-double-slit-experiment","the-equivalence-principle","the-hagen-poiseuille-equation","the-law-of-reflection","the-pauli-exclusion-principle","the-stern-gerlach-experiment","the-twin-paradox","mpemba-effect"]:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=mobile.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  canvas=panel.locator("[data-physics-canvas]")
+  if not canvas.is_visible(): canvas=panel.locator(".tech-chart canvas")
+  if canvas.is_visible():
+   assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390,slug+" mobile canvas"
+  panel.screenshot(path=f"site-screenshots/physics/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, and 53 mathematics visualizations, responsive typography, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, 53 mathematics, and 129 physics visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()
