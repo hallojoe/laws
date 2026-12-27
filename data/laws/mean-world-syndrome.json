@@ -3,13 +3,13 @@
   "slug": "mean-world-syndrome",
   "name": "Mean World Syndrome",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Heavy exposure to violent media content cultivates an exaggerated belief that the world is more dangerous than it actually is.",
+  "statement": "Mean world syndrome refers to the cultivation hypothesis that repeated exposure to threatening or violent media representations may contribute to an exaggerated perception of danger or distrust.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -17,13 +17,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-f8a8e9ea02e430e8",
-    "src-fdef6b81b7a1a7cf"
+    "src-fdef6b81b7a1a7cf",
+    "src-872fd5698a5b829e",
+    "src-fe1158dd32b27758"
   ],
   "externalLinks": [
     {
@@ -43,7 +45,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mean-world-syndrome/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Within cultivation research, the concept connects recurring portrayals of danger to beliefs about social reality. Its focus is perceived prevalence and security, not the claim that exposure inevitably causes fear or violence. Real-world conditions, personal experiences, existing concerns and selection of content can shape both media use and perceptions.",
+  "mechanism": [
+    "Repeated portrayals may make threatening situations more mentally available.",
+    "The frequency of events in a narrative can differ from their frequency in a relevant population.",
+    "Prior concern can also guide media selection, complicating causal interpretation."
+  ],
+  "examples": [
+    {
+      "title": "A fictional comparison",
+      "description": "A fictional city series depicts dramatic threats in most episodes. A viewer who wants to estimate actual safety should consult relevant local data instead of treating episodes as a representative sample."
+    },
+    {
+      "title": "An alternative explanation",
+      "description": "Two people watch similar news but report different levels of concern after different personal experiences. Those experiences and media selection need to be accounted for before attributing the difference to coverage."
+    }
+  ],
+  "limitations": [
+    "There is no universal threshold of exposure that produces a particular perception.",
+    "Associations differ across content, audience and measures; individual fear or safety cannot be diagnosed using viewing time."
+  ],
+  "applications": [
+    "Compare media representation, actual relevant base rates and audience perception as separate constructs."
+  ],
+  "questions": [
+    "How might someone distinguish the availability of dramatic examples from their actual frequency?"
+  ],
+  "visualizationId": "media-mean-world-syndrome"
 }

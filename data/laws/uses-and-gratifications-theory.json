@@ -6,13 +6,13 @@
     "Uses and gratifications",
     "The active-audience approach"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Ask not what media do to people, but what people actively do with media to meet their needs.",
+  "statement": "Uses and gratifications theory examines the goals and needs for which audiences choose and engage with media, instead of assuming media simply act upon passive receivers.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-8f5b024a06046964",
-    "src-20b4a65124fa9efb"
+    "src-20b4a65124fa9efb",
+    "src-291ad8f8d161c0dc",
+    "src-f5da026fe2d00866"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/uses-and-gratifications-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Katz, Blumler and Gurevitch helped organize research on how informational, social, entertainment and other motives relate to media selection and use. Different people may use the same medium for different goals, and one person may seek several outcomes at once. Intended gratifications and actually obtained experiences can differ.",
+  "mechanism": [
+    "Audiences can select media partly according to goals and available alternatives.",
+    "Expected gratifications can interact with habits, social structures and platform design.",
+    "Actual experiences can change later preferences and choices."
+  ],
+  "examples": [
+    {
+      "title": "A fictional media diary",
+      "description": "One person opens a community forum for practical information, another to maintain friendships. The same service supports different motivations even if the recorded time spent is similar."
+    },
+    {
+      "title": "Intention versus outcome",
+      "description": "A viewer selects an educational video intending to learn but leaves with more questions than answers. The sought gratification differs from the outcome obtained."
+    }
+  ],
+  "limitations": [
+    "Self-reported motives can be incomplete or reconstructed after the fact; use is also constrained by access, design and habit.",
+    "The framework does not imply audiences always choose freely or that harmful or unintended effects never occur."
+  ],
+  "applications": [
+    "Investigate the needs a communication service can appropriately meet and compare reported goals with actual experience."
+  ],
+  "questions": [
+    "How would research distinguish the reason for choosing a medium from the resulting experience?"
+  ],
+  "visualizationId": "media-uses-and-gratifications-theory"
 }

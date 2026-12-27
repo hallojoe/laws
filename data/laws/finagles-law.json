@@ -5,13 +5,13 @@
   "aliases": [
     "Finagle's law of dynamic negatives"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Anything that can go wrong, will: at the worst possible moment.",
+  "statement": "Finagle's law is a humorous relative of Murphy's law emphasizing that an unfavorable outcome may occur at an especially inconvenient moment.",
   "origin": {
     "year": 1962,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-7675d11293e66008",
-    "src-fe180b927d089ee4"
+    "src-fe180b927d089ee4",
+    "src-e4958d97c8fd20cc"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/finagles-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The adage is part of engineering and science-fiction folklore rather than a formally tested law. It expresses frustration with interdependent tasks, unexpected problems and memorable failures. It can prompt preparation when a project depends on multiple components, but does not imply the universe selects the most damaging possible outcome.",
+  "mechanism": [
+    "Multiple failure opportunities can increase the chance of at least one problem.",
+    "Tight schedules and shared dependencies can make a small problem disproportionately disruptive.",
+    "Unpleasant coincidences are more memorable than routine successful outcomes."
+  ],
+  "examples": [
+    {
+      "title": "A fictional demonstration setup",
+      "description": "A projector, adapter and network all need to work for a planned demonstration. A spare adapter and offline version reduce the consequence of a single failure."
+    },
+    {
+      "title": "A routine rehearsal",
+      "description": "A presentation rehearsal runs without incident. This uneventful observation is important evidence against a literal interpretation that failure must always occur."
+    }
+  ],
+  "limitations": [
+    "The adage has no fixed probability, mechanism or time distribution.",
+    "Actual failures can be independent, correlated or rare; mitigation must use the particular system's evidence rather than fatalism."
+  ],
+  "applications": [
+    "Consider dependencies and recovery options without assuming failure is inevitable."
+  ],
+  "questions": [
+    "Which dependency can be removed entirely rather than merely backed up?"
+  ],
+  "visualizationId": "media-finagles-law"
 }

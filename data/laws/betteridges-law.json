@@ -3,13 +3,13 @@
   "slug": "betteridges-law",
   "name": "Betteridge's Law of Headlines",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Any headline that ends in a question mark can be answered by the word no.",
+  "statement": "A question-form headline sometimes signals that the accompanying story cannot substantiate the implied affirmative answer; it is a skeptical reading heuristic, not a reliable rule for answering all questions.",
   "origin": {
     "year": 2009,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-4146993ea180d7ac",
     "src-ea06159fe5d89479",
-    "src-776152efabc58ec5"
+    "src-776152efabc58ec5",
+    "src-697ec68f520a8081"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/betteridges-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The aphorism is associated with media criticism by Ian Betteridge. A question can turn an unverified possibility into an attention-grabbing headline without making a direct assertion. Some genuine questions nonetheless introduce investigations with affirmative, negative or unresolved conclusions. Research on question titles in scholarly articles also illustrates the problem with treating the rule as universally true.",
+  "mechanism": [
+    "A question can suggest an implication while avoiding a declarative claim.",
+    "Readers may supply the most exciting possible answer before examining evidence.",
+    "A journalist may also use a question to identify a genuine unresolved issue."
+  ],
+  "examples": [
+    {
+      "title": "An exaggerated prediction",
+      "description": "A headline asking whether an ordinary desk plant doubles productivity is followed by a small observational study. The reader should examine the evidence rather than assuming either answer."
+    },
+    {
+      "title": "An affirmative answer",
+      "description": "A local story asks whether the library will reopen next month and quotes an official, dated reopening decision. A question mark clearly need not mean the answer is no."
+    }
+  ],
+  "limitations": [
+    "It does not establish a universal frequency of false or negative answers.",
+    "Open questions, ambiguous yes/no framing and evidence that changes over time defeat automatic classification."
+  ],
+  "applications": [
+    "Treat a question headline as a prompt to locate the underlying claim, evidence and uncertainty."
+  ],
+  "questions": [
+    "What is the difference between a headline implying an answer and a study supporting it?"
+  ],
+  "visualizationId": "media-betteridges-law"
 }

@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Arrange the twelve tones by perfect fifths and they close into a circle mapping every key.",
+  "statement": "The circle of fifths arranges the twelve pitch classes of twelve-tone equal temperament in successive fifths, revealing relationships among key signatures and pitch-class distances.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f693384b3fb170a9",
-    "src-ef2e312d1f8cf9b3"
+    "src-ef2e312d1f8cf9b3",
+    "src-0360192313c5101b",
+    "src-2ae60cbfa21af005",
+    "src-460ae47a26fe9de8"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-circle-of-fifths/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Moving seven semitones upward, with octaves identified, visits all twelve pitch classes before returning to the starting class. Adjacent major keys conventionally differ by one sharp or flat in their standard written signatures. Relative minor keys share the corresponding major key signature. The circle describes relations in a particular tonal and tuning framework, not the progression of every piece of music.",
+  "mechanism": [
+    "Addition of seven modulo twelve produces a cycle because seven and twelve are coprime.",
+    "Successive fifth-related major keys share six of seven scale pitch classes in this framework.",
+    "Enharmonic equivalence closes the equal-tempered pitch-class circle; twelve acoustically pure fifths do not close exactly."
+  ],
+  "examples": [
+    {
+      "title": "A clockwise step",
+      "description": "Moving from C major to G major changes the conventional signature from no accidentals to one sharp. Their major scales share six pitch classes."
+    },
+    {
+      "title": "A counterclockwise step",
+      "description": "Moving from C major to F major changes the signature from none to one flat; F major and D minor share that signature. The diagram does not dictate harmonic function."
+    }
+  ],
+  "limitations": [
+    "Enharmonic spellings such as F-sharp and G-flat differ in notation and function even when equal-tempered pitch classes coincide.",
+    "The circle is specific to twelve-tone pitch classes and tonal conventions; it is not universal across musical traditions or tuning systems."
+  ],
+  "applications": [
+    "Navigate key signatures and transposition relationships using a silent pitch-class diagram."
+  ],
+  "questions": [
+    "Why does a sequence of fifths visit all twelve classes instead of repeating after fewer steps?"
+  ],
+  "formula": {
+    "notation": "Pitch class kₙ = (7n) mod 12",
+    "description": "Starting at C = 0 in twelve-tone equal temperament; up twelve steps returns to C pitch class."
+  },
+  "visualizationId": "media-the-circle-of-fifths"
 }

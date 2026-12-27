@@ -504,6 +504,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c78fb04a77fdbdaf",
+    "citation": "What Does the Menzerath–Altmann Law Really Say? (2025). Journal of Quantitative Linguistics. Scope, interpretation and dependencies in fitted relationships.",
+    "url": "https://doi.org/10.1080/09296174.2025.2545052",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c791165199c2da03",
     "citation": "Principle of explosion, Wikipedia. — the law that any statement can be proved from a contradiction, the Latin terms ex falso quodlibet and ex contradictione quodlibet, the trivialisation consequence, the disjunction-introduction and disjunctive-syllogism derivation, the paraconsistent response, and the William of Soissons attribution.",
     "url": "https://en.wikipedia.org/wiki/Principle_of_explosion",
@@ -600,6 +607,13 @@
     "url": "https://en.wikipedia.org/wiki/Baumol%27s_cost_disease",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c9080b6cf2682f68",
+    "citation": "WIST Quotations. Ward Cunningham: Cunningham's Law. Traces the attributed wording and qualifications about attribution.",
+    "url": "https://wist.info/cunningham-ward/44209/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c92c8a949496b19a",
@@ -803,6 +817,13 @@
     "url": "https://en.wikipedia.org/wiki/Davisson%E2%80%93Germer_experiment",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cbedeef395880915",
+    "citation": "Ringe, D. et al. (1997). Mathematical approaches to comparative linguistics. PNAS. Comparing related languages, historical inference and reconstruction.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC34482/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cbf6677cd0d9e5fa",

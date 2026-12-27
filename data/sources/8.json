@@ -455,6 +455,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-872fd5698a5b829e",
+    "citation": "Oxford Research Encyclopedias / Oxford Bibliographies. Cultivation. Gerbner's research program, cumulative exposure, mainstreaming and mean world syndrome.",
+    "url": "https://academic.oup.com/reference/62347/reference-article-abstract/554220965?login=false",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-873fc9933b748021",
     "citation": "Wikipedia's biography of Sir Jack Baldwin, confirming his dates and that Baldwin's rules for ring closure are his work — supports the attribution.",
     "url": "https://en.wikipedia.org/wiki/Jack_Baldwin_(chemist)",
@@ -908,6 +915,13 @@
     "url": "https://en.wikipedia.org/wiki/Beaufort_scale",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-8c9c6e934329d97e",
+    "citation": "Does the composition of landscape photographs affect visual preferences? The rule of the Golden Section and the position of the horizon (2014). Journal of Environmental Psychology. Context-specific compositional preferences.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0272494414000085",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-8ca279040f1c7ed6",

@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "The one-sided sense of friendship a viewer feels toward a media figure who does not know they exist.",
+  "statement": "Parasocial interaction is the momentary sense of social engagement with a media persona; a parasocial relationship is a more enduring perceived bond that may develop across repeated encounters.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6782c3b9356e471f",
-    "src-df869de0d1d95396"
+    "src-df869de0d1d95396",
+    "src-68de38d6c2713acb",
+    "src-9dd2ecb2f78c5c27"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/parasocial-interaction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Horton and Wohl introduced the idea to characterize mediated intimacy in broadcast performance. Direct address, recurring exposure and a recognizable persona can produce a sense of interaction even where reciprocity is limited. Digital platforms complicate the distinction because some viewers receive actual responses while many interactions remain largely one-sided.",
+  "mechanism": [
+    "A persona can address the audience conversationally and create a sense of presence.",
+    "Repeated encounters can build recognition and expectations of familiarity.",
+    "Audience feelings can be meaningful even when the persona cannot know particular viewers in return."
+  ],
+  "examples": [
+    {
+      "title": "A recurring program",
+      "description": "A listener feels greeted when a familiar host opens each episode and anticipates the host's reactions. This can coexist with knowing there is no individual friendship."
+    },
+    {
+      "title": "A limited reply",
+      "description": "A creator answers one comment from a viewer. The reply is an actual interaction, but it does not by itself establish the ongoing mutual knowledge of a close relationship."
+    }
+  ],
+  "limitations": [
+    "Parasocial bonds are not inherently harmful, deceptive or a diagnosis; outcomes depend on context and behavior.",
+    "Platforms differ in reciprocity and the distinction between momentary interaction and enduring relationship is important."
+  ],
+  "applications": [
+    "Analyze how media formats create perceived familiarity while keeping actual reciprocal relationships distinct."
+  ],
+  "questions": [
+    "Which signs demonstrate mutual knowledge rather than an audience member's sense of familiarity?"
+  ],
+  "visualizationId": "media-parasocial-interaction"
 }

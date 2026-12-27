@@ -847,6 +847,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-dd7f820b3b68cbd7",
+    "citation": "Harvard University Geoffrey Chaucer Website. The Great Vowel Shift. Changes in English long-vowel pronunciation and historical context.",
+    "url": "https://chaucer.fas.harvard.edu/pages/great-vowel-shift",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ddacd94c912b6eba",
     "citation": "\"Kenneth Arrow,\" Encyclopaedia Britannica. — Arrow as co-winner of the 1972 Nobel Prize for general-equilibrium and welfare-theory contributions.",
     "url": "https://www.britannica.com/money/Kenneth-Arrow",
@@ -964,6 +971,13 @@
     "url": "https://royalsocietypublishing.org/doi/10.1098/rstl.1855.0003",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-df596964d5c24555",
+    "citation": "McCombs, M. E. and Shaw, D. L. (1972). The Agenda-Setting Function of Mass Media. Public Opinion Quarterly 36, 176–187. Issue salience and the original election study.",
+    "url": "https://doi.org/10.1086/267990",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-df75875b52d61705",

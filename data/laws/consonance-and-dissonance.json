@@ -13,7 +13,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Some tone combinations sound stable and at rest, others tense and demanding resolution.",
+  "statement": "Consonance and dissonance describe perceived relationships among simultaneous or successive tones, shaped by acoustics, musical context, learning and cultural conventions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-3eb9f5b17819178b",
-    "src-024275bd66be33e7"
+    "src-024275bd66be33e7",
+    "src-0360192313c5101b",
+    "src-1438c7c2d5ef16d3",
+    "src-9c844068bbac76a9"
   ],
   "externalLinks": [
     {
@@ -47,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/consonance-and-dissonance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Simple frequency ratios can give harmonic tones closely aligned partials. Other combinations can produce acoustic roughness when nearby components interact. These sensory properties do not uniquely determine perceived stability, pleasantness or harmonic function, which also depend on musical systems and listener experience. Cross-cultural research demonstrates substantial variation in preference.",
+  "mechanism": [
+    "Harmonic spectra can share partial frequencies at certain integer ratios.",
+    "Nearby partials may produce beating or roughness, depending on register and timbre.",
+    "Musical context, learning and expectations affect how a listener interprets an interval."
+  ],
+  "examples": [
+    {
+      "title": "A silent ratio comparison",
+      "description": "With ideal fundamentals of 200 and 300 Hz, the ratio is 3:2 and both ideal harmonic series have a partial at 600 Hz. This is a geometric property of frequencies, not a measured preference."
+    },
+    {
+      "title": "Context changes function",
+      "description": "A sustained interval may be treated as unresolved in one style but as stable in another. The acoustical ratio alone does not settle the listener's interpretation."
+    }
+  ],
+  "limitations": [
+    "Consonance is not reducible to a ranking of integer ratios; timbre, register and context alter perception.",
+    "Western tonal classifications and preferences are not universal, and harmonic coincidence does not predict an individual's response."
+  ],
+  "applications": [
+    "Compare intervals using frequency relationships and musical context without treating them as a universal pleasantness scale."
+  ],
+  "questions": [
+    "Why could two intervals with similar roughness serve different functions in different musical styles?"
+  ],
+  "formula": {
+    "notation": "Frequency ratio = f₂/f₁",
+    "description": "Ratio of two ideal fundamentals, not a psychophysical consonance score."
+  },
+  "visualizationId": "media-consonance-and-dissonance"
 }

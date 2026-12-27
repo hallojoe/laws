@@ -3,13 +3,13 @@
   "slug": "poes-law",
   "name": "Poe's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Without a clear signal of intent, a sincere expression of extremism is indistinguishable from a parody of it.",
+  "statement": "Poe's law is an internet aphorism that a sincere extreme statement and an exaggerated parody can be difficult to distinguish when contextual cues to the author's intent are missing.",
   "origin": {
     "year": 2005,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-88d4f4b95b7abd0f",
     "src-545a7e6e5cd7bed0",
-    "src-73e671106773597a"
+    "src-73e671106773597a",
+    "src-4cf2802d03fc74c8",
+    "src-3a17979f5932eb45"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/poes-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Written online communication often removes voice, facial expression and shared setting. A message expressed in an exaggerated style might represent satire, sincere conviction, quotation or something else. Readers' interpretations also depend on prior knowledge of the speaker and community conventions. The aphorism is a warning about ambiguity rather than a logical impossibility theorem.",
+  "mechanism": [
+    "Text alone can be compatible with several possible communicative intentions.",
+    "Shared conventions, explicit satire labels and source context can resolve some ambiguity.",
+    "Readers' expectations can lead them to interpret identical language differently."
+  ],
+  "examples": [
+    {
+      "title": "A fictional message",
+      "description": "Someone posts that every meeting should have a meeting to prepare for it. Without context, it might be an absurd joke or a sincere proposal for procedural oversight."
+    },
+    {
+      "title": "An explicit context",
+      "description": "The same sentence appears in a clearly labeled office satire column. The surrounding cues provide evidence for the intended reading, though some audiences may still miss it."
+    }
+  ],
+  "limitations": [
+    "Intent is not always unknowable; reliable context and direct clarification can help.",
+    "Parody labels can be unclear or misleading, and the aphorism does not justify dismissing serious speech by assuming it is satire."
+  ],
+  "applications": [
+    "Seek context and clarification before forwarding or attributing a provocative statement."
+  ],
+  "questions": [
+    "Which contextual cues would help distinguish a joke from a proposal?"
+  ],
+  "visualizationId": "media-poes-law"
 }

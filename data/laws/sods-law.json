@@ -3,13 +3,13 @@
   "slug": "sods-law",
   "name": "Sod's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "adage",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "If something can go wrong, it will, and at the worst possible time.",
+  "statement": "Sod's law is a British humorous expression of the expectation that an inconvenient thing will go wrong when one least wants it to.",
   "origin": {
     "year": 1995,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "folklore",
+    "status": "unverified",
     "legacyClassification": "Folk-adage"
   },
   "sourceIds": [
     "src-61847f256c15c667",
     "src-b5317efb809052e5",
-    "src-b26eb7f8d77ac036"
+    "src-b26eb7f8d77ac036",
+    "src-e4958d97c8fd20cc",
+    "src-491c2337f220a806"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/sods-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Like Murphy's and Finagle's laws, this is an everyday adage rather than a scientific account of chance. It captures the experience of disappointment when several conditions must align and a failure becomes particularly consequential. Selection of memorable examples can make unlucky timing seem more systematic than the evidence warrants.",
+  "mechanism": [
+    "Failures at inconvenient times produce disproportionate inconvenience and salience.",
+    "A lack of spare time makes disruptions harder to absorb.",
+    "Selective recall may emphasize unlucky outcomes and neglect the many ordinary occasions when things work."
+  ],
+  "examples": [
+    {
+      "title": "A rainy departure",
+      "description": "A person notices that the umbrella is missing just before a shower. Keeping a replacement near the door addresses inconvenience without believing the weather responds to the missing umbrella."
+    },
+    {
+      "title": "A schedule with a buffer",
+      "description": "Two otherwise identical journeys suffer a five-minute delay. A traveler with a ten-minute buffer arrives on time, while a traveler with none is late. The delay is not caused by the tight schedule."
+    }
+  ],
+  "limitations": [
+    "The saying does not predict the timing or probability of independent events.",
+    "Risk and consequences differ; bad timing can reflect real dependencies, resource pressure or chance, not a universal law."
+  ],
+  "applications": [
+    "Create buffers or alternatives where recovery time matters and distinguish likelihood from consequence."
+  ],
+  "questions": [
+    "How does a deadline change the impact of a delay without changing how likely it is?"
+  ],
+  "visualizationId": "media-sods-law"
 }

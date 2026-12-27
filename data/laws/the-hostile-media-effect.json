@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Opposing partisans watch the same neutral news report and each side is sure it is biased against them.",
+  "statement": "The hostile media effect describes a tendency for strongly involved people on opposing sides of an issue to perceive the same coverage as biased against their own side.",
   "origin": {
     "year": 1985,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5b879f160bda86f8",
-    "src-28f79955f1091a8b"
+    "src-28f79955f1091a8b",
+    "src-1e47395e77c3c5a6"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hostile-media-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A classic study by Vallone, Ross and Lepper compared how people with opposing views interpreted the same news coverage. Explanations include differing standards for what counts as fair, attention to disagreeable material and expectations about how others will interpret a report. A common stimulus can generate opposite perceptions, but real bias can also exist.",
+  "mechanism": [
+    "People evaluate coverage in relation to their own prior beliefs and expectations.",
+    "They may recall or weigh disagreeable details differently from favorable details.",
+    "Attribution of bias may differ even when the underlying media item is held constant."
+  ],
+  "examples": [
+    {
+      "title": "A fictional rating task",
+      "description": "Two groups watch one invented report about a community proposal. On a scale from −5 to +5, one rates it −2 and the other +3, giving a five-point difference in perceived slant. These are hypothetical ratings."
+    },
+    {
+      "title": "A content check",
+      "description": "Researchers separately code the report's claims, sources and omissions while comparing audience responses. A difference in perception does not prove the report itself is neutral."
+    }
+  ],
+  "limitations": [
+    "Perceived disagreement does not establish that actual media bias is absent or that competing positions are equally supported by evidence.",
+    "The tendency varies with issue involvement, source cues, content and study design."
+  ],
+  "applications": [
+    "Compare audience perceptions with transparent content analysis and independently established facts."
+  ],
+  "questions": [
+    "How can the same report receive opposing bias ratings without implying that objective accuracy is unknowable?"
+  ],
+  "formula": {
+    "notation": "Perception gap = rating B − rating A",
+    "description": "Descriptive difference on a common fictional rating scale, not a measure of objective slant."
+  },
+  "visualizationId": "media-the-hostile-media-effect"
 }

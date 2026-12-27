@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Sounds rank by how open and resonant they are, and a syllable rises to a sonority peak at its vowel and falls away.",
+  "statement": "The sonority hierarchy ranks speech sound classes by relative sonority under a language-specific phonological analysis; many syllables rise toward a sonority peak and fall away.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e2c3f34a828f6c18",
-    "src-06c232c595d2f803"
+    "src-06c232c595d2f803",
+    "src-1e38d6b420e0f3ab"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-sonority-hierarchy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A common teaching order puts vowels above glides, liquids, nasals and obstruents. The sonority sequencing principle describes a frequent pattern in which onset sounds increase in sonority toward a nucleus and coda sounds decrease. Languages vary in the ordering, allowed clusters and syllabic consonants, so the teaching scale is not a universal acoustic meter.",
+  "mechanism": [
+    "Different sound classes differ in typical articulatory openness and other properties associated with sonority.",
+    "A syllable typically organizes sounds around a nucleus, often a vowel.",
+    "Language-specific phonotactic patterns can permit clusters or nuclei that depart from the simplified hierarchy."
+  ],
+  "examples": [
+    {
+      "title": "A simplified English example",
+      "description": "In plant, a broad teaching ranking gives p as an obstruent, l as a liquid, æ as a vowel, n as a nasal and t as an obstruent. The levels rise then fall around the vowel."
+    },
+    {
+      "title": "A permitted exception",
+      "description": "In English stop, the initial s and t are both obstruents under the coarse ranking. The cluster shows why a strictly rising rule cannot characterize all permissible English onsets."
+    }
+  ],
+  "limitations": [
+    "Sonority levels are ordinal teaching categories rather than physical decibel or resonance measurements.",
+    "Languages differ in sound-class ordering, syllable boundaries and permitted exceptions; a simplified hierarchy does not validate every syllable."
+  ],
+  "applications": [
+    "Compare syllable structure and phonotactic patterns while specifying the sound classes and language."
+  ],
+  "questions": [
+    "How does a permissible consonant cluster challenge a strict rise-and-fall interpretation?"
+  ],
+  "visualizationId": "media-the-sonority-hierarchy"
 }

@@ -6,13 +6,13 @@
     "The language faculty",
     "UG"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "The capacity for language is innate, and all human languages share a deep structure wired into the mind.",
+  "statement": "Universal grammar is a family of linguistic hypotheses proposing that human language acquisition is constrained by innate capacities, sometimes understood as specifically linguistic principles or structures.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -20,13 +20,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-f0d557211538e4bf",
-    "src-65cff86bc0f689f5"
+    "src-65cff86bc0f689f5",
+    "src-a732618cca81814c",
+    "src-6d759c1f5659528f",
+    "src-6393afe8eaba586e"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/universal-grammar/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Generative linguistics has used the term in different ways, from richly specified principles and parameters to more minimal assumptions about computational operations. Humans clearly have biological capacities enabling language, but disagreement concerns the specificity, structure and explanatory necessity of a proposed innate grammar. Cross-linguistic diversity and alternative learning approaches are important evidence.",
+  "mechanism": [
+    "An innate constraint could limit which possible generalizations learners consider.",
+    "Language exposure and learning determine much of the particular language acquired.",
+    "Cross-linguistic comparison and developmental evidence help evaluate proposed constraints and alternative mechanisms."
+  ],
+  "examples": [
+    {
+      "title": "A fictional candidate constraint",
+      "description": "A theory predicts that a particular grammar operation is available to every learner. Researchers would test its predictions across diverse languages and learner behavior rather than infer universality from familiar languages."
+    },
+    {
+      "title": "A contrasting account",
+      "description": "Two learning models explain the same observed language pattern, one using a language-specific bias and one using a more general learning constraint. Different predictions on new data can help discriminate them."
+    }
+  ],
+  "limitations": [
+    "The term is used for different theories and does not mean all languages share identical surface structures.",
+    "Cross-linguistic regularities do not alone establish innateness; biological capacities and language-specific grammatical hypotheses must be distinguished."
+  ],
+  "applications": [
+    "Compare explicit predictions from models of language acquisition, typology and learning rather than treating universal grammar as an established inventory."
+  ],
+  "questions": [
+    "What evidence could distinguish a language-specific innate constraint from a more general learning mechanism?"
+  ],
+  "visualizationId": "media-universal-grammar"
 }

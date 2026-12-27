@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "In a pair of forms, one is the plain default and the other is the special, more complex, rarer case.",
+  "statement": "Markedness is a family of linguistic distinctions in which one member of a contrast is treated as less basic, less frequent or more formally specified under a particular criterion.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-cf3660f95220048b",
-    "src-eaa498cf7901ca85"
+    "src-eaa498cf7901ca85",
+    "src-33771d7418f2e708",
+    "src-1e38d6b420e0f3ab"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/markedness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The concept has been applied to morphology, phonology, semantics and typology. A form with an overt affix may be called morphologically marked, while a form unusual in a corpus may be distributionally marked. These criteria can come apart, and some linguists argue that several narrowly defined explanations should replace a broad notion of markedness.",
+  "mechanism": [
+    "An overt morphological element may distinguish a form from an unmodified base.",
+    "Frequency and contextual breadth can differ between paired forms.",
+    "Different structural, semantic and statistical criteria need not identify the same member."
+  ],
+  "examples": [
+    {
+      "title": "English nominal plurals",
+      "description": "In the regular pair book and books, the plural has an overt suffix while the singular lacks that suffix. This illustrates morphological marking, not every possible plural system."
+    },
+    {
+      "title": "A criterion conflict",
+      "description": "A form with an added suffix might be highly frequent in a specialized corpus. Structural marking and distributional rarity would then point in different directions."
+    }
+  ],
+  "limitations": [
+    "Markedness is not a universal one-dimensional hierarchy or a claim that one form is inferior.",
+    "Exceptions, irregular morphology, context and language-specific conventions matter; specify the criterion under discussion."
+  ],
+  "applications": [
+    "Describe contrasts with explicit formal, semantic or frequency criteria rather than using markedness as an all-purpose explanation."
+  ],
+  "questions": [
+    "Could a form be structurally marked but statistically common in a given setting?"
+  ],
+  "visualizationId": "media-markedness"
 }

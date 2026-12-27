@@ -455,6 +455,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-e4958d97c8fd20cc",
+    "citation": "The Jargon File. Finagle's Law. Folklore and variants of Murphy's Law, including Sod's Law.",
+    "url": "https://catb.org/jargon/html/F/Finagles-Law.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-e4a32afdfb891713",
     "citation": "Overton window, Wikipedia. — the origin, Overton's death, Lehman's naming, and the criticism of the 'shift' strategy.",
     "url": "https://en.wikipedia.org/wiki/Overton_window",
@@ -817,6 +824,13 @@
     "url": "https://www.britannica.com/science/Charless-law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-e8f7adb20159290a",
+    "citation": "Labov, W. The Regularity of Regular Sound Change. Language. Neogrammarian regularity and dialectological evidence.",
+    "url": "https://www.cambridge.org/core/journals/language/article/abs/regularity-of-regular-sound-change/2DEADF07279768D6DCF60F1C86E5DAC2",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-e94203e23779a1c0",

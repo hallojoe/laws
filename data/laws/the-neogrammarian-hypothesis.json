@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Sound change is regular and exceptionless, hitting every word that meets its conditions, so apparent exceptions have other causes.",
+  "statement": "The Neogrammarian hypothesis holds that a sound change operates regularly wherever its relevant phonological and historical conditions are satisfied.",
   "origin": {
     "year": 1878,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-affb01387bb909ea",
-    "src-59849d15bf2d660b"
+    "src-59849d15bf2d660b",
+    "src-cbedeef395880915",
+    "src-e8f7adb20159290a"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-neogrammarian-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Late nineteenth-century historical linguists emphasized regularity as a method for explaining sound correspondences. Apparently exceptional forms can reflect borrowing, analogy, different conditioning environments, competing changes or incomplete spread. Later research on lexical diffusion and variation challenges simplistic interpretations that every word changes simultaneously or that all changes behave alike.",
+  "mechanism": [
+    "Sound changes can recur in the same phonological environment across inherited words.",
+    "Conditioning constraints can explain why similar forms undergo different outcomes.",
+    "Analogical remodeling, borrowing and diffusion can produce outcomes not explained by a single change."
+  ],
+  "examples": [
+    {
+      "title": "A fictional conditioned change",
+      "description": "Within an invented variety, initial p becomes f before a vowel in inherited words: pa becomes fa and pe becomes fe. A cluster beginning with pl remains unchanged under the stated condition only if the following segment is not a vowel."
+    },
+    {
+      "title": "An apparent exception",
+      "description": "A form borrowed after the change still contains p before a vowel. Its historical arrival date offers a different explanation than treating the regularity as arbitrarily broken."
+    }
+  ],
+  "limitations": [
+    "Sound change can be gradual, socially variable and lexically uneven; generalization depends on evidence and on the specific change.",
+    "A plausible conditioning rule can be overfit to examples and needs independent tests."
+  ],
+  "applications": [
+    "Identify systematic correspondences and investigate exceptions as potential evidence about historical conditions."
+  ],
+  "questions": [
+    "What would distinguish a truly irregular change from a regular change with a previously unrecognized condition?"
+  ],
+  "visualizationId": "media-the-neogrammarian-hypothesis"
 }

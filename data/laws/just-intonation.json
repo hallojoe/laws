@@ -12,7 +12,7 @@
     "media"
   ],
   "themes": [],
-  "statement": "Tune every interval to a simple whole-number ratio and the chords ring pure, but only in one key.",
+  "statement": "Just intonation specifies intervals through ratios of small whole numbers, giving exact relationships between ideal fundamental frequencies within a chosen tuning.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-77a90869b9ea6113",
-    "src-ab3111db31c6d885"
+    "src-ab3111db31c6d885",
+    "src-0360192313c5101b",
+    "src-9c844068bbac76a9"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/just-intonation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ratios such as 3:2 for a fifth and 5:4 for a major third align selected partials of ideal harmonic tones. Several valid sets of just ratios exist for the same nominal interval. A fixed collection of pitches tuned for one harmonic context can produce discrepancies when the tonal center or harmonic function changes; adaptive tuning is also possible.",
+  "mechanism": [
+    "Small-integer ratios can produce shared harmonic partials.",
+    "Combinations of ratios need not agree with an octave-reduced tuning reached by a different path.",
+    "Equal temperament distributes certain discrepancies rather than leaving all simple ratios exact."
+  ],
+  "examples": [
+    {
+      "title": "A silent interval calculation",
+      "description": "For an illustrative 240 Hz reference, a just major third at 5:4 gives 300 Hz. Twelve-tone equal temperament at four semitones gives approximately 302.38 Hz."
+    },
+    {
+      "title": "A tuning discrepancy",
+      "description": "Four pure fifths reduced by two octaves give 81:64, while a just major third is 5:4 or 80:64. Their ratio 81:80 is the syntonic comma, about 21.51 cents."
+    }
+  ],
+  "limitations": [
+    "There is no single universal just-intonation scale or determinate ratio for every musical function.",
+    "Harmonic alignment is not a universal preference measure; real instruments and performers may tune flexibly."
+  ],
+  "applications": [
+    "Compare alternative tuning systems using ideal frequency ratios and cents without assuming one is universally better."
+  ],
+  "questions": [
+    "Why might an interval reached by stacking fifths differ from a directly tuned major third?"
+  ],
+  "formula": {
+    "notation": "f₂ = f₁ × p/q; cents = 1200 log₂(p/q)",
+    "description": "Ideal just interval ratio p:q and logarithmic interval size."
+  },
+  "visualizationId": "media-just-intonation"
 }

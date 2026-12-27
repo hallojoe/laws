@@ -273,6 +273,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-33771d7418f2e708",
+    "citation": "Piantadosi, S. T., Tily, H., and Gibson, E. (2011). Word lengths are optimized for efficient communication. PNAS. Frequency, contextual information and word length.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21278332/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-337fd3c341259f09",
     "citation": "Genetic drift, UC Berkeley Understanding Evolution. — drift as a directionless mechanism acting in all populations, and its consequences.",
     "url": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/genetic-drift/",
@@ -852,6 +859,13 @@
     "url": "https://meta.wikimedia.org/wiki/Cunningham%27s_Law",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-3b31c799ce09bd49",
+    "citation": "Carlson, K. A. and Shu, S. B. When Three Charms But Four Alarms: Identifying the Optimal Number of Claims in Persuasion Settings. Research on particular claim-count tasks and context.",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2277117",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-3b3605c1c40e4a2b",

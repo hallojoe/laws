@@ -6,13 +6,13 @@
     "Plato's problem",
     "The argument from underdetermination"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Children learn a grammar richer than anything their limited, uncorrected input could have taught them.",
+  "statement": "Poverty-of-the-stimulus arguments ask whether a learner's available linguistic experience is sufficient to explain some aspects of acquired grammar without additional innate or general learning constraints.",
   "origin": {
     "year": 1980,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-b7f6e2cef1de06c0",
-    "src-2e97a511c6554a2b"
+    "src-2e97a511c6554a2b",
+    "src-a732618cca81814c",
+    "src-6d759c1f5659528f"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-poverty-of-the-stimulus/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Chomsky and other nativists have argued that certain grammatical generalizations cannot be acquired from the available positive examples alone. Critics challenge premises about what learners hear, what they infer from indirect evidence and what learning mechanisms are possible. Such arguments concern specific target knowledge and hypotheses about input, not a claim that children receive little language overall.",
+  "mechanism": [
+    "Multiple grammatical hypotheses can fit a finite set of observed examples.",
+    "Learners may use structural biases, statistical cues, context and shared cognitive capacities to generalize.",
+    "Evaluating a proposed input gap requires evidence about actual experience, target behavior and alternative learning accounts."
+  ],
+  "examples": [
+    {
+      "title": "A fictional pattern ambiguity",
+      "description": "A learner sees two sentences that fit both a rule based on word order and a rule based on phrase structure. A new sentence could distinguish the rules, but the toy setup does not establish actual child input."
+    },
+    {
+      "title": "An evidence test",
+      "description": "Researchers collect examples of language available to children and compare competing learning models' generalizations. Finding indirect cues could weaken a particular asserted gap without resolving every nativist argument."
+    }
+  ],
+  "limitations": [
+    "A finite-data argument by itself does not identify which learning constraints are innate, language-specific or domain-general.",
+    "Input measurements and learning-model assumptions are disputed; individual examples cannot settle the broad theory."
+  ],
+  "applications": [
+    "Make prerequisites, observed input and competing generalizations explicit when examining acquisition theories."
+  ],
+  "questions": [
+    "What kind of input would distinguish two generalizations that agree on all examples seen so far?"
+  ],
+  "visualizationId": "media-the-poverty-of-the-stimulus"
 }

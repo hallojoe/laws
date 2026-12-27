@@ -6,13 +6,13 @@
     "The Menzerath-Altmann law",
     "The greater the whole, the smaller its parts"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "The larger a language construct, the shorter, on average, its parts.",
+  "statement": "Menzerath's law refers to an empirical tendency for larger linguistic structures to have shorter constituent parts on average at a specified level of analysis.",
   "origin": {
     "year": 1954,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-130cbe26bf53d368",
-    "src-0648b0b2c73150ac"
+    "src-0648b0b2c73150ac",
+    "src-c78fb04a77fdbdaf"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/menzeraths-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For example, researchers may compare mean syllable length across words containing different numbers of syllables. Menzerath–Altmann models use a flexible mathematical curve to fit such data. The choice of constituent and total-length measures matters because averages already divide by the number of parts; the relationship is not an exceptionless rule of language.",
+  "mechanism": [
+    "The mean constituent size equals aggregate constituent length divided by their count.",
+    "Linguistic structures can vary both in number of constituents and total length.",
+    "Statistical dependencies and corpus composition can produce or alter a fitted association."
+  ],
+  "examples": [
+    {
+      "title": "A fictional word table",
+      "description": "A two-syllable form contains six sound units, giving three per syllable. A four-syllable form with eight units averages two per syllable. The larger structure has a smaller mean constituent size."
+    },
+    {
+      "title": "A counterexample",
+      "description": "A four-syllable form with sixteen units averages four per syllable and reverses the pattern. Actual evidence requires distributions across many forms, not selected pairs."
+    }
+  ],
+  "limitations": [
+    "A negative relationship can arise partly from mathematical coupling of counts and averages; causal explanations require appropriate controls.",
+    "The unit of segmentation, language, corpus and fitted parameters matter; no universal exponent follows."
+  ],
+  "applications": [
+    "Analyze linguistic length data at a consistent hierarchy and compare alternative statistical explanations."
+  ],
+  "questions": [
+    "How could you distinguish a real structural trade-off from the arithmetic of dividing by part count?"
+  ],
+  "formula": {
+    "notation": "Mean part length = total length / number of parts; y = a xᵇ exp(−c x)",
+    "description": "Arithmetic mean and one common parameterization of the Menzerath–Altmann family; fitted coefficients are dataset-specific."
+  },
+  "visualizationId": "media-menzeraths-law"
 }

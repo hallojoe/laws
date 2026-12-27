@@ -6,13 +6,13 @@
     "Rule of thirds composition",
     "The thirds grid"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "media"
   ],
   "themes": [],
-  "statement": "Divide the frame into thirds and place what matters on the lines, not dead center.",
+  "statement": "The rule of thirds is a composition guideline that divides an image into three equal rows and columns and suggests considering important subjects or horizons near the resulting lines and intersections.",
   "origin": {
     "year": 1797,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "mixed",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-e73aa518aa28d112",
-    "src-263eff2771ac99a9"
+    "src-263eff2771ac99a9",
+    "src-8c9c6e934329d97e"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rule-of-thirds/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The grid provides reference positions that can help explore balance, negative space and relationships between a focal point and its surroundings. Off-center placement is one possible compositional choice, not a universally preferred or objectively superior arrangement. Symmetry, scale, intended movement and narrative context can justify centered or other arrangements.",
+  "mechanism": [
+    "Horizontal and vertical thirds provide simple spatial reference points.",
+    "An off-center subject can leave room for context or direction of attention.",
+    "The visual hierarchy depends on color, scale, contrast, content and framing as well as coordinates."
+  ],
+  "examples": [
+    {
+      "title": "A landscape layout",
+      "description": "A fictional landscape places the horizon at one-third of frame height to give the foreground more space, or at two-thirds to emphasize the sky. Either can be suitable for different intentions."
+    },
+    {
+      "title": "A centered alternative",
+      "description": "A symmetrical entrance photographed head-on may benefit from a centered focal point rather than a third-line placement. The grid helps compare choices, not score them."
+    }
+  ],
+  "limitations": [
+    "The rule does not predict aesthetic ratings across images or viewers.",
+    "Composition depends on subject, medium, cultural conventions and purpose; no grid position guarantees quality."
+  ],
+  "applications": [
+    "Compare crop and focal-point placement while retaining the visual intent of a scene."
+  ],
+  "questions": [
+    "What changes in the image's emphasis when the main subject moves from the center to an intersection?"
+  ],
+  "formula": {
+    "notation": "Third-line positions = W/3, 2W/3; H/3, 2H/3",
+    "description": "Geometric grid positions in a rectangle of width W and height H, not an aesthetic metric."
+  },
+  "visualizationId": "media-the-rule-of-thirds"
 }

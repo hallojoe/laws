@@ -119,6 +119,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-20d3f57f230178ba",
+    "citation": "The Jargon File. Sturgeon's Law. Historical discussion distinguishing Sturgeon's revelation from his other maxim.",
+    "url": "https://catb.org/esr/jargon/html/S/Sturgeons-Law.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-20dbadc51fde0773",
     "citation": "Martin, R. C. (2000). \"Design Principles and Design Patterns.\" — the principle as first collected, with the payroll example.",
     "url": "https://web.archive.org/web/20150906155800/http://www.objectmentor.com/resources/articles/Principles_and_Patterns.pdf",
@@ -651,6 +658,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-291ad8f8d161c0dc",
+    "citation": "SAGE Encyclopedia of Public Relations, 2nd edition. Media Effects. Historical direct-effects model and subsequent audience-centered approaches.",
+    "url": "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-public-relations-2e/chpt/media-effects",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-29291907360b8955",
     "citation": "Grossman & Stiglitz, \"On the Impossibility of Informationally Efficient Markets,\" American Economic Review 70(3):393-408 (1980). — the paradox that perfect efficiency removes the incentive to gather information.",
     "url": "https://www.aeaweb.org/aer/top20/70.3.393-408.pdf",
@@ -763,6 +777,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-2a2eab9c45585e25",
+    "citation": "Gelman, A. (2019). The bullshit asymmetry principle. Statistical Modeling, Causal Inference, and Social Science, Columbia University blog. Discussion of an informal aphorism and qualifications.",
+    "url": "https://statmodeling.stat.columbia.edu/2019/01/28/bullshit-asymmetry-principle/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2a352b302d649486",
     "citation": "Cauchy-Schwarz inequality, Wikipedia. — the inner-product and sums forms, the equality condition, the three names and dates, and the correlation-coefficient and angle applications.",
     "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality",
@@ -796,6 +817,13 @@
     "url": "https://www.britannica.com/topic/Frames-of-Mind-The-Theory-of-Multiple-Intelligences",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-2ae60cbfa21af005",
+    "citation": "Open Music Theory. Key signatures. Major and relative minor keys, circle of fifths and notation conventions.",
+    "url": "https://open-musictheory.github.io/vi/docs/fundamentals/key-signatures/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-2ae8fca11bd30b4f",
