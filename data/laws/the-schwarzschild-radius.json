@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Compress any mass inside this radius and not even light can escape, and it becomes a black hole.",
+  "statement": "The Schwarzschild radius is the event-horizon areal radius for an isolated, spherical, uncharged and nonrotating black hole of a given mass.",
   "origin": {
     "year": 1916,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6dd603de19150214",
-    "src-c802138457d56a0e"
+    "src-c802138457d56a0e",
+    "src-d626cb714b72acfd",
+    "src-732a04a28aa8eace"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-schwarzschild-radius/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Schwarzschild's solution to Einstein's equations describes the exterior spacetime of a spherical nonrotating mass. For a black hole, the horizon is a causal boundary: signals from its interior cannot reach distant outside observers. The radius is proportional to mass. The horizon is not a material surface, and the numerical radius does not mean every object with that mass is a black hole; ordinary bodies can have radii much larger than their associated Schwarzschild radius.",
+  "mechanism": [
+    "In the Schwarzschild spacetime, the horizon occurs at areal coordinate 2GM/c².",
+    "Mass sets this characteristic geometric scale; the proportional relation follows directly from the solution.",
+    "Inside the event horizon, future-directed causal paths cannot escape to distant exterior infinity, unlike ordinary Newtonian projectile motion."
+  ],
+  "examples": [
+    {
+      "title": "A solar-mass scale",
+      "description": "For one solar mass, the Schwarzschild radius is about 2.95 km. A spherical ordinary star with that mass has a much larger physical radius and is not a black hole."
+    },
+    {
+      "title": "A more massive black hole",
+      "description": "A nonrotating ideal black hole of ten solar masses has horizon radius about 29.5 km, ten times larger. A four-million-solar-mass approximation gives roughly 11.8 million km."
+    }
+  ],
+  "limitations": [
+    "Real black holes generally rotate; Kerr geometry has horizon properties different from the Schwarzschild solution.",
+    "The associated radius of an ordinary extended mass is a scale, not proof of an existing horizon; event horizons depend on global spacetime structure."
+  ],
+  "applications": [
+    "Compare compact-object scales and distinguish the event horizon from an ordinary physical surface or a photon orbit."
+  ],
+  "questions": [
+    "Why does an object's mass alone not establish that it is a black hole?"
+  ],
+  "formula": {
+    "notation": "rS = 2GM/c² ≈ 2.953 km × (M/M☉)",
+    "description": "Schwarzschild horizon areal radius for an isolated spherical nonrotating uncharged black hole."
+  },
+  "visualizationId": "astronomy-the-schwarzschild-radius"
 }

@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "In some cosmologies, brains fluctuating at random from chaos should vastly outnumber brains evolved by orderly history.",
+  "statement": "Some cosmological models with extremely long-lived equilibrium states imply that rare fluctuations could produce observer-like configurations; if these outnumber ordinary observers, the model faces a typicality problem.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -46,7 +46,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/boltzmann-brain/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A Boltzmann brain is a theoretical thought experiment, not an observed object or a claim that people are unreal. In certain cosmologies, a fluctuating system may very rarely visit a state resembling an observer with apparent memories. Over a sufficiently long duration, these events could dominate observer counts depending on the cosmological dynamics and probability measure. The resulting tension concerns whether such a theory can reliably account for our ordered observations.",
+  "mechanism": [
+    "A thermal or quantum fluctuation model permits very rare departures from equilibrium under specified conditions.",
+    "A cosmological measure assigns relative weights to types of events or observers; extremely long times can change those weights.",
+    "If a theory overwhelmingly predicts disordered apparent histories rather than coherent observations, this can be an argument against that theory or measure."
+  ],
+  "examples": [
+    {
+      "title": "A statistical thought experiment",
+      "description": "Suppose a fictional cosmic model assigns one class of ordinary observations and another class of rare fluctuation observations. Comparing their predicted weights is a test of the assumptions, not evidence that either hypothetical observation has occurred."
+    },
+    {
+      "title": "Comparing cosmic histories",
+      "description": "A model that ends its relevant equilibrium phase before extremely rare fluctuations dominate may avoid the problem present in a different eternally fluctuating model. Whether it does so depends on its physics and measure."
+    }
+  ],
+  "limitations": [
+    "Boltzmann brains have not been observed; their existence is model-dependent and the interpretation of observer probabilities is disputed.",
+    "Infinite observer populations, measures, vacuum decay, and the nature of quantum fluctuations require additional assumptions. This is not a statement about an individual's reality, identity or memories."
+  ],
+  "applications": [
+    "Evaluate the consistency of cosmological models and the assumptions behind statistical typicality."
+  ],
+  "questions": [
+    "Which physical assumptions would a cosmological model have to make before the fluctuation argument applies?"
+  ],
+  "visualizationId": "astronomy-boltzmann-brain"
 }

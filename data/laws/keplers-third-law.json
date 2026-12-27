@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "The square of a planet's orbital period is proportional to the cube of its distance from the Sun.",
+  "statement": "The square of a bound two-body orbital period is proportional to the cube of the relative orbit's semimajor axis divided by the combined mass of the two bodies.",
   "origin": {
     "year": 1619,
     "yearPrecision": "reported",
@@ -25,14 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-23cbc66c935da6fa",
     "src-4cfe222e4d2c5918",
-    "src-d8cc18fe1cdcbf84"
+    "src-d8cc18fe1cdcbf84",
+    "src-82c0a2b6df502a00",
+    "src-e0dfac8f070dcd39"
   ],
   "externalLinks": [
     {
@@ -52,7 +54,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/keplers-third-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For planets around the same star, the ratio T²/a³ is approximately the same because the planetary masses are usually small relative to the star. Newton's extension shows that the proportionality depends on the combined mass. This makes the relation useful not only for predicting relative orbital periods but also for inferring masses of stars, planets, and other gravitating systems from observed orbits.",
+  "mechanism": [
+    "The gravitational acceleration and orbital energy determine the period for a given semimajor axis.",
+    "In the two-body solution the period depends on semimajor axis, not eccentricity, for fixed masses.",
+    "Measured orbital size and period can be inverted to determine combined gravitational mass, when distance and geometry are known."
+  ],
+  "examples": [
+    {
+      "title": "A larger circular orbit",
+      "description": "For a negligible-mass planet orbiting a one-solar-mass star at 4 AU, the approximate period is √(4³) = 8 years."
+    },
+    {
+      "title": "A more massive system",
+      "description": "At the same 4 AU semimajor axis, a combined mass of four solar masses gives √(64/4) = 4 years in the two-body approximation."
+    }
+  ],
+  "limitations": [
+    "The simple AU–year–solar-mass numerical form uses approximate astronomical unit conversions and solar mass normalization.",
+    "Perturbations, relativistic effects, uncertain inclinations and projected distances can complicate actual mass estimates."
+  ],
+  "applications": [
+    "Compare bound orbital periods and estimate gravitational masses from suitable observations."
+  ],
+  "questions": [
+    "What would happen to the period if semimajor axis stayed fixed but the total system mass quadrupled?"
+  ],
+  "formula": {
+    "notation": "T² = 4π²a³/[G(M+m)]; T(yr) ≈ √(a(AU)³ / Mtotal(M☉))",
+    "description": "Newtonian bound relative orbit; approximate units for astronomical examples, with Mtotal in solar masses."
+  },
+  "visualizationId": "astronomy-keplers-third-law"
 }

@@ -16,6 +16,7 @@ import { CHEMISTRY_VISUALS } from "./chemistry-visuals.mjs";
 import { BIOLOGY_VISUALS } from "./biology-visuals.mjs";
 import { MEDICINE_VISUALS } from "./medicine-visuals.mjs";
 import { EARTH_SCIENCE_VISUALS } from "./earth-science-visuals.mjs";
+import { ASTRONOMY_VISUALS } from "./astronomy-visuals.mjs";
 const fmt=(n,d=2)=>Number(n).toLocaleString("en",{maximumFractionDigits:d});
 const pct=(n,d=1)=>fmt(n*100,d)+"%";
 const ratio=n=>fmt(n)+"×";
@@ -118,7 +119,7 @@ export const TECHNOLOGY_VISUALS={
 
 const escape=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const esc=escape;
-export function getTechnologyVisualization(id){return Object.hasOwn(TECHNOLOGY_VISUALS,id)?TECHNOLOGY_VISUALS[id]:Object.hasOwn(SOFTWARE_VISUALS,id)?SOFTWARE_VISUALS[id]:Object.hasOwn(MANAGEMENT_VISUALS,id)?MANAGEMENT_VISUALS[id]:Object.hasOwn(ENGINEERING_VISUALS,id)?ENGINEERING_VISUALS[id]:Object.hasOwn(PLANNING_VISUALS,id)?PLANNING_VISUALS[id]:Object.hasOwn(STATISTICS_VISUALS,id)?STATISTICS_VISUALS[id]:Object.hasOwn(ECONOMICS_VISUALS,id)?ECONOMICS_VISUALS[id]:Object.hasOwn(PSYCHOLOGY_VISUALS,id)?PSYCHOLOGY_VISUALS[id]:Object.hasOwn(SOCIOLOGY_VISUALS,id)?SOCIOLOGY_VISUALS[id]:Object.hasOwn(PHILOSOPHY_VISUALS,id)?PHILOSOPHY_VISUALS[id]:Object.hasOwn(LOGIC_VISUALS,id)?LOGIC_VISUALS[id]:Object.hasOwn(MATHEMATICS_VISUALS,id)?MATHEMATICS_VISUALS[id]:Object.hasOwn(PHYSICS_VISUALS,id)?PHYSICS_VISUALS[id]:Object.hasOwn(CHEMISTRY_VISUALS,id)?CHEMISTRY_VISUALS[id]:Object.hasOwn(BIOLOGY_VISUALS,id)?BIOLOGY_VISUALS[id]:Object.hasOwn(MEDICINE_VISUALS,id)?MEDICINE_VISUALS[id]:Object.hasOwn(EARTH_SCIENCE_VISUALS,id)?EARTH_SCIENCE_VISUALS[id]:null;}
+export function getTechnologyVisualization(id){return Object.hasOwn(TECHNOLOGY_VISUALS,id)?TECHNOLOGY_VISUALS[id]:Object.hasOwn(SOFTWARE_VISUALS,id)?SOFTWARE_VISUALS[id]:Object.hasOwn(MANAGEMENT_VISUALS,id)?MANAGEMENT_VISUALS[id]:Object.hasOwn(ENGINEERING_VISUALS,id)?ENGINEERING_VISUALS[id]:Object.hasOwn(PLANNING_VISUALS,id)?PLANNING_VISUALS[id]:Object.hasOwn(STATISTICS_VISUALS,id)?STATISTICS_VISUALS[id]:Object.hasOwn(ECONOMICS_VISUALS,id)?ECONOMICS_VISUALS[id]:Object.hasOwn(PSYCHOLOGY_VISUALS,id)?PSYCHOLOGY_VISUALS[id]:Object.hasOwn(SOCIOLOGY_VISUALS,id)?SOCIOLOGY_VISUALS[id]:Object.hasOwn(PHILOSOPHY_VISUALS,id)?PHILOSOPHY_VISUALS[id]:Object.hasOwn(LOGIC_VISUALS,id)?LOGIC_VISUALS[id]:Object.hasOwn(MATHEMATICS_VISUALS,id)?MATHEMATICS_VISUALS[id]:Object.hasOwn(PHYSICS_VISUALS,id)?PHYSICS_VISUALS[id]:Object.hasOwn(CHEMISTRY_VISUALS,id)?CHEMISTRY_VISUALS[id]:Object.hasOwn(BIOLOGY_VISUALS,id)?BIOLOGY_VISUALS[id]:Object.hasOwn(MEDICINE_VISUALS,id)?MEDICINE_VISUALS[id]:Object.hasOwn(EARTH_SCIENCE_VISUALS,id)?EARTH_SCIENCE_VISUALS[id]:Object.hasOwn(ASTRONOMY_VISUALS,id)?ASTRONOMY_VISUALS[id]:null;}
 export function computeTechnologyVisualization(id,values={}){
  const cfg=getTechnologyVisualization(id);if(!cfg||cfg.kind!=="interactive")return null;
  const chosen={};for(const c of cfg.controls){const raw=Number(values[c.id]??c.value);chosen[c.id]=Number.isFinite(raw)?Math.min(c.max,Math.max(c.min,raw)):c.value;}

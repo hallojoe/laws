@@ -13,7 +13,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "A spacecraft steals a sliver of a moving planet's motion to change its own speed for free.",
+  "statement": "A close gravitational encounter can redirect a spacecraft's velocity and change its orbital energy relative to a third body by exchanging momentum with a moving planet or moon.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,8 +21,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -47,7 +47,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gravity-assist/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In an ideal unpowered flyby, the asymptotic speed relative to the planet is the same before and after the encounter; gravity bends the velocity direction. Adding the planet's heliocentric velocity to each relative-velocity vector gives different heliocentric speeds. The planet's momentum changes in the opposite direction by a typically tiny amount, conserving total energy and momentum. Flybys can increase or decrease orbital energy.",
+  "mechanism": [
+    "At large distances from the planet its ideal flyby conserves the spacecraft's two-body specific orbital energy.",
+    "The gravitational interaction rotates the approach velocity vector in the planet's frame.",
+    "In the Sun's frame, a changed direction relative to the planet's motion gives a different vector sum and hence a different kinetic energy."
+  ],
+  "examples": [
+    {
+      "title": "A normalized vector example",
+      "description": "Let the planet move at 3 units/s and the spacecraft's planet-relative speed be 2 units/s. If an illustrative deflection changes the relative direction from perpendicular to directly along the planet's motion, the Sun-frame speed changes from √13 ≈ 3.606 to 5 units/s."
+    },
+    {
+      "title": "Historical planetary missions",
+      "description": "The Voyager probes used flybys of giant planets to reach more distant targets than their initial heliocentric trajectories permitted. Other encounters may reduce speed relative to a target; the effect is not exclusively a boost."
+    }
+  ],
+  "limitations": [
+    "Deflection angle is constrained by actual encounter dynamics, geometry and physical distances; not every vector change is achievable.",
+    "The simplified frames ignore other bodies, drag and finite encounter time; these illustrations are not trajectory design or navigation instructions."
+  ],
+  "applications": [
+    "Understand how frame choice and conservation principles explain spacecraft flyby trajectories."
+  ],
+  "questions": [
+    "How can the spacecraft gain kinetic energy relative to the Sun without gaining asymptotic speed relative to the planet?"
+  ],
+  "formula": {
+    "notation": "v⃗sun = v⃗planet + v⃗relative",
+    "description": "Vector addition before and after ideal unpowered encounter; the relative speed magnitude is unchanged, direction may differ."
+  },
+  "visualizationId": "astronomy-gravity-assist"
 }

@@ -259,6 +259,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-22fc50f162256361",
+    "citation": "NASA Science. Europa Facts. Laplace resonance with Io and Ganymede.",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-23479facf22cd89a",
     "citation": "\"Faraday's laws of electrolysis,\" Encyclopædia Britannica. — the charge-proportionality and equivalent-weight statements.",
     "url": "https://www.britannica.com/science/Faradays-laws-of-electrolysis",
@@ -334,6 +341,13 @@
     "url": "https://en.wikipedia.org/wiki/Gustav_Heinrich_Wiedemann",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-242786f44c7567ad",
+    "citation": "NASA/JPL. Mission Planning and Guidance, Chapter 7: Orbital Mechanics. Ideal transfer relations.",
+    "url": "https://spsweb.fltops.jpl.nasa.gov/portaldataops/mpg/MPG_Docs/MPG%20Book/Release/Chapter7-OrbitalMechanics.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-243d80b11be1d693",
@@ -574,6 +588,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-285dc22ad7e4809a",
+    "citation": "NASA/IPAC Extragalactic Database. Review of luminosity and velocity-dispersion scaling relations and the fundamental plane.",
+    "url": "https://ned.ipac.caltech.edu/level5/Franx/Franx3_1.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2868eddc084874a0",
     "citation": "MIT OpenCourseWare, 18.404J Theory of Computation (Fall 2020), Lecture 16: Cook–Levin Theorem.",
     "url": "https://live.ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/8212b19fc5a34f500ca6acf03a3a7d74_MIT18_404f20_lec16.pdf",
@@ -607,6 +628,13 @@
     "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-28bf250cf3af4328",
+    "citation": "Observatoire de Paris. Astronomy dictionary: Roche limit. Dependence on density and assumptions about structure.",
+    "url": "https://dictionary.obspm.fr/terms/roche-limit/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-28f79955f1091a8b",

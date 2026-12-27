@@ -644,6 +644,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c9f9cc469c8fa3d1",
+    "citation": "Ward, P. D. and Brownlee, D. (2000). Rare Earth: Why Complex Life Is Uncommon in the Universe. Original hypothesis.",
+    "url": "https://link.springer.com/book/10.1007/b97646",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ca004cd36e520b95",
     "citation": "Pauling’s rules, Wikipedia. — the five rules, the NaCl/CsCl/rutile examples, and the study finding only about 13% of oxides satisfy all rules.",
     "url": "https://en.wikipedia.org/wiki/Pauling%27s_rules",
@@ -719,6 +726,13 @@
     "url": "https://iep.utm.edu/virtue-epistemology/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cae2e2a55994ea53",
+    "citation": "SETI Institute. The Drake Equation. Seven factors organizing uncertainties about communicative civilizations.",
+    "url": "https://www.seti.org/research/seti-101/drake-equation",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cb1fca31e435c02b",
@@ -971,6 +985,13 @@
     "url": "https://en.wikipedia.org/wiki/The_dress",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cf2f202b49f6f1a1",
+    "citation": "Clarkson, C., Bassett, B., and Lu, T. H. C. (2008). A General Test of the Copernican Principle. Physical Review Letters 101, 011301.",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.101.011301",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cf3500f9da8d56b7",

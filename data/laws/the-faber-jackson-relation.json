@@ -9,7 +9,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "An elliptical galaxy's luminosity scales with roughly the fourth power of its central stellar velocity dispersion.",
+  "statement": "Elliptical galaxies exhibit an empirical correlation between luminosity and stellar velocity dispersion, traditionally approximated as luminosity proportional to the fourth power of dispersion.",
   "origin": {
     "year": 1976,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-007b4c9282b24fe4",
     "src-1953cc7a4e95d890",
-    "src-168bf1f139970d37"
+    "src-168bf1f139970d37",
+    "src-977ed1b8519bc0c2",
+    "src-285dc22ad7e4809a"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-faber-jackson-relation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Faber and Jackson showed that luminous elliptical galaxies tend to have greater central stellar velocity dispersions than less luminous ones. Velocity dispersion describes the spread of stellar line-of-sight velocities, rather than ordered disk rotation. The power-law slope depends on galaxy sample, luminosity band and measurement method. The relation is related to, but less complete than, the galaxy fundamental plane linking luminosity, size, surface brightness and dispersion.",
+  "mechanism": [
+    "Gravity ties stellar velocity dispersions to mass distribution and size in approximately pressure-supported systems.",
+    "Stellar populations and mass-to-light ratios influence observed luminosity at a given velocity dispersion.",
+    "Calibrated empirical slopes and scatter reflect differences in structure, stellar populations and galaxy histories."
+  ],
+  "examples": [
+    {
+      "title": "A relative scaling",
+      "description": "If an illustrative fourth-power relation holds within a calibrated sample, doubling σ changes the predicted luminosity by a factor of 16 at fixed normalization."
+    },
+    {
+      "title": "A different fitted slope",
+      "description": "A slope of 3 instead of 4 predicts an eightfold rather than sixteenfold luminosity increase for the same dispersion ratio. The comparison illustrates calibration sensitivity, not new galaxy measurements."
+    }
+  ],
+  "limitations": [
+    "The exponent is not universal; lower- and higher-mass systems, wavebands and aperture corrections may yield different slopes.",
+    "Scatter, distance calibration and stellar populations limit use as an individual distance or mass estimator."
+  ],
+  "applications": [
+    "Compare properties of pressure-supported galaxies and study empirical scaling and its residuals."
+  ],
+  "questions": [
+    "What could cause two ellipticals with similar measured dispersion to have different luminosities?"
+  ],
+  "formula": {
+    "notation": "L/L₀ = (σ/σ₀)^γ",
+    "description": "Empirical relative luminosity scaling at specified normalization and calibrated slope γ, traditionally near 4."
+  },
+  "visualizationId": "astronomy-the-faber-jackson-relation"
 }

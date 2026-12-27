@@ -182,6 +182,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-525c3a9e2acaff68",
+    "citation": "Feulner, G. (2012). The faint young Sun problem. Reviews of Geophysics 50. Review of solar evolution, geological constraints and proposed solutions.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1029/2011RG000375/abstract",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-529b2988b72730de",
     "citation": "Government austerity policy and the paradox of thrift, CORE Economics (The Economy). — the paradox in the context of recession, aggregate demand, and austerity.",
     "url": "https://books.core-econ.org/the-economy/macroeconomics/05-macroeconomic-policy-08-government-austerity.html",
@@ -516,6 +523,13 @@
     "url": "https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-571ce2d9e25f4f26",
+    "citation": "National Academies. New Worlds, New Horizons in Astronomy and Astrophysics (2010), astrobiology and the search for life.",
+    "url": "https://www.nationalacademies.org/read/12675/chapter/12",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-57245835b3b12413",
@@ -896,6 +910,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-5cb4ea8a06cc2bdd",
+    "citation": "McGaugh, S. S. et al. (2000). The Baryonic Tully–Fisher Relation. Astrophysical Journal Letters.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10770699/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-5cb8f3d15fb6f1fb",
     "citation": "Rule of three (writing), Wikipedia. — the principle that a trio of elements is more satisfying and memorable than other numbers because three is the smallest number to create a pattern with brevity and rhythm, its roots in oral storytelling, and the comic triple.",
     "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
@@ -1005,6 +1026,13 @@
     "citation": "MacKenzie, I. S. (1992). Fitts' Law as a Research and Design Tool in Human-Computer Interaction. Human–Computer Interaction 7(1).",
     "url": "https://www.yorku.ca/mack/hci1992.html",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-5e3c7c9a58d5b26a",
+    "citation": "Hanson, R. (1998). The Great Filter — Are We Almost Past It? Original presentation of the speculative argument.",
+    "url": "https://mason.gmu.edu/~rhanson/greatfilter.html",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {

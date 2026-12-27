@@ -686,6 +686,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-977ed1b8519bc0c2",
+    "citation": "Faber, S. M., and Jackson, R. E. (1976). Velocity dispersions and mass-to-light ratios for elliptical galaxies. Astrophysical Journal 204, 668.",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1976ApJ...204..668F",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-981653264a7612f8",
     "citation": "Argument from fallacy, Wikipedia. — the definition, the alternate names, the point that a fallacious argument can have a true conclusion, the cat example, and the invalid denying-the-antecedent structure.",
     "url": "https://en.wikipedia.org/wiki/Argument_from_fallacy",
@@ -1020,6 +1027,13 @@
     "url": "https://en.wikipedia.org/wiki/Fermentation_in_food_processing",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-9cd3def555e9f418",
+    "citation": "Fédération Aéronautique Internationale. Statement about the Kármán Line. The 100 km convention and alternative boundary proposals.",
+    "url": "https://www-2025.fai.org/node/180722",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-9cdca09acf829a38",

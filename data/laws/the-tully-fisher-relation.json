@@ -9,7 +9,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "A spiral galaxy's luminosity scales with roughly the fourth power of its rotation velocity.",
+  "statement": "Disk galaxies exhibit an empirical correlation between intrinsic luminosity and rotation speed, often approximated as a power law; the baryonic variant uses baryonic mass instead of luminosity.",
   "origin": {
     "year": 1977,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a849a55fd9489b39",
-    "src-f836fa88f6668472"
+    "src-f836fa88f6668472",
+    "src-d53b5261117a6284",
+    "src-5cb4ea8a06cc2bdd"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-tully-fisher-relation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Tully and Fisher used the width of neutral hydrogen emission lines to estimate disk rotation, relating this distance-independent observable to intrinsic luminosity. Once a calibrated relation and apparent flux are available, distance can be estimated. The exponent and scatter depend on waveband, sample and velocity definition. The baryonic Tully–Fisher relation instead relates stellar-plus-gas mass to characteristic rotation speed, often with slope near four.",
+  "mechanism": [
+    "A galaxy's gravitational mass distribution influences rotation speed, while stellar populations and gas fractions affect luminosity and baryonic mass.",
+    "Corrected spectral line widths or resolved rotation curves estimate characteristic rotational velocities; disk inclination matters.",
+    "A calibrated power law can infer luminosity from velocity and distance through inverse-square flux scaling, subject to scatter."
+  ],
+  "examples": [
+    {
+      "title": "A luminosity ratio",
+      "description": "If the calibrated slope is 4, doubling characteristic rotation speed predicts 16 times the luminosity at fixed normalization. Holding observed flux constant, the inferred distance would be four times larger in an inverse-square toy calculation."
+    },
+    {
+      "title": "Gas-rich galaxies",
+      "description": "Faint disk galaxies can contain substantial gas not reflected in starlight. Including stellar and gas mass changes the relation being fitted and can reduce systematic deviations from a luminosity-only scaling."
+    }
+  ],
+  "limitations": [
+    "Slope, zero point, dust, inclination, galaxy structure, waveband and sample selection affect inferred luminosities; not every disk follows the same fit.",
+    "The baryonic and luminosity-based versions are related but not identical, and neither is an exact law for every galaxy."
+  ],
+  "applications": [
+    "Understand extragalactic distance estimates and empirical constraints on galaxy formation and mass distribution."
+  ],
+  "questions": [
+    "Why must the inclination of a rotating disk be accounted for before applying the relation to observed line widths?"
+  ],
+  "formula": {
+    "notation": "L/L₀ = (V/V₀)^γ; d/d₀ = √[(L/L₀)/(F/F₀)]",
+    "description": "Calibrated empirical luminosity relation and Euclidean inverse-square flux comparison; slope γ and normalization are sample-dependent."
+  },
+  "visualizationId": "astronomy-the-tully-fisher-relation"
 }

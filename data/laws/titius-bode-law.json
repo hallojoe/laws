@@ -6,13 +6,13 @@
     "Bode's law",
     "The Titius-Bode rule"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "astronomy"
   ],
   "themes": [],
-  "statement": "The planets' distances from the Sun seem to follow a simple doubling pattern, until Neptune.",
+  "statement": "The Titius–Bode rule is a historical numerical pattern that approximates several Solar System orbital distances but fails for Neptune and is not an established physical law.",
   "origin": {
     "year": 1766,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "disputed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-f1a6236326cd9d95",
-    "src-eff6835128f1c22b"
+    "src-eff6835128f1c22b",
+    "src-169cc68c1901698e",
+    "src-0be86d05621df2fc",
+    "src-e0f7587829e7ece4"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/titius-bode-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rule popularized by Titius and Bode in the eighteenth century assigns an approximately doubling sequence of distances in astronomical units. It appeared impressive when Uranus and Ceres were found near expected locations. Neptune does not match the next predicted distance, and attempts to extend similar expressions to other systems are sensitive to selection and fitting. It is an instructive example of empirical pattern recognition without a generally established dynamical explanation.",
+  "mechanism": [
+    "The rule generates terms from a constant offset plus a doubling sequence, with the first term assigned specially.",
+    "Comparing predictions to observed semimajor axes reveals both approximate agreements and substantial deviations.",
+    "A few fitted matches are not equivalent to a robust independently tested physical mechanism."
+  ],
+  "examples": [
+    {
+      "title": "Uranus and Neptune",
+      "description": "The sequence assigns Uranus 19.6 AU, close to its approximate 19.2 AU orbit, but the next slot predicts 38.8 AU versus Neptune's actual approximate 30.05 AU. That is a substantial miss."
+    },
+    {
+      "title": "The asteroid-belt slot",
+      "description": "The historical sequence gives a slot at 2.8 AU between Mars and Jupiter. Ceres orbits at about 2.8 AU; the numerical coincidence does not imply the sequence predictively describes all planetary systems or that Ceres is a major planet."
+    }
+  ],
+  "limitations": [
+    "Mercury uses a special initial term; Ceres is included historically as a dwarf-planet/asteroid-belt slot; Neptune is not well predicted.",
+    "Small samples, flexible indexing and post-hoc adjustments can create apparent patterns; no universally accepted derivation supports this rule as an orbital law."
+  ],
+  "applications": [
+    "Compare model residuals and learn to distinguish fitted patterns from validated predictive laws."
+  ],
+  "questions": [
+    "What independent prediction would have strengthened the claim before Neptune was discovered?"
+  ],
+  "formula": {
+    "notation": "a₀ = 0.4 AU; aₙ = (0.4 + 0.3 × 2^(n−1)) AU, n ≥ 1",
+    "description": "Historical indexing Mercury n=0, Venus n=1, Earth n=2, Mars n=3, Ceres slot n=4, Jupiter n=5, Saturn n=6, Uranus n=7, Neptune n=8."
+  },
+  "visualizationId": "astronomy-titius-bode-law"
 }

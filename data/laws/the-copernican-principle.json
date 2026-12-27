@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "We occupy no special or privileged place in the universe; assume our vantage point is typical.",
+  "statement": "The Copernican principle is a methodological assumption that our location in the universe is not intrinsically privileged on cosmological scales.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-aaf4046aa71831f8",
-    "src-b05408fefdeab1cc"
+    "src-b05408fefdeab1cc",
+    "src-0cf9a4c906150ae7",
+    "src-69b404b9bd4a51ce",
+    "src-cf2f202b49f6f1a1"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-copernican-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The historical Copernican shift displaced Earth from a presumed cosmic center. Modern cosmology often assumes that observers at other typical large-scale locations would infer similar statistical laws. This principle motivates the cosmological principle of large-scale homogeneity and isotropy together with observations, but it does not mean Earth is identical to every environment or that life is common. It is a testable modeling assumption, not a proof of universal typicality.",
+  "mechanism": [
+    "A model without a privileged location treats large-scale statistical properties similarly for suitably distributed observers.",
+    "Observed approximate isotropy around us can support homogeneity in combination with the Copernican assumption, not establish it from one vantage alone.",
+    "Observations of expansion, structure, and radiation can constrain alternatives with a special location."
+  ],
+  "examples": [
+    {
+      "title": "Expansion without a center",
+      "description": "In a uniformly expanding fictional one-dimensional pattern, any selected marked object sees increasingly distant objects recede proportionally faster. No one object is the preferred center of the pattern's expansion."
+    },
+    {
+      "title": "Observational isotropy",
+      "description": "Cosmic microwave background maps and large-scale surveys can be compared with models in which the observer occupies a typical location. The local Milky Way and small-scale structure remain highly nonuniform."
+    }
+  ],
+  "limitations": [
+    "We observe from one position and a finite past light cone; typicality at all scales cannot be simply assumed.",
+    "The principle does not establish a uniform distribution of life, rule out local special circumstances, or require the universe to be spatially infinite."
+  ],
+  "applications": [
+    "Recognize and test observer-location assumptions in cosmological explanations."
+  ],
+  "questions": [
+    "How can isotropy about one observer be distinguished from approximate isotropy for typical observers?"
+  ],
+  "visualizationId": "astronomy-the-copernican-principle"
 }

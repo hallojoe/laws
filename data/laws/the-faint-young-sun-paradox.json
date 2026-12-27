@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "The early Sun was far dimmer, yet the young Earth had liquid water instead of being frozen solid.",
+  "statement": "Stellar evolution implies the young Sun delivered less energy than today, yet geological evidence indicates liquid water existed on early Earth, requiring different climate conditions or feedbacks.",
   "origin": {
     "year": 1972,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3f7038eeef01baa0",
-    "src-60fb109ff4beb239"
+    "src-60fb109ff4beb239",
+    "src-525c3a9e2acaff68"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-faint-young-sun-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Models of the Sun's evolution predict luminosity was roughly 70–75 percent of its present value early in Earth's history. With modern atmospheric and surface properties held fixed, the reduced sunlight creates a serious climate-energy problem. Evidence for early oceans and life indicates that other conditions, such as stronger greenhouse effects and different surface reflectivity or cloud properties, compensated at least partly. The precise combination depends on uncertain ancient atmospheric and geological constraints.",
+  "mechanism": [
+    "Hydrogen fusion gradually changes stellar core composition and increases the Sun's luminosity over its main-sequence life.",
+    "A planet's absorbed shortwave energy depends on stellar flux and albedo, while atmospheric composition and clouds influence outgoing infrared radiation.",
+    "Geological indicators of past water and temperature constrain early-climate explanations."
+  ],
+  "examples": [
+    {
+      "title": "Simple energy balance",
+      "description": "For a fictional Earth-like planet at the same distance with a solar flux 75% of present and the same albedo, equilibrium emission temperature scales as 0.75^(1/4), or about 93% of the reference value. This is not a surface-temperature prediction."
+    },
+    {
+      "title": "Compensating factors",
+      "description": "A model with higher greenhouse-gas abundance could retain more heat at a lower incoming stellar flux. Alternative changes in clouds, surface reflectivity and atmospheric circulation affect the outcome; rock and isotope evidence is needed to constrain them."
+    }
+  ],
+  "limitations": [
+    "The inferred early climate is not one uniform temperature and geological proxies are incomplete.",
+    "A zero-dimensional blackbody balance omits greenhouse effects, circulation, ice feedbacks and cloud physics; magnitudes of proposed solutions remain uncertain."
+  ],
+  "applications": [
+    "Connect stellar evolution, geological evidence and climate-system feedbacks."
+  ],
+  "questions": [
+    "Why cannot the presence of liquid water alone determine the early atmospheric carbon-dioxide abundance?"
+  ],
+  "formula": {
+    "notation": "Teq = [S(1−A)/(4σ)]^(1/4)",
+    "description": "Emission temperature of an ideal uniformly reradiating planet with incident stellar flux S, Bond albedo A and Stefan–Boltzmann constant σ. Surface temperature depends on atmosphere and other processes."
+  },
+  "visualizationId": "astronomy-the-faint-young-sun-paradox"
 }

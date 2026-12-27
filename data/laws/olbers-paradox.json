@@ -11,7 +11,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "If the universe were infinite and eternal, the night sky would blaze as bright as the Sun.",
+  "statement": "An eternal, static, sufficiently extended transparent universe filled uniformly with luminous stars would not naturally have a dark optical night sky; the assumptions conflict with what we observe.",
   "origin": {
     "year": 1823,
     "yearPrecision": "reported",
@@ -24,13 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-80ce4d0b203a5819",
-    "src-f7c5497569528a93"
+    "src-f7c5497569528a93",
+    "src-80cd4dac3142b975",
+    "src-69b404b9bd4a51ce"
   ],
   "externalLinks": [
     {
@@ -50,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/olbers-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The paradox compares inverse-square dimming of each star with the increasing number of stars in distant spherical shells. Under ideal homogeneous assumptions, equal-thickness shells contribute comparable light, and in an eternal universe lines of sight would eventually meet stellar surfaces. The actual universe has a finite observable history, evolving stars and expanding space; light from distant sources is redshifted, and not every past location has had time to contribute to our optical sky.",
+  "mechanism": [
+    "In a transparent Euclidean toy universe, the number of sources in a shell grows approximately as radius squared while each source's flux decreases as inverse radius squared.",
+    "Thus equal radial shells can contribute similar light until assumptions such as transparency or overlap break down.",
+    "Finite light-travel time, source evolution and cosmological expansion remove the ideal model's divergence; absorbed light does not simply disappear in long-term equilibrium."
+  ],
+  "examples": [
+    {
+      "title": "Equal shell contribution",
+      "description": "If a fictional shell at distance 2 has four times as many equally luminous stars as one at distance 1, each star is one quarter as bright. Their total contribution is equal in the thin-shell approximation."
+    },
+    {
+      "title": "Optical versus microwave sky",
+      "description": "The night sky is dark to human vision, but the cosmic microwave background fills it with radiation from the hot early universe. This is a different wavelength regime, consistent with an evolving expanding cosmos."
+    }
+  ],
+  "limitations": [
+    "An infinite spatial universe need not be infinitely old; the dark sky does not demonstrate a finite total spatial extent.",
+    "The shell illustration ignores stellar lifetimes, absorption, obscuration, wavelength shifts and relativistic distance effects."
+  ],
+  "applications": [
+    "Understand how observations constrain cosmological assumptions and why inverse-square dimming alone does not resolve the paradox."
+  ],
+  "questions": [
+    "Which assumption fails when the finite light-travel horizon prevents more distant sources from contributing?"
+  ],
+  "formula": {
+    "notation": "dF ∝ (4πr² n dr) L/(4πr²) = nL dr",
+    "description": "Euclidean, optically thin, static homogeneous idealization: contribution per shell thickness is constant for fixed number density n and mean luminosity L."
+  },
+  "visualizationId": "astronomy-olbers-paradox"
 }

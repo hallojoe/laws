@@ -329,6 +329,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d53b5261117a6284",
+    "citation": "Tully, R. B. and Fisher, J. R. (1977). A New Method of Determining Distances to Galaxies. Astronomy and Astrophysics 54, 661–673.",
+    "url": "https://www.aldebaran.cz/astrofyzika/struktury/vzdalenosti/Tully-Fischer.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d5433636e7fc434c",
     "citation": "Weber, M. (2005). “The Protestant Ethic and the Spirit of Capitalism.” — the English translation of the 1904-05 essays.",
     "url": "https://doi.org/10.4324/9780203995808",
@@ -383,6 +390,13 @@
     "url": "https://en.wikipedia.org/wiki/Marginal_value_theorem",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d626cb714b72acfd",
+    "citation": "OpenStax Astronomy, §24.5 Black Holes. Schwarzschild radius and event horizons.",
+    "url": "https://openstax.org/books/astronomy/pages/24-5-black-holes?modal=MH",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d62a74afe02b8dcd",

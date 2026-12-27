@@ -14,6 +14,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-3007e08cea95d9d1",
+    "citation": "NASA Science. Hubble Constant and Tension. Different observational approaches to expansion.",
+    "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-300980e05c580736",
     "citation": "Newton's flaming laser sword, Wikipedia. — the statement, the Occam contrast, and the empiricist framing.",
     "url": "https://en.wikipedia.org/wiki/Newton%27s_flaming_laser_sword",
@@ -637,6 +644,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-383360345808d7cd",
+    "citation": "NASA Science. Hubble: Gravitational Lenses. Modern observations of light deflection.",
+    "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gravitational-lenses/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-3860d43e96e71d38",
     "citation": "Happened-before, Wikipedia. — the three defining rules, the partial-order properties, and the link to Lamport and vector clocks.",
     "url": "https://en.wikipedia.org/wiki/Happened-before",
@@ -1026,6 +1040,13 @@
     "citation": "OpenStax. Anatomy and Physiology 2e, §12.4 The Action Potential. Voltage-gated currents and regenerative membrane activity.",
     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-3e5c7553aac74602",
+    "citation": "Gray, R. H. (2020). The Extended Kardashev Scale. Astronomical Journal 159, 228. Power-based classification and continuous interpolation.",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-3881/ab792b",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {

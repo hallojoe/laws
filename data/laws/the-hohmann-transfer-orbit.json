@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "The cheapest way between two circular orbits is a single ellipse kissing them both, with two burns.",
+  "statement": "A Hohmann transfer connects two coplanar circular orbits about the same primary using a half-ellipse tangent to both orbits and two ideal tangential velocity changes.",
   "origin": {
     "year": 1925,
     "yearPrecision": "reported",
@@ -25,13 +25,18 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-429e69fb6cc2d991",
-    "src-feb20ef56c26864b"
+    "src-feb20ef56c26864b",
+    "src-72c1ee165ed255e0",
+    "src-82c0a2b6df502a00",
+    "src-e0dfac8f070dcd39",
+    "src-242786f44c7567ad",
+    "src-19bd05d09c92e1fe"
   ],
   "externalLinks": [
     {
@@ -51,7 +56,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hohmann-transfer-orbit/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The transfer ellipse touches the inner circle at periapsis and the outer circle at apoapsis. Under ideal two-body, impulsive, coplanar conditions it is a highly efficient transfer and the minimum-cost standard two-impulse solution for two circular orbits. It is not always the absolute minimum among all multi-impulse trajectories or mission objectives. Real transfers also involve timing, perturbations, propulsion limits and target motion.",
+  "mechanism": [
+    "Conservation of orbital energy governs speed along the transfer ellipse through the vis-viva equation.",
+    "The semimajor axis is the arithmetic mean of the two circular radii; half its orbital period gives transfer duration.",
+    "Two tangential velocity differences match the original and final circular speeds with the transfer speeds at the apses."
+  ],
+  "examples": [
+    {
+      "title": "Normalized orbital comparison",
+      "description": "For inner radius 1, outer radius 4 and gravitational parameter 1 in consistent model units, the transfer semimajor axis is 2.5. Half-period is π√(2.5³) ≈ 12.42 time units."
+    },
+    {
+      "title": "Two changes of speed",
+      "description": "In the same abstract example, the ideal magnitude of the first speed change is √1.6 − 1 ≈ 0.265 and the second is 0.5 − √0.1 ≈ 0.184, totaling about 0.449 velocity units."
+    }
+  ],
+  "limitations": [
+    "The model ignores launch, target phase, finite thrust, atmosphere, inclination changes, other bodies and actual mission constraints.",
+    "Bi-elliptic or other transfers can be more efficient for sufficiently large radius ratios or alternative optimization objectives. It is not a mission plan or navigation tool."
+  ],
+  "applications": [
+    "Explore orbital-energy geometry and tradeoffs between transfer duration and ideal velocity-change cost."
+  ],
+  "questions": [
+    "Why is the transfer farther from the primary slower at its outer turning point?"
+  ],
+  "formula": {
+    "notation": "at = (r₁+r₂)/2; ttransfer = π√(at³/μ); v² = μ(2/r − 1/at)",
+    "description": "Ideal circular coplanar two-body transfer, with gravitational parameter μ = GM and consistent length/time units."
+  },
+  "visualizationId": "astronomy-the-hohmann-transfer-orbit"
 }

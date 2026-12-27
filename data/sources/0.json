@@ -238,6 +238,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-0433270cc1061e47",
+    "citation": "Eggleton, P. P. (1983). Approximations to the radii of Roche lobes. Astrophysical Journal 268, 368–369.",
+    "url": "https://scixplorer.org/abs/1983ApJ...268..368E/abstract",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-04479a4e0afb81d4",
     "citation": "Putnam, R. (1995). “Bowling Alone: America's Declining Social Capital.” Journal of Democracy, vol. 6. — the essay that put the term into general use; Bourdieu and Coleman developed it earlier in sociology.",
     "url": "https://doi.org/10.1353/jod.1995.0002",
@@ -679,6 +686,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-09c3d19d0b998ac8",
+    "citation": "NASA Astronomy Picture of the Day. The Edge of Space (2021). Comparison of boundary conventions.",
+    "url": "https://science.nasa.gov/image-article/apod-2021-july-24-the-edge-of-space/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-09c51e9a60b9c728",
     "citation": "Münchhausen trilemma, Wikipedia. — the three horns, the Hans Albert coinage, and the Agrippan ancestry.",
     "url": "https://en.wikipedia.org/wiki/M%C3%BCnchhausen_trilemma",
@@ -840,6 +854,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-0be86d05621df2fc",
+    "citation": "NASA/JPL. Basics of Space Flight, Chapter 1: The Solar System. Rounded reference planetary distances.",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-0bf11ab192b474b3",
     "citation": "Clarke's three laws, Wikipedia. — the wording, the 1968 Science letter, and the 1973 addition of the Third Law.",
     "url": "https://en.wikipedia.org/wiki/Clarke%27s_three_laws",
@@ -929,6 +950,13 @@
     "url": "https://www.britannica.com/science/terminal-velocity",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-0cf9a4c906150ae7",
+    "citation": "NASA Science. Hubble and Cosmological Redshift. Expansion and the distance–velocity relation.",
+    "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-0d2a2bc1b6b6b6e3",

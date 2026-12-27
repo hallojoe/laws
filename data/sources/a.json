@@ -77,6 +77,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-a101f83f631f12af",
+    "citation": "Chandrasekhar, S. (1983). Nobel Lecture. Stellar structure, compact stars and gravitational collapse.",
+    "url": "https://www.nobelprize.org/uploads/2018/06/chandrasekhar-lecture.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-a114e0f81b62e5ce",
     "citation": "Color temperature, Wikipedia. — the colour of a light source described by comparison to a black-body radiator in kelvins, the counterintuitive warm-low and cool-high convention, the black-body colour progression, reference values, the white-balance and lighting applications, and correlated colour temperature.",
     "url": "https://en.wikipedia.org/wiki/Color_temperature",
@@ -558,6 +565,13 @@
     "url": "https://plato.stanford.edu/entries/paradox-stpetersburg/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-a62dfdb1f08142e9",
+    "citation": "Stanford Encyclopedia of Philosophy. Fine-Tuning (Summer 2026 archive). Distinctions between sensitivity, probability and interpretations.",
+    "url": "https://plato.stanford.edu/archives/sum2026/entries/fine-tuning/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-a635f74f8d5fc6dd",
@@ -1183,6 +1197,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-ad3b7679e53a67f1",
+    "citation": "Monthly Notices of the Royal Astronomical Society. Analysis of gravitational spheres, §4.3 Hill sphere. First-order mass-ratio scaling and stability qualifications.",
+    "url": "https://oup.silverchair-cdn.com/article-minimal/5850389",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-ad45844f75cc14f1",
     "citation": "Yerkes–Dodson law, Wikipedia. — the inverted-U, the task-difficulty modulation, and the Hebb-era reconstruction.",
     "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law",
@@ -1335,6 +1356,13 @@
     "url": "https://arxiv.org/abs/2308.09045",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-af331805b2a35f9a",
+    "citation": "NASA Astrobiology. Could Life Hitch a Ride to Saturn and Jupiter? Discussion of natural material exchange and uncertainties.",
+    "url": "https://astrobiology.nasa.gov/news/could-life-hitch-a-ride-to-saturn-and-jupiter/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-af6046bedae42124",

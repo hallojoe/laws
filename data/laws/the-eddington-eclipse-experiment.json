@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "During a solar eclipse, starlight was seen to bend around the Sun by just the amount Einstein's gravity predicted.",
+  "statement": "The 1919 solar-eclipse expeditions measured apparent shifts in stellar positions near the Sun and provided early observational support for general relativity's predicted bending of light.",
   "origin": {
     "year": 1919,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6ec22723f2d996bd",
-    "src-9fd081097314724b"
+    "src-9fd081097314724b",
+    "src-1ad12080cdc5c981",
+    "src-383360345808d7cd"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eddington-eclipse-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "General relativity predicts that spacetime curvature changes the path of light near a massive object. Teams led by Arthur Eddington and Frank Dyson, including Andrew Crommelin and Charles Davidson, photographed stars near the obscured Sun and compared their positions with reference images. Their measurements favored Einstein's prediction over a historical half-sized alternative, despite substantial observational limitations. Later observations have tested gravitational deflection much more precisely.",
+  "mechanism": [
+    "A light ray passing the Sun at impact parameter b follows a curved spacetime trajectory; weak-field general relativity predicts deflection proportional to 1/b.",
+    "An eclipse suppresses the bright solar disk, making near-Sun stellar images measurable under appropriate conditions.",
+    "Reference positions and corrections for scale, orientation, atmosphere and instruments allow an inferred angular shift to be compared with theoretical predictions."
+  ],
+  "examples": [
+    {
+      "title": "At the solar limb",
+      "description": "The weak-field prediction at one solar radius is approximately 1.75 arcseconds, while the historical half-sized alternative is approximately 0.875 arcseconds."
+    },
+    {
+      "title": "Farther from the Sun",
+      "description": "At an impact parameter of two solar radii the same proportionality gives approximately 0.875 arcseconds for the relativistic deflection. The signal depends on angular separation, not the Sun's apparent brightness during an eclipse."
+    }
+  ],
+  "limitations": [
+    "The 1919 dataset had weather, instrument and measurement limitations; it was important early evidence, not the sole or final proof of the entire theory.",
+    "The weak-field formula assumes a nearly spherical static mass and large impact parameter relative to its gravitational radius. The visualization is not an eclipse observation guide."
+  ],
+  "applications": [
+    "Understand how competing gravitational models can be compared with measurements and uncertainties."
+  ],
+  "questions": [
+    "Why is it important to compare measured positions over a range of separations from the Sun?"
+  ],
+  "formula": {
+    "notation": "α ≈ 4GM/(bc²) ≈ 1.75″ (R☉/b)",
+    "description": "Weak-field deflection for light passing a solar-mass spherical body with impact parameter b; second form uses the Sun."
+  },
+  "visualizationId": "astronomy-the-eddington-eclipse-experiment"
 }

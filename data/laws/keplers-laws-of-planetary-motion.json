@@ -9,7 +9,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Planets trace ellipses, sweep equal areas in equal times, and orbit slower the farther out they are.",
+  "statement": "For an ideal two-body gravitational system, bound orbits are ellipses, the relative radius vector sweeps equal areas in equal times, and orbital period squared scales with semimajor axis cubed at fixed total mass.",
   "origin": {
     "year": 1609,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-82c0a2b6df502a00",
-    "src-213b5c3bd368bfcd"
+    "src-213b5c3bd368bfcd",
+    "src-e0dfac8f070dcd39"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/keplers-laws-of-planetary-motion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kepler's three laws transformed planetary astronomy from geometric approximation to quantitative orbital relationships. Newtonian gravity later explained them: the inverse-square central force gives conic-section orbits and conserves angular momentum. Both gravitationally interacting bodies orbit their common center of mass; in a Sun-dominated system it is useful to describe the relative orbit as a planet around a Sun nearly at one focus.",
+  "mechanism": [
+    "The inverse-square gravitational force admits bound elliptical relative trajectories with the attracting focus at one focus of the relative orbit.",
+    "Central forces exert no torque about their center, so the areal sweep rate is constant and the orbiting body moves faster near periapsis.",
+    "The orbital size and system's total mass determine period through Kepler's third law."
+  ],
+  "examples": [
+    {
+      "title": "An eccentric orbit",
+      "description": "For a fictional orbit with semimajor axis a = 1 and eccentricity e = 0.5, periapsis is 0.5a and apoapsis 1.5a. The orbiting body's tangential speed at periapsis is three times that at apoapsis."
+    },
+    {
+      "title": "Equal time, unequal arc length",
+      "description": "In an eccentric orbit two equally long time intervals centered on periapsis and apoapsis sweep equal areas. The interval near periapsis travels farther along the orbit because the radius vector is shorter."
+    }
+  ],
+  "limitations": [
+    "Real planetary systems exhibit perturbations and relativistic corrections; Keplerian ellipses can change over time.",
+    "The third law uses semimajor axis, not instantaneous distance. The simple fixed-central-body description assumes a much more massive primary."
+  ],
+  "applications": [
+    "Read and interpret orbital elements and infer gravitational system properties from orbital motion."
+  ],
+  "questions": [
+    "Why does a body speed up near periapsis even though the areal sweep rate stays constant?"
+  ],
+  "formula": {
+    "notation": "rperi = a(1−e); rapo = a(1+e); T² = 4π²a³/[G(M+m)]",
+    "description": "Bound Newtonian two-body relative orbit, e < 1; conservation of angular momentum also gives equal swept areas per equal time."
+  },
+  "visualizationId": "astronomy-keplers-laws-of-planetary-motion"
 }

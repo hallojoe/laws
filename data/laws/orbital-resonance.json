@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "When orbits fall into whole-number ratios, bodies tug each other in rhythm, locking or clearing them.",
+  "statement": "Orbital resonance occurs when repeated gravitational perturbations are phase-linked by near-commensurate orbital frequencies, potentially maintaining or destabilizing orbital configurations.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-22266401130e702b",
-    "src-4a4dc691bd30d47b"
+    "src-4a4dc691bd30d47b",
+    "src-22fc50f162256361",
+    "src-1a2bbb1a80e92777"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/orbital-resonance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "When orbit periods approach a ratio of small integers, repeated conjunctions can occur at similar orbital phases. Actual dynamical resonance is diagnosed through libration of an appropriate combination of orbital angles, not by a period ratio alone. Resonant interactions can maintain eccentricity, protect bodies against close encounters, or cause instability and depletion depending on orbital geometry and masses.",
+  "mechanism": [
+    "Gravitational kicks repeated at related orbital phases can add coherently rather than averaging away.",
+    "Resonance is associated with a bounded oscillation of a resonant angle, which may couple orbital longitudes and periapsis directions.",
+    "Migration, dissipation and mutual perturbations can establish, maintain or break resonant configurations."
+  ],
+  "examples": [
+    {
+      "title": "Galilean moons",
+      "description": "Io completes approximately four revolutions and Europa two for each revolution of Ganymede. Their three-body resonance maintains coupled orbital dynamics and contributes to sustained eccentricity and tidal heating."
+    },
+    {
+      "title": "An ideal period ratio",
+      "description": "Two hypothetical moons with periods of 2 and 4 time units return to the same relative orbital phase after 4 units in circular constant-period geometry. This periodic alignment is a clue, but by itself does not establish resonance."
+    }
+  ],
+  "limitations": [
+    "Exact integer ratios are neither necessary nor sufficient as an observational diagnostic of resonance; resonant angles and perturbations matter.",
+    "Some resonances protect configurations while others excite eccentricity or destabilize them; outcomes depend on masses and geometry."
+  ],
+  "applications": [
+    "Interpret periodic planetary motion, orbital architecture and gravitationally maintained eccentricities."
+  ],
+  "questions": [
+    "What extra observations beyond a near-integer period ratio would establish a true dynamical resonance?"
+  ],
+  "formula": {
+    "notation": "Pouter / Pinner ≈ p/q",
+    "description": "A near ratio of small positive integers p, q is a candidate mean-motion resonance; verifying a librating resonant angle is necessary for dynamical interpretation."
+  },
+  "visualizationId": "astronomy-orbital-resonance"
 }

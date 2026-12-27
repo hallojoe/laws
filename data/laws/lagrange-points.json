@@ -13,7 +13,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Five points hang in a two-body system where a small craft can ride along, holding its place.",
+  "statement": "Five equilibrium points exist in the rotating frame of an ideal circular restricted three-body system, where a negligible-mass body can remain fixed relative to two orbiting massive bodies.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -26,8 +26,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -52,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lagrange-points/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the rotating frame, gravitational and centrifugal terms balance at the Lagrange points. L1, L2 and L3 lie along the line of the two primaries; L4 and L5 form equilateral triangles with them. L1–L3 are linearly unstable in the ideal problem, whereas L4 and L5 are linearly stable only below a critical ratio of the smaller primary's mass to total mass. Real objects commonly occupy nearby periodic or quasiperiodic trajectories rather than mathematically exact points.",
+  "mechanism": [
+    "The points satisfy stationary conditions of the effective potential in a uniformly rotating frame.",
+    "The three collinear equilibria lie between or outside the massive bodies; the triangular points lie 60° ahead and behind the smaller primary relative to the larger one.",
+    "Stability depends on perturbation dynamics, including Coriolis effects; the triangular equilibrium stability threshold is μ ≈ 0.03852."
+  ],
+  "examples": [
+    {
+      "title": "Sun–Earth observing missions",
+      "description": "Space observatories can operate in trajectories near Sun–Earth L1 or L2, providing useful viewing geometry, but require periodic station-keeping because those equilibria are unstable."
+    },
+    {
+      "title": "Triangular equilibria",
+      "description": "For an ideal circular binary with small-body mass fraction μ = 0.01, L4 and L5 are linearly stable. With μ = 0.06, that condition fails, even though the geometric equilibrium points still exist."
+    }
+  ],
+  "limitations": [
+    "The restricted model assumes circular primary orbits, negligible third-body mass and isolated Newtonian gravity.",
+    "Real orbits are affected by other bodies, eccentricity, radiation pressure and operational constraints; the points are not literal stationary places in inertial space."
+  ],
+  "applications": [
+    "Interpret rotating frames and explain why some space missions and natural minor bodies inhabit regions near equilibria."
+  ],
+  "questions": [
+    "Why does existence of an equilibrium not guarantee that nearby motion remains close to it?"
+  ],
+  "formula": {
+    "notation": "μ = m₂/(m₁+m₂); μcrit = (1−√(23/27))/2 ≈ 0.03852",
+    "description": "For ideal circular restricted problem with m₂ ≤ m₁, triangular equilibria are linearly stable for μ below this threshold; collinear equilibria are unstable."
+  },
+  "visualizationId": "astronomy-lagrange-points"
 }

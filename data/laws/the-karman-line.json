@@ -6,13 +6,13 @@
     "The edge of space",
     "The 100 km line"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "astronomy"
   ],
   "themes": [],
-  "statement": "The conventional edge of space sits about a hundred kilometres up, where wings stop working.",
+  "statement": "The Kármán line is a conventional altitude used to mark the edge of space; 100 km above mean sea level is a widely used FAI reference, while other conventions use approximately 80 km.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-8dcbe681cbb00c1f",
-    "src-7d539aa14ff0beff"
+    "src-7d539aa14ff0beff",
+    "src-9cd3def555e9f418",
+    "src-09c3d19d0b998ac8"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-karman-line/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The concept is associated with the transition from atmospheric aerodynamic support toward orbital dynamics, as thinner air makes aerodynamic lift increasingly difficult. Earth's atmosphere thins gradually rather than ending sharply at one altitude. Different organizations and researchers have used different thresholds for record-keeping and spaceflight recognition. The altitude alone does not determine sustained orbital motion or universally settled legal jurisdiction.",
+  "mechanism": [
+    "Air density generally decreases with altitude, reducing available aerodynamic lift under otherwise fixed conditions.",
+    "Orbital motion requires appropriate velocity and trajectory as well as being sufficiently above dense atmosphere; crossing a conventional altitude is not itself orbiting.",
+    "Different definitions emphasize practical, physical or administrative criteria and can produce different reference altitudes."
+  ],
+  "examples": [
+    {
+      "title": "Comparing conventions",
+      "description": "An altitude of 90 km is above the approximately 80 km convention and below the FAI's 100 km reference. The same trajectory may therefore be described differently without a physical change at either threshold."
+    },
+    {
+      "title": "A gradual atmosphere",
+      "description": "A simple exponential toy atmosphere with scale height 8 km gives continuously decreasing density, including across 80 and 100 km. It demonstrates absence of a sudden edge, not actual thermospheric density."
+    }
+  ],
+  "limitations": [
+    "There is no physical surface where the atmosphere suddenly ceases, and density, heating and orbital lifetime depend on many factors.",
+    "The conventional line does not define a universal legal boundary or determine vehicle capabilities; the exponential model is not valid for quantitative upper-atmosphere or flight calculations."
+  ],
+  "applications": [
+    "Distinguish scientific models, aviation and spaceflight conventions, and definitions used to recognize records."
+  ],
+  "questions": [
+    "Why does a vehicle's reaching 100 km not necessarily mean it has entered a sustained Earth orbit?"
+  ],
+  "formula": {
+    "notation": "ρ/ρ₀ = exp(−h/H)",
+    "description": "Toy constant-scale-height atmosphere, h and H in the same units; used only to illustrate gradual thinning, not the actual upper atmosphere."
+  },
+  "visualizationId": "astronomy-the-karman-line"
 }

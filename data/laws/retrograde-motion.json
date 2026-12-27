@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "A planet seems to pause and drift backward against the stars as Earth overtakes it.",
+  "statement": "Apparent retrograde motion is a temporary reversal of a planet's direction against the background stars as observed from another moving planet, rather than a reversal of its actual orbit.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-012318e38666a069",
-    "src-9abf0713843471d1"
+    "src-9abf0713843471d1",
+    "src-72c1ee165ed255e0",
+    "src-82c0a2b6df502a00",
+    "src-15c14fcb0ebf81bc"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/retrograde-motion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Outer planets such as Mars usually appear to move eastward relative to distant stars. Around opposition, faster-moving Earth overtakes an outer planet, causing the changing line of sight to sweep backward for a time. Inner planets have analogous apparent reversals near inferior conjunction. Historically this pattern was important in evaluating models of planetary motion.",
+  "mechanism": [
+    "The observed direction is the angle of the difference between the planet's heliocentric position and Earth's position.",
+    "Differing orbital periods cause the line-of-sight angle to vary nonuniformly, even for circular prograde orbits.",
+    "A reversal of the apparent longitude rate produces retrograde motion; varying orbital inclination produces projected loops in the sky."
+  ],
+  "examples": [
+    {
+      "title": "Passing Mars",
+      "description": "As Earth overtakes Mars, observers can see Mars drift westward against background stars before returning to eastward motion, even while both planets orbit the Sun in the same direction."
+    },
+    {
+      "title": "A circular model at opposition",
+      "description": "Set Earth's orbital radius to 1 AU and a fictional outer planet to 1.5 AU, both on circular Keplerian orbits. At alignment Earth moves faster tangentially; the line of sight to the outer planet initially turns in the opposite sense."
+    }
+  ],
+  "limitations": [
+    "The simple planar model cannot reproduce actual sky loops, stations, dates or coordinates without eccentricities, inclinations and ephemerides.",
+    "Apparent retrograde motion differs from a genuinely retrograde orbit or rotation and does not imply an astrological effect."
+  ],
+  "applications": [
+    "Explain planet motion using relative position and frame of reference."
+  ],
+  "questions": [
+    "How would apparent motion change if the observer orbited the Sun at the same angular speed as the outer planet?"
+  ],
+  "formula": {
+    "notation": "θ = atan2(yplanet−yobserver, xplanet−xobserver)",
+    "description": "Instantaneous direction in a planar model; negative angular rate relative to fixed background indicates apparent retrograde motion."
+  },
+  "visualizationId": "astronomy-retrograde-motion"
 }

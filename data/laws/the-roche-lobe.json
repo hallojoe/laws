@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Around each star in a pair is a teardrop of space it can hold; overflow it and matter spills to the other.",
+  "statement": "A Roche lobe is the region enclosed by the critical effective-potential surface around each component of an ideal circular binary, touching the companion's lobe at the inner Lagrange point.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-c7233750f05183b6",
-    "src-baa7650979d7053b"
+    "src-baa7650979d7053b",
+    "src-1e7fc979a9ca2243",
+    "src-0433270cc1061e47"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-roche-lobe/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In a frame corotating with two stars, gravitational and centrifugal terms define equipotential surfaces. The critical surface passes through L1 and separates two closed lobes around the primaries. If a star expands to approximately fill its lobe, material can flow toward its companion; this is Roche-lobe overflow and is central to binary evolution. The volume-equivalent radius is not the actual distance to the lobe tip.",
+  "mechanism": [
+    "The binary's effective potential determines zero-velocity or hydrostatic-equilibrium boundaries in the rotating frame.",
+    "The lobe geometry depends on the ratio of the two masses and their separation.",
+    "When the stellar surface reaches the critical equipotential, pressure and dynamical effects can permit mass exchange across the inner region."
+  ],
+  "examples": [
+    {
+      "title": "Equal-mass binary",
+      "description": "Eggleton's approximation at q = 1 gives a volume-equivalent lobe radius about 0.379 times the binary separation for either star."
+    },
+    {
+      "title": "Unequal binary",
+      "description": "For a star one quarter the companion mass, q = 0.25, the same approximation gives a lobe radius about 0.268 times the separation. The lower-mass component has the smaller relative lobe in this ideal geometry."
+    }
+  ],
+  "limitations": [
+    "The approximation assumes a circular synchronously rotating binary and represents a volume-equivalent radius; actual lobes are not spheres.",
+    "Mass transfer depends on stellar response, gas dynamics, eccentricity and asynchronous rotation, and overflow need not be stable."
+  ],
+  "applications": [
+    "Interpret binary evolution, accretion and interacting-star systems using equipotential geometry."
+  ],
+  "questions": [
+    "Why does a lobe radius alone not determine whether mass transfer will be stable?"
+  ],
+  "formula": {
+    "notation": "RL/a ≈ 0.49 q^(2/3) / [0.6 q^(2/3) + ln(1+q^(1/3))]",
+    "description": "Eggleton's approximation for the star of mass M₁, companion M₂, q=M₁/M₂, and binary separation a."
+  },
+  "visualizationId": "astronomy-the-roche-lobe"
 }
