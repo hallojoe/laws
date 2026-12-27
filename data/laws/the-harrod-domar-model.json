@@ -4,11 +4,15 @@
   "name": "The Harrod–Domar Model",
   "aliases": [],
   "type": "mental-model",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "productivity",
+    "planning",
+    "trade-offs"
+  ],
   "statement": "A simplified fixed capital-output model relates potential growth to investment financed by saving and required capital per unit of output.",
   "origin": {
     "year": 1939,
@@ -22,11 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The simplified saving–capital-output arithmetic follows by assumption. Empirical work challenges its use as a predictive financing-gap model."
   },
   "sourceIds": [
+    "src-e0a213752f44288a",
+    "src-38e8e2f9f0fbcf1c",
     "src-3b3605c1c40e4a2b",
     "src-705df6b57816514b"
   ],

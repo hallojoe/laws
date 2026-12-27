@@ -7,11 +7,15 @@
     "The share-or-quit game"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "coordination",
+    "strategy"
+  ],
   "statement": "In a finite perfect-information centipede game with specified self-interested payoffs, backward induction predicts ending play immediately, although experiments often show continued cooperation.",
   "origin": {
     "year": 1981,
@@ -25,11 +29,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Backward induction follows from the specified payoffs and rationality assumptions; experiments document departures involving continued play. The game is not a forecast of every bargaining interaction."
   },
   "sourceIds": [
+    "src-89176c1fc88aef0d",
+    "src-1ccbf026cd3fae7a",
     "src-88bd8a03f98ba3c1",
     "src-d8792210c6a25f62"
   ],

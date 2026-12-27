@@ -4,11 +4,15 @@
   "name": "The Tiebout Model",
   "aliases": [],
   "type": "mental-model",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "trade-offs",
+    "systems-thinking"
+  ],
   "statement": "The Tiebout model suggests that mobile households may sort among jurisdictions offering different local public-service and tax bundles under restrictive assumptions.",
   "origin": {
     "year": 1956,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "A model of sorting with substantial mobility and choice assumptions. Real barriers, spillovers, housing supply and unequal information restrict applicability."
   },
   "sourceIds": [
+    "src-4fcacff88fa5ed46",
     "src-2fe596b858adf646",
     "src-656232b0d4c3b01e",
     "src-434bde26aa8f3f6c"

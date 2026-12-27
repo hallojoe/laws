@@ -37,9 +37,11 @@
   },
   "evidence": {
     "type": "philosophical-argument",
-    "status": "unreviewed"
+    "status": "supported",
+    "notes": "Merton identifies mechanisms such as ignorance and error; the principle is an analytical warning, not a claim that every action has harmful unintended effects."
   },
   "sourceIds": [
+    "src-670dee4e2b47c71e",
     "src-262f92899dd293ef",
     "src-abda2a00085d567e"
   ],

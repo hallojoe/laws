@@ -3,12 +3,16 @@
   "slug": "hyperbolic-discounting",
   "name": "Hyperbolic Discounting",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "time",
+    "decision-making",
+    "human-behavior"
+  ],
   "statement": "A hyperbolic discount function assigns disproportionately greater weight to near-term rewards than an exponential discount function with constant proportional decay.",
   "origin": {
     "year": 1975,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The mathematical discount function is well defined; observed present bias varies by domain, elicitation design and individual. The review does not justify a universal discount curve."
   },
   "sourceIds": [
+    "src-c738a904da1d4e58",
     "src-1ec76fea391a1250",
     "src-a062a1f719f1e769",
     "src-0ed3dfec5c6049e6"

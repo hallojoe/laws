@@ -84,11 +84,25 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-e09dfb7df1ac6214",
+    "citation": "Modigliani, F. and Miller, M. H. (1958). The Cost of Capital, Corporation Finance and the Theory of Investment. American Economic Review, 48(3), 261–297.",
+    "url": "https://www.aeaweb.org/aer/top20/48.3.261-297.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-e09eb15ddb6abc9f",
     "citation": "Zipf, G.K. (1949). Human Behavior and the Principle of Least Effort. Addison-Wesley.",
     "url": "https://archive.org/details/humanbehaviorpri0000zipf",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-e0a213752f44288a",
+    "citation": "Easterly, W. (1999). The ghost of financing gap: testing the growth model used in the international financial institutions. Journal of Development Economics, 60(2), 423–438.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0304387899000474",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-e0dfac8f070dcd39",
@@ -616,6 +630,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-e6383504579ea8c9",
+    "citation": "Stanford Encyclopedia of Philosophy, Normative Theories of Rational Choice: Expected Utility, Allais counterexample.",
+    "url": "https://plato.stanford.edu/entries/rationality-normative-utility/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-e650e9356ad93e6f",
     "citation": "Wikipedia's \"Ignaz Semmelweis\" article — supports the 1847 chlorinated-lime handwashing discovery, the sharp mortality drop, and the medical community's rejection of his ideas.",
     "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
@@ -998,7 +1019,7 @@
     "citation": "Jensen and Miller, Giffen Behavior and Subsistence Consumption, American Economic Review (2008). — field evidence of Giffen behaviour for rice and wheat among poor households in China.",
     "url": "https://www.aeaweb.org/articles?id=10.1257/aer.98.4.1553",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-eb48065cb7b8c51a",
@@ -1026,7 +1047,14 @@
     "citation": "Jury Theorems, Stanford Encyclopedia of Philosophy. — the statement, the competence and independence assumptions, and the criticisms.",
     "url": "https://plato.stanford.edu/entries/jury-theorems/",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-eb68855b3c53916e",
+    "citation": "Arkes, H. R. and Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124–140. Hosted paper excerpt.",
+    "url": "https://principallyuncertain.com/wp-content/uploads/2017/05/Arkes-Blumer-1985-The-Psychology-of-Sunk-Cost-Organizational-Behavior-and-HUmand-Decision-Processes-35.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-eb6a5f8c31c01f46",
@@ -1258,6 +1286,13 @@
     "url": "https://en.wikipedia.org/wiki/Kuznets_curve",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-eeb87813567d767d",
+    "citation": "University of Chicago Booth School of Business, Corporate Social Responsibility Revisited (2020), discussion of Friedman's 1970 essay.",
+    "url": "https://www.chicagobooth.edu/why-booth/stories/corporate-social-responsibility-revisited-videos",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-eee070a706f32d51",

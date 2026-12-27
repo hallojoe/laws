@@ -6,7 +6,7 @@
     "Perverse incentive"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics",
     "management"
@@ -16,7 +16,7 @@
     "feedback",
     "systems-thinking"
   ],
-  "statement": "A reward offered to solve a problem can end up paying people to manufacture it.",
+  "statement": "An incentive intended to solve a problem can instead reward behavior that increases or recreates the problem.",
   "origin": {
     "year": 2001,
     "yearPrecision": "reported",
@@ -30,11 +30,13 @@
     "notes": "The legacy namedAfter field identifies Horst Siebert, who popularized the term, not a namesake. The famous colonial cobra-bounty story is disputed; see the imported citations."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Empirical work documents unexpected responses to restrictions; it supports the general incentive failure mechanism, not the disputed cobra-bounty anecdote."
   },
   "sourceIds": [
+    "src-82b9332010daf28a",
     "src-bca340e297e544d0",
     "src-f59d782682d3cb04",
     "src-d5038e654a8e9327",

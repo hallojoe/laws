@@ -4,11 +4,15 @@
   "name": "Verdoorn's Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "productivity",
+    "feedback"
+  ],
   "statement": "Verdoorn's law is an empirical positive association between growth in manufacturing output and growth in labor productivity, often modeled with a fitted coefficient.",
   "origin": {
     "year": 1949,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Research supports positive growth-productivity associations in selected settings. Causality, coefficients and sector coverage vary, including simultaneous determination of output and productivity."
   },
   "sourceIds": [
+    "src-818c84ced9292a71",
     "src-2c6788ef973af245",
     "src-5d95c427b1e807b1"
   ],

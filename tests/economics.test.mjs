@@ -113,3 +113,38 @@ test("Economics models and conceptual diagrams remain finite, bounded and respon
   }
  }
 });
+
+test("economics evidence review distinguishes conditional models, definitions, examples and empirical evidence",()=>{
+ const sources=new Map(data.sources.map(s=>[s.id,s]));
+ for(const l of entries){
+  assert.equal(l.typeStatus,"editorial",l.slug);
+  assert.ok(l.themes.length>0,l.slug);
+  assert.notEqual(l.evidence.type,"unknown",l.slug);
+  assert.ok(l.evidence.notes?.length>=45,l.slug);
+  assert.ok(l.sourceIds.some(i=>{const s=sources.get(i);return s.reviewStatus!=="imported"&&s.url&&!new URL(s.url).hostname.endsWith("wikipedia.org")}),l.slug);
+ }
+ const bySlug=new Map(entries.map(l=>[l.slug,l]));
+ for(const slug of ["condorcets-jury-theorem","the-black-scholes-model","the-heckscher-ohlin-theorem","the-rybczynski-theorem","the-stolper-samuelson-theorem"]){
+  const l=bySlug.get(slug);assert.equal(l.evidence.type,"mathematical-proof",slug);assert.equal(l.evidence.status,"established",slug);
+ }
+ for(const slug of ["the-gini-coefficient","the-herfindahl-hirschman-index","the-nash-equilibrium","zero-sum-game"]){
+  const l=bySlug.get(slug);assert.equal(l.evidence.type,"definition",slug);assert.equal(l.evidence.status,"established",slug);
+ }
+ for(const slug of ["the-capital-asset-pricing-model","the-fisher-effect","the-life-cycle-hypothesis","easterlin-paradox"]){
+  const l=bySlug.get(slug);assert.equal(l.evidence.type,"empirical-research",slug);assert.equal(l.evidence.status,"mixed",slug);
+ }
+ assert.equal(bySlug.get("hutbers-law").type,"adage");assert.equal(bySlug.get("hutbers-law").evidence.status,"unverified");
+ assert.equal(bySlug.get("wilsons-law-knowledge").evidence.type,"folklore");
+ assert.equal(bySlug.get("the-cantillon-effect").origin.year,1755);
+ assert.equal(bySlug.get("hutbers-law").origin.year,null);
+ assert.match(bySlug.get("the-gini-coefficient").statement,/twice the area/);
+ assert.match(bySlug.get("condorcets-jury-theorem").statement,/odd number/);
+});
+test("economics causal-edge review retains legacy direction evidence without introducing causal claims",()=>{
+ const ids=new Map(entries.map(l=>[l.slug,l.id])),cohort=new Set(ids.values());
+ assert.ok(data.relationships.filter(e=>cohort.has(e.from)||cohort.has(e.to)).every(e=>!e.type.startsWith("legacy_")));
+ const capm=data.relationships.find(e=>e.from===ids.get("the-capital-asset-pricing-model")&&e.to===ids.get("modern-portfolio-theory")&&e.type==="derived_from");
+ assert.ok(capm);assert.equal(capm.legacyEdges.length,2);assert.ok(capm.rationale&&capm.sourceIds.length);
+ const resource=data.relationships.find(e=>e.type==="related_to"&&new Set([e.from,e.to]).has(ids.get("dutch-disease"))&&new Set([e.from,e.to]).has(ids.get("the-resource-curse")));
+ assert.ok(resource);assert.equal(resource.legacyEdges.length,2);assert.ok(resource.rationale&&resource.sourceIds.length);
+});

@@ -3,30 +3,39 @@
   "slug": "the-triffin-dilemma",
   "name": "The Triffin Dilemma",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "paradox",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "An international reserve-currency issuer can face tension between supplying liquid international assets and maintaining confidence in their value and domestic policy objectives.",
+  "themes": [
+    "systems-thinking",
+    "trade-offs",
+    "uncertainty"
+  ],
+  "statement": "In the Bretton Woods gold-dollar system, supplying the world with dollar reserves could undermine confidence in the dollar’s gold convertibility; analogous modern reserve-currency tensions are debated.",
   "origin": {
     "year": 1960,
-    "yearPrecision": "reported",
+    "yearPrecision": "exact",
     "attributionStatus": "reported",
     "contributors": [
       {
         "personId": "person-68a4bec3fd61a0a5",
-        "role": "legacy-attribution"
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "1960 refers to Gold and the Dollar Crisis. The BIS study traces an earlier congressional testimony and distinguishes historical and modern applications."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The original gold-dollar convertibility dilemma is historical; the authors challenge extensions to modern fiat reserve currencies and automatic deficit requirements."
   },
   "sourceIds": [
+    "src-84d25b162e2621fa",
+    "src-7128c024058eba44",
+    "src-87f74385b48146ab",
     "src-a6a67cee531f59c4",
     "src-000a79f2e5341418"
   ],
@@ -68,7 +77,8 @@
   ],
   "limitations": [
     "The original dilemma was specific to historical institutional arrangements; modern fiat systems differ.",
-    "International liquidity can be supplied through multiple channels, and deficits or crises are not mechanically inevitable."
+    "International liquidity can be supplied through multiple channels, and deficits or crises are not mechanically inevitable.",
+    "BIS Working Paper 684 challenges extensions from historical gold convertibility to a necessary modern current-account deficit or a mechanically inevitable crisis."
   ],
   "applications": [
     "Identify the reserve system, liability type, confidence mechanism and domestic policy goals when invoking the analogy."

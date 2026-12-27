@@ -7,29 +7,36 @@
     "The injection-point effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "systems-thinking",
+    "trade-offs"
+  ],
   "statement": "Changes in money or credit can affect relative prices and incomes unevenly as the new purchasing power enters different markets at different times.",
   "origin": {
-    "year": null,
-    "yearPrecision": "unknown",
+    "year": 1755,
+    "yearPrecision": "exact",
     "attributionStatus": "reported",
     "contributors": [
       {
         "personId": "person-54720f18c2085b42",
-        "role": "legacy-attribution"
+        "role": "named-after"
       }
-    ]
+    ],
+    "notes": "1755 is the posthumous publication date of the Essai, which describes the mechanism. The later label “Cantillon effect” is not attributed to the author as a coinage."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Cantillon describes uneven changes in spending and prices following an increase in money. The historical argument is not evidence that fixed recipient groups always gain or lose."
   },
   "sourceIds": [
+    "src-1cda2ffaf2d8e589",
     "src-f3009c291f3ae45f",
     "src-f938738c9e44df86"
   ],

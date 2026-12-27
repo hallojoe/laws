@@ -6,12 +6,16 @@
     "The brazen law of wages",
     "The subsistence theory of wages"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "power",
+    "productivity",
+    "critical-thinking"
+  ],
   "statement": "The iron law of wages is a historical, largely superseded doctrine predicting that real wages tend toward a subsistence level through demographic adjustment.",
   "origin": {
     "year": 1862,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "philosophical-argument",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "The cited document establishes the historical subsistence doctrine, not its truth. Sustained real-wage growth and demographic change invalidate a universal subsistence ceiling."
   },
   "sourceIds": [
+    "src-059138cd5a8548eb",
     "src-faf8ce21cd977beb",
     "src-e3dd8aed98251f1f"
   ],

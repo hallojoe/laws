@@ -4,11 +4,15 @@
   "name": "The Beveridge Curve",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "uncertainty",
+    "systems-thinking"
+  ],
   "statement": "The Beveridge curve describes the empirical relationship between job vacancy and unemployment rates, often downward-sloping over business-cycle movements.",
   "origin": {
     "year": 1958,
@@ -22,13 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Vacancies and unemployment often move inversely along a fitted curve; matching efficiency and composition shifts mean a single fixed curve is not universal."
   },
   "sourceIds": [
-    "src-9fa28ac7d9fa4c51",
     "src-f66a034c80aad93e",
+    "src-9fa28ac7d9fa4c51",
     "src-acc5bdda4f669287"
   ],
   "externalLinks": [

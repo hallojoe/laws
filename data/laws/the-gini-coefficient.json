@@ -4,12 +4,15 @@
   "name": "The Gini Coefficient",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "The Gini coefficient summarizes relative inequality as the normalized mean pairwise absolute difference, or equivalently the area between the Lorenz curve and equality line.",
+  "themes": [
+    "measurement",
+    "trade-offs"
+  ],
+  "statement": "For nonnegative amounts with positive mean, the Gini coefficient is the mean absolute difference between all pairs divided by twice the mean, equivalently twice the area between the Lorenz curve and the equality diagonal.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "A defined inequality measure for a specified distribution. The numerical result depends on units, weighting and population definitions; equal Gini values need not imply equal distributions."
   },
   "sourceIds": [
+    "src-4fe4fed660b48b56",
     "src-901b9a9d766e0dd3",
     "src-62a0c757f924bfc1",
     "src-aba15a6b77cfe87d"
@@ -69,7 +74,8 @@
   ],
   "limitations": [
     "Definitions of income, tax treatment, household size and survey coverage change results.",
-    "Negative values or zero mean require special handling; Gini is relative inequality, not total income or welfare."
+    "Negative values or zero mean require special handling; Gini is relative inequality, not total income or welfare.",
+    "The coefficient uses twice the geometric area when both axes range from zero to one. The World Bank index is usually expressed on a zero-to-100 scale."
   ],
   "applications": [
     "Display a Lorenz curve and relevant distributional levels alongside Gini, with consistent definitions."

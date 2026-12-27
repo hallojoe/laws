@@ -4,11 +4,15 @@
   "name": "The Zero-Sum Game",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "strategy",
+    "conflict",
+    "trade-offs"
+  ],
   "statement": "A zero-sum game has payoffs that sum to zero for every outcome; one participant's payoff equals the negative of the other participant's payoff in a two-player version.",
   "origin": {
     "year": 1928,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The sum-of-payoffs condition defines a class of games. Real interactions often include gains from coordination, externalities or more than one source of value."
   },
   "sourceIds": [
+    "src-97ea0110e98f9298",
     "src-db05b4bedc1ccc58",
     "src-04daf02a4f421974",
     "src-4fb38dd2040d918c"

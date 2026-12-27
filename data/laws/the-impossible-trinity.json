@@ -7,12 +7,16 @@
     "The open-economy trilemma",
     "The Mundell-Fleming trilemma"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "systems-thinking",
+    "strategy"
+  ],
   "statement": "With unrestricted capital mobility and a credible fixed exchange rate, an economy cannot independently set its monetary policy as if the exchange rate were freely floating.",
   "origin": {
     "year": 1963,
@@ -26,11 +30,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The incompatibility follows from idealized open capital markets and a credible fixed exchange rate; intermediate regimes and imperfect mobility permit partial trade-offs."
   },
   "sourceIds": [
+    "src-a826329fd633199e",
     "src-f318ace44d963b02",
     "src-82e63e6efd53dab4"
   ],

@@ -4,7 +4,7 @@
   "name": "The Tragedy of the Commons",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
@@ -26,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Ostrom's institutional research shows both overuse risks and effective common-resource governance. Open access and a governed commons are not equivalent."
   },
   "sourceIds": [
+    "src-8b315796aab0283f",
     "src-133f7d61dbf6e9bf",
     "src-8ce7a6842f4d2d9a",
     "src-908ff057211afc65"
@@ -73,7 +75,8 @@
   ],
   "limitations": [
     "Commons are not necessarily open access; communities often develop successful rules and monitoring.",
-    "Resource dynamics can be nonlinear and uncertain, and access restrictions can have distributional consequences."
+    "Resource dynamics can be nonlinear and uncertain, and access restrictions can have distributional consequences.",
+    "Ostrom documented institutional arrangements in which users govern shared resources successfully; a governed commons should not be confused with unregulated open access."
   ],
   "applications": [
     "Measure shared stock, regeneration, use and governance rather than assuming privatization or depletion is inevitable."

@@ -4,11 +4,15 @@
   "name": "Engel's Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "human-behavior",
+    "trade-offs"
+  ],
   "statement": "As household income rises, the share of expenditure devoted to food tends to decline, although absolute food expenditure may rise.",
   "origin": {
     "year": 1857,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Household expenditure evidence supports the declining food-share pattern, not decreasing absolute food spending or an identical elasticity across households."
   },
   "sourceIds": [
+    "src-a78451b29e81e495",
     "src-8b5e7f0d1283166b",
     "src-ebc8fd838e657ae5"
   ],

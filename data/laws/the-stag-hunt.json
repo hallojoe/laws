@@ -5,12 +5,16 @@
   "aliases": [
     "The assurance game"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "coordination",
+    "group-decisions",
+    "risk"
+  ],
   "statement": "A stag-hunt game models coordination in which mutual cooperation yields a high payoff, while a safer individual action protects against failed coordination.",
   "origin": {
     "year": 1755,
@@ -19,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "A stylized two-equilibrium coordination game with a safer unilateral action; the payoff and information assumptions define the situation, not the behavior people must exhibit."
   },
   "sourceIds": [
+    "src-f4342b70d01c8ba9",
     "src-3d1fbcfe737bbd6c",
     "src-bd0d8af6731d0bf4"
   ],

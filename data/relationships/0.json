@@ -852,10 +852,10 @@
   },
   {
     "id": "rel-093a33ad4fa75ff3",
-    "from": "law-323",
-    "to": "law-085",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-085",
+    "to": "law-323",
+    "type": "analogous_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-winners-curse",
@@ -863,7 +863,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-d1d82ceca69e5e64",
+      "src-572cdd7cca41307a"
+    ],
+    "rationale": "Both concepts warn about selecting extreme noisy observations. In a common-value auction the winning estimate is selected from a distribution; regression toward the mean describes conditional subsequent measurement. They are analogous selection phenomena, not a causal relation."
   },
   {
     "id": "rel-0947db26633f0750",

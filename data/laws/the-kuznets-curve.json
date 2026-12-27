@@ -3,12 +3,16 @@
   "slug": "the-kuznets-curve",
   "name": "The Kuznets Curve",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "trade-offs",
+    "systems-thinking"
+  ],
   "statement": "The Kuznets curve hypothesizes an inverted-U relationship between income inequality and economic development, with contested and context-specific evidence.",
   "origin": {
     "year": 1955,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The historical inverted U was a hypothesis based on sparse observations. Development, redistributive institutions and the sample period affect measured inequality trajectories."
   },
   "sourceIds": [
+    "src-a0721402f70d3f58",
     "src-f7a72826c7b76b30",
     "src-fc5aab4766a69d1d"
   ],

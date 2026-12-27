@@ -7,11 +7,15 @@
     "Keynes's thrift paradox"
   ],
   "type": "paradox",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "feedback",
+    "systems-thinking",
+    "trade-offs"
+  ],
   "statement": "In a demand-constrained economy, a collective attempt to save more through reduced consumption can lower income so that aggregate saving increases less than intended or not at all.",
   "origin": {
     "year": 1936,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "In a demand-constrained accounting model, reduced consumption lowers equilibrium income and can offset intended saving. Supply-constrained settings and policy responses differ."
   },
   "sourceIds": [
+    "src-1906042a3db4e664",
     "src-d1c836384c9ab3e2",
     "src-529b2988b72730de"
   ],

@@ -4,11 +4,15 @@
   "name": "The Gibbard–Satterthwaite Theorem",
   "aliases": [],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "group-decisions",
+    "decision-making",
+    "incentives"
+  ],
   "statement": "With at least three alternatives, unrestricted strict rankings and an onto deterministic voting rule, strategy-proofness implies dictatorship.",
   "origin": {
     "year": 1973,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The impossibility result applies to deterministic onto voting rules with unrestricted strict preferences and at least three alternatives. Restricted domains and random rules are different cases."
   },
   "sourceIds": [
+    "src-d2bac2c5b9048643",
     "src-ca2467c38459b6d5",
     "src-0480044ac524cea8"
   ],

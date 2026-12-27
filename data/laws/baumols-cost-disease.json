@@ -5,12 +5,15 @@
   "aliases": [
     "The Baumol effect"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "productivity",
+    "trade-offs"
+  ],
   "statement": "Labor-intensive activities with slow productivity growth may become relatively more expensive when wages rise across the economy.",
   "origin": {
     "year": 1966,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Industry data support relative price pressure in slower-productivity sectors; they do not imply that every labor-intensive service must become more expensive."
   },
   "sourceIds": [
+    "src-8337b819f3b01141",
     "src-c8c3eaea52f8bec4",
     "src-74ad44ec492e4372"
   ],

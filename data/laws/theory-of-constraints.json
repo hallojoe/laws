@@ -39,12 +39,13 @@
   },
   "evidence": {
     "type": "professional-observation",
-    "status": "unreviewed"
+    "status": "supported",
+    "notes": "The reference explains a practitioner methodology. A binding constraint is meaningful in a specified system, but throughput improvement needs context-specific validation."
   },
   "sourceIds": [
+    "src-6d6a98e9ca7a6a44",
     "src-d3b7ef6823132a06",
-    "src-447109e5657804af",
-    "src-6d6a98e9ca7a6a44"
+    "src-447109e5657804af"
   ],
   "externalLinks": [],
   "provenance": {

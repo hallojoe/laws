@@ -1445,8 +1445,8 @@
     "id": "rel-7db9df5876b33d4a",
     "from": "law-1168",
     "to": "law-426",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "directors-law",
@@ -1454,7 +1454,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-d490d90258bda476",
+      "src-975f6a830bbdb5c8"
+    ],
+    "rationale": "The median-voter model is a possible stylized political-economy mechanism when middle-income voters are pivotal. The theorem concerns preference ordering and does not establish who gains from actual taxes or public expenditure."
   },
   {
     "id": "rel-7dc4dd4e2ad5e000",

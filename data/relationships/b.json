@@ -455,21 +455,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-b2a3cd038fef8d65",
-    "from": "law-722",
-    "to": "law-721",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "the-resource-curse",
-        "toSlug": "dutch-disease",
-        "kind": "consequence"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-b2bc798ebc57bdc8",
     "from": "law-145",
     "to": "law-606",
@@ -1560,8 +1545,8 @@
     "id": "rel-bca5cd329c2bac78",
     "from": "law-1207",
     "to": "law-417",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "explains",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-heckscher-ohlin-model",
@@ -1569,7 +1554,12 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-f233d390491613a3",
+      "src-2cd3ff9f9f4c3a14",
+      "src-63e5109f6063f0a6"
+    ],
+    "rationale": "The Heckscher–Ohlin framework gives one explanation for comparative advantage through relative factor endowments and factor intensities. It does not claim that all comparative advantage comes from endowments."
   },
   {
     "id": "rel-bcf594235bf3dd21",

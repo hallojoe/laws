@@ -105,6 +105,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-40fd6489bf0990a6",
+    "citation": "Fudenberg, D., Levine, D. K. and Maskin, E. (1994). The Folk Theorem with Imperfect Public Information. Econometrica, 62(5), 997–1039.",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/folk.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-41132da2691b31b1",
     "citation": "Rubinstein, M. (2026). Alpöge/Claude proof of the Generalized Riemann Hypothesis. Expository notes and checks of released Lean proofs. University of Waterloo.",
     "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
@@ -145,6 +152,13 @@
     "url": "https://iep.utm.edu/apriori/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-41bbabe0870dff29",
+    "citation": "Rogoff, K. (1996). The Purchasing Power Parity Puzzle. Journal of Economic Literature, 34(2), 647–668.",
+    "url": "https://rogoff.scholars.harvard.edu/publications/purchasing-power-parity-puzzle",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-41bbbcecec8f179a",
@@ -236,6 +250,13 @@
     "url": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-42af910ad4fa5765",
+    "citation": "d'Aspremont, C., Gabszewicz, J. J. and Thisse, J.-F. (1979). On Hotelling's Stability in Competition. Econometrica, 47(5), 1145–1150.",
+    "url": "https://ideas.repec.org/a/ecm/emetrp/v47y1979i5p1145-50.html",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-42bc6f4ae084d384",
@@ -546,6 +567,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-46167404f08d1e29",
+    "citation": "Fullerton, D. (1980). On the Possibility of an Inverse Relationship between Tax Rates and Government Revenues. NBER Working Paper 467.",
+    "url": "https://www.nber.org/papers/w0467",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-4649934a4b5fab00",
     "citation": "Maxwell's demon, Wikipedia. — Maxwell's 1867 thought experiment, the sorting door and apparent second-law violation, Szilard's engine, and the Landauer-Bennett resolution via the cost of information erasure.",
     "url": "https://en.wikipedia.org/wiki/Maxwell%27s_demon",
@@ -822,6 +850,13 @@
     "id": "src-4920944b6e1489c6",
     "citation": "Luo, Z. et al. (2026). Experimental demonstration of the timelike Unruh effect with a trapped-ion system. Physical Review Letters, accepted 6 October 2026. Stationary time-dependent detector analogue; distinguishes this response from direct uniform-acceleration observation.",
     "url": "https://journals.aps.org/prl/accepted/10.1103/fckc-3kbv",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-49599127589cf313",
+    "citation": "Solow, R. M. (1956). A Contribution to the Theory of Economic Growth. Quarterly Journal of Economics, 70(1), 65–94. University of Copenhagen-hosted paper.",
+    "url": "https://web.econ.ku.dk/pbs/Langt%20sigt/SOLOW.pdf",
     "type": "primary",
     "reviewStatus": "draft"
   },
@@ -1232,6 +1267,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-4dde1e5250797b1a",
+    "citation": "Deaton, A. (1989). Saving and Liquidity Constraints. NBER Working Paper 3196.",
+    "url": "https://www.nber.org/papers/w3196",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-4df31fe908150f87",
     "citation": "Cantor's diagonal argument, Wikipedia. — the 1891 diagonal proof of uncountability and its later reuse.",
     "url": "https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument",
@@ -1244,6 +1286,13 @@
     "url": "https://www.britannica.com/science/Meissner-effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-4e013916a16cea08",
+    "citation": "Stanford Encyclopedia of Philosophy, The Free Rider Problem.",
+    "url": "https://plato.stanford.edu/entries/free-rider/index.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-4e0ad2fafa1f6a9c",
@@ -1407,9 +1456,30 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-4fcacff88fa5ed46",
+    "citation": "Tiebout, C. M. (1956). A Pure Theory of Local Expenditures. Journal of Political Economy, 64(5), 416–424.",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/257839",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-4fd3f9c005606402",
+    "citation": "Federal Reserve Bank of St. Louis (2014), The Ups and Downs of Inflation and the Role of Fed Credibility, Fisher equation discussion.",
+    "url": "https://www.stlouisfed.org/publications/regional-economist/april-2014/the-ups-and-downs-of-inflation-and-the-role-of-fed-credibility",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-4fe392c4ec867942",
     "citation": "Roser, Max (2023), Our World in Data. Learning curves: What does it mean for a technology to follow Wright's Law? Historical photovoltaic learning curves and explanation of experience-based price changes.",
     "url": "https://ourworldindata.org/learning-curve",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-4fe4fed660b48b56",
+    "citation": "World Bank DataBank Metadata Glossary, Gini index (SI.POV.GINI).",
+    "url": "https://databank.worldbank.org/metadataglossary/jobs/series/SI.POV.GINI",
     "type": "secondary",
     "reviewStatus": "draft"
   },

@@ -4,11 +4,15 @@
   "name": "The Heckscher–Ohlin Theorem",
   "aliases": [],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "productivity",
+    "systems-thinking"
+  ],
   "statement": "In the standard two-country, two-good, two-factor model under specified conditions, a country exports the good intensive in its relatively abundant factor.",
   "origin": {
     "year": 1933,
@@ -16,17 +20,25 @@
     "attributionStatus": "reported",
     "contributors": [
       {
-        "personId": "person-70f838f8a4b28086",
-        "role": "legacy-attribution"
+        "personId": "person-b2df92b05182e037",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-e166260f531d3d5c",
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "Heckscher’s earlier work and Ohlin’s 1933 treatment are antecedents of modern textbook statements; the year refers to the published framework, not the precise date of every theorem."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "The export-pattern conclusion follows under standard two-good, two-factor assumptions; a model theorem is not a verified universal prediction of trade data."
   },
   "sourceIds": [
+    "src-949cc55faf3b986c",
+    "src-51ec19ae607f6fc7",
     "src-30eb152acebcfa70",
     "src-77cf5865b0e9b60b"
   ],

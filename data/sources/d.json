@@ -21,6 +21,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d0822f79230aacfb",
+    "citation": "OECD (2017). Coping with Creative Destruction: Reducing the Costs of Firm Exit.",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/02/coping-with-creative-destruction_cca30fb3/bbb44644-en.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d0ef0cde0fc6bfec",
     "citation": "\"Post hoc, ergo propter hoc,\" Encyclopaedia Britannica. — the classification as an informal fallacy of causal reasoning.",
     "url": "https://www.britannica.com/topic/post-hoc-ergo-propter-hoc",
@@ -70,6 +77,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d1510e23daa1c62d",
+    "citation": "Bernanke, B. S. (2017). How big a problem is the zero lower bound on interest rates? Brookings.",
+    "url": "https://www.brookings.edu/articles/how-big-a-problem-is-the-zero-lower-bound-on-interest-rates/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d1766149390f1fd2",
     "citation": "OpenStax (Rice University). Microbiology §3.2, Foundations of Modern Cell Theory: the Germ Theory of Disease. Historical infectious causation.",
     "url": "https://openstax.org/books/microbiology/pages/3-2-foundations-of-modern-cell-theory",
@@ -96,6 +110,13 @@
     "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d1d82ceca69e5e64",
+    "citation": "Thaler, R. H. (1988). Anomalies: The Winner's Curse. Journal of Economic Perspectives, 2(1), 191–202.",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.2.1.191",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d1e7bd442d8ca596",
@@ -159,6 +180,13 @@
     "url": "https://en.wikipedia.org/wiki/Moral_panic",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d2bac2c5b9048643",
+    "citation": "Stanford University, MS&E 336/CS 366, Lecture 5 notes: Gibbard–Satterthwaite theorem (2021).",
+    "url": "https://web.stanford.edu/~ashishg/msande336/aut2021/handouts/lecture5_notes.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d2e0eba3519b82fd",
@@ -259,6 +287,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d490d90258bda476",
+    "citation": "Stigler, G. J. (1970). Director's Law of Public Income Redistribution. Journal of Law and Economics, 13(1), 1–10.",
+    "url": "https://www.journals.uchicago.edu/doi/pdf/10.1086/466680",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d494b47d5afdee93",
     "citation": "Wikipedia's article on fracture, confirming fracture strength was first theoretically estimated by Alan Arnold Griffith in 1921, relating it to Young's modulus, surface energy, and micro-crack length — supports the attribution.",
     "url": "https://en.wikipedia.org/wiki/Fracture",
@@ -285,6 +320,13 @@
     "url": "https://cvphysiology.com/hemodynamics/h003",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d4af7ab67dca8daa",
+    "citation": "Shafir, E., Diamond, P. and Tversky, A. (1997). Money Illusion. Quarterly Journal of Economics, 112(2), 341–374.",
+    "url": "https://academic.oup.com/qje/article-abstract/112/2/341/1870915",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d4c6b5ce539357f8",
@@ -369,6 +411,13 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/21447233/",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d5af58f321b3bc8b",
+    "citation": "Campbell, J. Y. and Mankiw, N. G. (1989). Consumption, Income, and Interest Rates: Reinterpreting the Time Series Evidence. NBER Macroeconomics Annual, 4.",
+    "url": "https://www.nber.org/books-and-chapters/nber-macroeconomics-annual-1989-volume-4/consumption-income-and-interest-rates-reinterpreting-time-series-evidence",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d5c1a36b5c269221",
@@ -609,6 +658,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d87fe5bd353ab363",
+    "citation": "Jussim, L. (1986). Self-Fulfilling Prophecies: A Theoretical and Integrative Review. Psychological Review.",
+    "url": "https://www.researchwithrutgers.org/en/publications/self-fulfilling-prophecies-a-theoretical-and-integrative-review/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d89804a4fb82ed7a",
     "citation": "Pratfall effect, Wikipedia. — the competence-dependent effect of blunders on likability, the Aronson, Willerman, and Floyd 1966 coffee-spill study, the humanising mechanism, and the self-esteem and gender moderators.",
     "url": "https://en.wikipedia.org/wiki/Pratfall_effect",
@@ -649,6 +705,13 @@
     "url": "https://en.wikipedia.org/wiki/Baldwin%27s_rules",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d94a4f4d242e4efa",
+    "citation": "Güth, W., Schmittberger, R. and Schwarze, B. (1982). An experimental analysis of ultimatum bargaining. Journal of Economic Behavior & Organization, 3(4), 367–388.",
+    "url": "https://www.sciencedirect.com/science/article/pii/0167268182900117",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d95b9c6f131d7c79",
@@ -705,6 +768,13 @@
     "url": "https://archive.org/details/carl-sagan-cosmos-13-episodes",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-da05ae724afb12b4",
+    "citation": "Stanford Encyclopedia of Philosophy, Markets, discussion of the invisible hand, welfare theorems and market failures.",
+    "url": "https://plato.stanford.edu/entries/markets/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-da1f8fbbf11008c9",
@@ -1034,6 +1104,13 @@
     "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-dfa8530a180a3599",
+    "citation": "MIT BLOSSOMS, Selfish Drivers: The Braess Paradox and Traffic Planning. Illustrates Nash equilibrium in traffic networks.",
+    "url": "https://web.mit.edu/blossoms/videos/lessons/selfish_drivers_braess_paradox_and_traffic_planning/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-dfc21f4681be8734",

@@ -6,11 +6,15 @@
     "Jumping on the bandwagon"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "conformity",
+    "human-behavior",
+    "feedback"
+  ],
   "statement": "Observed popularity can increase further adoption because social information, conformity or perceived legitimacy affects choices.",
   "origin": {
     "year": 1950,
@@ -19,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experimental social-information effects support path-dependent adoption. Other mechanisms, including quality signals and negative network effects, can lead to different patterns."
   },
   "sourceIds": [
+    "src-bce22773e263b23a",
     "src-4667d1d394b3c439",
     "src-e3015e8503237c03"
   ],

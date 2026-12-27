@@ -7,13 +7,17 @@
     "The law of diminishing utility",
     "The Law of Diminishing Marginal Utility"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "Under many preference models, the additional utility from another unit of a good decreases as consumption of that good rises, holding other factors constant.",
+  "themes": [
+    "trade-offs",
+    "decision-making",
+    "human-behavior"
+  ],
+  "statement": "Under a specified cardinal utility representation with diminishing marginal utility, the additional utility from another unit of a good decreases as consumption rises, holding other factors constant.",
   "origin": {
     "year": 1854,
     "yearPrecision": "reported",
@@ -21,11 +25,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Diminishing marginal utility is a preference-model assumption under a chosen cardinal representation, not an invariant property of all ordinal utility representations."
   },
   "sourceIds": [
+    "src-1e4461ac19b4d03e",
     "src-2a038c6266e611a8",
     "src-8d9a8f371b2706d5"
   ],
@@ -67,7 +73,8 @@
   ],
   "limitations": [
     "Some goods display thresholds, complementarity or increasing marginal benefit over part of their range.",
-    "Ordinal utility can be transformed; numerical marginal utility depends on a chosen representation and is not directly comparable between people."
+    "Ordinal utility can be transformed; numerical marginal utility depends on a chosen representation and is not directly comparable between people.",
+    "A monotone transformation preserves ordinal preference rankings but can change the curvature of a utility representation. The cardinal utility claim should not be inferred from rankings alone."
   ],
   "applications": [
     "Consider incremental rather than total value and identify thresholds and complementarities."

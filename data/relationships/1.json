@@ -756,10 +756,10 @@
   },
   {
     "id": "rel-159f777e125f8f78",
-    "from": "law-1055",
-    "to": "law-1046",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-1046",
+    "to": "law-1055",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "status-quo-bias",
@@ -767,7 +767,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-c47ebf701dbd2ea8",
+      "src-2fec1534d9803d10"
+    ],
+    "rationale": "Reference-dependent valuation and loss aversion are proposed mechanisms contributing to some status-quo choices. Default effects also have other explanations, and one concept does not cause the other."
   },
   {
     "id": "rel-15a49a05bd39b9c3",

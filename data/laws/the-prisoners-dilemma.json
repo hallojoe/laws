@@ -4,11 +4,15 @@
   "name": "The Prisoner's Dilemma",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "coordination",
+    "group-decisions",
+    "incentives"
+  ],
   "statement": "In a two-player game with the prisoner's dilemma payoff ordering, each player's dominant action is defection even though mutual cooperation gives both a higher payoff than mutual defection.",
   "origin": {
     "year": 1950,
@@ -22,9 +26,10 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Dominant defection and inefficiency of mutual defection follow from the specified one-shot payoff ordering; real social choices and repeated interactions can differ."
   },
   "sourceIds": [
     "src-8962ed6092050a02",

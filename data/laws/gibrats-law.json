@@ -5,12 +5,16 @@
   "aliases": [
     "The law of proportionate effect"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "uncertainty",
+    "scalability"
+  ],
   "statement": "Gibrat's law hypothesizes that the distribution of proportional growth is independent of an entity's current size.",
   "origin": {
     "year": 1931,
@@ -24,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Size-independent proportional growth is a testable statistical hypothesis. City and firm findings differ, and firm growth data often reject the strict form."
   },
   "sourceIds": [
+    "src-ce8190f1ba88f983",
     "src-cd35bd3c102f0676",
     "src-eda50ab4464087aa"
   ],

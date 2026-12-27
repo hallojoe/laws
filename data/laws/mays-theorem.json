@@ -7,12 +7,16 @@
     "The majority-rule theorem"
   ],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "For two alternatives under standard voting assumptions, majority rule is uniquely characterized by anonymity, neutrality and positive responsiveness.",
+  "themes": [
+    "group-decisions",
+    "decision-making",
+    "accountability"
+  ],
+  "statement": "For a binary social choice with unrestricted preferences and the standard axioms of anonymity, neutrality and positive responsiveness, simple majority rule is uniquely characterized.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -25,13 +29,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The theorem characterizes simple majority rule for binary decisions under its axioms, including unrestricted domain; it is not a fairness theorem for elections with many alternatives."
   },
   "sourceIds": [
-    "src-08e8a276a43da1b0",
-    "src-6e1c45c163f586ff"
+    "src-6e1c45c163f586ff",
+    "src-08e8a276a43da1b0"
   ],
   "externalLinks": [
     {

@@ -7,12 +7,16 @@
     "Condorcet's theorem on majorities"
   ],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "An independent majority of equally competent voters choosing between two alternatives becomes increasingly likely to select the correct answer when each has probability greater than one half of being correct.",
+  "themes": [
+    "group-decisions",
+    "uncertainty",
+    "decision-making"
+  ],
+  "statement": "For an odd number of independent voters with the same probability greater than one half of answering a binary question correctly, the probability of a correct majority rises toward one as group size increases.",
   "origin": {
     "year": 1785,
     "yearPrecision": "reported",
@@ -25,9 +29,10 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "For odd-sized groups of independent equally competent binary judgments with p greater than one half, the probability of a correct majority rises toward one. Correlated errors can defeat the conclusion."
   },
   "sourceIds": [
     "src-eb62709f92df526d",

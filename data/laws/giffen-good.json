@@ -9,11 +9,15 @@
     "Giffen good"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "human-behavior",
+    "decision-making"
+  ],
   "statement": "A Giffen good is an inferior good for which an uncompensated price increase raises quantity demanded over some range because the income effect outweighs the substitution effect.",
   "origin": {
     "year": null,
@@ -27,13 +31,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The income-effect mechanism is theoretically coherent and field experiments support it for particular subsistence settings; it is not typical demand behavior."
   },
   "sourceIds": [
-    "src-660633c89df43202",
-    "src-eb2ad213ad9393b9"
+    "src-eb2ad213ad9393b9",
+    "src-660633c89df43202"
   ],
   "externalLinks": [
     {

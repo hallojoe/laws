@@ -3,12 +3,16 @@
   "slug": "the-malthusian-trap",
   "name": "The Malthusian Trap",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "systems-thinking",
+    "productivity",
+    "feedback"
+  ],
   "statement": "A historical Malthusian model links population pressure on limited resources to a tendency for long-run living standards to return toward subsistence absent sustained productivity growth or changed demographics.",
   "origin": {
     "year": 1798,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "A historical growth-regime model describes feedback between productivity, population and per-capita resources. Demographic transitions and sustained innovation alter the regime."
   },
   "sourceIds": [
+    "src-0126ac7eaf26e295",
     "src-08812e9789b3fc49",
     "src-0ba9a79d3c5eef97"
   ],

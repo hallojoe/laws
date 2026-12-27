@@ -4,11 +4,15 @@
   "name": "The Minsky Moment",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "feedback",
+    "systems-thinking"
+  ],
   "statement": "A Minsky moment describes a rapid reversal in financial conditions after a period in which leverage and fragile financing have accumulated.",
   "origin": {
     "year": 1998,
@@ -17,16 +21,20 @@
     "contributors": [
       {
         "personId": "person-20c55a4f52465f59",
-        "role": "legacy-attribution"
+        "role": "named-after"
       }
-    ]
+    ],
+    "notes": "Minsky developed the financial instability hypothesis before the later expression “Minsky moment.” The imported 1998 date is reported for the later expression; the precise first use remains unverified."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The framework explains how fragility and balance-sheet feedback can generate reversals. It does not define a universal crisis threshold or timing method."
   },
   "sourceIds": [
+    "src-f37b5058c29631e1",
+    "src-ffbe94f9da3fd751",
     "src-f40c09f55c579a4f",
     "src-6577a6d2631c3df8"
   ],

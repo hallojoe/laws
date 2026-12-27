@@ -4,11 +4,15 @@
   "name": "The Free-Rider Problem",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "coordination",
+    "group-decisions"
+  ],
   "statement": "When a benefit is available regardless of individual contribution, people may have an incentive to contribute less than is collectively desirable.",
   "origin": {
     "year": 1965,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The individual incentive to avoid contributing to a non-excludable benefit follows under specified payoff assumptions; institutions and norms can change incentives."
   },
   "sourceIds": [
+    "src-4e013916a16cea08",
     "src-409083eb19ca5109",
     "src-01b2615fa8020461",
     "src-0fc9aa29002139db"

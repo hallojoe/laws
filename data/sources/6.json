@@ -1,5 +1,12 @@
 [
   {
+    "id": "src-6042f3a30595b374",
+    "citation": "Shapley, L. S. A Value for n-Person Games (RAND technical report; published as a chapter in 1953). National Technical Reports Library bibliographic record.",
+    "url": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/AD604084.xhtml",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6045e69008eb3282",
     "citation": "The Uncanny Valley: The Original Essay by Masahiro Mori, IEEE Spectrum. — the authorised English translation of Mori's 1970 essay.",
     "url": "https://spectrum.ieee.org/the-uncanny-valley",
@@ -284,7 +291,7 @@
     "citation": "Nagy, Farmer, Bui & Trancik, \"Statistical Basis for Predicting Technological Progress,\" PLOS ONE (2013). — the sixty-two-technology comparison of Wright's law and Moore's law.",
     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0052669",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-632e1e8f43ec8941",
@@ -313,6 +320,13 @@
     "url": "https://academic.oup.com/mbe/article/35/6/1366/4990884",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6363895511757444",
+    "citation": "Trojanczyk, A. Wilson's Law: the key to success through intellectual growth. Contemporary blog use of the maxim.",
+    "url": "https://trojanczyk.eu/wilsons-law/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-637bca8da904c33b",
@@ -350,6 +364,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-63e5109f6063f0a6",
+    "citation": "OpenStax, Principles of Economics 3e, §33.1: Absolute and Comparative Advantage.",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6405946c2e2049de",
     "citation": "Arrow, \"Uncertainty and the Welfare Economics of Medical Care,\" American Economic Review 53:941-973 (1963), PubMed reprint.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15042238/",
@@ -369,6 +390,20 @@
     "url": "https://doi.org/10.5479/sil.354716.39088005838644",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-646cd895747f23aa",
+    "citation": "Norton, M. I., Mochon, D. and Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22, 453–460.",
+    "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1016/j.jcps.2011.08.002",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-646e188a6b62605d",
+    "citation": "40 Years of Dutch Disease Literature: Lessons for Developing Countries (2021). PubMed record and abstract of literature review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34840421/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-64bd67f7eb299f29",
@@ -497,6 +532,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-65e5a8266c436b44",
+    "citation": "Lo, A. W. and MacKinlay, A. C. (1987). Stock Market Prices Do Not Follow Random Walks: Evidence From a Simple Specification Test. NBER Working Paper 2168.",
+    "url": "https://www.nber.org/papers/w2168",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-65e87f2170a00d4b",
     "citation": "Dawkins & Carlisle, \"Parental investment, mate desertion and a fallacy,\" Nature 262:131-133 (1976). — the coining of the Concorde fallacy as a normative critique.",
     "url": "https://www.nature.com/articles/262131a0",
@@ -588,6 +630,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-66e2e2e2058473ce",
+    "citation": "IMF Finance & Development, Purchasing Power Parity Measures of Competitiveness (1995). Distinguishes three versions of PPP.",
+    "url": "https://www.elibrary.imf.org/view/journals/022/0032/003/article-A013-en.xml",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-66e8020431c99b24",
     "citation": "Esser, J. K. (1998). Alive and Well after 25 Years: A Review of Groupthink Research. Organizational Behavior and Human Decision Processes, 73(2–3), 116–141. Review of historical and experimental research.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9705799/",
@@ -606,6 +655,13 @@
     "citation": "Exploratorium. Caramel's Story. Sugar transformations and coloring.",
     "url": "https://annex.exploratorium.edu/cooking/bread/caramels-story.html",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-670dee4e2b47c71e",
+    "citation": "Merton, R. K. (1936). The Unanticipated Consequences of Purposive Social Action. American Sociological Review, 1(6), 894–904. University of Minnesota Duluth hosted text.",
+    "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Readings/MertonSocialAction.htm",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {
@@ -959,6 +1015,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-6b1a51550fc594bd",
+    "citation": "Jensen, M. C. and Meckling, W. H. (1976). Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure. Journal of Financial Economics, 3(4), 305–360.",
+    "url": "https://www.sciencedirect.com/science/article/pii/0304405X7690026X",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6b313a0c3d97622a",
     "citation": "Bloch, A. (1980). Murphy's Law Book Two: More Reasons Why Things Go Wrong! Price/Stern/Sloan. p. 52. ISBN 0-8431-0674-3. — first known appearance in print.",
     "url": "https://archive.org/details/murphyslawbooktw00bloc",
@@ -1166,7 +1229,7 @@
     "citation": "Social Choice Theory, Stanford Encyclopedia of Philosophy. — May's axioms and the contrast with Arrow's impossibility theorem.",
     "url": "https://plato.stanford.edu/entries/social-choice/",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6e3a64127f1d0fe8",

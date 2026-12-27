@@ -3,12 +3,16 @@
   "slug": "tit-for-tat",
   "name": "Tit for Tat",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "coordination",
+    "feedback",
+    "strategy"
+  ],
   "statement": "Tit for tat is a repeated-game strategy that begins with cooperation and subsequently mirrors the other player's previous action.",
   "origin": {
     "year": 1981,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Heuristic",
+    "notes": "The rule defines a repeated-game strategy, not an unconditional theorem of optimality. Tournament outcomes depend on noise, opponents and payoff structure."
   },
   "sourceIds": [
+    "src-b6672c390f8afeda",
     "src-842e626fbe75df19",
     "src-b91918c81d978a3e"
   ],

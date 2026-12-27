@@ -260,21 +260,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-e338b06d770ff44b",
-    "from": "law-1096",
-    "to": "law-1097",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "the-arrow-debreu-model",
-        "toSlug": "the-first-welfare-theorem",
-        "kind": "cause"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-e382c2e72f7b0cc9",
     "from": "law-859",
     "to": "law-405",
@@ -1560,21 +1545,6 @@
         "fromSlug": "the-principle-of-sufficient-reason",
         "toSlug": "the-law-of-noncontradiction",
         "kind": "kindred"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
-    "id": "rel-ef3804999e6e231f",
-    "from": "law-005",
-    "to": "law-002",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "cobra-effect",
-        "toSlug": "campbells-law",
-        "kind": "cause"
       }
     ],
     "sourceIds": []

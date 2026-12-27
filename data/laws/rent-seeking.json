@@ -7,11 +7,15 @@
     "Unproductive profit-seeking"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "power",
+    "trade-offs"
+  ],
   "statement": "Rent-seeking describes using resources to obtain economic rents through privileged rules or transfers rather than creating corresponding new productive value.",
   "origin": {
     "year": 1974,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The theoretical account distinguishes resources spent obtaining transfers or privileged rents from productive activity; empirical identification of rent seeking needs institutional evidence."
   },
   "sourceIds": [
+    "src-143567e7ee9d9e47",
     "src-c7f004d5773cd45f",
     "src-f27403cfc6af3549"
   ],

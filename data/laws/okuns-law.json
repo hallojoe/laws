@@ -4,11 +4,15 @@
   "name": "Okun's Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "productivity",
+    "uncertainty"
+  ],
   "statement": "Okun's law describes an empirical negative relationship between changes or gaps in unemployment and real output, with coefficients that vary across economies and time.",
   "origin": {
     "year": 1962,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The output–unemployment association is a useful empirical regularity; estimated slopes and deviations change with labor markets and episodes."
   },
   "sourceIds": [
+    "src-1457f3b5e114ff26",
     "src-44c3f1ddc9603b0b",
     "src-24787914830164e2",
     "src-0342c0bcc6c9158e"

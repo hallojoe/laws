@@ -35,9 +35,11 @@
   },
   "evidence": {
     "type": "empirical-research",
-    "status": "unreviewed"
+    "status": "supported",
+    "notes": "Research supports expectation-mediated behavior in some settings. Accurate predictions, reverse causality and preexisting differences must be distinguished from self-fulfillment."
   },
   "sourceIds": [
+    "src-d87fe5bd353ab363",
     "src-a902e0d38c9dd699",
     "src-abda2a00085d567e"
   ],

@@ -77,11 +77,32 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-30959aa8d7fbac42",
+    "citation": "Arrow, K. J. and Debreu, G. (1954). Existence of an Equilibrium for a Competitive Economy. Econometrica, 22(3), 265–290. Stanford-hosted paper.",
+    "url": "https://web.stanford.edu/class/msande314/arrow-debreu.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-30b3490e56825a10",
+    "citation": "Cultural Differences in Ultimatum Game Experiments: Evidence from a Meta-Analysis. Experimental Economics.",
+    "url": "https://www.cambridge.org/core/journals/experimental-economics/article/abs/cultural-differences-in-ultimatum-game-experiments-evidence-from-a-metaanalysis/E5F1D1BB960A69858821C0050DD3018C",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-30d6f9fd306280db",
     "citation": "Zombies, Stanford Encyclopedia of Philosophy. — the zombie thought experiment, the conceivability-to-possibility argument, and the main physicalist responses.",
     "url": "https://plato.stanford.edu/entries/zombies/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-30db3ddb4a6bb68d",
+    "citation": "Modigliani, F. (1985). Life Cycle, Individual Thrift and the Wealth of Nations. Nobel lecture.",
+    "url": "https://www.nobelprize.org/uploads/2018/06/modigliani-lecture.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-30eb152acebcfa70",
@@ -131,6 +152,20 @@
     "url": "https://www.simplypsychology.org/bobo-doll.html",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-31701ba2dfc66ba4",
+    "citation": "National Academies of Sciences, Engineering, and Medicine, Understanding the Aging Workforce: Defining a Research Agenda, chapter 11.",
+    "url": "https://www.nationalacademies.org/read/26173/chapter/11",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-317d6e4a8a832f7c",
+    "citation": "MIT OpenCourseWare, 14.04 Intermediate Microeconomic Theory, Lecture 16: Fundamental Welfare Theorems.",
+    "url": "https://www.ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/resources/ocw_1404_lecture16_2020nov10/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-3185a1c7dc3bbf11",
@@ -494,7 +529,7 @@
     "citation": "Campbell, D.T. (1979). \"Assessing the impact of planned social change.\" Evaluation and Program Planning, 2(1), 67–90.",
     "url": "https://doi.org/10.1016/0149-7189(79)90048-X",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-361d4ed9ae0b17f4",
@@ -658,6 +693,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-3835e54b4f58d4f6",
+    "citation": "Stevenson, B. and Wolfers, J. (2008). Economic Growth and Subjective Well-Being: Reassessing the Easterlin Paradox. NBER Working Paper 14282.",
+    "url": "https://www.nber.org/papers/w14282",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-3860d43e96e71d38",
     "citation": "Happened-before, Wikipedia. — the three defining rules, the partial-order properties, and the link to Lamport and vector clocks.",
     "url": "https://en.wikipedia.org/wiki/Happened-before",
@@ -735,6 +777,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-38e8e2f9f0fbcf1c",
+    "citation": "IMF Working Paper (1992). Testing the Neoclassical Theory of Economic Growth: A Panel Data Approach.",
+    "url": "https://www.elibrary.imf.org/view/journals/001/1992/106/article-A001-en.xml",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-38eefca652faca54",
     "citation": "Zeeman effect, Wikipedia. — the magnetic splitting of spectral lines, the magnetic-moment mechanism, the normal and anomalous forms and spin link, Zeeman 1896 and the 1902 Nobel, and the astrophysical application.",
     "url": "https://en.wikipedia.org/wiki/Zeeman_effect",
@@ -782,6 +831,13 @@
     "url": "https://en.wikipedia.org/wiki/Archard_equation",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-39a42c481ba92147",
+    "citation": "Taylor, J. B. (1993). Discretion versus policy rules in practice. Carnegie-Rochester Conference Series on Public Policy, 39, 195–214.",
+    "url": "https://web.stanford.edu/~johntayl/Papers/Discretion.PDF",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-39c89293ba8d533d",
@@ -924,6 +980,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-3c4cf846c31d6afa",
+    "citation": "Nash, J. F. (1951). Non-Cooperative Games. Annals of Mathematics, 54(2), 286–295.",
+    "url": "https://www.cs.vu.nl/~eliens/download/paper-Nash51.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-3c77f9d893d055c6",
     "citation": "Basic reproduction number, Wikipedia. — the definition, the threshold at one, the herd immunity formula one minus one over R-nought, the measles range, and the effective reproduction number.",
     "url": "https://en.wikipedia.org/wiki/Basic_reproduction_number",
@@ -1012,7 +1075,7 @@
     "citation": "Ellsberg, 'Risk, Ambiguity, and the Savage Axioms,' Quarterly Journal of Economics 75(4):643-669 (1961). — the original statement and the ambiguity concept.",
     "url": "https://academic.oup.com/qje/article-abstract/75/4/643/1913802",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-3dbe94252134e3df",

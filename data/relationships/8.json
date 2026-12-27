@@ -1178,16 +1178,25 @@
     "id": "rel-8a63f63f76f7cd51",
     "from": "law-002",
     "to": "law-005",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "campbells-law",
         "toSlug": "cobra-effect",
         "kind": "consequence"
+      },
+      {
+        "fromSlug": "cobra-effect",
+        "toSlug": "campbells-law",
+        "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-36154d5fade73709",
+      "src-82b9332010daf28a"
+    ],
+    "rationale": "Campbell’s principle concerns indicator corruption under social decision pressure. Perverse incentive responses are one overlapping problem, but need not involve the corruption of a quantitative indicator."
   },
   {
     "id": "rel-8a7ee097e0261419",

@@ -3,12 +3,16 @@
   "slug": "directors-law",
   "name": "Director's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "power",
+    "incentives",
+    "measurement"
+  ],
   "statement": "Director's law is a contested public-finance hypothesis that middle-income groups can receive disproportionate public expenditure benefits relative to other groups.",
   "origin": {
     "year": 1970,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
+    "type": "empirical-research",
     "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "legacyClassification": "Heuristic",
+    "notes": "The original paper identifies the hypothesis; comparative incidence of expenditure and tax burdens depends on institutions and measurement. Independent comparative evidence remains to be assessed."
   },
   "sourceIds": [
+    "src-d490d90258bda476",
     "src-a30d003cf6ab43e2",
     "src-1f618f47c2e0c99d"
   ],
@@ -68,7 +74,8 @@
   ],
   "limitations": [
     "Political institutions, welfare systems and tax incidence differ across jurisdictions and time.",
-    "Income brackets and valuation of public goods can change apparent distribution; the hypothesis must be tested rather than assumed."
+    "Income brackets and valuation of public goods can change apparent distribution; the hypothesis must be tested rather than assumed.",
+    "The cited publication establishes the hypothesis and authorship; a broader evidence synthesis of the incidence of tax and expenditure benefits is still needed."
   ],
   "applications": [
     "Use a transparent distributional incidence analysis with consistent income definitions and explicit assumptions."

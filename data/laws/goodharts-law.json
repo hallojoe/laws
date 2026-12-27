@@ -5,8 +5,8 @@
   "aliases": [
     "Goodhart–Strathern"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics",
     "management"
@@ -16,7 +16,7 @@
     "incentives",
     "systems-thinking"
   ],
-  "statement": "When a measure becomes a target, it ceases to be a good measure.",
+  "statement": "When a measure is used as a high-stakes target, optimization pressure can make it less reliable as an indicator of the original objective.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -29,13 +29,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "professional-observation",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The generalized formulation captures a documented governance problem. It is conditional on target pressure, noisy proxies and incentives, not an inevitable collapse of every metric."
   },
   "sourceIds": [
-    "src-bcb5d816a4c5c2b0",
     "src-c4224d64f1ec43ea",
+    "src-bcb5d816a4c5c2b0",
     "src-efb1f973c1c1ec89",
     "src-72f3e03560cf04ff"
   ],

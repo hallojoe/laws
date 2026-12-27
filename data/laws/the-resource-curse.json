@@ -6,12 +6,16 @@
     "The paradox of plenty",
     "The poverty paradox"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "power",
+    "systems-thinking",
+    "trade-offs"
+  ],
   "statement": "The resource curse is a debated empirical hypothesis that natural-resource abundance or dependence can be associated with weaker development or institutions under some conditions.",
   "origin": {
     "year": 1993,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The review identifies multiple mechanisms and divergent country outcomes; resource abundance is neither sufficient nor necessary for weak development."
   },
   "sourceIds": [
+    "src-9dd6839fdf8ea929",
     "src-66a93c60706f4746",
     "src-11d384e0891fbe5e"
   ],

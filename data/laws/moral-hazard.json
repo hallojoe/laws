@@ -4,11 +4,15 @@
   "name": "Moral Hazard",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "risk",
+    "accountability"
+  ],
   "statement": "When protection or incomplete monitoring changes who bears consequences, people or organizations may change behavior in ways that increase expected risk or cost.",
   "origin": {
     "year": 1963,
@@ -17,11 +21,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experimental and quasi-experimental evidence supports changes in health-care use under different cost sharing. The term describes incentives, not moral character, and generalization requires context."
   },
   "sourceIds": [
+    "src-0e236f5872c5fde6",
     "src-24d89a34b23c467a",
     "src-6405946c2e2049de"
   ],

@@ -7,11 +7,15 @@
     "Demand-side economies of scale"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "feedback",
+    "scalability",
+    "systems-thinking"
+  ],
   "statement": "A network effect occurs when the value of using a product or platform changes with the participation of others.",
   "origin": {
     "year": null,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The theory describes how participation affects user value via direct or indirect externalities; saturation, incompatibility and congestion can alter or reverse the relationship."
   },
   "sourceIds": [
+    "src-5f0f369e24ec9ddc",
     "src-9878e0dabfb0e728",
     "src-205f079b1bdd9939"
   ],

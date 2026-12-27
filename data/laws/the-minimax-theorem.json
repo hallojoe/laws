@@ -4,11 +4,15 @@
   "name": "The Minimax Theorem",
   "aliases": [],
   "type": "theorem",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "strategy",
+    "decision-making",
+    "uncertainty"
+  ],
   "statement": "In a finite two-player zero-sum game, the maximum guaranteed expected payoff equals the minimum maximum payoff when mixed strategies are allowed.",
   "origin": {
     "year": 1928,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The equality of maximin and minimax expected payoffs is established for finite two-player zero-sum games with mixed strategies; other games need different concepts."
   },
   "sourceIds": [
+    "src-5b495edab29fcd1f",
     "src-de48a14d8870f2a7",
     "src-71752e7e141d67c0",
     "src-f26c171d2fdf0f43"

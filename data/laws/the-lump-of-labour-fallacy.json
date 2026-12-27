@@ -8,11 +8,15 @@
     "The lump of jobs fallacy"
   ],
   "type": "fallacy",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "trade-offs",
+    "systems-thinking"
+  ],
   "statement": "The amount of work available is not necessarily fixed, so employment changes cannot generally be inferred by dividing a fixed stock of jobs.",
   "origin": {
     "year": 1891,
@@ -26,11 +30,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "philosophical-argument",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Employment is not mechanically a fixed stock of jobs; changes in demand, output and adjustment costs matter. The fallacy diagnosis does not rule out short-run displacement."
   },
   "sourceIds": [
+    "src-31701ba2dfc66ba4",
     "src-a3cc4551916dd16f",
     "src-2c0c127c623fb72e"
   ],

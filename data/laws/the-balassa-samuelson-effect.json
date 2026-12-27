@@ -4,29 +4,41 @@
   "name": "The Balassa–Samuelson Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "productivity",
+    "measurement",
+    "trade-offs"
+  ],
   "statement": "Higher tradable-sector productivity can raise wages and relative nontradable prices, contributing to differences in national price levels.",
   "origin": {
     "year": 1964,
-    "yearPrecision": "reported",
+    "yearPrecision": "exact",
     "attributionStatus": "reported",
     "contributors": [
       {
-        "personId": "person-b0f91cfc72255556",
-        "role": "legacy-attribution"
+        "personId": "person-cc1e62f669cda24a",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-e00ec5aaf1ea78a9",
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "The effect is associated with separate 1964 contributions; the year indicates the published formulation, not necessarily its earliest antecedents."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Empirical",
+    "notes": "Cross-country price-level patterns are consistent with relative productivity differences, while time-series appreciation predictions are less robust and can be offset by other forces."
   },
   "sourceIds": [
+    "src-18a400b46873ddff",
+    "src-bdea925dabbb49d1",
     "src-df8f29b0b6da2e8e",
     "src-27624827b53218f5"
   ],
@@ -68,7 +80,8 @@
   ],
   "limitations": [
     "Assumptions include wage mobility and comparable traded prices, neither automatic in practice.",
-    "Nontradable productivity, exchange rates, market power and consumption baskets vary; the effect is not the sole determinant of price levels."
+    "Nontradable productivity, exchange rates, market power and consumption baskets vary; the effect is not the sole determinant of price levels.",
+    "The IMF’s 2007 assessment distinguishes cross-country price-level evidence from weaker time-series implications for real exchange-rate appreciation."
   ],
   "applications": [
     "Compare sectoral productivity, wages and relative prices rather than attributing all price differences to development."

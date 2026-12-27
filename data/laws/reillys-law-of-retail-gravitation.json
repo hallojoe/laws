@@ -3,30 +3,38 @@
   "slug": "reillys-law-of-retail-gravitation",
   "name": "Reilly's Law of Retail Gravitation",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "planning",
+    "measurement",
+    "trade-offs"
+  ],
   "statement": "A simple retail-gravity model makes attraction proportional to center size and inversely proportional to squared distance.",
   "origin": {
     "year": 1931,
-    "yearPrecision": "reported",
+    "yearPrecision": "exact",
     "attributionStatus": "reported",
     "contributors": [
       {
-        "personId": "person-3ff2a12549aabc9f",
-        "role": "legacy-attribution"
+        "personId": "person-9bea4a6b84954a62",
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "The 1931 date refers to Reilly’s published book The Law of Retail Gravitation."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "The inverse-square attraction and distance formula are a historical retail catchment model, not an empirically universal exponent."
   },
   "sourceIds": [
+    "src-cbbde7122a358127",
+    "src-b2e76dab9db0b22a",
     "src-b49e7eed3558ddff",
     "src-9554775002633dc6"
   ],

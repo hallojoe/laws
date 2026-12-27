@@ -6,12 +6,16 @@
     "The doubling-time rule",
     "Rule of seventy-two"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "time",
+    "measurement",
+    "planning"
+  ],
   "statement": "For a constant positive compounded annual rate expressed as a percentage, doubling time is approximately 72 divided by that rate.",
   "origin": {
     "year": null,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Heuristic",
+    "notes": "This is an algebraically motivated approximation, not an exact identity. Accuracy depends on the positive constant rate and compounding convention."
   },
   "sourceIds": [
+    "src-02b7dd9a7a5afd2e",
     "src-a3d5d0d1e081d12f",
     "src-067ae1f915154123",
     "src-63811f965787b110"

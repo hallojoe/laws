@@ -6,11 +6,15 @@
     "When labor leads to love"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "ownership",
+    "decision-making"
+  ],
   "statement": "People sometimes value objects more highly after successfully contributing their own labor to creating them.",
   "origin": {
     "year": 2012,
@@ -19,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experiments find increased valuation after successful construction, with failure or destruction undermining the effect. Effort alone does not guarantee valuation."
   },
   "sourceIds": [
+    "src-646cd895747f23aa",
     "src-a6ecba38b96707ee",
     "src-a9b08a384704535a"
   ],

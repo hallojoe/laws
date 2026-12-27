@@ -3,13 +3,17 @@
   "slug": "the-law-of-one-price",
   "name": "The Law of One Price",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "Identical tradable goods should have the same price in comparable currency terms when arbitrage is frictionless and markets are integrated.",
+  "themes": [
+    "trade-offs",
+    "measurement",
+    "coordination"
+  ],
+  "statement": "In integrated markets with frictionless arbitrage, identical deliverable goods or claims have the same price when expressed in a common currency and comparable units.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -17,11 +21,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "established",
+    "legacyClassification": "Heuristic",
+    "notes": "Frictionless arbitrage gives a conditional equal-price benchmark for identical tradable goods. Real pricing frictions and product differences can sustain gaps."
   },
   "sourceIds": [
+    "src-04b3e81f8156678c",
+    "src-66e2e2e2058473ce",
     "src-2fdf661704099fa1",
     "src-2939670c2726b12e"
   ],
@@ -63,7 +70,8 @@
   ],
   "limitations": [
     "Goods may differ in quality, availability and warranties; comparison errors can mimic price gaps.",
-    "Transaction costs, segmentation and exchange-rate risk limit equalization; the principle is not a trading recommendation."
+    "Transaction costs, segmentation and exchange-rate risk limit equalization; the principle is not a trading recommendation.",
+    "Relative purchasing-power parity concerns inflation differentials in price indexes, not exact equality of every individual price."
   ],
   "applications": [
     "Normalize currency, quality and delivery conditions and account for frictions before interpreting price differences."

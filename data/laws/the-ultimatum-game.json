@@ -4,11 +4,15 @@
   "name": "The Ultimatum Game",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "group-decisions",
+    "incentives",
+    "human-behavior"
+  ],
   "statement": "In the ultimatum game, a proposed division is implemented only if the recipient accepts; rejected offers yield neither party the proposed reward.",
   "origin": {
     "year": 1982,
@@ -22,11 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The established experimental procedure often produces choices different from narrow money-payoff predictions. Offers and rejection behavior vary with setting and culture."
   },
   "sourceIds": [
+    "src-d94a4f4d242e4efa",
+    "src-30b3490e56825a10",
     "src-65d3e9e61f52a0b4",
     "src-cf7ee81d8e8fda2b"
   ],

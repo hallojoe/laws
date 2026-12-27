@@ -3,12 +3,16 @@
   "slug": "the-environmental-kuznets-curve",
   "name": "The Environmental Kuznets Curve",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "systems-thinking",
+    "trade-offs"
+  ],
   "statement": "The environmental Kuznets curve hypothesizes that some environmental pressures rise and later fall with income, with pollutant-specific and contested empirical support.",
   "origin": {
     "year": 1991,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Pollutant-specific findings and econometric criticisms do not support a universal income-driven reversal of environmental degradation."
   },
   "sourceIds": [
+    "src-a031b90f69ab8246",
     "src-a0bed1cccc4d4602",
     "src-ee7716127934f8ec"
   ],

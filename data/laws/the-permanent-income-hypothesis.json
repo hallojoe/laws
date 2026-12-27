@@ -4,11 +4,15 @@
   "name": "The Permanent Income Hypothesis",
   "aliases": [],
   "type": "hypothesis",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "time",
+    "expectations",
+    "decision-making"
+  ],
   "statement": "The permanent-income hypothesis models consumption as responding more to expected sustained resources than to transitory movements in current income.",
   "origin": {
     "year": 1957,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Consumption smoothing is a useful benchmark, but some observed spending responds to current income, especially under liquidity constraints and heterogeneous behavior."
   },
   "sourceIds": [
+    "src-d5af58f321b3bc8b",
     "src-4cbcc402a378ded0",
     "src-edbb588f260f6159"
   ],

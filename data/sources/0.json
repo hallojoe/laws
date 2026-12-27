@@ -84,6 +84,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-0126ac7eaf26e295",
+    "citation": "Galor, O. and Weil, D. N. (2000). Population, Technology, and Growth: From Malthusian Stagnation to the Demographic Transition and Beyond. American Economic Review, 90(4), 806–828.",
+    "url": "https://pubs.aeaweb.org/doi/10.1257/aer.90.4.806",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-01295e9e01d74084",
     "citation": "Hydrogen spectral series, Wikipedia. — the Lyman, Balmer, Paschen, Brackett, and Pfund series and their wavelengths.",
     "url": "https://en.wikipedia.org/wiki/Hydrogen_spectral_series",
@@ -161,11 +168,25 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-0279bcd1b4b60638",
+    "citation": "University of Chicago Law School, The Problem of Social Cost, summary of Coase's 1960 paper.",
+    "url": "https://www.law.uchicago.edu/lawecon/coaseinmemoriam/problemofsocialcost",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-02a27f8729b4cbcd",
     "citation": "Swampman, Wikipedia. — Davidson's 1987 paper, the lightning-strike molecular-duplicate setup, the argument that content depends on causal history, and the claim that Swampman lacks genuine meaning and memory.",
     "url": "https://en.wikipedia.org/wiki/Swampman",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-02b7dd9a7a5afd2e",
+    "citation": "Wolfram MathWorld, Rule of 72, approximate doubling formula and exact compound-growth comparison.",
+    "url": "https://mathworld.wolfram.com/Ruleof72.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-02d3ebb8258c5a82",
@@ -287,6 +308,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-04b3e81f8156678c",
+    "citation": "Federal Reserve Bank of St. Louis (2025). Using Coffee to Explain Purchasing Power Parity and the Law of One Price.",
+    "url": "https://www.stlouisfed.org/open-vault/2025/jan/explaining-purchasing-power-parity-law-one-price",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-04cde1b8c234d67a",
     "citation": "\"Is Stevens's power law valid?\" Behavioral and Brain Sciences (Cambridge). — the critiques of exponent stability and the ratio-judgement assumption.",
     "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/is-stevenss-power-law-valid/76D04D5CE9AAD3F37DA1D31D5E72F951",
@@ -355,6 +383,13 @@
     "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-059138cd5a8548eb",
+    "citation": "Ferdinand Lassalle (1863), Open Letter excerpt, German History in Documents and Images.",
+    "url": "https://c105-223.cloud.gwdg.de/en/from-vormaerz-to-prussian-dominance-1815-1866/socialist-view-of-the-results-of-the-free-market-economy-excerpt-from-ferdinand-lassalles-open-letter-1863",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-0592ab4e54df5b30",
@@ -1090,6 +1125,13 @@
     "url": "https://en.wikipedia.org/wiki/Loaded_question",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-0e236f5872c5fde6",
+    "citation": "Einav, L. and Finkelstein, A. (2017). Moral Hazard in Health Insurance: What We Know and How We Know It. NBER Working Paper 24055.",
+    "url": "https://www.nber.org/papers/w24055",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-0e477a838efdf591",

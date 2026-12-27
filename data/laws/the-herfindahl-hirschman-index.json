@@ -4,11 +4,15 @@
   "name": "The Herfindahl–Hirschman Index",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "power",
+    "trade-offs"
+  ],
   "statement": "The Herfindahl–Hirschman Index sums squared market shares, assigning more weight to larger participants.",
   "origin": {
     "year": 1950,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "A defined concentration index, not itself a welfare or competition judgment. Its use depends on market definition, share units and applicable institutional context."
   },
   "sourceIds": [
+    "src-ae6e157726d1878b",
     "src-32a25235c7e566ef",
     "src-e25d7ce64e435b24",
     "src-81dbdbbf457fb5d7"

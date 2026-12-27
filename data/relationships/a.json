@@ -728,16 +728,25 @@
     "id": "rel-a6d5d481f20d8e4f",
     "from": "law-721",
     "to": "law-722",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "dutch-disease",
         "toSlug": "the-resource-curse",
         "kind": "cause"
+      },
+      {
+        "fromSlug": "the-resource-curse",
+        "toSlug": "dutch-disease",
+        "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-646e188a6b62605d",
+      "src-9dd6839fdf8ea929"
+    ],
+    "rationale": "Dutch disease is a possible mechanism contributing to adverse outcomes after a resource boom through relative-price and factor-reallocation channels. The broader resource-curse hypothesis includes institutions and volatility; neither outcome mechanically entails the other."
   },
   {
     "id": "rel-a726cd8c3f12ec3a",
@@ -829,15 +838,24 @@
     "from": "law-1096",
     "to": "law-1097",
     "type": "related_to",
-    "reviewStatus": "imported",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-first-welfare-theorem",
         "toSlug": "the-arrow-debreu-model",
         "kind": "kindred"
+      },
+      {
+        "fromSlug": "the-arrow-debreu-model",
+        "toSlug": "the-first-welfare-theorem",
+        "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-30959aa8d7fbac42",
+      "src-317d6e4a8a832f7c"
+    ],
+    "rationale": "Arrow–Debreu establishes competitive-equilibrium existence under specific conditions; the first welfare theorem separately establishes Pareto efficiency under its assumptions. Existence alone does not imply efficiency."
   },
   {
     "id": "rel-a7edf1a755965091",
@@ -1564,10 +1582,10 @@
   },
   {
     "id": "rel-ae57ca4eb9a12c28",
-    "from": "law-1207",
-    "to": "law-1089",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
+    "from": "law-1089",
+    "to": "law-1207",
+    "type": "derived_from",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-heckscher-ohlin-model",
@@ -1575,7 +1593,12 @@
         "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-f233d390491613a3",
+      "src-2cd3ff9f9f4c3a14",
+      "src-738cbae815b94495"
+    ],
+    "rationale": "Stolper–Samuelson is a comparative-static result within the standard competitive two-good, two-factor general-equilibrium trade framework. Its formal factor-price result is contingent on the maintained assumptions."
   },
   {
     "id": "rel-ae593691d02e2277",

@@ -3,12 +3,16 @@
   "slug": "the-laffer-curve",
   "name": "The Laffer Curve",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "mental-model",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "incentives",
+    "trade-offs",
+    "measurement"
+  ],
   "statement": "Tax revenue depends on both tax rates and taxable activity; in some models rising rates can eventually reduce revenue if the tax base contracts sufficiently.",
   "origin": {
     "year": 1974,
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "The revenue identity and conditional nonmonotonic response are model results. The actual peak cannot be deduced without tax-base elasticities and institutional data."
   },
   "sourceIds": [
+    "src-46167404f08d1e29",
     "src-eee070a706f32d51",
     "src-06f85c75ddf130a7"
   ],

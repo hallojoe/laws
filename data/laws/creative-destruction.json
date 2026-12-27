@@ -7,11 +7,15 @@
     "Schöpferische Zerstörung"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "organizational-change",
+    "productivity",
+    "systems-thinking"
+  ],
   "statement": "Innovation can displace established products, firms and methods while creating new productive activities.",
   "origin": {
     "year": 1942,
@@ -25,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Innovation can produce displacement and entry; the cited policy analysis emphasizes exit costs. This is a process account, not a guarantee of net benefits."
   },
   "sourceIds": [
+    "src-d0822f79230aacfb",
     "src-19c99f557ab166d7",
     "src-db40f874b37994ea",
     "src-e7f5ca6ad867f070"

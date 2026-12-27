@@ -6,12 +6,16 @@
     "Money illusion",
     "Nominal illusion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "measurement",
+    "decision-making"
+  ],
   "statement": "Money illusion is a tendency to interpret nominal monetary changes as real changes without fully adjusting for price levels.",
   "origin": {
     "year": 1928,
@@ -20,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Experiments document nominal framing effects; they vary with salience, information and experience."
   },
   "sourceIds": [
+    "src-d4af7ab67dca8daa",
     "src-e005a7cca283f206",
     "src-0061c2a1795cfc2b"
   ],

@@ -4,11 +4,15 @@
   "name": "The Heckscher-Ohlin Model",
   "aliases": [],
   "type": "mental-model",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "trade-offs",
+    "productivity",
+    "systems-thinking"
+  ],
   "statement": "The Heckscher–Ohlin framework explains possible trade patterns through relative factor endowments and differences in factor intensity across industries.",
   "origin": {
     "year": 1933,
@@ -16,17 +20,25 @@
     "attributionStatus": "reported",
     "contributors": [
       {
-        "personId": "person-70f838f8a4b28086",
-        "role": "legacy-attribution"
+        "personId": "person-b2df92b05182e037",
+        "role": "formulated-by"
+      },
+      {
+        "personId": "person-e166260f531d3d5c",
+        "role": "formulated-by"
       }
-    ]
+    ],
+    "notes": "Heckscher’s earlier work and Ohlin’s 1933 treatment are antecedents of modern textbook statements; the year refers to the published framework, not the precise date of every theorem."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Factor proportions provide one conditional explanation for trade. It is a framework; the theorem and empirical predictions have additional assumptions and may not fit actual production patterns."
   },
   "sourceIds": [
+    "src-f233d390491613a3",
+    "src-2cd3ff9f9f4c3a14",
     "src-6865796a830f67f0",
     "src-a830d2e78335bcad"
   ],

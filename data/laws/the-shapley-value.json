@@ -4,11 +4,15 @@
   "name": "The Shapley Value",
   "aliases": [],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
+  "themes": [
+    "group-decisions",
+    "accountability",
+    "measurement"
+  ],
   "statement": "The Shapley value allocates a cooperative game's worth according to each player's average marginal contribution across all joining orders.",
   "origin": {
     "year": 1953,
@@ -22,11 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The averaging formula is a defined allocation for transferable-utility games and has an axiomatic characterization. Applying it to a real problem requires specifying the coalition values."
   },
   "sourceIds": [
+    "src-6042f3a30595b374",
+    "src-2ffd6bc7a567f634",
     "src-4b1884a0db57748e",
     "src-2fc91a455f277d33"
   ],
@@ -68,7 +75,8 @@
   ],
   "limitations": [
     "Fairness is conditional on the axioms and characteristic function; legal entitlement and causal contribution are different concepts.",
-    "Coalition values can be difficult to estimate and exact computation grows rapidly with player count."
+    "Coalition values can be difficult to estimate and exact computation grows rapidly with player count.",
+    "An axiomatic allocation is conditional on the specified cooperative game. Different coalition-value definitions may produce different allocations even when the arithmetic is correct."
   ],
   "applications": [
     "Specify coalition values and what a marginal contribution means before interpreting an allocation."

@@ -3,13 +3,17 @@
   "slug": "the-kelly-criterion",
   "name": "The Kelly Criterion",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "economics"
   ],
-  "themes": [],
-  "statement": "The Kelly criterion characterizes a fraction maximizing expected logarithmic wealth growth in specified repeated-outcome mathematical models.",
+  "themes": [
+    "risk",
+    "uncertainty",
+    "decision-making"
+  ],
+  "statement": "In a specified repeated-outcome mathematical model, the Kelly criterion selects the feasible fraction that maximizes expected logarithmic wealth growth.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -22,11 +26,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "mathematical-proof",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "A mathematical log-growth optimization criterion under a specified probability/payoff model, not a safe staking rule or advice. Model error and losses can materially change outcomes."
   },
   "sourceIds": [
+    "src-bede595e0728262e",
     "src-7b4d1335282364ab",
     "src-6af535e1e2c4e2af"
   ],

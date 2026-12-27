@@ -168,6 +168,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-51ec19ae607f6fc7",
+    "citation": "Suranovic, S. International Trade: Theory and Policy, chapter 8: The Heckscher–Ohlin Model.",
+    "url": "https://internationalecon.com/Trade/2015Textbook/Trade%20Chapter%208.pdf#page=1",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-51f97bc869ff032e",
     "citation": "Walter, C. (2005). \"Kryder's Law.\" Scientific American, August 2005. — the coinage, the density trend, and the Moore's-law comparison.",
     "url": "https://www.scientificamerican.com/article/kryders-law/",
@@ -847,6 +854,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-5af869a753e66735",
+    "citation": "Fama, E. F. (1991). Efficient Capital Markets: II. Journal of Finance, 46(5), 1575–1617.",
+    "url": "https://www.bu.edu/econ/files/2011/01/Fama2.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-5b122975bb82608b",
     "citation": "Weisstein, E. W. MathWorld. Riemann Zeta Function Zeros. Critical strip, trivial and nontrivial zeros and formal-proof developments.",
     "url": "https://mathworld.wolfram.com/RiemannZetaFunctionZeros.html",
@@ -857,6 +871,13 @@
     "id": "src-5b21a9a86445ef8d",
     "citation": "European Court of Human Rights. Guide on Article 6 of the European Convention on Human Rights (criminal limb), Art. 6(2). Presumption of innocence.",
     "url": "https://ks.echr.coe.int/documents/d/echr-ks/guide_art_6_criminal_eng-pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-5b495edab29fcd1f",
+    "citation": "University of Illinois, CS 573 Algorithmic Game Theory, Lecture 3: Min-Max Theorem for 2-Player Zero-Sum Games.",
+    "url": "https://chekuri.web.engr.illinois.edu/teaching/spring2008/Lectures/scribed/Notes3.pdf",
     "type": "secondary",
     "reviewStatus": "draft"
   },
@@ -1050,6 +1071,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-5e0f5624c416a815",
+    "citation": "Royal Swedish Academy of Sciences (2007). Mechanism Design Theory. Advanced Information on the Prize in Economic Sciences, revelation principle.",
+    "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2007.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-5e1d8ea2bc4963ac",
     "citation": "1944: DNA is Transforming Principle, National Human Genome Research Institute. — Avery, MacLeod, and McCarty's identification of DNA as the transforming principle and its significance.",
     "url": "https://www.genome.gov/25520250/online-education-kit-1944-dna-is-transforming-principle",
@@ -1123,6 +1151,13 @@
     "id": "src-5f07ef0915123eae",
     "citation": "Lever, J. H. et al. Evidence that abrasion can govern snow kinetic friction. Journal of Glaciology. Section 4.2 discusses Archard contact model and empirical wear coefficient.",
     "url": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/evidence-that-abrasion-can-govern-snow-kinetic-friction/422BB7D46CE00CFE99C584D32B596CC2",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-5f0f369e24ec9ddc",
+    "citation": "Katz, M. L. and Shapiro, C. (1985). Network Externalities, Competition, and Compatibility. American Economic Review, 75(3), 424–440.",
+    "url": "https://econpapers.repec.org/article/aeaaecrev/v_3a75_3ay_3a1985_3ai_3a3_3ap_3a424-40.htm",
     "type": "primary",
     "reviewStatus": "draft"
   },

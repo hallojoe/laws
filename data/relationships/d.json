@@ -501,10 +501,10 @@
   },
   {
     "id": "rel-d3f95977a7d06019",
-    "from": "law-370",
-    "to": "law-263",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-263",
+    "to": "law-370",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "braess-paradox",
@@ -512,7 +512,12 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-dfa8530a180a3599",
+      "src-3c4cf846c31d6afa",
+      "src-f25c8552158069a8"
+    ],
+    "rationale": "Braess’s paradox can occur at user equilibrium in a nonatomic traffic-routing game under specified congestion costs; mutual best-response reasoning explains the equilibrium comparison, not a causal link from the paradox to the equilibrium concept."
   },
   {
     "id": "rel-d42580037f7ef335",
@@ -726,10 +731,10 @@
   },
   {
     "id": "rel-d626087742cdbec1",
-    "from": "law-420",
-    "to": "law-201",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-201",
+    "to": "law-420",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "purchasing-power-parity",
@@ -737,7 +742,12 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-66e2e2e2058473ce",
+      "src-41bbabe0870dff29",
+      "src-04b3e81f8156678c"
+    ],
+    "rationale": "The law of one price concerns identical individual tradables. Absolute purchasing-power parity extends the idea to comparable price indexes with additional aggregation assumptions; relative PPP concerns changes, not exact individual-price equality."
   },
   {
     "id": "rel-d64786a334f75ced",
@@ -1633,16 +1643,26 @@
     "id": "rel-de7e1e5258cc313c",
     "from": "law-1050",
     "to": "law-1049",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "derived_from",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-capital-asset-pricing-model",
         "toSlug": "modern-portfolio-theory",
         "kind": "cause"
+      },
+      {
+        "fromSlug": "modern-portfolio-theory",
+        "toSlug": "the-capital-asset-pricing-model",
+        "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-c683e93b93adf778",
+      "src-af9e35d29a290bfb",
+      "src-ae05bb6c79a292b6"
+    ],
+    "rationale": "The CAPM develops a market-equilibrium pricing relation from mean–variance portfolio selection plus additional idealized assumptions. Markowitz’s optimization framework alone does not establish the CAPM’s empirical predictions."
   },
   {
     "id": "rel-ded1f8d4315ca442",
