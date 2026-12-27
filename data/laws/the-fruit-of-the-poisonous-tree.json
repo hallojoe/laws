@@ -6,13 +6,13 @@
     "Tainted derivative evidence",
     "The poisonous tree doctrine"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "Evidence discovered because of an illegal act is itself tainted and inadmissible.",
+  "statement": "The fruit of the poisonous tree doctrine in U.S. law extends exclusionary-rule analysis to evidence derived from an earlier governmental illegality, subject to recognized limits and exceptions.",
   "origin": {
     "year": 1939,
     "yearPrecision": "reported",
@@ -20,13 +20,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-2291b5f201d4cf38",
-    "src-781383e17daa3e33"
+    "src-781383e17daa3e33",
+    "src-456294bbac61e274",
+    "src-99db94b7e0863ea5",
+    "src-246f0338669ceef1"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fruit-of-the-poisonous-tree/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The metaphor separates primary evidence obtained through unlawful conduct from later evidence discovered through its exploitation. Courts examine how later evidence is related to the violation, rather than treating everything discovered afterward as necessarily inadmissible. Within U.S. Fourth Amendment jurisprudence, independent source, attenuation and inevitable discovery are distinct limitations on derivative suppression. Other legal systems need not use the same remedy or terminology.",
+  "mechanism": [
+    "The primary question concerns the earlier governmental violation and the applicable exclusionary doctrine.",
+    "A later item may be causally connected to information obtained through the earlier conduct; mere chronological sequence does not establish that link.",
+    "Separate inquiries consider whether a legally relevant connection exists and whether a recognized limitation or exception applies."
+  ],
+  "examples": [
+    {
+      "title": "A fictional dependent path",
+      "description": "In an imagined evidentiary hearing, a later item is identified solely through information obtained in an earlier unlawful search. This raises a derivative-evidence question, not an automatic ruling of inadmissibility."
+    },
+    {
+      "title": "A fictional separate path",
+      "description": "In another classroom scenario, records demonstrate that a later item was discovered through a genuinely independent lawful source. That distinct relationship raises different legal questions, without by itself resolving admissibility."
+    }
+  ],
+  "limitations": [
+    "Scope, personal constitutional rights, independent source, attenuation, inevitable discovery and other doctrines depend on governing law and facts.",
+    "A source-provenance diagram is not a suppression or admissibility decision tree, a method of conducting an investigation or legal advice for a case."
+  ],
+  "applications": [
+    "Distinguish direct evidence and derivative relationships when studying constitutional remedies in U.S. criminal procedure."
+  ],
+  "questions": [
+    "Why does a later discovery after an unlawful event not alone establish that the discovery was derived from that event?"
+  ],
+  "visualizationId": "law-the-fruit-of-the-poisonous-tree"
 }

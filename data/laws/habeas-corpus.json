@@ -7,12 +7,12 @@
     "The writ of habeas corpus"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "A detained person can demand that a court examine whether their imprisonment is lawful.",
+  "statement": "Habeas corpus is a legal procedure through which a court can examine the legal basis of a person's detention or restraint and order an appropriate remedy when the restraint is unlawful.",
   "origin": {
     "year": 1679,
     "yearPrecision": "reported",
@@ -20,13 +20,18 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-35d18492b3263bac",
-    "src-6a9bc910c2873a22"
+    "src-6a9bc910c2873a22",
+    "src-592c138f0a224c23",
+    "src-43def1357466f584",
+    "src-57904282cb51afd1",
+    "src-628ca2b18081652f",
+    "src-d7d1013fffc7ebcb"
   ],
   "externalLinks": [
     {
@@ -46,7 +51,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/habeas-corpus/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The writ has a long history in English common law and is protected in the United States by the Constitution's Suspension Clause, with federal and state procedures defined by constitutional law, legislation and judicial decisions. Related, but not identical, international safeguards include ICCPR Article 9(4), which recognizes court review of the lawfulness of detention, and Article 5(4) of the European Convention on Human Rights. Habeas review concerns custody and its legal justification, rather than automatically reopening every factual or legal question in an underlying case.",
+  "mechanism": [
+    "A legally recognized review process enables a competent court to scrutinize a deprivation of liberty.",
+    "The detaining authority's legal grounds are relevant to the court's review; applicable procedures and the scope of review vary.",
+    "If custody is found unlawful, release or another remedy may follow according to the governing law; lawful custody may continue."
+  ],
+  "examples": [
+    {
+      "title": "A fictional detention review",
+      "description": "A person is held by a public authority under a purported detention order. A competent court reviews whether the authority has a lawful basis for keeping that person confined."
+    },
+    {
+      "title": "Review does not guarantee release",
+      "description": "In another classroom scenario, a court reviews a detention and finds a valid applicable legal basis. The availability of independent review is meaningful even though the detention continues."
+    }
+  ],
+  "limitations": [
+    "Habeas corpus and international rights to detention review are related safeguards, not identical procedures, and pretrial and post-conviction review can be quite different.",
+    "Custody requirements, scope of review, remedies, time limits and procedural restrictions depend on the jurisdiction and posture; this entry is educational, not advice about a real detention or filing."
+  ],
+  "applications": [
+    "Compare procedural safeguards that make deprivation of liberty subject to independent legal scrutiny."
+  ],
+  "questions": [
+    "How does judicial review of the legal basis of custody differ from a full retrial of an underlying charge?"
+  ],
+  "visualizationId": "law-habeas-corpus"
 }

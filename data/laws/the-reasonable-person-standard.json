@@ -6,13 +6,13 @@
     "The reasonable person",
     "The man on the Clapham omnibus"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "Conduct is judged not by what you thought was fine but by what an ordinarily prudent person would do.",
+  "statement": "The reasonable person standard is an objective, context-sensitive benchmark used in negligence and related areas of law to evaluate conduct against the care expected of a reasonably prudent person in relevant circumstances.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-d1a01f13e8dbd905",
-    "src-d9954e8bc06bcb99"
+    "src-d9954e8bc06bcb99",
+    "src-799cb0c39bfa918e"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-reasonable-person-standard/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In common-law negligence, the benchmark is not whether the person sincerely believed their conduct was adequate, nor simply what is statistically average. It compares conduct with a normative standard of reasonable care in the circumstances, including relevant risks and practicable precautions. California's basic standard-of-care jury instruction is an example of a particular jurisdiction's formulation. Specific professional roles, disability, age or emergency circumstances may involve specially defined adjustments under applicable law.",
+  "mechanism": [
+    "The legal question concerns conduct in the circumstances as they were or reasonably should have been known, rather than relying solely on hindsight.",
+    "Risk, feasibility of precautions, relevant knowledge and role can be relevant considerations.",
+    "Duty, breach, causation and harm remain distinct questions; statutes or specialized standards may qualify ordinary care."
+  ],
+  "examples": [
+    {
+      "title": "A fictional shop-floor comparison",
+      "description": "In two imagined situations, a shop operator encounters either a clearly visible spill or a recently formed spill of which there was no reasonable opportunity to become aware. The relevant circumstances differ, without deciding liability in either case."
+    },
+    {
+      "title": "An occupational distinction",
+      "description": "A person providing a specialized professional service and an ordinary bystander face different expected knowledge and roles. A legal system may assess the professional using a specialized standard rather than an identical lay benchmark."
+    }
+  ],
+  "limitations": [
+    "The reasonable person is a legal benchmark, not an average-score algorithm, universal personality profile or guarantee that judges agree.",
+    "Special standards, statutes, particular circumstances and jurisdiction affect the analysis; a finding about care does not alone establish liability, and this entry is not personalized legal advice."
+  ],
+  "applications": [
+    "Compare the information and relevant circumstances available to different actors without equating a bad outcome with unreasonable conduct."
+  ],
+  "questions": [
+    "Why might the same physical action be evaluated differently in two materially different circumstances?"
+  ],
+  "visualizationId": "law-the-reasonable-person-standard"
 }

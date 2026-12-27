@@ -6,13 +6,13 @@
     "The doctrine of precedent",
     "Binding precedent"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "Courts should decide today's case the way they decided yesterday's like case, standing by what was settled.",
+  "statement": "Stare decisis is the doctrine of following applicable judicial precedent, subject to the authority of the earlier decision, the legal issue decided and rules for distinguishing or overruling precedent.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-c215c3a2222396e8",
-    "src-401a2defb12ae755"
+    "src-401a2defb12ae755",
+    "src-7aedea18a33ad4fa",
+    "src-c1ccaf0b7cabf2c1"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/stare-decisis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In common-law systems, vertical stare decisis generally requires lower courts to follow relevant controlling decisions of higher courts in the same hierarchy. Horizontal adherence concerns a court's treatment of its own prior decisions and can have different rules. An earlier holding on a decided legal issue must be distinguished from incidental reasoning, and statutes or later controlling authority may change the law. Other legal traditions give judicial decisions differing forms of significance; the doctrine is not identical everywhere.",
+  "mechanism": [
+    "Court hierarchy and applicable jurisdiction determine whether an earlier decision has controlling or persuasive authority.",
+    "The legal issue, material facts, holding and current status determine the relevance of a prior decision.",
+    "Distinguishing a case is different from overruling it, and higher or appropriately authorized courts may revise precedent under applicable rules."
+  ],
+  "examples": [
+    {
+      "title": "An illustrative court hierarchy",
+      "description": "In a fictional legal system with a higher appellate court A and trial court B below it, an applicable earlier holding of A has controlling authority over B under the assumed vertical-precedent rule."
+    },
+    {
+      "title": "An external decision",
+      "description": "A decision of a court in a separate fictional hierarchy addresses a similar question. It may provide persuasive reasoning but is not automatically controlling in the first hierarchy."
+    }
+  ],
+  "limitations": [
+    "The rules of binding precedent, self-precedent, publication, hierarchy and legal sources vary by jurisdiction; a court decision can be distinguished, superseded or overruled.",
+    "Not every passage in a judicial opinion is a binding holding, and similar facts alone are not sufficient. The example is not guidance about citing any actual case."
+  ],
+  "applications": [
+    "Compare the sources of judicial authority and the reasons courts give for following, distinguishing or departing from a decision."
+  ],
+  "questions": [
+    "Why might an earlier decision be informative without being controlling in a later case?"
+  ],
+  "visualizationId": "law-stare-decisis"
 }

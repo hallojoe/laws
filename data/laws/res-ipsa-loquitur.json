@@ -6,13 +6,13 @@
     "The thing speaks for itself",
     "Inferred negligence"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "Some accidents are so telling that negligence can be inferred from the mishap itself.",
+  "statement": "Res ipsa loquitur is a doctrine in negligence law under which the circumstances of an occurrence may support an inference of negligence even when the precise negligent act is not directly established.",
   "origin": {
     "year": 1863,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-57684fc420c56eca",
-    "src-c4ac27c5d34ca3db"
+    "src-c4ac27c5d34ca3db",
+    "src-7eea963ab30823d6"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/res-ipsa-loquitur/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Latin expression roughly means the thing speaks for itself. In common-law teaching, it concerns circumstantial evidence: the type of event, the defendant's management or responsibility for the relevant instrumentality, and possible other explanations may support an inference of negligence. For example, California's civil jury instruction describes a qualified inference that jurors may draw under specified circumstances; it does not transform an unusual event into automatic liability.",
+  "mechanism": [
+    "The nature of an occurrence can provide indirect evidence when that type of event ordinarily would not occur without negligence.",
+    "Control, management or responsibility for the relevant instrumentality and alternative causes bear on whether the inference is justified.",
+    "A permissible inference is distinct from conclusive proof; the evidence as a whole and remaining elements of the claim still matter."
+  ],
+  "examples": [
+    {
+      "title": "A fictional storage-area accident",
+      "description": "An object secured in a closed commercial storage area unexpectedly falls. Circumstances involving the object, management of the area and usual behavior of properly secured objects could be relevant without identifying a particular careless act."
+    },
+    {
+      "title": "An alternative explanation",
+      "description": "In a different fictional case, the evidence identifies an independent cause unrelated to the shop operator's care. That changes the significance of the unexplained occurrence and must be considered separately."
+    }
+  ],
+  "limitations": [
+    "Requirements concerning control, competing causes and effects on evidentiary burdens vary by jurisdiction, and the doctrine may not apply in a given case.",
+    "An accident alone does not establish negligence; evidence of other elements, defenses and applicable rules remains important. This is not a liability assessment."
+  ],
+  "applications": [
+    "Study why circumstantial evidence can support a qualified inference rather than requiring eyewitness evidence of every action."
+  ],
+  "questions": [
+    "What is the difference between an occurrence supporting an inference of negligence and an occurrence proving negligence conclusively?"
+  ],
+  "visualizationId": "law-res-ipsa-loquitur"
 }

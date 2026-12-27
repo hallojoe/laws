@@ -63,6 +63,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c0f4fb671c6311ae",
+    "citation": "Pennsylvania Consolidated Statutes, Title 18 §302, General requirements of culpability (2025 edition). Example of statutory element-based definitions.",
+    "url": "https://law.justia.com/codes/pennsylvania/title-18/chapter-3/section-302/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c0fe66fc2f024eea",
     "citation": "Golden Rule, Encyclopaedia Britannica. — the principle of treating others as one would be treated, its main forms, and its wide occurrence across religious and ethical traditions.",
     "url": "https://www.britannica.com/topic/Golden-Rule",
@@ -96,6 +103,13 @@
     "url": "https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-c1ccaf0b7cabf2c1",
+    "citation": "Constitution Annotated. Stare Decisis Doctrine: Current Doctrine. Precedent and departures in U.S. constitutional law.",
+    "url": "https://www.law.cornell.edu/constitution-conan/article-3/section-1/stare-decisis-doctrine-current-doctrine",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-c1db2e28d227587a",

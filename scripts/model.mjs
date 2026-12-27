@@ -3,7 +3,7 @@ function modelFactory() {
   const LEGACY_REL = {kindred:"related_to",tension:"tension_with","near-twin":"near_equivalent_to",opposed:"opposes",cause:"legacy_cause",consequence:"legacy_consequence"};
   const TYPES = ["law","principle","paradox","effect","heuristic","razor","theorem","hypothesis","fallacy","bias","mental-model","corollary","adage","framework","concept"];
   const REL_TYPES = [...new Set([...Object.values(LEGACY_REL),"explains","contradicts","complements","derived_from","generalizes","special_case_of","causes","mitigates","analogous_to","conditioned_by","historically_influenced_by"])];
-  const EVIDENCE_TYPES = ["unknown","mathematical-proof","empirical-research","professional-observation","philosophical-argument","folklore"];
+  const EVIDENCE_TYPES = ["unknown","mathematical-proof","empirical-research","professional-observation","legal-authority","philosophical-argument","folklore"];
   const EVIDENCE_STATUS = ["unreviewed","established","supported","mixed","disputed","unverified"];
   const ATTR_STATUS = ["unknown","reported","probable","verified","disputed"];
   const ROLES = ["legacy-attribution","formulated-by","studied-by","popularized-by","coined-by","named-after","associated-with","attributed-to"];

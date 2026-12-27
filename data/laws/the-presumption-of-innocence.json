@@ -6,13 +6,13 @@
     "Innocent until proven guilty",
     "The presumption of innocence"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "The accused is treated as innocent until the state proves guilt, not the other way around.",
+  "statement": "The presumption of innocence is a criminal-procedure principle under which a charged person is not treated as guilty unless guilt is established according to law, and the prosecution bears the applicable burden of proof.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-2ecffb11ba2771a3",
-    "src-ca821efc56a24df6"
+    "src-ca821efc56a24df6",
+    "src-592c138f0a224c23",
+    "src-5b21a9a86445ef8d",
+    "src-29e5de74a40822ce"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-presumption-of-innocence/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Article 14(2) of the ICCPR and Article 6(2) of the European Convention on Human Rights recognize the presumption of innocence. In U.S. criminal adjudication, In re Winship affirms the constitutional requirement of proof beyond a reasonable doubt of each fact necessary to constitute the charged crime. An accusation, arrest or suspicion is not equivalent to guilt; the presumption concerns legal treatment and the allocation of the burden, not a factual finding that a charged person did or did not commit an act.",
+  "mechanism": [
+    "The burden of establishing the required elements rests on the prosecution under the applicable criminal procedure.",
+    "The factfinder evaluates admissible evidence under the legally required standard, not an obligation for an accused person to prove factual innocence of the charge.",
+    "A finding of insufficient proof is legally distinct from a positive finding about what actually happened."
+  ],
+  "examples": [
+    {
+      "title": "Insufficient proof in a classroom case",
+      "description": "In a fictional U.S. criminal trial, the factfinder considers a charge but determines that an essential element has not been proved beyond a reasonable doubt. Mere suspicion cannot substitute for the applicable standard."
+    },
+    {
+      "title": "Distinguish accusation from adjudication",
+      "description": "A fictional news report identifies an accusation accurately as an allegation rather than asserting that the charged person is guilty. The description respects the distinction between a pending charge and a legal determination."
+    }
+  ],
+  "limitations": [
+    "Different systems regulate evidentiary presumptions, particular defenses, pretrial measures and public statements in different ways; the principle is not a guarantee of release before trial.",
+    "Beyond reasonable doubt is a legal standard, not a universal mathematical percentage. This educational entry does not determine guilt, assess a live case or give procedural advice."
+  ],
+  "applications": [
+    "Study how legal systems allocate proof obligations and distinguish allegations, findings and insufficient evidence."
+  ],
+  "questions": [
+    "Why is a failure to prove a charge different from proving a competing account of events?"
+  ],
+  "visualizationId": "law-the-presumption-of-innocence"
 }

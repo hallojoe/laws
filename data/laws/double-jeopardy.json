@@ -6,13 +6,13 @@
     "Non bis in idem",
     "The rule against being tried twice"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "Once acquitted or convicted of an offense, you cannot be tried again for the same one.",
+  "statement": "Double jeopardy, or ne bis in idem in many legal systems, limits repeated criminal prosecution or punishment for the same offense after a legally relevant prior proceeding, subject to jurisdiction-specific definitions and exceptions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,18 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-3abc274cf6e71312",
-    "src-b0d5552e8c92407c"
+    "src-b0d5552e8c92407c",
+    "src-592c138f0a224c23",
+    "src-43def1357466f584",
+    "src-1745c3c32617bf99",
+    "src-d4f4f3b033c514b7",
+    "src-2e484b8f364fa8a3"
   ],
   "externalLinks": [
     {
@@ -46,7 +51,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/double-jeopardy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Article 14(7) of the International Covenant on Civil and Political Rights recognizes protection against further trial or punishment following a final conviction or acquittal in accordance with the country's law and criminal procedure. The United States Fifth Amendment contains a related constitutional protection, including limits on multiple punishments for the same offense. The United States and European human-rights systems use different tests for identifying the same offense and for the effect of prior proceedings; they are not interchangeable. In a U.S. proceeding, the point at which jeopardy attaches can matter even before a final judgment.",
+  "mechanism": [
+    "Finality protects people against repeated exposure to the burdens and uncertainty of prosecution.",
+    "A legal system defines which prior proceedings count and how to identify the relevant offense or conduct.",
+    "Rules about mistrials, appellate decisions, reopening and different prosecuting authorities qualify the protection."
+  ],
+  "examples": [
+    {
+      "title": "A fictional final acquittal",
+      "description": "In a U.S. criminal-law classroom example, a person receives a final acquittal on a particular charge. The prosecution's dissatisfaction with the result alone does not permit another trial of that same offense."
+    },
+    {
+      "title": "A different procedural outcome",
+      "description": "A fictional jury cannot reach a verdict and the judge declares a mistrial. Under U.S. doctrine, a genuinely deadlocked jury may permit retrial, illustrating why not every ended proceeding is a final acquittal."
+    }
+  ],
+  "limitations": [
+    "The U.S. same-offense and separate-sovereigns doctrines differ from European Protocol No. 7 and other systems; some forms of reopening or retrial may be authorized in defined circumstances.",
+    "The attachment and termination of jeopardy, the charges, procedural events and applicable authority require legal analysis; this explanation is not a determination of anyone's rights or legal advice."
+  ],
+  "applications": [
+    "Study the distinction between final adjudication, procedural termination and successive prosecution across specified legal systems."
+  ],
+  "questions": [
+    "Why might an acquittal and a jury that cannot reach a verdict have different consequences under the same procedural system?"
+  ],
+  "visualizationId": "law-double-jeopardy"
 }

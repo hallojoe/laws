@@ -6,13 +6,13 @@
     "The thin skull rule",
     "Take your victim as you find them"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "You take your victim as you find them, liable for the full harm even if they were unusually fragile.",
+  "statement": "The eggshell skull or thin skull rule is a common-law tort principle that an otherwise liable defendant may be responsible for the extent of an injury caused even if the claimant's particular vulnerability made the injury unusually severe.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-a9734338c6ec07e6",
-    "src-14d6b121b2e256cb"
+    "src-14d6b121b2e256cb",
+    "src-a19b5abdbaa32a84"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eggshell-skull-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The doctrine distinguishes the kind or legally relevant scope of harm from the extent of a harm that was actually caused. In common-law discussions, unusual pre-existing vulnerability does not by itself excuse the person who is otherwise liable for causing the injury. The Supreme Court of Canada's Athey v. Leonati decision explains the distinction between thin skull vulnerability and a pre-existing condition that would independently have caused loss even without the tort, often called the crumbling skull distinction.",
+  "mechanism": [
+    "The ordinary requirements of the applicable cause of action, including causation, must first be addressed.",
+    "Unexpected severity due to an actual claimant's vulnerability does not necessarily narrow responsibility to harm an average claimant would experience.",
+    "Independent baseline deterioration or loss that would have occurred anyway is a different question from the added harm caused by the conduct."
+  ],
+  "examples": [
+    {
+      "title": "An unusually severe consequence",
+      "description": "In a fictional civil case, otherwise actionable negligence causes an injury that is unusually severe because of a claimant's pre-existing vulnerability. The fact that most people would suffer less harm is not by itself a reason to disregard the added injury."
+    },
+    {
+      "title": "Pre-existing baseline loss",
+      "description": "A fictional claimant already has a condition that would independently cause a loss of function over time. The resulting analysis separates baseline loss that would have happened anyway from additional harm attributable to the legally relevant event."
+    }
+  ],
+  "limitations": [
+    "The rule does not dispense with duty, breach, legal causation, proof of injury or the applicable rules of recovery, and not every pre-existing condition is treated alike.",
+    "Allocation of responsibility, mitigation, evidence of baseline loss and damages differ by legal system; this is not medical or legal advice or an estimate of compensation."
+  ],
+  "applications": [
+    "Study how legal attribution of harm distinguishes unexpected severity from independent loss that would have occurred anyway."
+  ],
+  "questions": [
+    "Why is the unexpected extent of a caused injury different from an injury or loss that would have occurred without the relevant conduct?"
+  ],
+  "visualizationId": "law-the-eggshell-skull-rule"
 }

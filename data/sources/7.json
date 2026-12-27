@@ -686,6 +686,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-799cb0c39bfa918e",
+    "citation": "Judicial Council of California Civil Jury Instructions (2024), CACI 401. Basic standard of care.",
+    "url": "https://courts.ca.gov/system/files/2024-08/judicial_council_of_california_civil_jury_instructions_2024.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-79a4c495f1530823",
     "citation": "Causal Determinism, Stanford Encyclopedia of Philosophy. — the doctrine of determinism that Laplace's demon expresses and its relation to prediction and the laws of physics.",
     "url": "https://plato.stanford.edu/entries/determinism-causal/",
@@ -796,6 +803,13 @@
     "url": "https://www.simplypsychology.org/mary-ainsworth.html",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-7aedea18a33ad4fa",
+    "citation": "Cornell Legal Information Institute, Wex. Precedent. Controlling and persuasive authority.",
+    "url": "https://www.law.cornell.edu/wex/precedent",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-7af4a7c3b5ff6292",
@@ -1118,6 +1132,13 @@
     "url": "https://iep.utm.edu/brain-in-a-vat-argument/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-7eea963ab30823d6",
+    "citation": "Judicial Council of California Civil Jury Instructions (2026), CACI 417. Res ipsa loquitur, conditional inference.",
+    "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-7f2bac07e5b32f2d",

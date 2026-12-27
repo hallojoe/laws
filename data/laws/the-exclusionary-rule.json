@@ -6,13 +6,13 @@
     "The rule against illegally obtained evidence",
     "Suppression of evidence"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "Evidence the police obtain by violating your constitutional rights cannot be used against you.",
+  "statement": "In U.S. constitutional criminal procedure, the exclusionary rule can prevent the government from using evidence obtained through a violation of the defendant's constitutional rights, subject to the applicable doctrine and exceptions.",
   "origin": {
     "year": 1914,
     "yearPrecision": "reported",
@@ -20,13 +20,17 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-0ae21a69d004f407",
-    "src-27548c24de45a81a"
+    "src-27548c24de45a81a",
+    "src-43def1357466f584",
+    "src-10887f2a096ca32b",
+    "src-456294bbac61e274",
+    "src-05500ddee9bfb489"
   ],
   "externalLinks": [
     {
@@ -46,7 +50,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-exclusionary-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Fourth Amendment's prohibition of unreasonable searches and seizures is distinct from the judicial remedy of suppressing evidence. U.S. Supreme Court decisions developed the rule for federal and state proceedings, with later decisions emphasizing deterrence and limiting circumstances of application. Other constitutional protections can entail distinct evidentiary rules. This entry focuses on the U.S. Fourth Amendment context; other jurisdictions may apply different admissibility principles and remedies.",
+  "mechanism": [
+    "The legality of government conduct and the remedy for a violation are separate questions.",
+    "A court evaluates the relevant rights, relationship to the evidence, type of proceeding and governing legal standard.",
+    "Recognized limitations, such as the good-faith doctrine in defined circumstances, can affect whether suppression remedies a constitutional violation."
+  ],
+  "examples": [
+    {
+      "title": "A fictional direct-evidence dispute",
+      "description": "In an imagined U.S. criminal proceeding, a court considers whether an item obtained through an unconstitutional search should be excluded from evidence. The constitutional question and the applicable remedy require separate analysis."
+    },
+    {
+      "title": "A different legal question",
+      "description": "An otherwise lawfully collected item is challenged because its relevance is uncertain. This is an ordinary evidentiary issue, not automatically a constitutional exclusionary-rule question."
+    }
+  ],
+  "limitations": [
+    "Not every Fourth Amendment violation produces exclusion; personal rights, good faith and other exceptions, proceedings and governing federal or state law can matter.",
+    "Evidence suppression is not the same as a finding of innocence or a universal remedy that applies to all legal systems. No real search, trial outcome or legal remedy is evaluated here."
+  ],
+  "applications": [
+    "Examine how a legal system distinguishes substantive rights from procedures and remedies for violations."
+  ],
+  "questions": [
+    "Why should a finding of unconstitutional conduct be distinguished from a decision about admissibility of a particular item?"
+  ],
+  "visualizationId": "law-the-exclusionary-rule"
 }

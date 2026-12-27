@@ -7,12 +7,12 @@
     "Proximate causation"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "The law holds you liable only for harms closely enough connected to your act, not every distant ripple.",
+  "statement": "Proximate or legal cause limits legal responsibility to consequences sufficiently connected to actionable conduct under the governing legal test, rather than treating every factual consequence as legally attributable.",
   "origin": {
     "year": 1928,
     "yearPrecision": "reported",
@@ -20,13 +20,16 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-be437239aee2b0fb",
-    "src-4ec9b27ac58eac94"
+    "src-4ec9b27ac58eac94",
+    "src-dc8fa60cff6f2071",
+    "src-e02d8e5b6c16d41e",
+    "src-4d96f25bcb6c3a08"
   ],
   "externalLinks": [
     {
@@ -46,7 +49,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/proximate-cause/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In many U.S. negligence cases, causation distinguishes factual cause from proximate or legal cause: a factual connection alone is not always enough for liability. Foreseeability, scope of risk and intervening events may help determine whether a consequence falls within legally relevant responsibility. Other common-law approaches, including English law's scope-of-duty analysis, frame parts of the inquiry differently. The term proximate does not simply refer to physical or chronological closeness.",
+  "mechanism": [
+    "Factual causation asks about the relationship between the conduct and the outcome, often using a but-for inquiry with qualifications for multiple causes.",
+    "Legal causation asks whether the type of consequence falls within the relevant risk or scope of responsibility under the governing doctrine.",
+    "Duty, breach, legally recognized harm and other required conditions remain distinct from causal connection."
+  ],
+  "examples": [
+    {
+      "title": "A fictional slippery floor",
+      "description": "A customer slips on an unattended spill in a shop. Factual causation and whether a fall is within the relevant risk of an unsafe floor are separate questions; neither alone establishes every element of negligence."
+    },
+    {
+      "title": "A more remote consequence",
+      "description": "A fictional customer misses an unrelated business appointment after a minor disruption in a shop. Even if the disruption was a factual precursor, the connection and the type of claimed consequence require separate legal analysis."
+    }
+  ],
+  "limitations": [
+    "Causation tests, exceptions for multiple sufficient causes, rules about intervening events and recoverable losses vary among legal systems and claims.",
+    "Foreseeability is not always the sole test, and legal cause is not decided by a fixed number of steps or a numerical probability threshold; no real liability or damages are assessed here."
+  ],
+  "applications": [
+    "Distinguish causal explanation from legal attribution when reading illustrative tort-law cases."
+  ],
+  "questions": [
+    "Why is a but-for connection necessary in many cases but not sufficient by itself to establish responsibility for every later consequence?"
+  ],
+  "visualizationId": "law-proximate-cause"
 }
