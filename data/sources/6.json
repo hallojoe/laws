@@ -763,6 +763,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-69b404b9bd4a51ce",
+    "citation": "OpenStax Astronomy 2e, §26.5 The Expanding Universe. Redshift, interpretation and limitations.",
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-69c6e07c4483707a",
     "citation": "Complementary colors, Wikipedia. — pairs of colours opposite on the wheel that cancel to a grayscale colour, the dependence on the colour model, the additive complements (red-cyan, green-magenta, blue-yellow) mixing to white, the traditional pairs (red-green, etc.), the afterimage link, and the high-contrast artistic use.",
     "url": "https://en.wikipedia.org/wiki/Complementary_colors",
@@ -1300,5 +1307,12 @@
     "url": "https://www.britannica.com/science/Kardashev-scale",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6ffc4d9e6a697038",
+    "citation": "International Astronomical Union (2018). Resolution on the Hubble–Lemaître law.",
+    "url": "https://www.iau.org/IAU/News/PR2018/hubble-lemaitre-law-renamed.aspx",
+    "type": "primary",
+    "reviewStatus": "draft"
   }
 ]

@@ -5,13 +5,13 @@
   "aliases": [
     "Hanson's Great Filter"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "astronomy"
   ],
   "themes": [],
-  "statement": "Somewhere between dead matter and a galaxy-spanning civilization lies at least one barrier almost nothing gets past.",
+  "statement": "The Great Filter is a speculative framework proposing that one or more rare transitions may separate lifeless matter from persistent, widely detectable technological civilizations.",
   "origin": {
     "year": 1998,
     "yearPrecision": "reported",
@@ -24,13 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "unverified",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-7df5de59c69364cf",
-    "src-fb338711cb9c0f77"
+    "src-fb338711cb9c0f77",
+    "src-571ce2d9e25f4f26",
+    "src-14c145ca44317133",
+    "src-5e3c7c9a58d5b26a"
   ],
   "externalLinks": [
     {
@@ -50,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-great-filter/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Robin Hanson presented the filter as an interpretation of the apparent scarcity of obvious extraterrestrial expansion. Candidate transitions include the origin of life, complex cells, technological intelligence, long-lived communication or interstellar persistence. Multiple modest bottlenecks can also multiply to a small overall rate. The framework depends on assumptions about detectability and expansion and cannot locate a filter or predict civilization's fate from present observations.",
+  "mechanism": [
+    "A chain of conditional transitions has an overall probability equal to the product of successive conditional probabilities, if the stages are well-defined.",
+    "One very small conditional term or several smaller terms can dominate the total without revealing which stage is responsible.",
+    "Selection effects, incomplete surveys and alternative civilization behaviors weaken inferences from a lack of observed expansion."
+  ],
+  "examples": [
+    {
+      "title": "One hypothetical bottleneck",
+      "description": "In a toy sequence of three transitions with conditional probabilities 0.8, 0.01 and 0.5, the final fraction is 0.004 or 0.4%. This arithmetic represents imaginary stages, not estimates of life's chances."
+    },
+    {
+      "title": "Distributed bottlenecks",
+      "description": "Three fictional transitions of probability 0.1 each yield 0.001 or 0.1%. No single unique barrier is necessary to obtain a small product."
+    }
+  ],
+  "limitations": [
+    "There are no measured transition probabilities across extraterrestrial biospheres and no confirmed population of technological civilizations.",
+    "Assumptions that advanced life expands conspicuously or remains detectable are unverified; this framework is not a prediction of disaster, extinction or future human outcomes."
+  ],
+  "applications": [
+    "Analyze how serial uncertainty and selection bias affect speculative astrobiological explanations."
+  ],
+  "questions": [
+    "How could a discovery of independently originated microbial life constrain only some stages rather than identify a unique filter?"
+  ],
+  "formula": {
+    "notation": "P(all) = P(A) P(B given A) P(C given A,B)",
+    "description": "Chain rule for three hypothetical conditional stages; numbers in the teaching model are fictional, not inferred rates."
+  },
+  "visualizationId": "astronomy-the-great-filter"
 }

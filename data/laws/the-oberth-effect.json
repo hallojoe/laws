@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "A rocket burn buys more energy when fired fast and deep in a gravity well than when slow.",
+  "statement": "An impulsive change of velocity produces a greater change in specific orbital energy when applied at a higher initial speed in the same direction, all else being equal.",
   "origin": {
     "year": 1927,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1dfcc2dd5f9f0f5b",
-    "src-35fe384ceb0730f6"
+    "src-35fe384ceb0730f6",
+    "src-72c1ee165ed255e0",
+    "src-ebe311435b5bd1d2"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-oberth-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For a body moving in a gravitational orbit, a brief change of velocity at a nearly fixed position alters kinetic energy while gravitational potential energy is nearly unchanged during the impulse. Since kinetic energy depends quadratically on speed, an equal prograde velocity increment gives a larger energy increment at higher initial speed. The effect explains one class of orbital energy tradeoffs without implying that engine thrust or propellant efficiency increases with speed.",
+  "mechanism": [
+    "Specific orbital energy is kinetic energy per unit mass minus the primary's gravitational potential term.",
+    "For an ideal impulse at fixed position, the energy change is the initial velocity dotted with its change plus half the squared increment.",
+    "At fixed prograde increment the first term grows linearly with initial speed; retrograde impulses can remove more energy when aligned oppositely."
+  ],
+  "examples": [
+    {
+      "title": "Two abstract impulses",
+      "description": "An initial speed of 2 normalized units and a prograde increment of 1 give specific energy change 2.5 units. At initial speed 5, the same increment gives 5.5 units."
+    },
+    {
+      "title": "The role of direction",
+      "description": "At speed 5, a perpendicular normalized increment of magnitude 1 changes energy only by 0.5 units, unlike a prograde increment. The comparison highlights the dot product, not a universal benefit of firing faster."
+    }
+  ],
+  "limitations": [
+    "This ideal formula assumes an instantaneous impulse at fixed position relative to the chosen primary; real trajectories involve finite thrust, varying mass and other constraints.",
+    "Greater energy change is not the same as increased thrust, lower propellant use for every objective, or a recommendation about an actual maneuver."
+  ],
+  "applications": [
+    "Connect vector changes, energy conservation and orbital mechanical intuition."
+  ],
+  "questions": [
+    "Why does a perpendicular impulse have a different energy effect from a prograde impulse of the same magnitude?"
+  ],
+  "formula": {
+    "notation": "Δε = v Δv cos θ + (Δv)²/2",
+    "description": "Specific energy change for an ideal instantaneous velocity increment Δv forming angle θ with initial velocity v; normalized units in the model."
+  },
+  "visualizationId": "astronomy-the-oberth-effect"
 }

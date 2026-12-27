@@ -6,13 +6,13 @@
     "Kardashev civilizations",
     "The energy scale of civilizations"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "astronomy"
   ],
   "themes": [],
-  "statement": "A civilization's advancement can be ranked by how much energy it can harness: a planet, a star, or a galaxy.",
+  "statement": "The Kardashev scale is a speculative classification of technological civilizations according to the scale of power they can use or control, not a general measure of progress or intelligence.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-7c32ea656f7fc8d7",
-    "src-6fda439c51b50a0e"
+    "src-6fda439c51b50a0e",
+    "src-b83b77405323adb5",
+    "src-3e5c7553aac74602"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kardashev-scale/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kardashev's 1964 scheme classified energy use at approximately contemporary terrestrial, stellar and galactic scales. Later extensions, commonly associated with Carl Sagan, introduced a logarithmic continuum with conventional reference levels of 10¹⁶, 10²⁶ and 10³⁶ watts for Types I, II and III. Those numerical benchmarks are later conventions rather than exact values of the original Type I definition. The framework helps characterize hypothetical technosignatures, not actual detected extraterrestrial societies.",
+  "mechanism": [
+    "A logarithmic scale compresses enormous differences in available power into manageable comparisons.",
+    "Planetary, stellar and galactic power scales are rough physical reference categories, and actual values depend on the system.",
+    "A technological signature might relate to energy use, but detectability also depends on waste heat, technology, spectrum, distance and survey sensitivity."
+  ],
+  "examples": [
+    {
+      "title": "Conventional reference levels",
+      "description": "In the later logarithmic interpolation, power 10¹⁶ W gives K = 1, 10²⁶ W gives K = 2 and 10³⁶ W gives K = 3."
+    },
+    {
+      "title": "An intermediate fictional value",
+      "description": "A technology using 10²¹ W in this framework would have K = 1.5. This is arithmetic on a chosen scale, not evidence for a real civilization or its abilities."
+    }
+  ],
+  "limitations": [
+    "The original and later numerical definitions differ; energy consumption is not a universal measure of intelligence, well-being, sustainability or technical sophistication.",
+    "No extraterrestrial civilization has a confirmed classification; the scale is heuristic and assumes energy-oriented detectability."
+  ],
+  "applications": [
+    "Describe hypothetical technosignature power scales while distinguishing classification choices from empirical evidence."
+  ],
+  "questions": [
+    "Why might energy-efficient technology be poorly characterized by a scale based only on power use?"
+  ],
+  "formula": {
+    "notation": "K = (log₁₀(P/W) − 6)/10",
+    "description": "Common later continuous interpolation using the Type I, II, III references 10¹⁶, 10²⁶, 10³⁶ W; not Kardashev's original numerical Type I threshold."
+  },
+  "visualizationId": "astronomy-the-kardashev-scale"
 }

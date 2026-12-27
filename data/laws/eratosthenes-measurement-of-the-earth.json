@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "From the different noon shadows in two cities, Eratosthenes estimated the circumference of the whole Earth with geometry.",
+  "statement": "A difference in solar zenith angle between two locations and their known surface separation can estimate Earth's circumference using geometry.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-61339df5553345a3",
-    "src-031ad3e33c190175"
+    "src-031ad3e33c190175",
+    "src-b21e345bacae4a04"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/eratosthenes-measurement-of-the-earth/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Eratosthenes combined ancient observations associated with Alexandria and Syene with a distance estimate. In the ideal method, sunlight arrives in approximately parallel rays, the locations lie on the same meridian, and solar angles are compared at corresponding local noon. The angle difference is the angle subtended by their surface arc at Earth's center. The arc's fraction of a full circle then determines circumference.",
+  "mechanism": [
+    "A vertical rod's noon shadow gives the zenith angle through the ratio of shadow length to rod height.",
+    "For locations along a shared meridian under the ideal assumptions, the difference in zenith angles corresponds to the central angle between them.",
+    "Surface arc length is proportional to central angle for a spherical Earth."
+  ],
+  "examples": [
+    {
+      "title": "An idealized historical-style example",
+      "description": "If two sites are 800 km apart along a meridian and their solar-angle difference is 7.2°, that angle is one fiftieth of a full circle, giving a circumference of 40,000 km."
+    },
+    {
+      "title": "Two contemporary observations",
+      "description": "Two classrooms separated by 500 km along the same meridian measure a corresponding hypothetical solar-angle difference of 4.5°. The same calculation gives 40,000 km, subject to observation and distance errors."
+    }
+  ],
+  "limitations": [
+    "Earth is not a perfect sphere, the historical sites are not exactly on one meridian, and ancient distance units and observations carry uncertainty.",
+    "The formula needs surface meridian distance and comparable signed solar zenith angles, not arbitrary straight-line map distance or independently timed shadows."
+  ],
+  "applications": [
+    "Use simple geometry to connect local measurements with global scale and assess propagation of measurement error."
+  ],
+  "questions": [
+    "If the measured angle is too small but distance is correct, is the estimated circumference too large or too small?"
+  ],
+  "formula": {
+    "notation": "C = 360° s / Δθ",
+    "description": "Circumference C and meridian arc distance s in the same units; Δθ is the corresponding central angle in degrees for an ideal spherical Earth."
+  },
+  "visualizationId": "astronomy-eratosthenes-measurement-of-the-earth"
 }

@@ -13,7 +13,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Over time an orbiting body's spin matches its orbit, so it forever shows one face to its partner.",
+  "statement": "Gravitational tides can drive a body's spin into resonance with its orbit; synchronous locking means one rotation per revolution and approximately the same face toward its partner.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0b6a3b8c52088c6a",
-    "src-54481f3f01aa30f1"
+    "src-54481f3f01aa30f1",
+    "src-b07dc8c85d104261"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/tidal-locking/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Tides arise because gravitational forces vary across a body's extent, deforming it. When the deformed body rotates relative to the tidal forcing, dissipation and torques exchange angular momentum between spin and orbit. Many moons have reached synchronous rotation, including Earth's Moon. Other spin–orbit resonances can occur, as Mercury's 3:2 resonance demonstrates, and orbital eccentricity and libration can modify the apparent orientation.",
+  "mechanism": [
+    "Differential gravitational acceleration raises tides, and dissipative material response can shift a tidal bulge relative to the perturbing body.",
+    "Torque changes spin and orbital angular momentum, while mechanical energy is dissipated as heat.",
+    "Synchronous rotation in a circular orbit keeps the same material longitude facing the partner; eccentric orbits can favor other resonances."
+  ],
+  "examples": [
+    {
+      "title": "The Moon's orientation",
+      "description": "The Moon makes one rotation relative to distant stars per sidereal orbit of Earth. A marked feature on its near side generally remains directed toward Earth even as the Moon rotates in an inertial frame."
+    },
+    {
+      "title": "Mercury's different resonance",
+      "description": "Mercury rotates three times relative to distant stars for every two revolutions around the Sun. It is not synchronously locked, but illustrates why tidal spin evolution need not end in a 1:1 state."
+    }
+  ],
+  "limitations": [
+    "Libration, eccentricity and obliquity mean observers can see a little more than half the lunar surface over time; the synchronous idealization is approximate.",
+    "Tidal timescales depend on internal structure, orbit and dissipation; not every orbiting body reaches synchronous rotation or a permanent final state."
+  ],
+  "applications": [
+    "Explain apparent fixed-facing behavior and distinguish sidereal rotation, orbital motion and spin–orbit resonance."
+  ],
+  "questions": [
+    "Why must a synchronously locked moon rotate relative to the stars rather than remain fixed in inertial orientation?"
+  ],
+  "formula": {
+    "notation": "Pspin = Porbit for synchronous 1:1 locking",
+    "description": "Ideal circular orbit and matched prograde spin period; other spin–orbit resonances need separate ratios."
+  },
+  "visualizationId": "astronomy-tidal-locking"
 }

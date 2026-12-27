@@ -21,6 +21,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-b07dc8c85d104261",
+    "citation": "NASA Astronomy Picture of the Day. MESSENGER's First Day (2011). Mercury's 3:2 spin–orbit resonance.",
+    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-b093d3552dc23c83",
     "citation": "The Presentation of Self in Everyday Life, Wikipedia. — Goffman's 1956 and 1959 book, the dramaturgical analysis of interaction as theatrical performance, front stage and back stage, impression management, and its influence on microsociology.",
     "url": "https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life",
@@ -96,6 +103,13 @@
     "url": "https://www.claymath.org/millennium/hodge-conjecture/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b21e345bacae4a04",
+    "citation": "Smithsonian National Museum of American History. Eratosthenes and the measurement of Earth's circumference; historical educational material.",
+    "url": "https://www.si.edu/object/nmah_694634",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b22d52e0c5f9ba3e",
@@ -565,6 +579,13 @@
     "url": "https://en.wikipedia.org/wiki/Law_of_Demeter",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-b83b77405323adb5",
+    "citation": "Kardashev, N. S. (1964). Transmission of information by extraterrestrial civilizations. Soviet Astronomy 8, 217. Original classification.",
+    "url": "https://scixplorer.org/abs/1964SvA.....8..217K/abstract?ads_compat=1&fromADS=true",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-b8519fee4e7d0740",

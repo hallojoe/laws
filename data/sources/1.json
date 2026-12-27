@@ -364,6 +364,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-14c145ca44317133",
+    "citation": "Sandberg, A., Drexler, E., and Ord, T. (2018). Dissolving the Fermi Paradox. Sensitivity to uncertain parameters; preprint.",
+    "url": "https://arxiv.org/abs/1806.02404",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-14d6b121b2e256cb",
     "citation": "Eggshell skull rule, Legal Information Institute, Cornell Law School. — that liability is not mitigated by a plaintiff's unforeseeable pre-existing susceptibility to injury.",
     "url": "https://www.law.cornell.edu/wex/eggshell_skull_rule",
@@ -434,6 +441,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-15c14fcb0ebf81bc",
+    "citation": "NASA Astronomy Picture of the Day. Retrograde Mars (2008). Observed apparent motion against stars.",
+    "url": "https://science.nasa.gov/image-article/apod-2008-may-11-retrograde-mars/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-15f52b1d82fd915b",
     "citation": "Maynard Smith and Price, 'The Logic of Animal Conflict,' Nature 246 (1973): 15-18. — the hawk-dove game and the evolutionarily stable strategy.",
     "url": "https://www.nature.com/articles/246015a0",
@@ -474,6 +488,13 @@
     "url": "https://ned.ipac.caltech.edu/level5/March02/Kormendy/Kormendy4_2_2.html",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-169cc68c1901698e",
+    "citation": "NASA/JPL Night Sky Network. Solar System Manual. Titius–Bode pattern and its historical context.",
+    "url": "https://nightsky.jpl.nasa.gov/media/documents/resources/0SolSysManual.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-169e87434f45edf9",
@@ -756,6 +777,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-19bd05d09c92e1fe",
+    "citation": "University of Stuttgart. Dynamics of Satellite Geodesy lecture notes (2022). Hohmann and bielliptic transfer comparisons.",
+    "url": "https://www.gis.uni-stuttgart.de/lehre/LectureNotes/DynSatGeo_LecNotes_Oct2022.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-19c99f557ab166d7",
     "citation": "Schumpeter, J. A. \"The Process of Creative Destruction\", chapter VII of Capitalism, Socialism and Democracy (1942) — where the phrase is introduced.",
     "url": "https://doi.org/10.4324/9780203202050-12",
@@ -791,6 +819,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-1a2bbb1a80e92777",
+    "citation": "NASA Science. Astronomers Confirm Orbital Details of TRAPPIST-1h. Resonant chain of exoplanets.",
+    "url": "https://science.nasa.gov/universe/exoplanets/astronomers-confirm-orbital-details-of-trappist-1h/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-1a3a2b83232f1915",
     "citation": "Philosophical zombie, Wikipedia. — the definition of a p-zombie as a non-conscious physical duplicate, Kirk's coinage of the term, Chalmers's conceivability argument against physicalism, and Dennett's rejection.",
     "url": "https://en.wikipedia.org/wiki/Philosophical_zombie",
@@ -824,6 +859,13 @@
     "url": "https://physicsworld.com/a/how-the-stern-gerlach-experiment-made-physicists-believe-in-quantum-mechanics/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1ad12080cdc5c981",
+    "citation": "Dyson, F. (1921). Relativity and the Eclipse Observations of May, 1919. Nature 106, 786–787.",
+    "url": "https://www.nature.com/articles/106786a0",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-1aee45d55d507b0b",
@@ -1055,6 +1097,13 @@
     "url": "https://doi.org/10.1086/466560",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1dd496b148102a3b",
+    "citation": "NASA. NASA Is Taking a New Look at Searching for Life Beyond Earth. Search strategies and their observational limitations.",
+    "url": "https://www.nasa.gov/missions/nasa-is-taking-a-new-look-at-searching-for-life-beyond-earth/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-1df7d92357eb28a8",

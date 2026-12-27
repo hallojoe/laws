@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "The galaxy should be full of civilizations, yet we see no sign of any. Where is everybody?",
+  "statement": "The Fermi paradox asks why no confirmed extraterrestrial technological civilization has been detected despite arguments suggesting such civilizations might be numerous or observable.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -25,13 +25,17 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-c6c81d28507047a6",
-    "src-2eee69adc88418e7"
+    "src-2eee69adc88418e7",
+    "src-cae2e2a55994ea53",
+    "src-571ce2d9e25f4f26",
+    "src-14c145ca44317133",
+    "src-1dd496b148102a3b"
   ],
   "externalLinks": [
     {
@@ -51,7 +55,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fermi-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The apparent tension arises from the galaxy's age, its large number of stars and arguments that life or technology might spread or become detectable, contrasted with a lack of confirmed detections. It is not a logical contradiction: expectations depend on assumptions about biological emergence, technological behavior, civilization lifetime, travel and survey sensitivity. Very uncertain parameters can substantially weaken the expectation of widespread evidence.",
+  "mechanism": [
+    "Arguments for many civilizations multiply several poorly constrained factors across many possible worlds.",
+    "Detecting a civilization requires a suitable observable signature, an overlapping time window and sufficient search coverage.",
+    "Competing explanations can alter the expected abundance, visibility, persistence or detectability without violating established physics."
+  ],
+  "examples": [
+    {
+      "title": "A narrow search",
+      "description": "A radio survey can constrain particular frequencies, directions, sensitivities and observation windows. A null result does not establish that no technology exists outside those surveyed conditions."
+    },
+    {
+      "title": "Uncertain emergence",
+      "description": "Even if potentially habitable planets are common, a hypothetical very small probability of life becoming detectable technology changes the expected number enormously. Neither the probability nor the resulting number is currently established by the paradox."
+    }
+  ],
+  "limitations": [
+    "No confirmed extraterrestrial technosignature does not imply that the galaxy is empty, nor that hidden technology exists.",
+    "Galaxy-spanning expansion and communication assumptions are speculative; uncertainty and observational selection can dissolve the apparent tension."
+  ],
+  "applications": [
+    "Frame search strategies and evaluate assumptions connecting abundance to observability."
+  ],
+  "questions": [
+    "What kinds of observations would constrain a proposed explanation rather than simply restating the lack of detections?"
+  ],
+  "visualizationId": "astronomy-fermi-paradox"
 }

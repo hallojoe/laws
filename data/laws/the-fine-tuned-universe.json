@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "The constants of nature seem to lie in a narrow range that permits complex structure and life.",
+  "statement": "The fine-tuning question asks how sensitive specified structures or life-compatible conditions are to the parameters and laws in physical models, and how such sensitivity should be interpreted.",
   "origin": {
     "year": 1999,
     "yearPrecision": "reported",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-e8aab76ae37e20a0",
-    "src-487086f6c50f64f8"
+    "src-487086f6c50f64f8",
+    "src-a62dfdb1f08142e9"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-fine-tuned-universe/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Certain theoretical calculations suggest that changing parameters can alter nuclear stability, chemistry, stellar evolution or structure formation. Fine-tuning discussions consider whether observed values are explained by deeper physical relationships, selection effects, a landscape of possibilities, coincidence, design or other proposals. Sensitivity within a model is distinct from assigning a probability to the actual universe; no agreed distribution over physically possible constants exists.",
+  "mechanism": [
+    "Parameters enter equations governing particle masses, nuclear reactions, gravity and large-scale structure.",
+    "Varying a parameter within a specified model may change physical outcomes, sometimes sharply; jointly varying other parameters can change those conclusions.",
+    "Observer-selection effects restrict observations to circumstances compatible with observers, but do not by themselves identify a probability measure or mechanism."
+  ],
+  "examples": [
+    {
+      "title": "A model sensitivity example",
+      "description": "A theoretical change in relative quark masses can affect neutron and proton stability and therefore the range of possible nuclear reactions. The outcome depends on which other parameters and laws are held fixed."
+    },
+    {
+      "title": "Different explanations",
+      "description": "A narrow interval of allowed model parameters could be a clue to a deeper physical relation, a selection effect, or another explanation. The interval by itself does not quantify the probability of our universe or establish which explanation is true."
+    }
+  ],
+  "limitations": [
+    "The space of possible physical laws, parameter correlations and probability measures is unknown; arbitrary parameter ranges cannot justify precise odds.",
+    "Life as currently understood is only one possible criterion, and claims about other universes or ultimate explanations remain disputed or speculative."
+  ],
+  "applications": [
+    "Distinguish model sensitivity, anthropic reasoning, physical explanation and philosophical interpretation."
+  ],
+  "questions": [
+    "What would be needed to convert sensitivity to model parameters into a justified probability statement?"
+  ],
+  "visualizationId": "astronomy-the-fine-tuned-universe"
 }

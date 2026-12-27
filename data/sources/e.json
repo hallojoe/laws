@@ -84,11 +84,25 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-e0dfac8f070dcd39",
+    "citation": "Michigan State University PHY321 lecture notes (2017). Kepler problem and orbital dynamics.",
+    "url": "https://web.pa.msu.edu/courses/2017fall/PHY321/Alec/86.dec06.lecture.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-e0e9f997023c9d81",
     "citation": "Enzyme catalysis, Wikipedia. — enzyme specificity, the lock-and-key model, and its supersession by induced fit.",
     "url": "https://en.wikipedia.org/wiki/Enzyme_catalysis",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-e0f7587829e7ece4",
+    "citation": "NASA Science. Ceres Facts. Approximate mean distance from the Sun.",
+    "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-e1073a7d5127fbbb",
@@ -1033,6 +1047,13 @@
     "citation": "MIT OpenCourseWare, 6.451 Principles of Digital Communication II (Spring 2005), complete lecture notes. Capacity and limitations of the additive white Gaussian noise channel.",
     "url": "https://ocw.mit.edu/courses/6-451-principles-of-digital-communication-ii-spring-2005/bb895c1dee9ce0b39d6846e0aa984981_MIT6_451S05_FullLecNotes.pdf",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-ebe311435b5bd1d2",
+    "citation": "The sun diver: Combining solar sails with the Oberth effect (2021). American Journal of Physics 89, 235. Specific orbital energy and velocity changes.",
+    "url": "https://pubs.aip.org/aapt/ajp/article/89/3/235/1041723/The-sun-diver-Combining-solar-sails-with-the",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {

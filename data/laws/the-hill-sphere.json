@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Around every planet is a bubble within which its gravity, not the Sun's, rules any moon.",
+  "statement": "The Hill radius approximates the region around a small orbiting body within which satellite motion may remain gravitationally associated with it despite the tidal influence of a much larger primary.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9143191af62d1444",
-    "src-79d2951a9bfb7ec8"
+    "src-79d2951a9bfb7ec8",
+    "src-1e7fc979a9ca2243",
+    "src-ad3b7679e53a67f1",
+    "src-732a04a28aa8eace"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hill-sphere/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the circular restricted three-body approximation, a planet's characteristic Hill radius is obtained by balancing its local gravity against the differential gravitational and centrifugal influence of a much more massive star. It provides an order-of-magnitude scale for satellite dynamics, not a solid spherical boundary. Stable long-term satellite orbits usually occupy only part of this region and depend on orbital direction and eccentricity.",
+  "mechanism": [
+    "The primary's gravity changes across the planet–satellite separation, creating a tidal perturbation.",
+    "The planet's own gravity dominates sufficiently close to it, and the characteristic balance is related to collinear Lagrange points in the small-mass-ratio limit.",
+    "A larger planet mass or wider primary orbit generally produces a larger Hill radius under the approximation."
+  ],
+  "examples": [
+    {
+      "title": "An Earth-like mass ratio",
+      "description": "For a hypothetical planet with mass ratio m/M = 3 × 10⁻⁶ at 1 AU in a circular orbit, the Hill radius is about 0.01 AU or 1.50 million km."
+    },
+    {
+      "title": "A mass scaling",
+      "description": "At the same primary distance, increasing the small body's mass eightfold increases its approximate Hill radius by a factor of two, since mass enters through a cube root."
+    }
+  ],
+  "limitations": [
+    "The approximation assumes a small mass ratio and a nearly circular primary orbit; eccentric orbits can have a smaller effective region near periapsis.",
+    "A satellite within the nominal Hill radius is not necessarily stable, and the sphere is not an exact force boundary or a guaranteed capture region."
+  ],
+  "applications": [
+    "Compare satellite systems and understand why external tidal perturbations matter for gravitational binding."
+  ],
+  "questions": [
+    "Why is a planet's Hill radius not simply where its gravitational acceleration equals the star's total acceleration?"
+  ],
+  "formula": {
+    "notation": "rH ≈ a (m/(3M))^(1/3)",
+    "description": "Circular small-mass-ratio model, a primary–secondary separation or approximate orbital semimajor axis, m smaller mass and M larger mass; rH and a in same distance units."
+  },
+  "visualizationId": "astronomy-the-hill-sphere"
 }

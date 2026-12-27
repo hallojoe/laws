@@ -3,7 +3,8 @@
   "slug": "hubbles-law",
   "name": "Hubble's Law",
   "aliases": [
-    "The Hubble–Lemaître law"
+    "The Hubble–Lemaître law",
+    "Hubble–Lemaître law"
   ],
   "type": "law",
   "typeStatus": "inferred",
@@ -11,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "The farther away a galaxy is, the faster it recedes from us.",
+  "statement": "In a homogeneous expanding-universe model, nearby comoving galaxies have a recession velocity approximately proportional to distance, with slope given by the present Hubble parameter.",
   "origin": {
     "year": 1929,
     "yearPrecision": "reported",
@@ -24,13 +25,17 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f64b31cc92643a06",
-    "src-21ea270985e27a6f"
+    "src-21ea270985e27a6f",
+    "src-0cf9a4c906150ae7",
+    "src-6ffc4d9e6a697038",
+    "src-3007e08cea95d9d1",
+    "src-69b404b9bd4a51ce"
   ],
   "externalLinks": [
     {
@@ -50,7 +55,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hubbles-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Hubble–Lemaître law connects the large-scale expansion of space to observations of galaxy redshifts and distances. Georges Lemaître linked relativistic expansion with observations and Edwin Hubble established an influential empirical velocity–distance relation. The International Astronomical Union recommended the combined name in 2018. Nearby velocities include peculiar motions as well as cosmological recession; high-redshift observations require a cosmological distance–redshift model.",
+  "mechanism": [
+    "In homogeneous expansion, the separation of comoving objects scales with the cosmological scale factor a(t).",
+    "Differentiating proper separation at a fixed cosmic time gives vrec = H(t)d, with H = (da/dt)/a.",
+    "At sufficiently low redshift, cz approximates recession speed; peculiar motion and measurement errors add scatter to observations."
+  ],
+  "examples": [
+    {
+      "title": "An illustrative nearby galaxy",
+      "description": "Taking H₀ = 70 km/s/Mpc solely as a model parameter, a comoving object 50 Mpc away has a recession speed of 3,500 km/s."
+    },
+    {
+      "title": "Local motion",
+      "description": "For an illustrative galaxy 10 Mpc away, the model expansion contribution is 700 km/s. An additional line-of-sight peculiar velocity of −300 km/s produces a low-redshift velocity estimate of 400 km/s, illustrating scatter."
+    }
+  ],
+  "limitations": [
+    "The low-redshift linear redshift relation should not be extrapolated to arbitrary redshifts; cosmological recession is not ordinary special-relativistic motion through space.",
+    "Gravitationally bound systems do not follow the simple local relation; different techniques for measuring H₀ remain in tension."
+  ],
+  "applications": [
+    "Estimate nearby distances statistically and study cosmic expansion using a calibrated distance ladder and cosmological data."
+  ],
+  "questions": [
+    "Why might an individual nearby galaxy depart substantially from the fitted recession line?"
+  ],
+  "formula": {
+    "notation": "vrec ≈ H₀ d; cz ≈ vrec + vpec",
+    "description": "Low-redshift observation approximation, d in Mpc, velocities in km/s, H₀ in km/s/Mpc. Proper recession relation itself refers to simultaneous comoving separations in a homogeneous cosmology."
+  },
+  "visualizationId": "astronomy-hubbles-law"
 }

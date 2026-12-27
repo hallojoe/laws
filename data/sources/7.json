@@ -182,6 +182,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-732a04a28aa8eace",
+    "citation": "IAU nominal conversion constants and astronomical units, summary hosted by Ohio State University astronomy.",
+    "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast2292/Docs/NominalConstants.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-734646a212a5ba40",
     "citation": "Robbers Cave experiment, Simply Psychology. — the Sherifs' summer-camp study, the Rattlers and Eagles, the competition-driven hostility, the resolution through superordinate goals, and the criticisms.",
     "url": "https://www.simplypsychology.org/robbers-cave.html",
@@ -523,6 +530,13 @@
     "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-77e38e0d0e0a790b",
+    "citation": "Rappaport, S. et al. (2013). The Roche Limit for Close-orbiting Planets: Minimum Density, Composition Constraints, and Application to the 4.2 hr Planet KOI 1843.03. Astrophysical Journal Letters 773, L15.",
+    "url": "https://iopscience.iop.org/article/10.1088/2041-8205/773/1/L15",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-77eda1552f2d5b63",

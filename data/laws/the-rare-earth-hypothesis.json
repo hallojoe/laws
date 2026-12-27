@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Microbial life may be common, but the chain of accidents needed for complex life makes it exceedingly rare.",
+  "statement": "The Rare Earth hypothesis proposes that microbial life might be relatively widespread while complex multicellular life could require a much rarer combination of planetary, stellar and evolutionary conditions.",
   "origin": {
     "year": 2000,
     "yearPrecision": "reported",
@@ -25,14 +25,18 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "philosophical-argument",
+    "status": "unverified",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-aa59e7a823dc26fe",
     "src-0e6d5e80ccb4d02a",
-    "src-de23c5b96acf80c7"
+    "src-de23c5b96acf80c7",
+    "src-571ce2d9e25f4f26",
+    "src-1dd496b148102a3b",
+    "src-c016d134478a14da",
+    "src-c9f9cc469c8fa3d1"
   ],
   "externalLinks": [
     {
@@ -52,7 +56,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rare-earth-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Peter Ward and Donald Brownlee argued that features of Earth's geological, astronomical and evolutionary history may jointly favor complex life. Examples include relatively stable climate and suitable environments over long periods, not simply location in an orbital habitable zone. This is a debated scientific hypothesis rather than a result of a population survey: Earth's only confirmed biosphere cannot establish frequencies of other possible pathways.",
+  "mechanism": [
+    "Complex life on Earth evolved in the context of changing climate, atmosphere, energy sources and ecological interaction over geological time.",
+    "Proposed requirements may be causally related and their probabilities cannot safely be multiplied as independent factors.",
+    "Alternative environments or evolutionary histories could permit complex life under different combinations of conditions."
+  ],
+  "examples": [
+    {
+      "title": "An Earth comparison",
+      "description": "Earth has remained habitable in some environments over billions of years despite major climate and redox shifts. Such persistence is a reason to study long-term planetary evolution, not proof that Earth's specific history is uniquely necessary."
+    },
+    {
+      "title": "Alternative habitats",
+      "description": "A future observation of a habitable environment unlike Earth's could change which conditions seem necessary. Finding microbial life alone would not directly establish how often complex life evolves."
+    }
+  ],
+  "limitations": [
+    "No independently confirmed extraterrestrial biosphere currently supplies a statistical sample for complex-life frequency.",
+    "Individual proposed conditions may be contingent rather than necessary; correlated factors, selection bias and alternative biologies complicate rarity estimates."
+  ],
+  "applications": [
+    "Develop testable hypotheses about planetary and biological evolution while avoiding unsupported probability estimates."
+  ],
+  "questions": [
+    "Which proposed planetary features can be observed remotely, and which require evidence of long biological histories?"
+  ],
+  "visualizationId": "astronomy-the-rare-earth-hypothesis"
 }

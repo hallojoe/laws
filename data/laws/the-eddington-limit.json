@@ -13,7 +13,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "A star or accreting object can shine only so brightly before its own light blows its outer layers away.",
+  "statement": "For a spherical, steadily radiating object with specified opacity, the Eddington luminosity is the point at which outward radiation acceleration balances inward gravitational acceleration.",
   "origin": {
     "year": 1926,
     "yearPrecision": "reported",
@@ -26,14 +26,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f19e3a92b7f88984",
     "src-07f0b6cc4e0afae6",
-    "src-0abe7a9fe65a48d1"
+    "src-0abe7a9fe65a48d1",
+    "src-8c955375fec6f144",
+    "src-732a04a28aa8eace"
   ],
   "externalLinks": [
     {
@@ -53,7 +55,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-eddington-limit/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Radiation transfers momentum to matter, while the object attracts matter gravitationally. Equating these accelerations in a simplified spherically symmetric model gives a characteristic luminosity proportional to mass and inversely proportional to opacity. It is especially useful in discussing hot luminous stars and accreting compact objects. Unlike a universal hard luminosity cap, it depends on opacity, geometry and assumptions about how matter couples to radiation.",
+  "mechanism": [
+    "Gravitational acceleration at radius r is GM/r² outside a spherical mass.",
+    "A luminosity L gives flux L/(4πr²), and a mass opacity κ gives radiation acceleration κF/c.",
+    "Balancing the two cancels radius and gives the ideal Eddington luminosity; changes in coupling and geometry change the applicability."
+  ],
+  "examples": [
+    {
+      "title": "A solar-mass reference",
+      "description": "With M = 1 solar mass and a pure-ionized-hydrogen-like opacity κ = 0.04 m²/kg, the ideal luminosity is approximately 1.25 × 10³¹ W, about 32,700 solar luminosities."
+    },
+    {
+      "title": "Changing opacity",
+      "description": "Halving κ from 0.04 to 0.02 m²/kg doubles the equilibrium luminosity for the same mass because matter absorbs or scatters less momentum per unit mass in the model."
+    }
+  ],
+  "limitations": [
+    "Real opacities vary with composition, ionization, density and radiation spectrum; spherical steady conditions are often violated.",
+    "Outflows, disks, magnetic fields, anisotropy and transient super-Eddington luminosities can occur; crossing this simple value does not guarantee disruption of every object."
+  ],
+  "applications": [
+    "Compare luminous stellar and accretion systems using a physically motivated reference scaling."
+  ],
+  "questions": [
+    "Why do gravity and radiation-pressure acceleration both decline with the same power of radius in the ideal spherical model?"
+  ],
+  "formula": {
+    "notation": "LEdd = 4πGMc/κ",
+    "description": "Ideal spherical gravitational–radiative balance, κ in m²/kg, M in kg, luminosity in W; electron-scattering opacity depends on composition."
+  },
+  "visualizationId": "astronomy-the-eddington-limit"
 }

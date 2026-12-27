@@ -9,7 +9,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "A white dwarf supported by electron degeneracy pressure cannot exceed about 1.44 solar masses before it collapses.",
+  "statement": "A cold nonrotating star supported by electron degeneracy pressure has a maximum ideal equilibrium mass of roughly 1.4 solar masses for typical white-dwarf composition.",
   "origin": {
     "year": 1931,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-652650a272281c88",
-    "src-bb2d8b9ee0dbb320"
+    "src-bb2d8b9ee0dbb320",
+    "src-f0973e3d24338cec",
+    "src-a101f83f631f12af"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-chandrasekhar-limit/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Quantum degeneracy supplies pressure when electrons are compressed into increasingly restricted states. As a white dwarf becomes more massive, electrons become relativistic and pressure grows less effectively relative to self-gravity. Chandrasekhar showed that beyond a composition-dependent limiting mass a cold electron-degenerate equilibrium cannot exist. Actual outcomes depend on composition, temperature, accretion and other physical processes, including thermonuclear explosion or collapse.",
+  "mechanism": [
+    "The Pauli exclusion principle constrains electron states and generates degeneracy pressure even at very low temperature.",
+    "At extreme density electrons approach relativistic speeds, giving an equation of state whose ideal polytropic mass has a limiting value.",
+    "The number of electrons per baryon controls pressure support; more mass per electron reduces the ideal limiting mass."
+  ],
+  "examples": [
+    {
+      "title": "An ideal composition comparison",
+      "description": "The approximation MCh/M☉ ≈ 5.83/μe² gives about 1.46 for μe = 2 and about 1.20 for μe = 2.2. These illustrate composition dependence, not precise limits for realistic stars."
+    },
+    {
+      "title": "White-dwarf evolution",
+      "description": "A typical carbon–oxygen white dwarf of around 0.6 solar masses can be supported by degeneracy pressure. In some binary systems subsequent mass transfer or merger changes the star and may lead to a thermonuclear event, without necessarily following one universal threshold."
+    }
+  ],
+  "limitations": [
+    "The simple model assumes zero temperature, no rotation and ideal electron degeneracy; general relativity, interactions and composition change the actual limit, commonly quoted around 1.4–1.44 solar masses.",
+    "The Chandrasekhar limit is not the mass of all white dwarfs, a stellar initial-mass threshold, or a universal trigger for all Type Ia supernovae."
+  ],
+  "applications": [
+    "Understand compact-star structure, the relevance of relativity and composition-dependent equilibrium limits."
+  ],
+  "questions": [
+    "Why does a greater mean mass per electron weaken the ideal degeneracy support per unit stellar mass?"
+  ],
+  "formula": {
+    "notation": "MCh ≈ 5.83 M☉ / μe²",
+    "description": "Ideal Newtonian, fully relativistic electron-degenerate polytrope; μe is dimensionless mean molecular weight per electron (approximately 2 for carbon and oxygen)."
+  },
+  "visualizationId": "astronomy-the-chandrasekhar-limit"
 }

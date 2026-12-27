@@ -9,7 +9,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "A gas cloud collapses under its own gravity once its mass exceeds the Jeans mass, overwhelming thermal pressure.",
+  "statement": "In an ideal self-gravitating gas, density perturbations on scales larger than the Jeans length can grow because gravity overcomes thermal pressure support.",
   "origin": {
     "year": 1902,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-b8bda65ef04060a4",
     "src-56c17cd76ecc81e5",
-    "src-45c8b1e66b00a40c"
+    "src-45c8b1e66b00a40c",
+    "src-81e70b6122394fd0"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-jeans-instability/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Jeans analysis compares pressure gradients, which communicate through sound waves, with self-gravity of a small perturbation in a homogeneous gas. Its dispersion relation separates stable oscillatory modes from growing modes. Higher density reduces the critical wavelength, while higher sound speed increases it. This is an important starting point for understanding structure and star formation, not a complete criterion for the evolution of real molecular clouds.",
+  "mechanism": [
+    "Pressure disturbances travel at the sound speed and oppose compression on short wavelengths.",
+    "Self-gravity amplifies sufficiently large density perturbations through mutual attraction.",
+    "The balance is expressed by the Jeans wavelength; nonlinear collapse requires additional treatment of cooling, turbulence, magnetic fields and geometry."
+  ],
+  "examples": [
+    {
+      "title": "An illustrative gas",
+      "description": "For sound speed 0.2 km/s and uniform density 10⁻¹⁶ kg/m³, λJ ≈ 4.34 × 10¹⁵ m or 0.141 pc in the linear model."
+    },
+    {
+      "title": "Changing density",
+      "description": "Holding sound speed constant while increasing density by a factor of four halves the Jeans wavelength. At the same perturbation scale, gravitational instability becomes more likely in the idealized analysis."
+    }
+  ],
+  "limitations": [
+    "The classical derivation uses a simplified uniform background and linear perturbations; finite clouds have boundaries, turbulence, rotation, magnetic fields and nonuniform thermodynamics.",
+    "Instability is not a guarantee of star formation, and Jeans mass conventions depend on the assumed region size and geometry."
+  ],
+  "applications": [
+    "Understand scale-dependent gravitational instability and compare simplified star-formation models."
+  ],
+  "questions": [
+    "Why would cooling a gas at fixed density decrease the wavelength at which gravity can overcome pressure?"
+  ],
+  "formula": {
+    "notation": "λJ = cs √[π/(Gρ)]; ω² = cs²k² − 4πGρ",
+    "description": "Linear ideal homogeneous gas, cs in m/s, density ρ in kg/m³, wavelength in m, wavenumber k = 2π/λ."
+  },
+  "visualizationId": "astronomy-the-jeans-instability"
 }

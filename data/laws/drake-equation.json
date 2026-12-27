@@ -6,13 +6,13 @@
     "Drake's equation",
     "The Green Bank equation"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "astronomy"
   ],
   "themes": [],
-  "statement": "Multiply seven uncertain factors to estimate how many civilizations we might hear from.",
+  "statement": "The Drake equation organizes seven factors that together describe a hypothetical number of contemporaneous communicative civilizations in the Milky Way.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-d33668d0444980f6",
-    "src-b0e9b71981a2085f"
+    "src-b0e9b71981a2085f",
+    "src-cae2e2a55994ea53",
+    "src-571ce2d9e25f4f26",
+    "src-14c145ca44317133"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/drake-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Frank Drake proposed the equation as a discussion framework for the search for extraterrestrial intelligence. It multiplies a stellar formation rate by planet occurrence, potentially suitable worlds per planetary system, successive fractions for the emergence of life, intelligence and detectable communication, and the average detectable duration. Astronomy constrains some factors better than others; it is not an observational census.",
+  "mechanism": [
+    "A characteristic star-formation rate has units of stars per year; multiplying by planetary and biological factors gives a hypothetical rate of communicative civilizations.",
+    "Multiplying that rate by a detectable lifetime gives a dimensionless expected number in a steady-state model.",
+    "Uncertainty in several multiplied factors propagates across orders of magnitude, so apparently precise outputs are misleading."
+  ],
+  "examples": [
+    {
+      "title": "A worked fictional scenario",
+      "description": "For R* = 2 per year, fp = 1, ne = 0.5, fl = 0.1, fi = 0.01, fc = 0.1 and L = 1,000 years, the illustrative product is N = 0.1. A fractional expected count is valid; it is not a fractional actual civilization."
+    },
+    {
+      "title": "Changing detectable duration",
+      "description": "In the same toy scenario, replacing 1,000 years with 10,000 years increases N tenfold to 1. This demonstrates sensitivity to a poorly constrained parameter, not evidence for a particular population."
+    }
+  ],
+  "limitations": [
+    "Factors are not independently measured probabilities and can be correlated; star formation and communication may vary with time.",
+    "Detectable lifetime, search methods, signal behavior and survey coverage matter; the product is not the probability of discovery or proof of extraterrestrial intelligence."
+  ],
+  "applications": [
+    "Structure astrobiology and technosignature research around explicit uncertainties."
+  ],
+  "questions": [
+    "Which factor has the strongest observational constraints, and which change would most affect the illustrative product?"
+  ],
+  "formula": {
+    "notation": "N = R* fp ne fl fi fc L",
+    "description": "R* is a stellar formation rate per year, fp planet-host fraction, ne potentially suitable worlds per planetary system, fl life fraction, fi intelligence fraction, fc communicative fraction, and L detectable duration in years."
+  },
+  "visualizationId": "astronomy-drake-equation"
 }

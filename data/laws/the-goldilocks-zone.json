@@ -12,7 +12,7 @@
     "astronomy"
   ],
   "themes": [],
-  "statement": "Around each star lies a band not too hot, not too cold, where water could stay liquid.",
+  "statement": "A star's circumstellar habitable zone is the range of distances where a rocky planet with suitable atmospheric and surface properties could maintain liquid water at its surface.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
@@ -46,7 +46,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-goldilocks-zone/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The habitable zone is a search-prioritization concept based on incident stellar energy and climate models, not a proof of habitability. Brighter stars generally have zones farther out; spectral type and atmospheric chemistry affect inner and outer boundaries. Real environments depend on pressure, water inventory, stellar activity, planetary mass, orbital variations and geologic history. Subsurface oceans may exist well outside the conventional surface-water zone.",
+  "mechanism": [
+    "Incident stellar flux declines inversely with the square of orbital distance.",
+    "For a fixed effective flux threshold, orbital distance scales with the square root of luminosity.",
+    "Atmospheric greenhouse effects, condensation, clouds, reflectivity and stellar spectrum alter the range of conditions permitting persistent surface water."
+  ],
+  "examples": [
+    {
+      "title": "Equal-flux scaling",
+      "description": "A star four times the solar luminosity delivers Earth-like incident flux at 2 AU rather than 1 AU, assuming isotropic radiation. The habitable-zone boundaries need more information than this scaling."
+    },
+    {
+      "title": "Looking beyond surface habitability",
+      "description": "An icy moon can have an interior liquid-water ocean heated by tidal dissipation even far from the star's conventional habitable zone. This is why a surface-based zone cannot represent all potentially habitable environments."
+    }
+  ],
+  "limitations": [
+    "Habitability is not equivalent to being within a zone, and being outside it does not exclude subsurface habitats.",
+    "Boundaries depend on atmospheric assumptions and star spectrum and evolve over time; a temperature or flux threshold does not demonstrate life."
+  ],
+  "applications": [
+    "Prioritize exoplanet observations and compare climate assumptions without treating a zone as a verdict on life."
+  ],
+  "questions": [
+    "Why can planets at the same incident flux have very different surface conditions?"
+  ],
+  "formula": {
+    "notation": "d(AU) ≈ √[(L/L☉)/(S/SEarth)]",
+    "description": "Inverse-square scaling for an isotropically radiating star and orbit distance; effective inner and outer flux thresholds are model-specific."
+  },
+  "visualizationId": "astronomy-the-goldilocks-zone"
 }
