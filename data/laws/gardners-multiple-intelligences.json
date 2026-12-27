@@ -6,12 +6,15 @@
     "Theory of multiple intelligences",
     "Multiple intelligences"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "measurement"
+  ],
   "statement": "Gardner proposed diverse domains of human capability; separate empirically established intelligences and matching instruction remain contested.",
   "origin": {
     "year": 1983,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "Waterhouse's critical review finds insufficient evidence for the proposed independent intelligences; categorizing abilities or using varied instruction does not validate the theory or matching lessons to profiles."
   },
   "sourceIds": [
+    "src-6dca419654a205dc",
     "src-41548f49f3d4b05b",
     "src-2a94d57cd25c0f5e"
   ],
@@ -71,7 +76,8 @@
   ],
   "limitations": [
     "Evidence for independent intelligence modules is disputed; abilities often correlate.",
-    "Do not confuse the framework with validated learning styles or assign students fixed instruction categories."
+    "Do not confuse the framework with validated learning styles or assign students fixed instruction categories.",
+    "Waterhouse's critical review finds insufficient evidence for the proposed independent intelligences; categorizing abilities or using varied instruction does not validate the theory or matching lessons to profiles."
   ],
   "applications": [
     "Offer varied ways to demonstrate mastery while using evidence-based teaching methods."

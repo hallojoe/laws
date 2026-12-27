@@ -7,11 +7,14 @@
     "Test-enhanced learning"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "feedback"
+  ],
   "statement": "Retrieving information from memory can strengthen later retention more effectively than simply restudying it under many conditions.",
   "origin": {
     "year": 2006,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Meta-analysis supports practice testing as a retention technique across diverse conditions; retrieval success, feedback, test format and learning objective affect the benefit."
   },
   "sourceIds": [
+    "src-8a61861456aa443e",
     "src-7ca198ff497b2cb9",
     "src-78d813d8148e6166",
     "src-d74fc5727faae0c4",

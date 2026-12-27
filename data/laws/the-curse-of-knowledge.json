@@ -3,12 +3,15 @@
   "slug": "the-curse-of-knowledge",
   "name": "The Curse of Knowledge",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "learning"
+  ],
   "statement": "People who know something may have difficulty accurately estimating what someone without that knowledge can infer.",
   "origin": {
     "year": 1989,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Camerer and colleagues show informed participants have difficulty ignoring knowledge in economic judgments. Expertise can aid explanation when audience knowledge is explicitly modeled."
   },
   "sourceIds": [
+    "src-340ad85bcb84cecc",
     "src-8872524a39462af0",
     "src-a18be99c4cffcc42"
   ],

@@ -6,12 +6,15 @@
     "Benham's disc",
     "Fechner colors"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Rotating achromatic patterns can evoke perceived colors even though the printed pattern contains no colored pigment.",
   "origin": {
     "year": null,
@@ -25,13 +28,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Contested",
+    "notes": "The achromatic rotating pattern demonstrates subjective colors; speed, direction and individual sensitivity change the experience. The demonstration is not a quantitative spectrum measurement."
   },
   "sourceIds": [
-    "src-114278ef69cb48f5",
-    "src-500b4e18774f0c36"
+    "src-500b4e18774f0c36",
+    "src-114278ef69cb48f5"
   ],
   "externalLinks": [
     {

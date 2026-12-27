@@ -17,6 +17,10 @@ npm run serve:site
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
 
+### Psychology — focused editorial quality pass
+
+All 151 Psychology-tagged concepts now include concept-specific evidence assessments, editorial classifications and theme tags, with scholarly and institutional sources for the ten formerly Wikipedia-only entries. The pass distinguishes established perception and learning findings from disputed generalizations, conditional models, historical experiments and professional heuristics. See [the Psychology review log](docs/reviews/psychology.md) for before/after metrics, literature and source methodology, unresolved claims and relationship-ID consolidation. All 302 examples and 151 teaching visualizations remain available; all concepts remain editorial drafts pending independent review.
+
 ### Economics — focused editorial quality pass
 
 All 116 Economics-tagged concepts now have explicit evidence-basis and scope notes, editorial concept classifications, and meaningful existing theme tags. The pass supplements all 16 Wikipedia-only entries with non-Wikipedia sources, adds or checks references throughout the discipline, and distinguishes conditional mathematical results, defined measures, empirical hypotheses, and adages. See [the Economics review log](docs/reviews/economics.md) for before/after audit metrics, source review methodology, unresolved questions and relationship-ID consolidation. Every concept remains a draft pending independent review; hypothetical examples and interactive models remain educational, not empirical observations or financial advice.

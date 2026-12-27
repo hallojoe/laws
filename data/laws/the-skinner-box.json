@@ -7,11 +7,14 @@
     "Conditioning chamber"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "measurement"
+  ],
   "statement": "The operant chamber is an experimental apparatus for measuring how behavior changes under controlled contingencies.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The operant chamber is research apparatus for controlled measurement of behavior and consequences; using it cannot by itself establish the validity of a particular learning theory."
   },
   "sourceIds": [
+    "src-763835029007637d",
     "src-8fda2acc53015f52",
     "src-a91f25a734e69259"
   ],

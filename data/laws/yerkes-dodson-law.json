@@ -4,11 +4,14 @@
   "name": "The Yerkes–Dodson Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "motivation",
+    "learning"
+  ],
   "statement": "Activation or arousal can relate to task performance differently across task demands; a universal inverted-U curve is an oversimplification.",
   "origin": {
     "year": 1908,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Heuristic",
+    "notes": "Historical analysis traces how the 1908 animal-learning study was generalized to arousal and performance. A single inverted-U is not experimentally warranted across all tasks and persons."
   },
   "sourceIds": [
+    "src-392c6ce81c6c808a",
     "src-57fceb9d07d33a9f",
     "src-ad45844f75cc14f1",
     "src-ea42bab48fe9a9c6"
@@ -69,7 +74,8 @@
   ],
   "limitations": [
     "The historical result does not justify intentionally increasing stress or prescribe an optimum level.",
-    "A toy inverted U illustrates a hypothesis, not a personal performance or health prediction."
+    "A toy inverted U illustrates a hypothesis, not a personal performance or health prediction.",
+    "Historical analysis traces how the 1908 animal-learning study was generalized to arousal and performance. A single inverted-U is not experimentally warranted across all tasks and persons."
   ],
   "applications": [
     "Provide supportive task conditions and assess workload and performance without imposing stress targets."

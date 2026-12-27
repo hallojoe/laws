@@ -6,12 +6,15 @@
     "Transparency illusion",
     "The leakage illusion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "expectations"
+  ],
   "statement": "People may overestimate how readily others can detect their internal emotions, intentions or knowledge.",
   "origin": {
     "year": 1998,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experiments compare assessed with observed detectability of emotional states; people sometimes overestimate disclosure, but observers' knowledge and cues vary."
   },
   "sourceIds": [
+    "src-8643df4bd246d78c",
     "src-44af4ca4c4c69896",
     "src-7d1ee40e50852b20"
   ],

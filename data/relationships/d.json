@@ -100,21 +100,6 @@
     "sourceIds": []
   },
   {
-    "id": "rel-d07c01a997aa9a1f",
-    "from": "law-825",
-    "to": "law-822",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "simultaneous-contrast",
-        "toSlug": "complementary-colors",
-        "kind": "cause"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
     "id": "rel-d0deefa9cda41403",
     "from": "law-1160",
     "to": "law-616",

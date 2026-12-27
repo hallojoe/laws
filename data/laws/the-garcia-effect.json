@@ -4,29 +4,39 @@
   "name": "The Garcia Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "expectations"
+  ],
   "statement": "Some learned aversions can form despite long cue-outcome delays, illustrating biological and contextual constraints on associative learning.",
   "origin": {
-    "year": null,
-    "yearPrecision": "unknown",
+    "year": 1966,
+    "yearPrecision": "reported",
     "attributionStatus": "reported",
     "contributors": [
       {
         "personId": "person-61dd3851a55a9093",
         "role": "legacy-attribution"
+      },
+      {
+        "personId": "person-6ba7be6513acd1b9",
+        "role": "studied-by"
       }
-    ]
+    ],
+    "notes": "1966 identifies the selective cue–consequence study. The name Garcia effect is also applied to conditioned taste aversion more generally."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Garcia and Koelling found selective cue–consequence associations in rats; taste paired with illness differed from audiovisual cues paired with other outcomes. Species and procedures limit generalization."
   },
   "sourceIds": [
+    "src-fb5bb0f8e082c3c7",
     "src-9a2069e2dcd37604",
     "src-24ce3a4b5f8eb989"
   ],

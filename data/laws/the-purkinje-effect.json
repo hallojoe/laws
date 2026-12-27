@@ -7,11 +7,14 @@
     "The Purkinje phenomenon"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "As illumination falls, relative visual sensitivity shifts toward shorter wavelengths as rod-mediated vision becomes more important.",
   "origin": {
     "year": 1819,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Measurements show rod–cone shifts depend on light level and retinal eccentricity. This is relative sensitivity change, not a physical change in an object's color."
   },
   "sourceIds": [
+    "src-19cf79047db626d0",
     "src-2b0342dc3bf55436",
     "src-f8430a11e92edfcb"
   ],

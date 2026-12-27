@@ -6,12 +6,15 @@
     "The waterfall illusion",
     "Motion adaptation"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "After viewing motion in one direction, a stationary pattern can appear to drift oppositely for a short time.",
   "origin": {
     "year": 1834,
@@ -20,13 +23,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The waterfall illusion demonstrates direction-selective adaptation in perception under appropriate stimulation. Adaptation is transient and depends on stimulus and test conditions."
   },
   "sourceIds": [
-    "src-356ad76828733cf6",
-    "src-f063606d6a40bacb"
+    "src-f063606d6a40bacb",
+    "src-356ad76828733cf6"
   ],
   "externalLinks": [
     {

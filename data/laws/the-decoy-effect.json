@@ -7,11 +7,14 @@
     "The attraction effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "incentives"
+  ],
   "statement": "Adding an asymmetrically dominated alternative can sometimes shift preferences between two existing options.",
   "origin": {
     "year": 1982,
@@ -20,13 +23,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Attraction-effect research and its methodological critique show sensitivity to stimulus format and procedure; adding an inferior option does not uniformly shift preferences."
   },
   "sourceIds": [
-    "src-fab6287b7e3e6fed",
     "src-671d531b9ad7c58d",
+    "src-fab6287b7e3e6fed",
     "src-e448d99a2e3d3800"
   ],
   "externalLinks": [

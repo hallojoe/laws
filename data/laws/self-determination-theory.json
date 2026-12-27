@@ -6,12 +6,15 @@
     "SDT",
     "Deci and Ryan's self-determination theory"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "motivation",
+    "personal-growth"
+  ],
   "statement": "Autonomy, competence and relatedness are proposed psychological needs that help explain quality of motivation.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Ryan and Deci frame autonomy, competence and relatedness as supports for motivation; the model does not make all motivation intrinsic or imply autonomy means independence."
   },
   "sourceIds": [
+    "src-27c0f74c3b9680ec",
     "src-45d3e786eb915a48",
     "src-d37ad720d37a9bd2"
   ],

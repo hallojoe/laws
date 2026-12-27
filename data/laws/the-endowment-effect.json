@@ -4,11 +4,14 @@
   "name": "The Endowment Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "trade-offs"
+  ],
   "statement": "Owning an item can increase its stated valuation compared with valuations from nonowners in some settings.",
   "origin": {
     "year": 1980,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Plott and Zeiler show valuation gaps can change with elicitation and misunderstanding controls; ownership alone is not sufficient to infer loss aversion."
   },
   "sourceIds": [
+    "src-4c9d3879ce6c9a60",
     "src-c59840cecf9f6b40",
     "src-33724188b83978ca"
   ],

@@ -6,12 +6,15 @@
     "Taxonomy of Educational Objectives",
     "Bloom's cognitive taxonomy"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "clarity"
+  ],
   "statement": "Learning objectives can distinguish remembering, understanding, applying, analyzing, evaluating and creating.",
   "origin": {
     "year": 1956,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "definition",
+    "status": "established",
+    "legacyClassification": "Heuristic",
+    "notes": "The revised taxonomy defines categories of educational objectives. It is an instructional classification, not evidence that every learner must traverse six stages."
   },
   "sourceIds": [
+    "src-46f82a6509f20ae8",
     "src-9333ad4917399e8f",
     "src-1f54a9f8e6cdcbb6"
   ],

@@ -7,12 +7,15 @@
     "Residue pitch",
     "Periodicity pitch"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "A harmonic complex can evoke a pitch corresponding to a fundamental frequency that is absent from its physical spectrum.",
   "origin": {
     "year": null,
@@ -21,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Pitch research shows harmonic relationships can support a fundamental pitch absent from the acoustic spectrum; the inferred pitch is not a newly created physical spectral component."
   },
   "sourceIds": [
+    "src-6c94df15bb5474e2",
     "src-be681a288d69b8ca",
     "src-93d95d569f47098c"
   ],

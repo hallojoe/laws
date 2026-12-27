@@ -6,12 +6,15 @@
     "The norm of reciprocity",
     "The rule of reciprocation"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "coordination"
+  ],
   "statement": "People across many settings recognize obligations or expectations of responding to assistance, benefits or concessions.",
   "origin": {
     "year": 1960,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Gouldner’s formulation and the APA dictionary identify reciprocity as a social norm, not automatic repayment or identical obligations across cultures and contexts."
   },
   "sourceIds": [
+    "src-1730118c9bb0acdd",
     "src-c45d6699fd39c2d3",
     "src-1c7dd1085779267e"
   ],

@@ -7,11 +7,14 @@
     "The discounting-cue effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "media-literacy"
+  ],
   "statement": "Under some conditions, a message's persuasive influence may increase over time relative to its immediate impact when source-discounting information is less accessible.",
   "origin": {
     "year": 1949,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "A meta-analysis supports delayed persuasion under specified message and discounting-cue conditions; forgetting the source does not generally make every message more convincing."
   },
   "sourceIds": [
+    "src-128e0696c5d038b4",
     "src-5c440459115bb59f",
     "src-7fc4a9916474570b"
   ],

@@ -4,11 +4,14 @@
   "name": "The McGurk Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "attention"
+  ],
   "statement": "Visible speech movements can alter the speech sound a listener perceives when auditory and visual cues disagree.",
   "origin": {
     "year": 1976,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Audiovisual speech conflict can alter reported phonemes; not all listeners or stimulus pairs produce the same percept. The effect is not the entirety of speech perception."
   },
   "sourceIds": [
+    "src-063de39ce683b9ca",
     "src-7ac10aedc905b78b",
     "src-bf8e3d38bfd112ea"
   ],

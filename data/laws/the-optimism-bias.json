@@ -7,11 +7,14 @@
     "Comparative optimism"
   ],
   "type": "bias",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "risk",
+    "expectations"
+  ],
   "statement": "People sometimes underestimate unfavorable personal outcomes or overestimate favorable ones relative to a relevant benchmark.",
   "origin": {
     "year": 1980,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Empirical",
+    "notes": "Shah and colleagues identify methodological problems that can generate apparent asymmetric updating. Distinguish biased comparative forecasts from a universal optimism-driven belief-updating mechanism."
   },
   "sourceIds": [
+    "src-c2ff433a2c835b7e",
     "src-94bb3ddfb8df85b5",
     "src-8f5e69b929f2afcf"
   ],

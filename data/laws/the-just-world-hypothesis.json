@@ -7,11 +7,14 @@
     "Belief in a just world"
   ],
   "type": "hypothesis",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "human-behavior"
+  ],
   "statement": "People may prefer to believe outcomes are generally deserved, which can distort judgments about victims and beneficiaries.",
   "origin": {
     "year": 1980,
@@ -25,13 +28,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Experimental review supports a motivational account of fairness beliefs while identifying conceptual and methodological issues. Victim blaming is neither justified nor inevitable."
   },
   "sourceIds": [
-    "src-3e0ec885e3c7ce37",
     "src-39c89293ba8d533d",
+    "src-3e0ec885e3c7ce37",
     "src-788a22e9c81bf753"
   ],
   "externalLinks": [

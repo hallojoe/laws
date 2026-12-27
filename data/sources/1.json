@@ -1,5 +1,12 @@
 [
   {
+    "id": "src-1009058ae9d4eb85",
+    "citation": "The attribution of attitudes",
+    "url": "https://www.sciencedirect.com/science/article/pii/0022103167900340/pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-10165cd918fc7c4f",
     "citation": "Frege, Gottlob, Internet Encyclopedia of Philosophy. — the sense/reference distinction, the morning-star and evening-star example and the informativeness of identity, the objective third-realm status of senses, and the reference of a sentence as its truth value and its sense as a thought.",
     "url": "https://iep.utm.edu/frege/",
@@ -203,6 +210,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-128e0696c5d038b4",
+    "citation": "The Sleeper Effect in Persuasion: A Meta-Analytic Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100161/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-128f61f5b190e53f",
     "citation": "Wikipedia's \"Andrey Kolmogorov\" article, confirming his dates and his 1933 axiomatic foundations of probability containing the zero-one law — supports the attribution.",
     "url": "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
@@ -215,6 +229,13 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392413/",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-129c71850ee9a19a",
+    "citation": "Solomon & Corbit (1974). An opponent-process theory of motivation. I. Temporal dynamics of affect.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4817611/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-12b62100397dd8c2",
@@ -357,6 +378,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-144cdf5df4779c14",
+    "citation": "The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention",
+    "url": "https://journals.sagepub.com/doi/full/10.1509/jmkr.43.1.39",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-1457f3b5e114ff26",
     "citation": "Federal Reserve Bank of San Francisco (2014). Interpreting Deviations from Okun's Law.",
     "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2014/04/okun-law-deviation-unemployment-recession/",
@@ -425,6 +453,13 @@
     "url": "https://ourworldindata.org/grapher/solar-pv-prices",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-151866bade0bdbc4",
+    "citation": "The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10707330/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-154035578d326f96",
@@ -602,6 +637,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-1730118c9bb0acdd",
+    "citation": "APA Dictionary of Psychology: reciprocity norm.",
+    "url": "https://dictionary.apa.org/reciprocity-norm",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-173cf8894e1eb2da",
     "citation": "MSD Manual Consumer Version. Estimating the Extent of a Burn. Adult reference rule of nines, age-adjusted Lund–Browder charts and distinction by burn depth.",
     "url": "https://www.msdmanuals.com/home/multimedia/image/estimating-the-extent-of-a-burn",
@@ -623,9 +665,23 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-177924d80ebda4eb",
+    "citation": "Distributed practice in verbal recall tasks: A review and quantitative synthesis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-177c4c3edca5c5b7",
     "citation": "Reuters Institute for the Study of Journalism (2022). Echo chambers, filter bubbles, and polarisation: a literature review. Oxford University. Variation and limits in observed effects.",
     "url": "https://reutersinstitute.politics.ox.ac.uk/echo-chambers-filter-bubbles-and-polarisation-literature-review",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-1780938a612589fe",
+    "citation": "Afterimage - MeSH - NCBI",
+    "url": "https://ncbi.nlm.nih.gov/mesh/68000360",
     "type": "secondary",
     "reviewStatus": "draft"
   },
@@ -882,6 +938,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-19cf79047db626d0",
+    "citation": "The Purkinje rod-cone shift as a function of luminance and retinal eccentricity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12445842/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-19d3fd6b352f54c1",
     "citation": "What Is the Either-Or Fallacy?, Encyclopaedia Britannica. — the presentation of only two options while ignoring others and its use to polarise debate.",
     "url": "https://www.britannica.com/topic/What-Is-the-Either-Or-Fallacy",
@@ -922,6 +985,13 @@
     "url": "https://en.wikipedia.org/wiki/Philosophical_zombie",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-1a6af5cbe7b9275d",
+    "citation": "The Ventriloquist Illusion as a Tool to Study Multisensory Processing: An Update.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31572136/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-1aa8d8858eb0d4e3",

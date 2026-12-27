@@ -238,6 +238,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-d3bc54adabf3f7c5",
+    "citation": "The Door-in-the-Face Persuasive Message Strategy: A Meta-Analysis of the First 35 Years",
+    "url": "https://researchconnect.buffalo.edu/en/publications/the-door-in-the-face-persuasive-message-strategy-a-meta-analysis-/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d3cb461fdc7868d9",
     "citation": "Sweis et al., \"Sensitivity to 'sunk costs' in mice, rats, and humans,\" Science 361(6398):178-181 (2018). — sunk-cost-like sensitivity across species after commitment.",
     "url": "https://www.science.org/doi/10.1126/science.aar8644",
@@ -257,6 +264,13 @@
     "url": "https://www.britannica.com/science/Pythagorean-theorem",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d406bed57b79ffd4",
+    "citation": "The serial position effect of free recall.",
+    "url": "https://cir.nii.ac.jp/crid/1360011145254098816",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d426337c530fda52",
@@ -399,11 +413,25 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d55a9a86d2f7a1f2",
+    "citation": "Planting misinformation in the human mind: a 30-year investigation of the malleability of memory.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16027179/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d55cbd7e1bba3a10",
     "citation": "Kahneman, D. (2011). Thinking, Fast and Slow, ch. 17. — the flight-instructor anecdote and the intuition it fools.",
     "url": "https://archive.org/details/thinkingfastslow0000kahn_f7l1",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d58957fb49f6a834",
+    "citation": "Müller-Lyer illusion – APA Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/muller-lyer-illusion",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d58b816c08aa2126",
@@ -481,6 +509,13 @@
     "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-d66498063e4e49d2",
+    "citation": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+    "url": "https://journals.sagepub.com/doi/abs/10.1037/1089-2680.2.2.175",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-d679f3494d10294b",
@@ -679,6 +714,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-d8b723b7c1359761",
+    "citation": "Bad is Stronger than Good",
+    "url": "https://journals.sagepub.com/doi/10.1037/1089-2680.5.4.323",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-d8c5910f3e4a3089",
     "citation": "Petitcolas, scans and translation of Kerckhoffs's \"La Cryptographie Militaire\" (1883). — the original statement of the principle.",
     "url": "https://www.petitcolas.net/kerckhoffs/",
@@ -782,6 +824,13 @@
     "url": "https://www.britannica.com/science/Rayleigh-scattering",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-da49c977793de588",
+    "citation": "Social facilitation: a meta-analysis of 241 studies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6356198/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-da5502dc1f9a7976",

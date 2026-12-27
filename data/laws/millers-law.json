@@ -5,12 +5,15 @@
   "aliases": [
     "The magical number seven, plus or minus two"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "attention"
+  ],
   "statement": "Immediate memory for discrete items is limited; grouping can change what counts as an item or chunk.",
   "origin": {
     "year": 1956,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Cowan reconsiders storage capacity and obtains lower estimates under controlled conditions. Chunking and rehearsal matter; seven is not a universal interface-design limit."
   },
   "sourceIds": [
+    "src-595780b8694305f3",
     "src-f5947f592d2be8ab",
     "src-b467003c1bdc97ae",
     "src-4c26b9248ff5131e"

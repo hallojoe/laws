@@ -4,11 +4,14 @@
   "name": "The Flynn Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "learning"
+  ],
   "statement": "Average scores on some intelligence tests rose across successive cohorts in many twentieth-century populations, with differing trends more recently.",
   "origin": {
     "year": 1994,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Norwegian within-family evidence supports environmental influences on generational score changes and their reversal. Test-score trends are not identical to changes in every cognitive ability."
   },
   "sourceIds": [
+    "src-099a565f25f231da",
     "src-f0009aaf4ddb7f91",
     "src-cac8b38be5d79985"
   ],

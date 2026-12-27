@@ -3,12 +3,15 @@
   "slug": "flashbulb-memory",
   "name": "Flashbulb Memory",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "expectations"
+  ],
   "statement": "Emotionally significant news can produce vivid, confident memories of learning about it without preserving every detail accurately.",
   "origin": {
     "year": 1977,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Longitudinal comparison found that vividness and confidence can remain high despite declining consistency. Confidence is not an accuracy measure."
   },
   "sourceIds": [
+    "src-cfa84859e514e85f",
     "src-9ecbce2d802bbe8f",
     "src-063e36bf4746cf6d",
     "src-f3e0ce35288729df"

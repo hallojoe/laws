@@ -7,11 +7,14 @@
     "Overchoice"
   ],
   "type": "paradox",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "complexity"
+  ],
   "statement": "Larger choice sets can sometimes make decisions more difficult or less satisfying, but more options are not inherently harmful.",
   "origin": {
     "year": 2004,
@@ -20,11 +23,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Meta-analytic work finds highly variable choice-overload effects; later synthesis identifies moderators including choice-set complexity and preference uncertainty."
   },
   "sourceIds": [
+    "src-0138bdaca3ecf828",
+    "src-ad9b2e94eb43c406",
     "src-9ce0ffb693a56260",
     "src-3706ba80a45c90ba"
   ],
@@ -66,7 +72,8 @@
   ],
   "limitations": [
     "Evidence for a general main effect of choice-set size is mixed.",
-    "Reducing choice indiscriminately can remove important alternatives and limit autonomy."
+    "Reducing choice indiscriminately can remove important alternatives and limit autonomy.",
+    "Meta-analytic work finds highly variable choice-overload effects; later synthesis identifies moderators including choice-set complexity and preference uncertainty."
   ],
   "applications": [
     "Organize options meaningfully while preserving access to relevant alternatives."

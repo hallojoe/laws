@@ -6,12 +6,15 @@
     "Erikson's psychosocial stages",
     "The eight stages of man"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "personal-growth",
+    "human-behavior"
+  ],
   "statement": "Erikson proposed eight recurring psychosocial tensions across the lifespan, not a mandatory developmental timetable.",
   "origin": {
     "year": 1950,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "theoretical-model",
+    "status": "mixed",
+    "legacyClassification": "Heuristic",
+    "notes": "Erikson's eight tensions are a documented developmental framework, not experimentally established age deadlines or exhaustive lifelong stages."
   },
   "sourceIds": [
+    "src-3b02fdf66ccfca5c",
     "src-e08cab6893c99392",
     "src-e3d42074230c52e2"
   ],

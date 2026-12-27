@@ -4,11 +4,14 @@
   "name": "Status Quo Bias",
   "aliases": [],
   "type": "bias",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "organizational-change"
+  ],
   "statement": "People may disproportionately favor an existing option when presented with alternatives, partly because change carries perceived or actual costs.",
   "origin": {
     "year": 1988,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Samuelson and Zeckhauser document resistance to changing current options. Real switching costs, defaults and uncertainty may rationally contribute."
   },
   "sourceIds": [
+    "src-abeb4347265b9d03",
     "src-070dd24fff56223d",
     "src-c79824b2ce08fcb4"
   ],

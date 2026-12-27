@@ -7,11 +7,14 @@
     "Mind-reading (folk psychology)"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "human-behavior"
+  ],
   "statement": "Theory of mind concerns the ability to reason about other people's beliefs, knowledge, intentions and perspectives.",
   "origin": {
     "year": 1978,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Comparative research distinguishes intentions and knowledge from more demanding false-belief reasoning; success on one task does not establish all aspects of perspective-taking."
   },
   "sourceIds": [
+    "src-c11b409d4d9d9123",
     "src-e494392705597739",
     "src-544d83d5994870f7",
     "src-6252b642d5510814"

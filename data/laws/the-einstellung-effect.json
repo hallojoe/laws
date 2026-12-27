@@ -4,11 +4,14 @@
   "name": "The Einstellung Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "problem-solving",
+    "learning"
+  ],
   "statement": "A familiar successful approach can block recognition of a simpler or better solution to a new problem.",
   "origin": {
     "year": 1942,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Chess experiments show a familiar adequate solution can mask a better one; expertise does not invariably reduce flexibility and task structure matters."
   },
   "sourceIds": [
+    "src-6f3993ff730fc657",
     "src-33281497d1aa06a9",
     "src-98b01ab00d83a066"
   ],

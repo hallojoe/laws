@@ -3,12 +3,15 @@
   "slug": "the-illusion-of-control",
   "name": "The Illusion of Control",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "risk"
+  ],
   "statement": "People can sometimes overestimate their ability to influence outcomes governed largely or entirely by chance.",
   "origin": {
     "year": 1975,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Langer's studies examine perceived control in chance tasks; genuine control or uncertainty about task structure must be distinguished from unwarranted confidence."
   },
   "sourceIds": [
+    "src-5620599ef747ed16",
     "src-f14bcc2eca4dd530",
     "src-7f73aaf1259d7fff"
   ],

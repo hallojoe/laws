@@ -6,11 +6,14 @@
     "Self-serving attributional bias"
   ],
   "type": "bias",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "feedback",
+    "critical-thinking"
+  ],
   "statement": "People may explain favorable outcomes more by personal contributions and unfavorable outcomes more by external circumstances.",
   "origin": {
     "year": 1975,
@@ -19,11 +22,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Meta-analysis identifies self-serving attribution differences across populations, cultures and developmental contexts. Situational explanations can be accurate; judge evidence rather than inferred motive."
   },
   "sourceIds": [
+    "src-bd26f6d519370211",
     "src-c4738812e3bc7b8c",
     "src-51126e9d2eed6e03"
   ],

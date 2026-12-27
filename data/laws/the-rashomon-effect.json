@@ -3,12 +3,15 @@
   "slug": "the-rashomon-effect",
   "name": "The Rashomon Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "concept",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "critical-thinking"
+  ],
   "statement": "Different accounts of a shared event can diverge because observers have different information, perspectives and memories.",
   "origin": {
     "year": null,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "professional-observation",
+    "status": "supported",
+    "legacyClassification": "Heuristic",
+    "notes": "Heider applies the Rashomon metaphor to differing ethnographic accounts. It describes interpretive divergence, not proof that facts are unknowable or all accounts equally valid."
   },
   "sourceIds": [
+    "src-cba0ea2aa03667e5",
     "src-af6046bedae42124",
     "src-ab11b61a4074057c"
   ],

@@ -182,6 +182,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-61f31ec258ce0bca",
+    "citation": "halo effect – APA Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/halo-effect",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-61f8dd8603fa9c00",
     "citation": "Searle, \"Minds, Brains, and Programs,\" Behavioral and Brain Sciences 3(3) (1980): 417-424. — the original argument and the strong-versus-weak-AI distinction.",
     "url": "https://rintintin.colorado.edu/~vancecd/phil201/Searle.pdf",
@@ -208,6 +215,13 @@
     "url": "https://archive.org/details/parkinsons-law-the-economist",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-624bbbe56e29ca20",
+    "citation": "The Clever Hans Phenomenon revisited (2014). Historical review.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3921203/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6252b642d5510814",
@@ -285,6 +299,13 @@
     "url": "https://www.jstor.org/stable/3105385",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-62e918e337145d68",
+    "citation": "A Statistical Explanation of the Dunning-Kruger Effect.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35401341/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-630fb22157f855c3",
@@ -427,6 +448,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-64e449de41f37bb0",
+    "citation": "Some Experiments on the Recognition of Speech, with One and with Two Ears",
+    "url": "https://jontalle.web.engr.illinois.edu/uploads/537.F18/Papers/Public/Cherry-2ear-speech.53.pdf#page=3",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-65042c2c3a94234a",
     "citation": "Teletransportation paradox, Wikipedia. — Parfit's 1984 formulation, the scan-destroy-reconstruct-on-Mars setup, the non-destructive branching variant, and the conclusion that psychological continuity, Relation R, is what matters.",
     "url": "https://en.wikipedia.org/wiki/Teletransportation_paradox",
@@ -466,7 +494,7 @@
     "citation": "Pachur, Todd, Gigerenzer, Schooler & Goldstein, \"The Recognition Heuristic: A Review of Theory and Tests,\" PMC. — recognition validities, the tennis result, and failure cases.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3132682/",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-654bc2ab12d8aa89",
@@ -599,7 +627,7 @@
     "citation": "Kanizsa Triangle, The Illusions Index (University of Glasgow). — the illusory-contour figure and its constructive-perception interpretation.",
     "url": "https://www.illusionsindex.org/i/kanizsa-triangle",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-669aa26d7ffbadf3",
@@ -669,7 +697,21 @@
     "citation": "Frederick, Lee & Baskin, \"The Limits of Attraction,\" Journal of Marketing Research 51(4):487-507 (2014). — the effect's fragility with perceptual and real stimuli.",
     "url": "https://journals.sagepub.com/doi/abs/10.1509/jmr.12.0061",
     "type": "primary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-672c58c22b4e655d",
+    "citation": "On the psychology of prediction.",
+    "url": "https://openurl.ebsco.com/contentitem/pdh%3A1974-02325-001?crl=c&id=ebsco%3Apdh%3A1974-02325-001&sid=ebsco%3Aplink%3Ascholar",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-67319e50bbeda532",
+    "citation": "law of effect – APA Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/law-of-effect",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6750a98b9032d1f9",
@@ -726,6 +768,13 @@
     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0169534797012366",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-681070dea091d1d3",
+    "citation": "The foot-in-the-door compliance procedure: a multiple-process analysis and review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15661679/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6827fce3bdf22de9",
@@ -1127,6 +1176,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-6c94df15bb5474e2",
+    "citation": "Pitch perception",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3481156/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6c9b06b19c6cc96b",
     "citation": "Course in General Linguistics, Wikipedia. — arbitrariness as the first principle, signifier and signified, value as difference, and the posthumous compilation.",
     "url": "https://en.wikipedia.org/wiki/Course_in_General_Linguistics",
@@ -1146,6 +1202,13 @@
     "url": "https://doi.org/10.1086/256963",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6cbedf2b5a580130",
+    "citation": "The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated",
+    "url": "https://ideas.repec.org/a/cup/judgdm/v11y2016i6p601-610_7.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6d006a4e7e290d28",
@@ -1204,11 +1267,25 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-6dca419654a205dc",
+    "citation": "Multiple Intelligences, the Mozart Effect, and Emotional Intelligence: A Critical Review",
+    "url": "https://www.tandfonline.com/doi/abs/10.1207/s15326985ep4104_1",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6dd603de19150214",
     "citation": "Schwarzschild radius, Wikipedia. — the formula, the Sun and Earth values, the event horizon, and the coordinate-versus-true singularity.",
     "url": "https://en.wikipedia.org/wiki/Schwarzschild_radius",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6df015b3a2fde510",
+    "citation": "APA Dictionary of Psychology: gambler’s fallacy.",
+    "url": "https://dictionary.apa.org/gamblers-fallacy",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6e13290c74c45fc6",
@@ -1337,6 +1414,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-6f3993ff730fc657",
+    "citation": "Bilalić, McLeod & Gobet (2008). Inflexibility of experts—reality or myth? Quantifying the Einstellung effect in chess masters.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17418112/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-6f62a4305657a8b6",
     "citation": "Wikipedia's \"CNN effect\" article, defining the theory, dating its emergence to the 1990–91 Gulf War, and citing Baker's \"real-time mode\" and Robinson's two conditions — supports the definition, origin, and contested status.",
     "url": "https://en.wikipedia.org/wiki/CNN_effect",
@@ -1363,6 +1447,13 @@
     "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6f936bc594c86e12",
+    "citation": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=10589297",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6f950b5c446ff9ea",
@@ -1426,6 +1517,13 @@
     "url": "https://www.britannica.com/science/Kardashev-scale",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-6ff71802850b41b9",
+    "citation": "Border locking and the Cafe Wall illusion - Professor Richard Gregory on-line",
+    "url": "https://richardgregory.org/papers/cafe_wall/cafe-wall_all.htm",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-6ffc4d9e6a697038",

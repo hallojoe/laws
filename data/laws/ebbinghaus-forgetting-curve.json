@@ -3,12 +3,15 @@
   "slug": "ebbinghaus-forgetting-curve",
   "name": "The Ebbinghaus Forgetting Curve",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "time"
+  ],
   "statement": "Memory accessibility can decline over time, often more rapidly initially, with substantial variation by material and learning history.",
   "origin": {
     "year": 1885,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Murre and Dros replicated a savings-based forgetting curve; the fitted rate is specific to materials, method and participant, not a universal daily percentage."
   },
   "sourceIds": [
+    "src-c237c957b2b8088c",
     "src-93be165ebad3b924",
     "src-305c9f24be8dda2a",
     "src-dfc4aab51a0baf97",

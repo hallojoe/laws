@@ -6,12 +6,15 @@
     "Trichromatic color vision",
     "The Young-Helmholtz theory"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Typical daylight human color vision begins with three classes of cone photoreceptors with overlapping spectral sensitivities.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Physiological review documents three overlapping classes of cone sensitivities in typical photopic vision. Rods, color-vision variation and opponent processing are additional considerations."
   },
   "sourceIds": [
+    "src-846fbe123ddd0dd7",
     "src-c83b0dc21e4128e4",
     "src-cfd0821800d2334a"
   ],

@@ -6,12 +6,15 @@
     "Visual afterimage",
     "Negative afterimage"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "A visual sensation can persist briefly after a stimulus is removed because of adaptation and subsequent visual processing.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The phenomenon is defined by a persisting visual impression after stimulus offset. Positive and negative afterimages have different time courses and mechanisms."
   },
   "sourceIds": [
+    "src-1780938a612589fe",
     "src-c0b89e8029c55bde",
     "src-698eacdae6e5591c"
   ],

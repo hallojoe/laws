@@ -4,12 +4,15 @@
   "name": "The Zeigarnik Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
-  "statement": "Incomplete or interrupted activities can sometimes remain more cognitively accessible than completed activities.",
+  "themes": [
+    "attention",
+    "procrastination"
+  ],
+  "statement": "An unfinished or interrupted task may remain mentally accessible in some circumstances; a reliable general recall advantage over completed tasks has not been established.",
   "origin": {
     "year": 1927,
     "yearPrecision": "reported",
@@ -22,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The recent quantitative review distinguishes memory for incomplete work from tendency to resume it; the two effects are not interchangeable. The recall advantage is not a dependable universal effect."
   },
   "sourceIds": [
+    "src-a3e95a54b5eddc2a",
     "src-39561fc8a6ba995e",
-    "src-82de44e8d4dca61e",
-    "src-a3e95a54b5eddc2a"
+    "src-82de44e8d4dca61e"
   ],
   "externalLinks": [
     {
@@ -69,7 +73,8 @@
   ],
   "limitations": [
     "Interrupted tasks are not always remembered better; replication and experimental details matter.",
-    "The effect is not a universal explanation of rumination or evidence that leaving tasks unfinished improves work."
+    "The effect is not a universal explanation of rumination or evidence that leaving tasks unfinished improves work.",
+    "The recent quantitative review distinguishes memory for incomplete work from tendency to resume it; the two effects are not interchangeable. The recall advantage is not a dependable universal effect."
   ],
   "applications": [
     "Use explicit task records and clear stopping points rather than deliberately creating unresolved work."

@@ -7,11 +7,14 @@
     "Being in the zone"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "motivation"
+  ],
   "statement": "Flow describes episodes of absorbed, rewarding engagement in an activity, often involving manageable challenges and clear feedback.",
   "origin": {
     "year": 1975,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A scoping review finds extensive flow research but diverse definitions and measures; subjective absorption does not guarantee objective performance or a single optimal challenge-to-skill ratio."
   },
   "sourceIds": [
+    "src-c843a0bbadeaa811",
     "src-53c90f0f9789fa51",
     "src-6affa481b2a9d29f"
   ],

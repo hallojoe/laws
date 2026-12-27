@@ -7,11 +7,14 @@
     "The harmful-expectation effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "expectations",
+    "measurement"
+  ],
   "statement": "Negative expectations and contextual cues can contribute to unpleasant experiences or reported adverse outcomes without excluding other causes.",
   "origin": {
     "year": 1961,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Systematic review synthesizes adverse expectancy effects across health outcomes; effects vary by intervention and context. Symptoms can have other causes, and this is not guidance to ignore medical risks."
   },
   "sourceIds": [
+    "src-f658b5098ceef633",
     "src-bc0ff7adab12d13b",
     "src-4d05294fe34cf319"
   ],

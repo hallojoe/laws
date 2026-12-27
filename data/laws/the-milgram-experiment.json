@@ -7,11 +7,14 @@
     "The obedience experiments"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "power",
+    "accountability"
+  ],
   "statement": "Milgram's historical obedience studies investigated how authority and situational pressures influence behavior under conflict.",
   "origin": {
     "year": 1961,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "The original obedience report documents behavior under a specified laboratory authority procedure. Variants, demand characteristics and ethical concerns limit broader claims about obedience."
   },
   "sourceIds": [
+    "src-b6cc239b716a9caf",
     "src-6aef0dcf2e8a1a81",
     "src-f10273cef4195398"
   ],

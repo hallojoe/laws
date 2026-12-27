@@ -39,7 +39,7 @@
     "citation": "Waterfall Illusion, The Illusions Index (University of Glasgow). — the motion aftereffect, its mechanism, and the paradoxical motion-without-displacement percept.",
     "url": "https://www.illusionsindex.org/i/waterfall-illusion",
     "type": "secondary",
-    "reviewStatus": "imported"
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f07ddf8d141a0cd7",
@@ -126,6 +126,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f1350f8b3fb5a11d",
+    "citation": "The bystander-effect: a meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21534650/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f14bcc2eca4dd530",
     "citation": "Illusion of control, Wikipedia. — Langer’s definition, the skill-cues mechanism, the lottery-ticket experiment, and the craps and trader examples.",
     "url": "https://en.wikipedia.org/wiki/Illusion_of_control",
@@ -201,6 +208,13 @@
     "url": "https://en.wikipedia.org/wiki/Titius%E2%80%93Bode_law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-f1b3b1d42a78dbf3",
+    "citation": "7.2 Infancy and Childhood: Exploring and Learning",
+    "url": "https://opentextbc.ca/introductiontopsychology/chapter/6-2-infancy-and-childhood-exploring-and-learning/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f1f0204e6e0ded6c",
@@ -441,6 +455,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f4628988e5fb9f48",
+    "citation": "Deutsch (1991). The Tritone Paradox: An Influence of Language on Music Perception.",
+    "url": "https://deutsch.ucsd.edu/pdf/MP-1991_8_335-347.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f47b56bc0af3fac6",
     "citation": "Anthropic principle: Forms of the anthropic principle, Encyclopaedia Britannica. — the WAP/SAP distinction and Dicke's earlier reasoning.",
     "url": "https://www.britannica.com/science/anthropic-principle/Forms-of-the-anthropic-principle",
@@ -602,6 +623,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f658b5098ceef633",
+    "citation": "The nocebo effect across health outcomes: A systematic review and meta-analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37843534/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f66a034c80aad93e",
     "citation": "Federal Reserve Bank of San Francisco, \"Finding a Soft Landing along the Beveridge Curve\" (2022). — the 2022 US unemployment/vacancy data and policy use of the curve.",
     "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/08/finding-soft-landing-along-beveridge-curve/",
@@ -614,6 +642,13 @@
     "url": "https://en.wikipedia.org/wiki/Circle_of_fifths",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-f695afd1a4113df8",
+    "citation": "Mechanisms underlying simultaneous brightness contrast: Early and innate",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0042698920300730",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-f6ba7244db20a4ba",
@@ -875,6 +910,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f986b23b002607fd",
+    "citation": "The Elaboration Likelihood Model of Persuasion",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0065260108602142",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f9bfee7767385b8c",
     "citation": "Robinson, P. (1999). The CNN effect: can the news media drive foreign policy? Review of International Studies. Conditional media–policy interaction.",
     "url": "https://www.cambridge.org/core/journals/review-of-international-studies/article/abs/cnn-effect-can-the-news-media-drive-foreign-policy/82861CF3D16F66F2BB51A8591E6470EF",
@@ -984,6 +1026,13 @@
     "citation": "University of Florida IFAS Extension. Publication FS281. Oil heating, smoke point and composition.",
     "url": "https://ask.ifas.ufl.edu/publication/FS281",
     "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-fb5bb0f8e082c3c7",
+    "citation": "Garcia & Koelling (1966). Relation of Cue to Consequence in Avoidance Learning.",
+    "url": "https://link.springer.com/content/pdf/10.3758/BF03342209.pdf#page=1",
+    "type": "primary",
     "reviewStatus": "draft"
   },
   {
@@ -1139,6 +1188,13 @@
     "url": "https://en.wikipedia.org/wiki/Anfinsen%27s_dogma",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-fdb7244fbe8e83d2",
+    "citation": "Robinson, Keltner, Ward & Ross (1995). Actual Versus Assumed Differences in Construal: Naive Realism in Intergroup Perception and Conflict.",
+    "url": "https://greatergood.berkeley.edu/dacherkeltner/docs/robinson.naive.realism.jpsp.1995.pdf#page=1",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-fdbd9aa51028c25f",

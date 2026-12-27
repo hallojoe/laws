@@ -7,11 +7,14 @@
     "Visual capture of sound"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "The perceived location of a sound can shift toward a plausible visual source when auditory and visual locations differ.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Research review describes visual capture of auditory location and multisensory recalibration; the degree depends on relative cue reliability and assumptions about common origin."
   },
   "sourceIds": [
+    "src-1a6af5cbe7b9275d",
     "src-45784fabd12fcf91",
     "src-4c368fdc47778dc6"
   ],

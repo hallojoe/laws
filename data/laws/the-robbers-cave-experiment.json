@@ -7,11 +7,14 @@
     "Sherif's summer-camp experiment"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "conflict",
+    "group-decisions"
+  ],
   "statement": "Sherif's historical field study examined how competition and shared goals could affect intergroup relationships.",
   "origin": {
     "year": 1954,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Sherif's historical field work documents competition and cooperative superordinate goals in a particular selected setting. It does not establish that all intergroup conflict can be resolved by a common task."
   },
   "sourceIds": [
+    "src-88265ec620b77e43",
     "src-072242b3ab059899",
     "src-734646a212a5ba40"
   ],

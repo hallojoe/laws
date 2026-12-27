@@ -7,12 +7,15 @@
     "The golden hammer",
     "The law of the hammer"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "problem-solving",
+    "critical-thinking"
+  ],
   "statement": "Familiar tools and frameworks can become overused when they are treated as the default answer to unrelated problems.",
   "origin": {
     "year": 1964,
@@ -26,11 +29,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "professional-observation",
+    "status": "unverified",
+    "legacyClassification": "Heuristic",
+    "notes": "The hammer metaphor describes tool-driven problem framing; institutional guidance uses it as a practical warning. It is not a quantified law of cognition, and exact attribution remains historical."
   },
   "sourceIds": [
+    "src-3311e71b1d32a213",
     "src-499352f06aa1de3e",
     "src-acda917a9e6d4e88"
   ],

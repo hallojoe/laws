@@ -353,8 +353,8 @@
     "id": "rel-1219c14d52982cbf",
     "from": "law-1202",
     "to": "law-240",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-semmelweis-reflex",
@@ -362,7 +362,11 @@
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-242ae5ac0b2629a9",
+      "src-d66498063e4e49d2"
+    ],
+    "rationale": "The historical metaphor concerns resistance to unwelcome evidence. Confirmation bias is a separately studied pattern of evidence processing that may help explain some examples; the metaphor is not a causal mechanism."
   },
   {
     "id": "rel-126307fde3cecce3",
@@ -413,16 +417,25 @@
     "id": "rel-130a644301450d4d",
     "from": "law-822",
     "to": "law-825",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "complementary-colors",
         "toSlug": "simultaneous-contrast",
         "kind": "consequence"
+      },
+      {
+        "fromSlug": "simultaneous-contrast",
+        "toSlug": "complementary-colors",
+        "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-f695afd1a4113df8",
+      "src-69c6e07c4483707a"
+    ],
+    "rationale": "Juxtaposed color contexts can alter perceived hue and brightness; complementary colors are defined relative to a color representation. Contrasting percepts need not be precise complementary pairs."
   },
   {
     "id": "rel-1314135f6dae0801",
@@ -463,16 +476,25 @@
     "id": "rel-134399f296d68224",
     "from": "law-877",
     "to": "law-880",
-    "type": "legacy_consequence",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "attachment-theory",
         "toSlug": "the-strange-situation",
         "kind": "consequence"
+      },
+      {
+        "fromSlug": "the-strange-situation",
+        "toSlug": "attachment-theory",
+        "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-7859923555f4749f",
+      "src-56dbedc30295685b"
+    ],
+    "rationale": "The Strange Situation is an observational procedure used to investigate attachment behavior; attachment theory supplies interpretation. The procedure is not a consequence or experimental proof of the full theory."
   },
   {
     "id": "rel-13618a1d5411ae2b",
@@ -707,21 +729,6 @@
         "fromSlug": "the-division-of-labor",
         "toSlug": "anomie",
         "kind": "consequence"
-      }
-    ],
-    "sourceIds": []
-  },
-  {
-    "id": "rel-1557e80cf6b7c802",
-    "from": "law-880",
-    "to": "law-877",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
-    "legacyEdges": [
-      {
-        "fromSlug": "the-strange-situation",
-        "toSlug": "attachment-theory",
-        "kind": "cause"
       }
     ],
     "sourceIds": []

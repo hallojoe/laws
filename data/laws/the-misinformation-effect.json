@@ -4,11 +4,14 @@
   "name": "The Misinformation Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "media-literacy"
+  ],
   "statement": "Information encountered after an event can influence later reports of what was originally experienced.",
   "origin": {
     "year": 1974,
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Loftus's review documents post-event information effects on memory reports. Susceptibility varies with source monitoring, timing and conditions; confidence is not independently verified accuracy."
   },
   "sourceIds": [
+    "src-d55a9a86d2f7a1f2",
     "src-9fd6c944c77e7072",
     "src-79793331e41b1063"
   ],

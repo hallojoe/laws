@@ -6,12 +6,15 @@
     "Perceptual blindness",
     "The invisible gorilla effect"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "An unexpected visible object can go unnoticed when attention is occupied by a different task.",
   "origin": {
     "year": 1998,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Simons and Chabris demonstrate missed unexpected objects in a divided-attention task. Detection depends on task demands and target properties."
   },
   "sourceIds": [
+    "src-366fbffa492fe3b4",
     "src-0ac773d8a41c385e",
     "src-16259938009a48ba"
   ],

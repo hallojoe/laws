@@ -4,11 +4,14 @@
   "name": "The Serial Position Effect",
   "aliases": [],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "attention"
+  ],
   "statement": "Recall of a list can vary with item position, often favoring early and late items under particular testing conditions.",
   "origin": {
     "year": 1962,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Murdock's free-recall study describes item-position effects; immediate and delayed testing, list structure and rehearsal can alter primacy and recency."
   },
   "sourceIds": [
+    "src-d406bed57b79ffd4",
     "src-124bc55787606f15",
     "src-dbeb0b5f558a7711",
     "src-654efa5813901da2"

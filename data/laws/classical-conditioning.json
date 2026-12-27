@@ -6,12 +6,15 @@
     "Pavlovian conditioning",
     "Respondent conditioning"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "expectations"
+  ],
   "statement": "A cue can acquire a learned response when it reliably predicts another meaningful event.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Conditioning research distinguishes predictive relationships from mere temporal pairing; cue competition, prior experience and context affect acquisition."
   },
   "sourceIds": [
+    "src-eddf0198d0623b07",
     "src-94fa9956e47ee6c4",
     "src-cf0a6902af609b1c"
   ],

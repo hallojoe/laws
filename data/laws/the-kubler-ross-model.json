@@ -3,12 +3,15 @@
   "slug": "the-kubler-ross-model",
   "name": "The Kübler-Ross Model",
   "aliases": [],
-  "type": "mental-model",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "personal-growth"
+  ],
   "statement": "Kübler-Ross described five responses to impending death; grief does not follow a universal sequence of stages.",
   "origin": {
     "year": 1969,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "theoretical-model",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "Critical grief literature rejects prescribing a linear five-stage sequence to bereaved people. The original framework concerned responses to impending death, not universal grief trajectories."
   },
   "sourceIds": [
+    "src-c879b993f4bb1321",
     "src-f345510cc01abc72",
     "src-e78f2dc81f6e0b4a",
     "src-4f18b54543fc57cb"
@@ -69,7 +74,8 @@
   ],
   "limitations": [
     "The model is not a timeline, treatment plan or diagnostic checklist.",
-    "Ordinary variation in grief should not be pathologized when it does not match the model."
+    "Ordinary variation in grief should not be pathologized when it does not match the model.",
+    "Critical grief literature rejects prescribing a linear five-stage sequence to bereaved people. The original framework concerned responses to impending death, not universal grief trajectories."
   ],
   "applications": [
     "Discuss the model as historical language while respecting individual experiences and preferences."

@@ -7,11 +7,14 @@
     "The colour-word interference effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Naming an attribute can be slower or more error-prone when a competing automatic response conflicts with it.",
   "origin": {
     "year": 1935,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "MacLeod's integrative review covers many decades of interference research. Magnitude depends on task, practice, stimulus and response modality."
   },
   "sourceIds": [
+    "src-7a4aecf4b86a2e70",
     "src-eb48065cb7b8c51a",
     "src-4e5b818cb186434e"
   ],

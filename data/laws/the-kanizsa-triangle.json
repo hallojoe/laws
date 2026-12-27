@@ -6,12 +6,15 @@
     "Illusory contours",
     "Subjective contours"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Arranged partial shapes can evoke the appearance of a solid triangle whose edges are not physically drawn.",
   "origin": {
     "year": 1955,
@@ -25,13 +28,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "The figure demonstrates visual completion and illusory contours without drawn boundaries. Geometry and contrast affect the percept; the visual is a demonstration, not a mechanism test."
   },
   "sourceIds": [
-    "src-d87cfd5e7741d4dc",
-    "src-668df581203c8ccf"
+    "src-668df581203c8ccf",
+    "src-d87cfd5e7741d4dc"
   ],
   "externalLinks": [
     {

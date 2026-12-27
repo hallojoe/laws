@@ -6,11 +6,14 @@
     "Distributed practice"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "time"
+  ],
   "statement": "Distributing learning across separate sessions often improves later retention compared with equal practice concentrated into one session.",
   "origin": {
     "year": 1885,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Quantitative synthesis supports spaced practice for retention across studied verbal learning tasks; intervals should match retention goals rather than a universal scheduling formula."
   },
   "sourceIds": [
+    "src-177924d80ebda4eb",
     "src-339226f5cb1b2277",
     "src-1027fe1073a9582a",
     "src-862ced29ac19a983",

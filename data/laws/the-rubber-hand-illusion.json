@@ -6,12 +6,15 @@
     "Body ownership illusion",
     "Botvinick-Cohen illusion"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Coherent visual and tactile information can influence a person's report of ownership over an object resembling a body part.",
   "origin": {
     "year": 1998,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Empirical",
+    "notes": "Demand-characteristic research challenges interpretations of subjective ownership reports. The observable response and competing explanations must be distinguished; multisensory integration does not settle every mechanism."
   },
   "sourceIds": [
+    "src-5607cfa171c60642",
     "src-bf9f9a2289b3517c",
     "src-7b97467f00efa195"
   ],
@@ -66,7 +71,8 @@
   ],
   "limitations": [
     "Subjective ownership and other measures such as perceived position may dissociate.",
-    "The effect varies substantially, and demand characteristics may influence reports; no induction procedure is provided."
+    "The effect varies substantially, and demand characteristics may influence reports; no induction procedure is provided.",
+    "Demand-characteristic research challenges interpretations of subjective ownership reports. The observable response and competing explanations must be distinguished; multisensory integration does not settle every mechanism."
   ],
   "applications": [
     "Use multisensory coherence as one consideration when evaluating accessible virtual interfaces."

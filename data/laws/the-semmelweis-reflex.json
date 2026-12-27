@@ -3,13 +3,16 @@
   "slug": "the-semmelweis-reflex",
   "name": "The Semmelweis Reflex",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
-  "statement": "New evidence can be rejected when it conflicts with established beliefs or institutional practices, especially if evaluation is not open to revision.",
+  "themes": [
+    "organizational-change",
+    "critical-thinking"
+  ],
+  "statement": "The Semmelweis reflex is a historical metaphor for rejection of new evidence that challenges established beliefs or institutional practices, not a measured reflex.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "type": "professional-observation",
+    "status": "unverified",
+    "legacyClassification": "Heuristic",
+    "notes": "The historical source documents rejection of Semmelweis's work and usage of the label. This illustrates institutional resistance, not a validated distinct psychological reflex or permission to ignore contrary evidence."
   },
   "sourceIds": [
+    "src-242ae5ac0b2629a9",
     "src-3e7dcc10411130de",
     "src-e650e9356ad93e6f"
   ],
@@ -68,7 +73,8 @@
   ],
   "limitations": [
     "Historical circumstances are more complicated than a single resistance mechanism.",
-    "Novel proposals need appropriate evidence; skepticism is not itself proof of bias."
+    "Novel proposals need appropriate evidence; skepticism is not itself proof of bias.",
+    "The historical source documents rejection of Semmelweis's work and usage of the label. This illustrates institutional resistance, not a validated distinct psychological reflex or permission to ignore contrary evidence."
   ],
   "applications": [
     "Establish transparent, revisable evidence standards for both established and new claims."

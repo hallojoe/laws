@@ -7,11 +7,14 @@
     "Bobo doll studies"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "human-behavior"
+  ],
   "statement": "Bandura's historical studies showed that children's observed models can influence their subsequent behavior in experimental settings.",
   "origin": {
     "year": 1961,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Bandura and colleagues studied observed modeling and behavior in a particular experimental environment. It does not show that watching any aggressive act inevitably produces real-life violence."
   },
   "sourceIds": [
+    "src-4680d762a329c28a",
     "src-2dcd8b3047e5cb32",
     "src-315b3c3e37c7d918"
   ],

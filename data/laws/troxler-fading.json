@@ -6,12 +6,15 @@
     "The Troxler effect",
     "Peripheral fading"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "effect",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "measurement"
+  ],
   "statement": "Under particular stable viewing conditions, a low-contrast peripheral stimulus can become less noticeable over time.",
   "origin": {
     "year": 1804,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "established",
+    "legacyClassification": "Empirical",
+    "notes": "Fixation research explains fading of stable peripheral stimuli and the role of small eye movements in maintaining visibility. The demonstration depends on contrast and viewing stability."
   },
   "sourceIds": [
+    "src-7febb11e4a43ea10",
     "src-ed5575a60d12d580",
     "src-44cedf9c771d9902"
   ],

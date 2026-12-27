@@ -6,12 +6,15 @@
     "Bukimi no tani",
     "The valley of eeriness"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "expectations"
+  ],
   "statement": "For some humanlike representations, increasing human resemblance can coincide with reduced comfort or affinity before highly convincing realism.",
   "origin": {
     "year": 1970,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "A review finds stronger support for perceptual mismatch than a universal curve relating realism to affinity. Stimulus type, motion and evaluation measure affect results."
   },
   "sourceIds": [
+    "src-afe3ff0dd80b2452",
     "src-a2a4411056f03bda",
     "src-6045e69008eb3282"
   ],

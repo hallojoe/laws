@@ -6,13 +6,16 @@
     "Opponent process",
     "Hering's theory of colour vision"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
-  "statement": "Opponent processes describe how contrasting pathways or responses can interact to shape perception or affect over time.",
+  "themes": [
+    "attention",
+    "measurement"
+  ],
+  "statement": "In color vision, pathways combine opposing cone signals. The separate affective opponent-process theory proposes that contrasting emotional responses can evolve over time.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,11 +28,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Cone-opponent pathways are supported by physiological research. Affective opponent-process models are distinct theoretical applications and should not inherit the same empirical certainty."
   },
   "sourceIds": [
+    "src-846fbe123ddd0dd7",
+    "src-129c71850ee9a19a",
     "src-a77c2e7921804a3b",
     "src-863ca010ed04dc46"
   ],
@@ -71,7 +77,8 @@
   ],
   "limitations": [
     "The sensory and motivational theories concern different mechanisms and evidence.",
-    "Affective opponent-process models are simplified and do not predict every emotional sequence."
+    "Affective opponent-process models are simplified and do not predict every emotional sequence.",
+    "Cone-opponent pathways are supported by physiological research. Affective opponent-process models are distinct theoretical applications and should not inherit the same empirical certainty."
   ],
   "applications": [
     "Specify which opponent-process theory and outcome a discussion concerns."

@@ -6,11 +6,14 @@
     "The Rosenthal effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "expectations",
+    "feedback"
+  ],
   "statement": "Other people's expectations can sometimes influence outcomes through differences in opportunity, interaction and feedback.",
   "origin": {
     "year": 1968,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Contested",
+    "notes": "Jussim and Harber's review finds teacher expectations can be self-fulfilling but usually modest, with accurate expectations also predicting outcomes."
   },
   "sourceIds": [
+    "src-3aff10af6a9719a0",
     "src-c26d7e632a7df6d9",
     "src-ad9bc07eb5b08288",
     "src-18cab77856d8d55e"

@@ -13,7 +13,8 @@
   "themes": [
     "procrastination",
     "time",
-    "risk"
+    "risk",
+    "project-management"
   ],
   "statement": "People may defer starting work until its deadline is close, consuming schedule contingency.",
   "summary": "Student syndrome is a critical-chain project management term describing the tendency to defer starting a task until a deadline approaches, thereby consuming available schedule contingency before the task's uncertainty is resolved. It overlaps with procrastination but emphasizes the effect on downstream commitments.",
@@ -30,9 +31,11 @@
   },
   "evidence": {
     "type": "professional-observation",
-    "status": "unreviewed"
+    "status": "unreviewed",
+    "notes": "Critical-chain project-management literature documents this term for delayed task starts; it does not establish a general probability of procrastination or a universal buffer policy."
   },
   "sourceIds": [
+    "src-715e4394af77e928",
     "src-ae70972f48cd7cf5"
   ],
   "externalLinks": [],

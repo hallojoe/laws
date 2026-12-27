@@ -3,12 +3,15 @@
   "slug": "dunning-kruger-effect",
   "name": "The Dunning–Kruger Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "feedback"
+  ],
   "statement": "People with lower task performance may overestimate their relative skill, but measured patterns have multiple explanations.",
   "origin": {
     "year": 1999,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "Regression toward the mean and mathematical coupling can produce the familiar calibration curve; the observed pattern alone cannot prove that low skill causes inaccurate self-awareness."
   },
   "sourceIds": [
+    "src-62e918e337145d68",
     "src-bc3aabe854b791ea",
     "src-b0474088e50ff076",
     "src-e17cc553c389c331",
@@ -71,7 +76,8 @@
   ],
   "limitations": [
     "The statistical pattern alone does not establish a metacognitive deficit.",
-    "It is not a label for people, intelligence or the shape of the popular confidence curve."
+    "It is not a label for people, intelligence or the shape of the popular confidence curve.",
+    "Regression toward the mean and mathematical coupling can produce the familiar calibration curve; the observed pattern alone cannot prove that low skill causes inaccurate self-awareness."
   ],
   "applications": [
     "Use independent assessments and feedback to study calibration at the task level."

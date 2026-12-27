@@ -3,13 +3,16 @@
   "slug": "the-backfire-effect",
   "name": "The Backfire Effect",
   "aliases": [],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
-  "statement": "A factual correction can occasionally increase belief in a misconception, but general backfire is not well supported.",
+  "themes": [
+    "media-literacy",
+    "critical-thinking"
+  ],
+  "statement": "An occasional correction can increase belief in a misconception, but research does not support a general tendency for factual corrections to backfire.",
   "origin": {
     "year": 2010,
     "yearPrecision": "reported",
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "Wood and Porter found corrections usually moved beliefs toward facts rather than backfiring. An occasional reversal is not a reason to withhold accurate information."
   },
   "sourceIds": [
+    "src-98a48108d66f99a2",
     "src-7ec2345b59152bf1",
     "src-dce6c634088c6b7e",
     "src-0b729a7bcb54d1ed",
@@ -65,7 +70,8 @@
   ],
   "limitations": [
     "Backfire is not the same as continued influence of misinformation or incomplete attitude change.",
-    "Generalizing rare effects can discourage beneficial corrections; empirical estimates vary."
+    "Generalizing rare effects can discourage beneficial corrections; empirical estimates vary.",
+    "Wood and Porter found corrections usually moved beliefs toward facts rather than backfiring. An occasional reversal is not a reason to withhold accurate information."
   ],
   "applications": [
     "Provide accurate, clearly sourced corrections and assess factual understanding independently."

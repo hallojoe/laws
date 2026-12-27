@@ -4,11 +4,14 @@
   "name": "Stevens' Power Law",
   "aliases": [],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "measurement",
+    "attention"
+  ],
   "statement": "Perceived magnitude can be modeled as a power of physical stimulus magnitude over specified experimental ranges.",
   "origin": {
     "year": 1957,
@@ -22,15 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The power function is a fitted relation in psychophysics, not a mathematical identity of sensation. Its exponent depends on modality and scaling procedure."
   },
   "sourceIds": [
+    "src-3234d1b9a7c4e403",
     "src-f635985b7b92f839",
     "src-fe82e7c8a58fe85a",
-    "src-04cde1b8c234d67a",
-    "src-3234d1b9a7c4e403"
+    "src-04cde1b8c234d67a"
   ],
   "externalLinks": [
     {

@@ -3,12 +3,15 @@
   "slug": "functional-fixedness",
   "name": "Functional Fixedness",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "problem-solving",
+    "critical-thinking"
+  ],
   "statement": "Familiar object functions can obscure alternative uses when solving a novel problem.",
   "origin": {
     "year": 1935,
@@ -22,11 +25,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Adamson's repeat experiments found prior use of objects could hinder alternative uses. Familiar functional knowledge can also facilitate solving ordinary tasks."
   },
   "sourceIds": [
+    "src-79c557c2fb8e7577",
     "src-ae93a2e621f4ffc0",
     "src-18ccb7ef859ce5d1"
   ],

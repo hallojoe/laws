@@ -7,11 +7,14 @@
     "Negativity dominance"
   ],
   "type": "bias",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "decision-making"
+  ],
   "statement": "Negative information may receive more attention or have greater influence than comparable positive information in some contexts.",
   "origin": {
     "year": 2001,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "The broad review reports negative information can outweigh positive information across studied settings; no single negative-to-positive ratio applies across tasks or individuals."
   },
   "sourceIds": [
+    "src-d8b723b7c1359761",
     "src-9ba49597e104ca3d",
     "src-6d44fe241eefffca"
   ],

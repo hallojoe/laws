@@ -7,11 +7,14 @@
     "Mischel's delay-of-gratification study"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "learning"
+  ],
   "statement": "Children's delay-of-gratification performance reflects both individual processes and circumstances; it does not determine future success.",
   "origin": {
     "year": null,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "mixed",
+    "legacyClassification": "Contested",
+    "notes": "The conceptual replication attenuated long-term associations after accounting for family and early-life characteristics. The task is not a predictive destiny or a pure measure of willpower."
   },
   "sourceIds": [
+    "src-32b41d494616a30b",
     "src-bc39f61c788ca08e",
     "src-ba0f0c3a2d3e94b8",
     "src-3ce42e408a1b18f5"
@@ -67,7 +72,8 @@
   ],
   "limitations": [
     "Correlations do not show that increasing waiting causes later achievement.",
-    "A single trial is not a measure of a child's character, worth or future prospects."
+    "A single trial is not a measure of a child's character, worth or future prospects.",
+    "The conceptual replication attenuated long-term associations after accounting for family and early-life characteristics. The task is not a predictive destiny or a pure measure of willpower."
   ],
   "applications": [
     "Use the research to teach confounding and context rather than label individual children."

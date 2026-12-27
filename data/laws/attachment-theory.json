@@ -6,12 +6,15 @@
     "Bowlby's attachment theory",
     "Theory of attachment"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "expectations"
+  ],
   "statement": "Early and ongoing caregiver relationships can shape expectations about safety, closeness and support; development remains open to change.",
   "origin": {
     "year": null,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "theoretical-model",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Longitudinal synthesis finds some stability in attachment from infancy onward, not immutable categories. Relationship contexts and measurement methods matter."
   },
   "sourceIds": [
+    "src-7859923555f4749f",
     "src-a211cd3b6e531a8d",
     "src-8b8e37c9a770e647"
   ],

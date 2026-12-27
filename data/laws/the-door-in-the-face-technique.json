@@ -6,12 +6,15 @@
     "Door in the face",
     "The DITF technique"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "communication",
+    "decision-making"
+  ],
   "statement": "A declined request may affect responses to a subsequent smaller request, but the sequential effect is variable.",
   "origin": {
     "year": 1975,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A meta-analysis supports conditional compliance changes after a rejected request; effect depends on request structure and circumstances, not a guarantee or obligation."
   },
   "sourceIds": [
+    "src-d3bc54adabf3f7c5",
     "src-d461df0221fdf698",
     "src-650c6e9c5e8fd042"
   ],

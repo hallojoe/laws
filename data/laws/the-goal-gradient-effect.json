@@ -7,11 +7,14 @@
     "The nearer-the-goal effect"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "motivation",
+    "feedback"
+  ],
   "statement": "Effort or engagement sometimes changes as a person approaches a perceived goal, often increasing near completion.",
   "origin": {
     "year": 1932,
@@ -25,11 +28,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Goal-gradient studies demonstrate changes in purchase behavior as reward thresholds approach. Perceived progress, reward structure and alternative goals influence the effect."
   },
   "sourceIds": [
+    "src-144cdf5df4779c14",
     "src-b50f875bff892031",
     "src-6fd7a612d75d6108"
   ],

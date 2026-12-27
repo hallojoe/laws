@@ -7,11 +7,14 @@
     "The beauty-usability bias"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "human-behavior",
+    "measurement"
+  ],
   "statement": "An attractive interface may be perceived as easier to use even when objective usability is unchanged or differs.",
   "origin": {
     "year": 1995,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Kurosu and Kashimura distinguish apparent from inherent usability. Perceived attractiveness is not a substitute for observed task success, accessibility or error rates."
   },
   "sourceIds": [
+    "src-eb291798e14f2853",
     "src-6bb5e50096b4c3f2",
     "src-09311a18fdc04f06"
   ],

@@ -3,25 +3,44 @@
   "slug": "belief-perseverance",
   "name": "Belief Perseverance",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "critical-thinking",
+    "feedback"
+  ],
   "statement": "Beliefs may persist after the evidence that originally supported them is discredited.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
-    "attributionStatus": "unknown",
-    "contributors": []
+    "attributionStatus": "reported",
+    "contributors": [
+      {
+        "personId": "person-a66b9f23242aa8aa",
+        "role": "studied-by"
+      },
+      {
+        "personId": "person-860172f4e3bb871a",
+        "role": "studied-by"
+      },
+      {
+        "personId": "person-b8013b9aa6af48f1",
+        "role": "studied-by"
+      }
+    ],
+    "notes": "1975 identifies the debriefing experiments, not necessarily the earliest use of the expression."
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Ross, Lepper and Hubbard's debriefing experiments found persistence after false performance feedback was withdrawn; explaining the process reduced persistence. Do not equate every stable belief with bias."
   },
   "sourceIds": [
+    "src-c21792f48f6e697f",
     "src-1a2adec64c39cb18",
     "src-519e8872a898788c"
   ],

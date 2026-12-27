@@ -5,12 +5,15 @@
   "aliases": [
     "Anchoring bias"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "measurement"
+  ],
   "statement": "An initially encountered number or estimate can influence subsequent judgments even when its relevance is limited.",
   "origin": {
     "year": 1974,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A quantitative synthesis of legal-decision studies finds anchoring effects in that setting; effect sizes and applicability vary with anchor relevance, expertise and procedure."
   },
   "sourceIds": [
+    "src-e417cdd459481b41",
     "src-5a663636d459ff5c",
     "src-44c2d0ebc9542285"
   ],

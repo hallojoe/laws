@@ -4,12 +4,15 @@
   "name": "The Actor-Observer Bias",
   "aliases": [],
   "type": "bias",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
-  "statement": "Actors and observers may emphasize different explanations for a behavior, although the classic general asymmetry is not consistently supported.",
+  "themes": [
+    "critical-thinking",
+    "conflict"
+  ],
+  "statement": "Differences between actors’ and observers’ explanations of behavior depend on context and the type of explanation; the classic general person-versus-situation asymmetry is not consistently supported.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -17,11 +20,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Contested"
+    "type": "empirical-research",
+    "status": "disputed",
+    "legacyClassification": "Contested",
+    "notes": "Malle's meta-analysis did not find the broad actor–observer asymmetry traditionally taught; differences depend on what and how explanations are coded."
   },
   "sourceIds": [
+    "src-e1d35bad090820c0",
     "src-05d2e657fb1ce609",
     "src-74e1e1e08f38210a",
     "src-fdfca98adf48cb4d"
@@ -64,7 +69,8 @@
   ],
   "limitations": [
     "Meta-analytic evidence does not support a simple overall actor-observer rule.",
-    "People sometimes explain their own failures dispositionally and others' behavior situationally."
+    "People sometimes explain their own failures dispositionally and others' behavior situationally.",
+    "Malle's meta-analysis did not find the broad actor–observer asymmetry traditionally taught; differences depend on what and how explanations are coded."
   ],
   "applications": [
     "Gather relevant circumstances and use symmetric explanatory standards."

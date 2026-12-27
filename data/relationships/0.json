@@ -68,16 +68,25 @@
     "id": "rel-00e9ac23f92cf0f5",
     "from": "law-771",
     "to": "law-778",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "consonance-and-dissonance",
         "toSlug": "the-critical-band",
         "kind": "cause"
+      },
+      {
+        "fromSlug": "the-critical-band",
+        "toSlug": "consonance-and-dissonance",
+        "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-a172b663429e94bd",
+      "src-3eb9f5b17819178b"
+    ],
+    "rationale": "Auditory filtering can contribute to interactions between nearby components such as roughness. Consonance also depends on harmonic structure, listening experience and context; critical bands are not a complete explanation."
   },
   {
     "id": "rel-012902a56603d3b3",
@@ -664,16 +673,25 @@
     "id": "rel-06d2d36984d04ec7",
     "from": "law-835",
     "to": "law-836",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "the-little-albert-experiment",
         "toSlug": "classical-conditioning",
         "kind": "cause"
+      },
+      {
+        "fromSlug": "classical-conditioning",
+        "toSlug": "the-little-albert-experiment",
+        "kind": "consequence"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-ef97b9475ae3c083",
+      "src-eddf0198d0623b07"
+    ],
+    "rationale": "Watson and Rayner attempted to demonstrate acquired fear through a conditioning procedure. The limited historical study neither causes nor establishes the general learning principle."
   },
   {
     "id": "rel-07240b56261879d0",

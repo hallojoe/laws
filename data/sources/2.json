@@ -210,6 +210,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-2247911374dd030f",
+    "citation": "Google effects on memory: cognitive consequences of having information at our fingertips.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21764755/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-2256218b40eb41a9",
     "citation": "Wikipedia's biography of Augustus Matthiessen (1831–1870), confirming he studied the electrical conductivity of metals and alloys, the basis of the rule — supports the attribution.",
     "url": "https://en.wikipedia.org/wiki/Augustus_Matthiessen",
@@ -353,6 +360,13 @@
     "id": "src-242786f44c7567ad",
     "citation": "NASA/JPL. Mission Planning and Guidance, Chapter 7: Orbital Mechanics. Ideal transfer relations.",
     "url": "https://spsweb.fltops.jpl.nasa.gov/portaldataops/mpg/MPG_Docs/MPG%20Book/Release/Chapter7-OrbitalMechanics.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-242ae5ac0b2629a9",
+    "citation": "Wilkinson (2021). Epidemics: wash your hands! ... and the cursed Semmelweis reflex. British Journal of Psychiatry 218(5), 242.",
+    "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/epidemics-wash-your-hands-the-asylum-delivery-and-violent-death-of-professor-ignaz-philipp-semmelweis-and-the-cursed-semmelweis-reflex-psychiatry-in-history/83073D7952BA9B51C3E79C3577B23DC9",
     "type": "secondary",
     "reviewStatus": "draft"
   },
@@ -581,6 +595,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-27b25599610ffcef",
+    "citation": "A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28263645/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-27bcd3d5e18e9c37",
     "citation": "Scarcity (social psychology), Wikipedia. — the higher value placed on scarce things, Cialdini's principle, the scarcity heuristic and reactance and loss-aversion mechanisms, marketing tactics, and the Worchel, Lee, and Adewole 1975 cookie experiment.",
     "url": "https://en.wikipedia.org/wiki/Scarcity_(social_psychology)",
@@ -593,6 +614,13 @@
     "url": "https://plato.stanford.edu/entries/fallacies/",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-27c0f74c3b9680ec",
+    "citation": "Ryan & Deci (2000). Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being.",
+    "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-27fb679720dc4187",

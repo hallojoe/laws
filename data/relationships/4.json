@@ -352,18 +352,27 @@
   },
   {
     "id": "rel-43974dd0a67dac5e",
-    "from": "law-844",
-    "to": "law-837",
-    "type": "legacy_cause",
-    "reviewStatus": "imported",
+    "from": "law-837",
+    "to": "law-844",
+    "type": "related_to",
+    "reviewStatus": "draft",
     "legacyEdges": [
+      {
+        "fromSlug": "operant-conditioning",
+        "toSlug": "the-skinner-box",
+        "kind": "consequence"
+      },
       {
         "fromSlug": "the-skinner-box",
         "toSlug": "operant-conditioning",
         "kind": "cause"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-b8a8a9b2df955edf",
+      "src-763835029007637d"
+    ],
+    "rationale": "An operant chamber is an apparatus designed to study behavior under controlled consequences. The experimental apparatus and learning process are different kinds of entity."
   },
   {
     "id": "rel-43c6311289709384",

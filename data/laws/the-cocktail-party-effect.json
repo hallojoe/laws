@@ -7,11 +7,14 @@
     "Selective auditory attention"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "attention",
+    "communication"
+  ],
   "statement": "Listeners can selectively attend to one auditory stream amid competing sounds, while other salient information may still attract attention.",
   "origin": {
     "year": 1953,
@@ -20,11 +23,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "Cherry's speech-listening experiments investigate selection among simultaneous auditory streams; separation depends on acoustics, attention and the listener."
   },
   "sourceIds": [
+    "src-64e449de41f37bb0",
     "src-0cd581fc7ae36642",
     "src-ae98b0c5108bcdf7"
   ],

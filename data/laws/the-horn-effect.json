@@ -7,12 +7,15 @@
     "The reverse halo effect",
     "The devil effect"
   ],
-  "type": "effect",
-  "typeStatus": "inferred",
+  "type": "bias",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "decision-making",
+    "measurement"
+  ],
   "statement": "A negative initial impression can lower judgments of unrelated qualities without independent supporting evidence.",
   "origin": {
     "year": 1920,
@@ -21,11 +24,13 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
+    "type": "empirical-research",
     "status": "unreviewed",
-    "legacyClassification": "Heuristic"
+    "legacyClassification": "Heuristic",
+    "notes": "Negative impression spillover is the negative counterpart of the broader halo phenomenon; the cited definition is not independent validation of a separate named horn-effect mechanism."
   },
   "sourceIds": [
+    "src-61f31ec258ce0bca",
     "src-81bdedd5fa2e722b",
     "src-2f0d19fe1104ac00"
   ],

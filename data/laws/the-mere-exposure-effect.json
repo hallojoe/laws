@@ -6,11 +6,14 @@
     "The familiarity principle"
   ],
   "type": "effect",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "psychology"
   ],
-  "themes": [],
+  "themes": [
+    "learning",
+    "human-behavior"
+  ],
   "statement": "Repeated exposure to a stimulus can increase positive evaluation in some conditions, although familiarity is not always preferred.",
   "origin": {
     "year": 1968,
@@ -24,11 +27,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
-    "legacyClassification": "Empirical"
+    "type": "empirical-research",
+    "status": "supported",
+    "legacyClassification": "Empirical",
+    "notes": "A quantitative synthesis supports a nonuniform relationship between exposure and liking, moderated by recognition, familiarity and study conditions."
   },
   "sourceIds": [
+    "src-27b25599610ffcef",
     "src-b4d170596b28a1bb",
     "src-d057b6b3be498e51",
     "src-fce5b0e1a2beeb4f"
