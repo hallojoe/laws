@@ -5,13 +5,13 @@
   "aliases": [
     "Chargaff's parity rules"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "law",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "In DNA, adenine equals thymine and guanine equals cytosine.",
+  "statement": "In ordinary double-stranded DNA, the total amount of adenine equals thymine and guanine equals cytosine; base composition can vary among organisms.",
   "origin": {
     "year": 1950,
     "yearPrecision": "reported",
@@ -24,14 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-945564d7e90d5115",
     "src-70daccb266a41918",
-    "src-57cb68f3a34f9db5"
+    "src-57cb68f3a34f9db5",
+    "src-d826e3e9d7493398",
+    "src-46b3ee50e5f7393e"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/chargaffs-rules/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Chargaff's measurements revealed regularities in DNA composition that helped motivate complementary pairing. Equality is a property of the two-stranded molecule as a whole; the proportion of G plus C need not be equal to the proportion of A plus T.",
+  "mechanism": [
+    "Complementary base pairing associates A with T and G with C in canonical double-stranded DNA.",
+    "Every base on one strand has a complementary partner on the other, producing aggregate equality regardless of sequence order."
+  ],
+  "examples": [
+    {
+      "title": "Composition calculation",
+      "description": "A double-stranded DNA sample with 40% G+C has 20% G, 20% C, 30% A and 30% T under canonical pairing."
+    },
+    {
+      "title": "Sequence distinction",
+      "description": "One DNA strand can contain more A than T; its complementary strand compensates so the combined two-stranded composition still satisfies Chargaff's equality."
+    }
+  ],
+  "limitations": [
+    "Single-stranded genomes and noncanonical or modified bases need not satisfy the simple composition symmetry.",
+    "The rules give counts, not nucleotide order, gene content or biological function."
+  ],
+  "applications": [
+    "Check expected base composition and distinguish strand-specific data from double-stranded totals."
+  ],
+  "questions": [
+    "Can two different DNA molecules have identical base percentages but very different sequences?"
+  ],
+  "formula": {
+    "notation": "A=T; G=C; A+T+G+C=1",
+    "description": "Fractional canonical base composition across complete double-stranded DNA."
+  },
+  "visualizationId": "biology-chargaffs-rules"
 }

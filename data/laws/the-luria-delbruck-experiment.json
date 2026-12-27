@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Wild swings in how many resistant bacteria appeared proved that mutations arise at random, before any selection.",
+  "statement": "The Luria–Delbrück fluctuation experiment supported the conclusion that inherited variants can arise before a selective challenge, rather than being uniformly induced by that challenge.",
   "origin": {
     "year": 1943,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-luria-delbruck-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The experiment compared variations across independent populations. If heritable changes occur at different earlier times, their descendants can make outcomes highly variable; a simple induced-only explanation predicts a different distribution under its assumptions.",
+  "mechanism": [
+    "Mutations can arise without being directed toward the future selective advantage they may confer.",
+    "An earlier inherited variant can produce a larger descendant lineage than a later variant, producing overdispersed outcomes in independent populations."
+  ],
+  "examples": [
+    {
+      "title": "Abstract fluctuation",
+      "description": "Suppose five hypothetical symbolic populations have variant counts 0, 0, 1, 2 and 17: their mean is 4 but the large fluctuation illustrates how unequal lineage histories can dominate a count distribution."
+    },
+    {
+      "title": "Model comparison",
+      "description": "A similar mean with counts 3, 5, 4, 4 and 4 has far less dispersion; comparing full distributions rather than means can discriminate model assumptions."
+    }
+  ],
+  "limitations": [
+    "Not all mutation processes are independent of environment or physiology; the finding does not deny stress effects on mutation rates.",
+    "The examples are arbitrary symbolic counts, not data, mutation-rate estimates or instructions for selecting resistant organisms or conducting microbial experiments."
+  ],
+  "applications": [
+    "Understand why replicate distributions, rather than mean outcomes alone, can distinguish timing hypotheses."
+  ],
+  "questions": [
+    "Why can an earlier rare change create a much larger observed count than several late changes?"
+  ],
+  "formula": {
+    "notation": "Var(X)=Σ(x_i−x̄)²/n",
+    "description": "Descriptive population variance of illustrative synthetic counts; not a biological fluctuation-test estimator."
+  },
+  "visualizationId": "biology-the-luria-delbruck-experiment"
 }

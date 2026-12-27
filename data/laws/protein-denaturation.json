@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Heat, acid, or whisking unravels a protein's folded shape while leaving its chain intact.",
+  "statement": "Denaturation disrupts a protein's native conformational organization and often its function, typically without cleaving the peptide backbone in the denaturation process itself.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8119a49601ca8074",
-    "src-2b0d2ed8bae19a8a"
+    "src-2b0d2ed8bae19a8a",
+    "src-a9e0203e9a902d00"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/protein-denaturation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Folded proteins depend on interactions among residues and solvent, including hydrogen bonding, electrostatic forces, hydrophobic effects and sometimes disulfide linkage. Environmental perturbations can shift the conformational ensemble toward unfolded, altered or aggregated states.",
+  "mechanism": [
+    "Disrupting stabilizing interactions changes the relative free energies and accessibility of folded and unfolded conformations.",
+    "Unfolded proteins can expose previously buried residues, promoting altered interactions and sometimes aggregation."
+  ],
+  "examples": [
+    {
+      "title": "Egg proteins",
+      "description": "The change in appearance of an egg during heating reflects altered protein structures and aggregation, rather than the formation of a wholly new amino acid sequence."
+    },
+    {
+      "title": "Reversible unfolding",
+      "description": "A suitable purified protein can regain its structure and activity after a reversible chemical perturbation is removed, whereas other proteins aggregate irreversibly."
+    }
+  ],
+  "limitations": [
+    "Some perturbations cause chemical modification or backbone cleavage as well as unfolding; not every loss of activity is denaturation.",
+    "Reversibility depends on conditions, protein identity, kinetic traps and interacting molecules; there is no universal threshold."
+  ],
+  "applications": [
+    "Interpret structural changes, solubility and enzyme activity separately in biochemical studies."
+  ],
+  "questions": [
+    "What distinguishes loss of a tertiary structure from destruction of the primary amino acid sequence?"
+  ],
+  "visualizationId": "biology-protein-denaturation"
 }

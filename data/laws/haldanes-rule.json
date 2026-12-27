@@ -3,13 +3,13 @@
   "slug": "haldanes-rule",
   "name": "Haldane's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "When one sex of a hybrid fails, it is the one with mismatched sex chromosomes.",
+  "statement": "When one sex of first-generation hybrids between animal species is absent, rare or sterile, it is often the heterogametic sex.",
   "origin": {
     "year": 1922,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/haldanes-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Haldane's rule links hybrid incompatibilities with sex chromosome systems. In XY taxa the heterogametic sex is typically male; in ZW taxa it is typically female. The rule summarizes a repeated evolutionary pattern and does not specify one universal genetic cause.",
+  "mechanism": [
+    "Recessive incompatibilities on a sex chromosome may be expressed when only one copy is present.",
+    "Rapid evolution of sex-linked genes and reproductive traits can interact with divergent autosomal backgrounds."
+  ],
+  "examples": [
+    {
+      "title": "XY example",
+      "description": "In many Drosophila species crosses, hybrid males are sterile while hybrid females can remain fertile, a pattern consistent with Haldane's rule."
+    },
+    {
+      "title": "ZW example",
+      "description": "In birds, females are typically ZW; reduced viability or fertility of hybrid females rather than males can be consistent with the same rule."
+    }
+  ],
+  "limitations": [
+    "Not all species crosses or sex chromosome systems fit the generalization; sterility and inviability have different causes.",
+    "The rule is about hybrid outcomes, not the general health or evolutionary superiority of either sex."
+  ],
+  "applications": [
+    "Analyze sex-specific reproductive isolation in the context of chromosome systems and phylogeny."
+  ],
+  "questions": [
+    "Why does the expected affected sex change between XY and ZW systems?"
+  ],
+  "visualizationId": "biology-haldanes-rule"
 }

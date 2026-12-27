@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Each gene works by directing the making of one specific enzyme.",
+  "statement": "Beadle and Tatum's historical one-gene–one-enzyme hypothesis linked individual genes to specific biochemical functions; it has been refined rather than accepted literally.",
   "origin": {
     "year": 1941,
     "yearPrecision": "reported",
@@ -24,13 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1b59d96984bd2917",
-    "src-6c8dfb5721b48f85"
+    "src-6c8dfb5721b48f85",
+    "src-a9e0203e9a902d00",
+    "src-cd71d97766f930b1"
   ],
   "externalLinks": [
     {
@@ -50,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-one-gene-one-enzyme-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Their work helped establish that genetic differences can disrupt particular steps in metabolism. Modern molecular biology recognizes genes encoding polypeptides or functional RNAs, alternative splicing, multiple subunits, regulation and complex many-to-many genotype–phenotype relationships.",
+  "mechanism": [
+    "A genetic variant can alter abundance or function of a molecule involved in a particular biochemical reaction.",
+    "Pathways consist of connected components, so disruption of one step can affect downstream products and phenotype."
+  ],
+  "examples": [
+    {
+      "title": "Historical pathway concept",
+      "description": "A defect affecting a single catalytic step may prevent formation of a downstream product while earlier steps remain possible, providing a clue to gene function."
+    },
+    {
+      "title": "Modern contrast",
+      "description": "A protein complex may contain multiple subunits encoded by distinct genes, while one gene can yield multiple transcripts and polypeptide isoforms."
+    }
+  ],
+  "limitations": [
+    "Not every gene encodes an enzyme or even a protein; enzymes can contain several gene products, and RNA can be catalytic.",
+    "A pathway phenotype alone may not establish a unique genetic cause because regulation and other steps can produce similar effects."
+  ],
+  "applications": [
+    "Use pathway reasoning to connect genes, gene products and phenotypes without assuming a one-to-one mapping."
+  ],
+  "questions": [
+    "Why is one gene–one polypeptide itself an incomplete general rule?"
+  ],
+  "visualizationId": "biology-the-one-gene-one-enzyme-hypothesis"
 }

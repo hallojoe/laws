@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Normal human cells can divide only about fifty times before they stop for good.",
+  "statement": "Many normal human somatic cell strains have finite proliferative capacity in culture before entering replicative senescence; the number of population doublings is variable.",
   "origin": {
     "year": 1961,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-fabc92be469817f8",
-    "src-b2862da9c0ec32ab"
+    "src-b2862da9c0ec32ab",
+    "src-ff1a54621f07f7de"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hayflick-limit/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hayflick and Moorhead's observations challenged an earlier assumption that normal cells could divide indefinitely in culture. Replicative senescence is a sustained arrest of proliferation associated with multiple molecular mechanisms, including telomere-dependent and stress-related processes.",
+  "mechanism": [
+    "Telomere shortening and DNA-damage responses can contribute to proliferation arrest in many cell types.",
+    "Cell state, telomerase regulation, stress and culture history can alter replicative capacity and senescence pathways."
+  ],
+  "examples": [
+    {
+      "title": "Population doubling",
+      "description": "A hypothetical starting population increasing from 1,000 to 8,000 cells without loss has undergone three population doublings; the measure is not a count for every individual cell."
+    },
+    {
+      "title": "Different proliferative states",
+      "description": "Certain stem-cell populations and many cancer cell lineages can maintain proliferation differently from normal cultured fibroblasts, illustrating variation in the limit."
+    }
+  ],
+  "limitations": [
+    "The frequently cited roughly 50 doublings is a historical approximate observation, not a universal counter or human lifespan clock.",
+    "Senescence involves more than telomere length; this entry is not an estimate of personal aging or treatment recommendations."
+  ],
+  "applications": [
+    "Differentiate population doublings, individual divisions and cell-state transitions in research."
+  ],
+  "questions": [
+    "Why does a finite division capacity of one cultured cell type not determine an organism's lifespan?"
+  ],
+  "formula": {
+    "notation": "PD=log₂(N_final/N_initial)",
+    "description": "Net population doublings, not a measurement of every cell's division count."
+  },
+  "visualizationId": "biology-the-hayflick-limit"
 }

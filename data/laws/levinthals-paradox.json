@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "A protein could not find its correctly folded native state by randomly sampling all possible conformations within any realistic biological timescale.",
+  "statement": "If protein folding required unguided random enumeration of every possible conformation, astronomically many candidates would make observed folding times implausible.",
   "origin": {
     "year": 1969,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-8c76221dc19bf717",
-    "src-08e6ba43dae777d9"
+    "src-08e6ba43dae777d9",
+    "src-0e922b8bab15ad9c"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/levinthals-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Levinthal's paradox highlights why conformational search is not an exhaustive independent trial of all structures. Real proteins move through biased energy landscapes and locally constrained pathways; many conformations are correlated or inaccessible.",
+  "mechanism": [
+    "The number of possible coarse-grained conformations can grow exponentially with the number of degrees of freedom.",
+    "Energetic and kinetic constraints restrict accessible paths, favoring folding routes without requiring examination of every state."
+  ],
+  "examples": [
+    {
+      "title": "Toy count",
+      "description": "If 30 independent units each had 3 conformational states, the model would have 3³⁰≈2.06×10¹⁴ possible combinations."
+    },
+    {
+      "title": "Larger count",
+      "description": "Increasing the toy chain to 100 units gives 3¹⁰⁰≈5.15×10⁴⁷ combinations, illustrating exponential growth rather than a measured folding time."
+    }
+  ],
+  "limitations": [
+    "Actual residue states are not independent discrete choices and many conformations are energetically inaccessible.",
+    "A folding funnel is a conceptual model; proteins vary in pathways, intermediates, chaperone dependence and folding kinetics."
+  ],
+  "applications": [
+    "Explain why folding algorithms and molecular processes exploit structure rather than brute-force enumeration."
+  ],
+  "questions": [
+    "Why would local energy preferences matter more than the total size of the theoretical conformational space?"
+  ],
+  "formula": {
+    "notation": "Ω=k^n",
+    "description": "Toy count with n independent units and k states each; not an actual protein conformational count."
+  },
+  "visualizationId": "biology-levinthals-paradox"
 }

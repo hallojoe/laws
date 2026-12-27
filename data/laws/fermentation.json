@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Microbes eat sugars without air and leave behind alcohol, acids, and gas that preserve and flavour food.",
+  "statement": "Fermentation is a metabolic process in which organic molecules are metabolized and internally derived electron acceptors regenerate redox cofactors, commonly enabling ATP production without respiratory electron transport.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fermentation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Many microbes and some tissues use fermentation to maintain glycolytic metabolism when respiratory conditions or pathways differ. Products such as lactate, ethanol and carbon dioxide depend on the organism and pathway; fermented foods involve broader ecological and biochemical processes.",
+  "mechanism": [
+    "Glycolysis yields ATP by substrate-level phosphorylation and reduces NAD⁺ to NADH.",
+    "Fermentative product formation regenerates NAD⁺ so glycolysis can continue; product identities vary across pathways."
+  ],
+  "examples": [
+    {
+      "title": "Yeast metabolism",
+      "description": "Alcoholic fermentation can convert carbohydrate-derived intermediates into ethanol and carbon dioxide while regenerating the oxidized cofactor NAD⁺."
+    },
+    {
+      "title": "Lactic fermentation",
+      "description": "Lactate-forming pathways regenerate NAD⁺ with lactate as a product, illustrating a different redox solution from alcoholic fermentation."
+    }
+  ],
+  "limitations": [
+    "Fermentation is not identical to all anaerobic metabolism; anaerobic respiration uses external electron acceptors and respiratory chains.",
+    "Fermentation or sensory changes alone do not establish food safety; real systems involve mixed microbes and validated controls."
+  ],
+  "applications": [
+    "Interpret metabolic carbon, energy and redox balances without treating food fermentation as a safety procedure."
+  ],
+  "questions": [
+    "Why does a fermenting cell need to regenerate NAD⁺ even though glycolysis has already yielded ATP?"
+  ],
+  "formula": {
+    "notation": "Glucose → 2 lactate (net glycolytic ATP = 2)",
+    "description": "Idealized homolactic pathway accounting per glucose, not a food-production or culture protocol."
+  },
+  "visualizationId": "biology-fermentation"
 }

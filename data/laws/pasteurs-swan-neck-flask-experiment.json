@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Broth in a curved-neck flask stayed sterile as long as dust could not reach it, disproving spontaneous generation.",
+  "statement": "Pasteur's historical observations showed that airborne contamination, rather than routine spontaneous generation, accounted for microbial growth in the tested prepared broths.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/pasteurs-swan-neck-flask-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The experiment used a vessel design that allowed contact with air while limiting the entry of particles carrying microorganisms. The contrast addressed a historical claim that living microbes arose routinely from nonliving nutrient matter under ordinary conditions.",
+  "mechanism": [
+    "Airborne particles can carry microorganisms that reach suitable environments.",
+    "Separating contact with air from contact with airborne material allows competing explanations to predict contrasting results."
+  ],
+  "examples": [
+    {
+      "title": "Air versus particles",
+      "description": "In Pasteur's historical observations, the broth protected from particulate contamination could remain free of visible microbial growth despite contact with air."
+    },
+    {
+      "title": "Contrasting observation",
+      "description": "When protection from airborne material was lost, microbial growth could appear, consistent with contamination rather than air itself creating life."
+    }
+  ],
+  "limitations": [
+    "The result concerns historical microbial growth under the studied conditions, not every possible origin of life.",
+    "Historical outcomes are not instructions to culture microorganisms or establish sterility; modern testing requires appropriate laboratory controls."
+  ],
+  "applications": [
+    "Explain experimental controls and distinguish spontaneous-generation claims from origin-of-life research."
+  ],
+  "questions": [
+    "Why did allowing air while excluding particles address an important objection to earlier experiments?"
+  ],
+  "visualizationId": "biology-pasteurs-swan-neck-flask-experiment"
 }

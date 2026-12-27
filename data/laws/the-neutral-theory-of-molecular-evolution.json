@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Most molecular evolution is the random drift of changes that neither help nor harm.",
+  "statement": "Kimura's neutral theory proposes that many molecular substitutions arise through random fixation of effectively neutral variants rather than positive selection.",
   "origin": {
     "year": 1968,
     "yearPrecision": "reported",
@@ -22,14 +22,17 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-d8b52485547c5a23",
     "src-635ca95f8e563985",
-    "src-c2dd6942787edb8c"
+    "src-c2dd6942787edb8c",
+    "src-7a71ab5f57a8369e",
+    "src-38c080a362de9332",
+    "src-83916d44f027a2d4"
   ],
   "externalLinks": [
     {
@@ -49,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-neutral-theory-of-molecular-evolution/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The neutral theory provides a baseline for interpreting DNA and protein sequence variation. It does not deny adaptive evolution or purifying selection; the nearly neutral extension considers weak selection interacting with effective population size.",
+  "mechanism": [
+    "Neutral mutations enter a population and can be lost or fixed by genetic drift.",
+    "In the ideal neutral model, the number of new neutral variants per generation and their fixation probability cancel population size in the expected long-term substitution rate."
+  ],
+  "examples": [
+    {
+      "title": "Neutral fixation",
+      "description": "For a single neutral copy in a diploid ideal population of N=50, fixation probability is 1/100; most copies disappear through drift."
+    },
+    {
+      "title": "Expected substitutions",
+      "description": "If 100 copies each have neutral mutation probability μ per generation, expected new copies are 100μ and multiplying by fixation probability 1/100 yields expected rate μ."
+    }
+  ],
+  "limitations": [
+    "The fraction of molecular changes that are neutral or nearly neutral is context-dependent and empirically debated.",
+    "Linked selection, demography, biased mutation and functional constraints influence variation; neutrality cannot be inferred merely from lack of visible phenotype."
+  ],
+  "applications": [
+    "Construct neutral baselines for sequence evolution and compare observed variation with alternative models."
+  ],
+  "questions": [
+    "Why can fixation probability decrease as population size grows while the ideal neutral substitution rate remains unchanged?"
+  ],
+  "formula": {
+    "notation": "P_fix=1/(2N); k=(2Nμ)P_fix=μ",
+    "description": "Single neutral copy in an ideal diploid population and long-run neutral substitution rate."
+  },
+  "visualizationId": "biology-the-neutral-theory-of-molecular-evolution"
 }

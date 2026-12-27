@@ -259,6 +259,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-74aec6c08fceba88",
+    "citation": "Nature Education. Social Parasitism in Ants. Strict and loose versions of Emery's rule.",
+    "url": "https://www.nature.com/scitable/knowledge/library/social-parasitism-in-ants-13256421/",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-74e1e1e08f38210a",
     "citation": "Bertram F. Malle (2006), \"The Actor-Observer Asymmetry in Attribution: A (Surprising) Meta-Analysis\" — supports the finding that the asymmetry is far weaker and more conditional than long assumed.",
     "url": "https://research.clps.brown.edu/SocCogSci/Publications/Pubs/Malle_(2006)_ActObs_meta.pdf",
@@ -672,6 +679,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-7a71ab5f57a8369e",
+    "citation": "OpenStax (Rice University). Biology 2e, §19.1 Population Evolution. Allele frequencies and Hardy–Weinberg equilibrium.",
+    "url": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-7a7376ca0bd06838",
     "citation": "Wikipedia's account of the Von Thünen model, its 1826 origin, and the concentric-ring structure of agricultural land use — supports the origin, mechanism, and ring examples.",
     "url": "https://en.wikipedia.org/wiki/Von_Th%C3%BCnen_model",
@@ -1034,6 +1048,13 @@
     "url": "https://en.wikipedia.org/wiki/Hick%27s_law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-7f309255bdcb73ce",
+    "citation": "The Handicap Principle: how an erroneous hypothesis became a scientific principle (2020). Biological Reviews 95, 267–290. Critical review of the original formulation and signaling theory.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7004190/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-7f3fc5795d8a6bdf",

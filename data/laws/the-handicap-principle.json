@@ -3,13 +3,13 @@
   "slug": "the-handicap-principle",
   "name": "The Handicap Principle",
   "aliases": [],
-  "type": "principle",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "A signal is believable only when it is costly enough that a cheat could not afford it.",
+  "statement": "Some evolutionary signaling models can maintain honesty when the net benefit of exaggeration differs among senders, but Zahavi's original claim that honesty requires wasteful handicaps is disputed.",
   "origin": {
     "year": 1975,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "disputed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-2dfb12da3514c060",
-    "src-cfab6af4c767685e"
+    "src-cfab6af4c767685e",
+    "src-7f309255bdcb73ce"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-handicap-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The handicap proposal attempted to explain why conspicuous signals can be reliable. Modern signaling theory separates production cost, differential costs of false signaling, shared interests, physical constraints and equilibria; costly signaling is one possible explanation, not a universal principle.",
+  "mechanism": [
+    "If exaggerating a signal yields less net benefit for low-quality senders than high-quality senders, separating equilibria may be possible.",
+    "Honesty can also arise through index signals tied to underlying ability, aligned interests or receiver verification without large equilibrium costs."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative payoff",
+      "description": "If exaggeration gives benefit 3 to both types but costs 5 for one and 1 for the other, the net payoffs are −2 and +2, which can discourage one type from exaggerating."
+    },
+    {
+      "title": "Constraint-based signal",
+      "description": "Some signal features may reliably reflect the sender's morphology because their physical production is constrained, even without an extravagant ongoing cost."
+    }
+  ],
+  "limitations": [
+    "The original handicap formulation is strongly criticized; demonstrations of costs do not establish that waste causes honesty.",
+    "Payoff models depend on information, receiver response, alternatives and fitness consequences; not a universal account of human signaling."
+  ],
+  "applications": [
+    "Compare alternative explanations for signal reliability using measured costs, benefits and constraints."
+  ],
+  "questions": [
+    "Can a signal be honest when producing it is inexpensive, and under what circumstances?"
+  ],
+  "formula": {
+    "notation": "Net payoff=B−C",
+    "description": "Illustrative incentive model for types of sender, not a complete signaling equilibrium."
+  },
+  "visualizationId": "biology-the-handicap-principle"
 }

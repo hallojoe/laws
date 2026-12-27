@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "An enzyme's rate rises with substrate, then levels off as the enzyme saturates.",
+  "statement": "For a simple enzyme reaction under initial-rate and steady-state assumptions, velocity approaches a limiting value as substrate concentration increases.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -24,14 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1bc920368b956130",
     "src-c615289f27d7e21d",
-    "src-082cca3a87278c2c"
+    "src-082cca3a87278c2c",
+    "src-a9e0203e9a902d00"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/michaelis-menten-kinetics/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Michaelis–Menten equation models enzyme saturation. The maximal rate Vmax depends on enzyme amount and catalytic turnover; Km is the substrate concentration giving half Vmax in the basic model, not necessarily a pure binding dissociation constant.",
+  "mechanism": [
+    "An enzyme binds substrate to form a catalytic complex, with occupancy increasing as substrate concentration rises.",
+    "At high substrate concentration the available catalytic capacity becomes limiting, so additional substrate has diminishing effects on initial rate."
+  ],
+  "examples": [
+    {
+      "title": "Half-maximal rate",
+      "description": "If Vmax=100 arbitrary rate units and Km=2 concentration units, substrate concentration 2 yields velocity 50."
+    },
+    {
+      "title": "Saturation comparison",
+      "description": "At substrate concentration 8 with the same parameters, velocity is 80 rather than 400, demonstrating diminishing marginal gains."
+    }
+  ],
+  "limitations": [
+    "Assumptions include initial-rate conditions, a simple reaction mechanism and quasi-steady-state complex concentration.",
+    "Cooperativity, inhibition, multiple substrates and depletion can invalidate the basic form; Km is not universally an affinity constant."
+  ],
+  "applications": [
+    "Fit and interpret initial-rate saturation data for an appropriate enzyme system."
+  ],
+  "questions": [
+    "Why does doubling substrate near saturation increase velocity by much less than twofold?"
+  ],
+  "formula": {
+    "notation": "v=Vmax[S]/(Km+[S])",
+    "description": "Basic initial-rate Michaelis–Menten model; Km has concentration units."
+  },
+  "visualizationId": "biology-michaelis-menten-kinetics"
 }

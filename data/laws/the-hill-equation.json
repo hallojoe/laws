@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Cooperative binding gives an S-shaped curve of how saturated a molecule is with its ligand.",
+  "statement": "The Hill equation is a phenomenological saturation relation that summarizes how apparent binding or response changes with ligand concentration and a fitted Hill coefficient.",
   "origin": {
     "year": 1910,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-d87597de21321c38",
-    "src-f7a3fc2c0bf5307a"
+    "src-f7a3fc2c0bf5307a",
+    "src-a9e0203e9a902d00"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hill-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Hill form generalizes a simple hyperbolic saturation curve. A coefficient greater than one can indicate a steeper concentration–response relation consistent with positive cooperativity in an appropriate model; it does not directly count binding sites.",
+  "mechanism": [
+    "Interactions among binding events can change how occupancy varies with ligand concentration.",
+    "A fitted Hill coefficient controls the steepness of the empirical curve near its half-maximal point."
+  ],
+  "examples": [
+    {
+      "title": "Noncooperative illustration",
+      "description": "For half-saturation concentration 2 and ligand concentration 4, n=1 yields fractional response 4/(2+4)=2/3."
+    },
+    {
+      "title": "Steeper response",
+      "description": "At the same concentrations with n=2, fractional response is 16/(4+16)=0.8, while both models give 0.5 at concentration 2."
+    }
+  ],
+  "limitations": [
+    "The Hill coefficient need not be an integer or equal the number of binding sites; alternative mechanisms can yield steep responses.",
+    "Hill fits may summarize data without identifying a molecular mechanism; this is not a pharmacological dosing model."
+  ],
+  "applications": [
+    "Compare saturation curves and distinguish apparent cooperativity from mechanistic binding stoichiometry."
+  ],
+  "questions": [
+    "Why does changing the Hill coefficient alter steepness but not the stipulated half-saturation concentration?"
+  ],
+  "formula": {
+    "notation": "θ=L^n/(K_half^n+L^n)",
+    "description": "Scaled Hill response with K_half concentration units and positive empirical coefficient n."
+  },
+  "visualizationId": "biology-the-hill-equation"
 }

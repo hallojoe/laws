@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Embryos of related animals start alike and diverge, resembling each other's embryos, never each other's adults.",
+  "statement": "Von Baer's developmental generalizations describe how broad features shared by related animals can appear before more specialized differences and reject literal recapitulation of adult ancestral forms.",
   "origin": {
     "year": 1828,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0f8d524ad9bf5754",
-    "src-9bdc6aa5b0eaa95f"
+    "src-9bdc6aa5b0eaa95f",
+    "src-583400a4e04afcce"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/von-baers-laws/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Von Baer's comparative embryology emphasized divergence from broadly shared developmental organization toward taxon-specific features. Modern evolutionary developmental biology recognizes varying conservation across stages, including differing early development, rather than a universal linear sequence.",
+  "mechanism": [
+    "Shared developmental mechanisms reflect common ancestry and constraints, allowing homologous structures to arise in related organisms.",
+    "Evolutionary changes in timing, regulation and patterning can generate specialized structures during development."
+  ],
+  "examples": [
+    {
+      "title": "Shared structures",
+      "description": "Developing vertebrates have homologous features such as a notochord or pharyngeal structures that contribute to diverse adult anatomies."
+    },
+    {
+      "title": "Different early stages",
+      "description": "Egg architecture and early cleavage patterns vary among related animals, demonstrating that the earliest stages are not uniformly the most alike."
+    }
+  ],
+  "limitations": [
+    "The historical generalizations are qualitative and contain exceptions; developmental similarity depends on stage and character.",
+    "Embryos do not reproduce the adult forms of other species, and overall similarity alone is not a sufficient phylogenetic analysis."
+  ],
+  "applications": [
+    "Compare developmental homology and divergence while distinguishing different stages and mechanisms."
+  ],
+  "questions": [
+    "Why might the most conserved developmental stage occur after some highly variable early stages?"
+  ],
+  "visualizationId": "biology-von-baers-laws"
 }

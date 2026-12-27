@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "An animal's metabolic rate scales as the three-quarter power of its body mass.",
+  "statement": "Across many animals, basal metabolic rate has been approximately described by a mass-scaling exponent near 3/4, though fitted exponents vary.",
   "origin": {
     "year": 1932,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5358daebe25d486d",
     "src-8a04188263113124",
-    "src-69c90fb3f2ae2105"
+    "src-69c90fb3f2ae2105",
+    "src-a860f1d77a847136"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kleibers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kleiber's law is an empirical allometric relationship, conventionally B=aMᵇ where b is often near 0.75. Larger animals can have higher total metabolic demands but lower mass-specific rates; the coefficient and slope depend on taxon, physiological state and measurement conditions.",
+  "mechanism": [
+    "Physiology and internal transport networks constrain metabolic supply and demand across sizes.",
+    "Allometric scaling can arise from multiple mechanisms, while body composition, temperature and activity modify measured rates."
+  ],
+  "examples": [
+    {
+      "title": "Mass scaling",
+      "description": "With a fixed coefficient and exponent 0.75, an animal 16 times as massive has 8 times the total model rate and half the mass-specific rate."
+    },
+    {
+      "title": "Comparison of exponents",
+      "description": "For a 16-fold mass increase, exponent 2/3 predicts about 6.35 times the rate rather than 8, illustrating sensitivity to the fitted exponent."
+    }
+  ],
+  "limitations": [
+    "Across species and within species, estimates vary; three quarters is not an exact universal physical constant.",
+    "The relationship does not determine individual energy needs, nutrition, treatment or activity recommendations."
+  ],
+  "applications": [
+    "Compare fitted allometric exponents across biological groups using consistent units and physiological conditions."
+  ],
+  "questions": [
+    "Why does total metabolic rate grow while the model rate per unit mass declines?"
+  ],
+  "formula": {
+    "notation": "B=aMᵇ; B/M=aM^(b−1)",
+    "description": "Empirical allometry with taxon- and condition-dependent parameters."
+  },
+  "visualizationId": "biology-kleibers-law"
 }

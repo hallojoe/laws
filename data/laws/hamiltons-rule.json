@@ -3,13 +3,13 @@
   "slug": "hamiltons-rule",
   "name": "Hamilton's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Help a relative when the benefit to them, weighted by kinship, outweighs the cost to you.",
+  "statement": "In an appropriate inclusive-fitness model, a heritable social behavior is favored when the relatedness-weighted reproductive benefit exceeds its reproductive cost.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hamiltons-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hamilton's rule expresses a way that selection can favor social behavior which reduces an actor's direct reproduction while increasing reproduction of genetically associated recipients. Costs, benefits and relatedness are defined for the relevant evolutionary model, not as moral judgments.",
+  "mechanism": [
+    "An allele influencing behavior may also occur in related social partners more often than in randomly sampled individuals.",
+    "A behavior's marginal effect on reproductive success combines direct costs and relatedness-weighted indirect effects."
+  ],
+  "examples": [
+    {
+      "title": "Sibling illustration",
+      "description": "Under a simple additive model, a benefit of 4 offspring-equivalents to a full sibling with r=0.5 and a cost of 1 gives rB−C=1, positive."
+    },
+    {
+      "title": "Lower benefit",
+      "description": "With the same r and cost but benefit of 1, the net term is −0.5; this version of the behavior is not favored by those stipulated terms."
+    }
+  ],
+  "limitations": [
+    "Relatedness is a population-genetic regression or association, not always a pedigree fraction.",
+    "Nonadditive effects, competition among kin, reproductive value and population structure require careful model definitions."
+  ],
+  "applications": [
+    "Analyze whether proposed social behaviors can increase inclusive fitness under specified conditions."
+  ],
+  "questions": [
+    "How could competition among the beneficiary's relatives change the net benefit of helping?"
+  ],
+  "formula": {
+    "notation": "rB−C>0",
+    "description": "Simple additive Hamilton condition for marginal reproductive benefit B, cost C and genetic relatedness r."
+  },
+  "visualizationId": "biology-hamiltons-rule"
 }

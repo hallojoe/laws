@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "What a species first learns to do, it may over generations be born able to do.",
+  "statement": "Phenotypic plasticity or learned behavior can alter selection pressures and thereby influence the subsequent evolution of heritable traits, without inheritance of an acquired behavior itself.",
   "origin": {
     "year": 1896,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-76bec046a39dc888",
     "src-2bcf856c6fd4e226",
-    "src-de2213596c987937"
+    "src-de2213596c987937",
+    "src-96d3ed95efe1c753"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-baldwin-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Baldwin effect links flexible behavior, survival and selection across generations. Learning can allow organisms to persist in new conditions, changing which inherited variants later reproduce successfully; evolution may favor improved learning, altered developmental responses or less costly alternatives.",
+  "mechanism": [
+    "Plastic responses change survival or reproductive outcomes in an environment and therefore the fitness landscape experienced by inherited variation.",
+    "Selection acting on genetic differences can modify reaction norms, learning capacity or trait expression over generations."
+  ],
+  "examples": [
+    {
+      "title": "Hypothetical foraging",
+      "description": "A population able to learn a novel food-handling behavior may survive in a changed habitat, permitting selection on inherited traits affecting learning speed or efficiency."
+    },
+    {
+      "title": "Cost comparison",
+      "description": "If a plastic response is costly but an inherited variant achieves a similar phenotype more cheaply, the variant may gain an advantage in a consistently changed environment."
+    }
+  ],
+  "limitations": [
+    "Learned behavior is not automatically encoded into DNA; genetic variation and selection must be demonstrated.",
+    "Plasticity can also shield variants from selection or favor ongoing flexibility rather than genetic assimilation."
+  ],
+  "applications": [
+    "Evaluate how behavioral flexibility influences evolutionary responses to new environments."
+  ],
+  "questions": [
+    "When might maintaining the ability to learn be more advantageous than evolving a fixed response?"
+  ],
+  "visualizationId": "biology-the-baldwin-effect"
 }

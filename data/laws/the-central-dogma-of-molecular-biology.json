@@ -6,13 +6,13 @@
     "The central dogma",
     "Crick's central dogma"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Sequence information can flow from nucleic acids into protein, but never back out of protein.",
+  "statement": "The central dogma excludes transfer of residue-by-residue sequence information from protein back into nucleic acid or another protein; DNA and RNA can exchange information through known nucleic-acid processes.",
   "origin": {
     "year": 1958,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-740e4081dc1faeff",
-    "src-c5f1797c273fc60a"
+    "src-c5f1797c273fc60a",
+    "src-46b3ee50e5f7393e",
+    "src-cd71d97766f930b1"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-central-dogma-of-molecular-biology/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Crick's central dogma concerns sequence-information transfer, not every kind of cellular influence. DNA replication, transcription, reverse transcription, RNA replication and translation describe different transfers, while protein-mediated regulation and conformational propagation do not constitute reverse translation.",
+  "mechanism": [
+    "Nucleic-acid polymerases use templates to synthesize complementary nucleic-acid sequences.",
+    "Ribosomes interpret RNA codons to determine amino-acid order, and proteins do not ordinarily serve as templates that specify a new nucleic-acid sequence residue by residue."
+  ],
+  "examples": [
+    {
+      "title": "Reverse transcription",
+      "description": "Some biological systems copy RNA sequence information into DNA; this does not violate Crick's central dogma because the transfer stays within nucleic acids."
+    },
+    {
+      "title": "Protein influence",
+      "description": "A transcription factor can regulate which genes are expressed without supplying a protein sequence as a template for a corresponding DNA sequence."
+    }
+  ],
+  "limitations": [
+    "Routine simplified DNA→RNA→protein diagrams omit reverse transcription and RNA replication.",
+    "Prions and epigenetic regulation can transmit conformational or regulatory states but are not examples of residue-by-residue reverse translation; avoid equating information in all senses."
+  ],
+  "applications": [
+    "Map information-transfer relationships and distinguish sequence templating from regulation."
+  ],
+  "questions": [
+    "Why is reverse transcription not a reversal of translation?"
+  ],
+  "visualizationId": "biology-the-central-dogma-of-molecular-biology"
 }

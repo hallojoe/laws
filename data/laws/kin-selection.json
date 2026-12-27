@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Helping a relative reproduce can spread your own genes, so evolution can favour altruism toward kin.",
+  "statement": "Kin selection is natural selection acting through effects of a heritable trait on reproduction of genetically related or otherwise genetically associated recipients.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -19,8 +19,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -45,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kin-selection/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Kin selection helps explain social behaviors that affect others' fitness. Helping close relatives can favor alleles shared through common ancestry, even when the actor's direct reproductive success declines, under the relevant costs, benefits and social structure.",
+  "mechanism": [
+    "Common ancestry or assortment can correlate the actor's genotype with those of recipients.",
+    "Effects on direct and indirect reproductive success jointly influence how variants spread."
+  ],
+  "examples": [
+    {
+      "title": "Cooperative breeding",
+      "description": "When a bird helps related nestlings survive, the indirect reproductive benefit may offset deferred personal breeding under certain ecological conditions."
+    },
+    {
+      "title": "Comparison of recipients",
+      "description": "In an illustrative comparison with benefit 3 and cost 1, r=0.5 gives a positive net term of 0.5, while r=0.1 gives −0.7."
+    }
+  ],
+  "limitations": [
+    "Kin recognition need not be conscious or precise; relatedness is not the same as emotional closeness.",
+    "Competition among relatives, demography and alternative direct benefits must be included; cooperation is not always explained by kin selection alone."
+  ],
+  "applications": [
+    "Compare hypotheses for social behavior using relatedness, reproductive effects and ecology."
+  ],
+  "questions": [
+    "Could selection favor a cooperative behavior between nonrelatives, and by what mechanism?"
+  ],
+  "formula": {
+    "notation": "rB−C",
+    "description": "Simple inclusive-fitness contribution under stipulated additive effects; relatedness defined relative to a population."
+  },
+  "visualizationId": "biology-kin-selection"
 }

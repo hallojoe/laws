@@ -364,6 +364,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-43f9ca327a17f8c9",
+    "citation": "Science History Institute Digital Collections. DNA X-ray diffraction image known as Photo 51, annotated by Rosalind Franklin and Aaron Klug. Historical attribution to Franklin and Gosling.",
+    "url": "https://digital.sciencehistory.org/works/skau3rn",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-43fc5d6f302904cd",
     "citation": "German tank problem, Wikipedia. — the serial-number estimation setup, the wartime origin using gearbox and other numbers, the minimum-variance unbiased estimator m plus m over k minus one, and the comparison of statistical (about 246 per month) versus intelligence (about 1,400) versus actual (245) figures.",
     "url": "https://en.wikipedia.org/wiki/German_tank_problem",
@@ -537,6 +544,13 @@
     "url": "https://en.wikipedia.org/wiki/Gauss%27s_law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-46b3ee50e5f7393e",
+    "citation": "NHGRI. History of Genomics. Historical context of Mendel, Avery and molecular structure research.",
+    "url": "https://www.genome.gov/sites/default/files/media/files/2021-05/2021-NHGRI-Brochure.pdf",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-46b4b80c92099be6",

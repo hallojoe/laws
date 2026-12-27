@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Gently heating milk kills its dangerous germs without boiling it or making it sterile.",
+  "statement": "Pasteurization is a validated treatment that reduces relevant harmful microorganisms in food or beverages; it is not equivalent to sterilization.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-387148ceaec9c660",
-    "src-c55ffbf901d3a60f"
+    "src-c55ffbf901d3a60f",
+    "src-294f082b12e922ca"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/pasteurization/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The central concept is controlled reduction of microbial hazards while preserving desirable product properties. Commercial processes are validated for the specific product and hazards, and subsequent contamination and storage conditions still matter.",
+  "mechanism": [
+    "A suitable validated physical treatment reduces viable target organisms by disrupting functions essential for their survival.",
+    "The product matrix and process uniformity influence microbial reduction, so quality and visible appearance do not demonstrate safety."
+  ],
+  "examples": [
+    {
+      "title": "Commercial milk",
+      "description": "Pasteurized milk has undergone a validated hazard-reduction process; it is not necessarily sterile and remains subject to handling requirements."
+    },
+    {
+      "title": "Product specificity",
+      "description": "A process validated for one beverage cannot automatically be applied to another with different composition, packaging or microbial hazards."
+    }
+  ],
+  "limitations": [
+    "Do not infer safety from a product being warm, appearing unchanged, or tasting normal.",
+    "This entry does not provide operational temperatures, durations, home-processing directions or preservation recommendations; use current authoritative food-safety guidance."
+  ],
+  "applications": [
+    "Distinguish validated microbial hazard reduction from sterilization and other food treatments."
+  ],
+  "questions": [
+    "Why must post-treatment contamination be considered even if the original treatment was effective?"
+  ],
+  "visualizationId": "biology-pasteurization"
 }

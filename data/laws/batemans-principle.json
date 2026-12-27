@@ -9,7 +9,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Males vary more in reproductive success than females, so males compete and females choose.",
+  "statement": "In many animal populations, reproductive success increases more steeply with mating success in one sex, often males; the relative slopes and variances are empirical quantities.",
   "origin": {
     "year": 1948,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-990e61bfbf717d91",
-    "src-a4e924e5260bf8a3"
+    "src-a4e924e5260bf8a3",
+    "src-b563ee7a0c5b4b23"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/batemans-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Bateman's framework distinguishes variation in mate number, variation in offspring number and the relationship between the two. It is a useful component of sexual selection theory, but it does not prescribe universal sex roles or establish how every species behaves.",
+  "mechanism": [
+    "When reproductive output is limited by access to mates, increased mating success can yield substantial additional offspring.",
+    "Investment in gametes, parental care, operational sex ratio and ecology can alter the relative returns to acquiring mates."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative slope",
+      "description": "If reproductive success rises by 3 offspring per additional mate in one group and by 0.5 in another, the first has the steeper illustrative Bateman gradient."
+    },
+    {
+      "title": "Sex-role variation",
+      "description": "In some pipefish, males brood embryos and females compete for available males; reproductive constraints can reverse familiar patterns of competition."
+    }
+  ],
+  "limitations": [
+    "Historical experiments had methodological difficulties and comparative results vary across species and environments.",
+    "A regression slope alone does not establish causality, selection intensity or individual behavior; avoid extrapolating animal averages to human social roles."
+  ],
+  "applications": [
+    "Use measured mating and reproductive success to compare alternative sexual-selection hypotheses."
+  ],
+  "questions": [
+    "Can a group have higher reproductive variance but a shallower mating-success gradient?"
+  ],
+  "formula": {
+    "notation": "β_B=Cov(m,w)/Var(m)",
+    "description": "Ordinary least-squares Bateman gradient for mating success m and reproductive success w; choice of scale and sampling matter."
+  },
+  "visualizationId": "biology-batemans-principle"
 }

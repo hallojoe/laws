@@ -6,13 +6,13 @@
     "Germ plasm theory",
     "The continuity of the germ line"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "Heredity flows from germ cells to the body, never from the body back to the germ cells.",
+  "statement": "The Weismann barrier describes the distinction between somatic cell lineages and hereditary germline transmission, especially in animals with segregated germlines.",
   "origin": {
     "year": 1892,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e94203e23779a1c0",
     "src-70f6f68a4a4764b0",
-    "src-cf15f690c2cca7a2"
+    "src-cf15f690c2cca7a2",
+    "src-96d3ed95efe1c753"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-weismann-barrier/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "August Weismann's framework challenged the idea that bodily changes are routinely encoded as inherited changes in offspring. Germ cells carry genetic information across generations; environmental, molecular and epigenetic effects can nevertheless influence germ cells without copying every acquired somatic trait.",
+  "mechanism": [
+    "Segregation of germline and somatic lineages constrains transmission of most mutations acquired only in somatic cells.",
+    "Nuclear and cytoplasmic inheritance from germ cells can be affected by regulatory states, maternal environments and other influences."
+  ],
+  "examples": [
+    {
+      "title": "Somatic change",
+      "description": "A genetic change confined to a mature skin-cell lineage is ordinarily not carried in the animal's germ cells and therefore does not automatically pass to offspring."
+    },
+    {
+      "title": "Qualified transmission",
+      "description": "Some transgenerational epigenetic effects involve germline-associated regulatory information, which is not the same as writing acquired adult structures back into DNA sequence."
+    }
+  ],
+  "limitations": [
+    "Germline segregation differs across animals and plants; somatic mutations can enter gametes in some life histories.",
+    "Epigenetic inheritance and maternal effects complicate simple formulations; the barrier is not an assertion that soma and germline never interact."
+  ],
+  "applications": [
+    "Separate somatic phenotype changes from mechanisms that can persist through reproductive lineages."
+  ],
+  "questions": [
+    "Why does an environmental influence on offspring not necessarily imply inheritance of an acquired somatic mutation?"
+  ],
+  "visualizationId": "biology-the-weismann-barrier"
 }

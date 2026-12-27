@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Traits pass to offspring as discrete factors that separate and recombine by simple rules.",
+  "statement": "Alleles at a simple diploid locus segregate during gamete formation; distinct unlinked loci assort independently under standard Mendelian assumptions.",
   "origin": {
     "year": 1866,
     "yearPrecision": "reported",
@@ -25,14 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b7bf58fdae7bc19f",
     "src-56fa0f349b024aea",
-    "src-84bc57664892e38c"
+    "src-84bc57664892e38c",
+    "src-38c080a362de9332",
+    "src-46b3ee50e5f7393e"
   ],
   "externalLinks": [
     {
@@ -52,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mendelian-inheritance/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mendelian inheritance explains how discrete genetic factors pass between generations. Dominance affects how genotype maps to phenotype but does not itself change segregation; independent assortment holds for unlinked loci or effectively independent transmission.",
+  "mechanism": [
+    "Meiosis separates homologous chromosome copies, so gametes ordinarily carry one allele of a diploid autosomal locus.",
+    "Random union of gametes combines alleles; chromosome linkage and recombination influence joint segregation at multiple loci."
+  ],
+  "examples": [
+    {
+      "title": "Monohybrid cross",
+      "description": "Aa × Aa yields predicted genotype proportions 1/4 AA, 1/2 Aa and 1/4 aa; complete dominance gives a 3:1 expected phenotype ratio."
+    },
+    {
+      "title": "Testcross",
+      "description": "Aa × aa gives equal expected Aa and aa frequencies under simple segregation, providing a way to infer an unknown dominant-phenotype genotype."
+    }
+  ],
+  "limitations": [
+    "Linkage, incomplete dominance, penetrance, polygenic traits, cytoplasmic inheritance and segregation distortion qualify textbook ratios.",
+    "Expected probabilities are not guaranteed counts in small families; this model is not personalized genetic or medical advice."
+  ],
+  "applications": [
+    "Predict simple cross outcomes and select appropriate models for more complex inheritance."
+  ],
+  "questions": [
+    "Why does a 3:1 phenotype ratio correspond to three different genotype categories?"
+  ],
+  "formula": {
+    "notation": "Aa×Aa → 1 AA : 2 Aa : 1 aa",
+    "description": "Expected single-locus genotype ratio under ordinary segregation and random gamete union."
+  },
+  "visualizationId": "biology-mendelian-inheritance"
 }

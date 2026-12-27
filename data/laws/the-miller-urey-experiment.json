@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Sparks through a flask of simple gases produced amino acids, showing life's building blocks can form from lifeless chemistry.",
+  "statement": "Miller and Urey's classic research demonstrated that organic molecules relevant to life can form abiotically under some simulated environmental conditions.",
   "origin": {
     "year": 1953,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-miller-urey-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The experiment tested the possibility of prebiotic chemical formation rather than generating living organisms. Its findings supported the plausibility of abiotic organic chemistry, while the actual composition and environmental conditions of early Earth remain important research issues.",
+  "mechanism": [
+    "Nonbiological chemical reactions can generate organic molecules from simpler chemical constituents when energy and appropriate chemistry are available.",
+    "Different environmental conditions favor different reaction products and pathways, affecting the relevance of laboratory analogues."
+  ],
+  "examples": [
+    {
+      "title": "Historical result",
+      "description": "The 1953 study reported amino acids among the products, showing that some biological building blocks need not originate in living cells."
+    },
+    {
+      "title": "Scope distinction",
+      "description": "Finding an amino acid demonstrates abiotic production of a building block but does not demonstrate a self-replicating cell, heredity or metabolism."
+    }
+  ],
+  "limitations": [
+    "The early-Earth model was one plausible scenario, not a complete reconstruction; other abiotic environments are studied.",
+    "The result does not resolve life's origin, and the historical account supplies no apparatus, mixture, energy input or operational directions."
+  ],
+  "applications": [
+    "Distinguish prebiotic synthesis evidence from hypotheses about assembly of living systems."
+  ],
+  "questions": [
+    "What additional evidence is needed to move from organic building blocks to a model of evolving life?"
+  ],
+  "visualizationId": "biology-the-miller-urey-experiment"
 }

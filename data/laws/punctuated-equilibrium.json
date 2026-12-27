@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "In the fossil record, species mostly stay unchanged for ages, then shift rapidly during brief bursts of speciation.",
+  "statement": "Punctuated equilibrium proposes that many fossil species exhibit prolonged morphological stasis interrupted by relatively rapid evolutionary change associated with speciation.",
   "origin": {
     "year": 1972,
     "yearPrecision": "reported",
@@ -20,14 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-c22a04b1482c53c7",
     "src-cf3500f9da8d56b7",
-    "src-3796f792032d0cb0"
+    "src-3796f792032d0cb0",
+    "src-ad69cf17124740ae"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/punctuated-equilibrium/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theory focuses on patterns of evolutionary tempo in fossil records. Relatively rapid means rapid on geological scales, not instant transformation; gradual genetic and phenotypic changes may accumulate during the comparatively short intervals.",
+  "mechanism": [
+    "Populations can maintain broad morphological similarity through stabilizing selection and ecological persistence.",
+    "Geographically localized speciation and changing environments can produce appearances of new forms in stratigraphic records."
+  ],
+  "examples": [
+    {
+      "title": "Schematic fossil series",
+      "description": "A lineage might retain similar shell proportions across many sampled layers and later show a distinct form over a comparatively short geological interval."
+    },
+    {
+      "title": "Gradual comparison",
+      "description": "Another lineage could show persistent incremental change through many levels; both patterns can occur and require sampling-aware comparison."
+    }
+  ],
+  "limitations": [
+    "Fossil gaps and dating resolution can make gradual change appear abrupt; stasis is not complete absence of genetic change.",
+    "Not all lineages exhibit the same tempo; the framework is compatible with ordinary evolutionary processes."
+  ],
+  "applications": [
+    "Compare alternative time-series models of morphological evolution and assess fossil sampling uncertainty."
+  ],
+  "questions": [
+    "How could a gap in the fossil record mimic punctuation without any change in evolutionary rate?"
+  ],
+  "visualizationId": "biology-punctuated-equilibrium"
 }

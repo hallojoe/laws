@@ -6,13 +6,13 @@
     "Recapitulation theory",
     "Ontogeny recapitulates phylogeny"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "hypothesis",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "An embryo was said to replay the adult forms of its evolutionary ancestors.",
+  "statement": "Haeckel's historical biogenetic law claimed that individual development repeats evolutionary history; its literal adult-stage recapitulation claim is rejected by modern developmental biology.",
   "origin": {
     "year": 1866,
     "yearPrecision": "reported",
@@ -25,14 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "disputed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-78f5b70eca3ccf38",
     "src-2bcda339dd1df047",
-    "src-6e8ad39621cac3f4"
+    "src-6e8ad39621cac3f4",
+    "src-96d3ed95efe1c753",
+    "src-583400a4e04afcce"
   ],
   "externalLinks": [
     {
@@ -52,7 +54,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-biogenetic-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Embryos of related species can share homologous features because development itself has evolved from shared ancestors. They do not pass through a sequence of fully formed adult ancestors. Modern evolutionary developmental biology studies conserved and divergent developmental mechanisms instead.",
+  "mechanism": [
+    "Inherited developmental pathways constrain and shape the formation of homologous structures.",
+    "Evolution can modify early and late developmental stages, alter timing or remove and add features rather than merely append new adult stages."
+  ],
+  "examples": [
+    {
+      "title": "Vertebrate embryos",
+      "description": "Pharyngeal arches may occur in developing vertebrates and contribute to different adult structures; a human embryo does not become an adult fish."
+    },
+    {
+      "title": "Developmental divergence",
+      "description": "Related species can share aspects of a limb-patterning program while differing in timing and final anatomy, without replaying adult ancestral forms."
+    }
+  ],
+  "limitations": [
+    "The literal recapitulation law is obsolete; shared embryonic features alone do not reconstruct an exact phylogeny.",
+    "Historical illustrations and terminology can be misleading; comparative developmental and molecular evidence is required."
+  ],
+  "applications": [
+    "Teach the distinction between historical evolutionary hypotheses and contemporary developmental homology."
+  ],
+  "questions": [
+    "Why does similarity between two embryos not mean that one embryo passes through the adult form of the other species?"
+  ],
+  "visualizationId": "biology-the-biogenetic-law"
 }

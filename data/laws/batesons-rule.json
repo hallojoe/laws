@@ -6,13 +6,13 @@
     "The mirror-symmetry rule",
     "Bateson's law of duplication"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "When an extra limb sprouts beside a normal one, the pair come out as mirror images of each other.",
+  "statement": "Some duplicated asymmetric lateral appendages occur in mirror-image arrangements around a new plane of symmetry.",
   "origin": {
     "year": 1894,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
@@ -51,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/batesons-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "William Bateson's historical survey described patterned duplications rather than arbitrary repetition of body parts. Developmental positional information and tissue interactions can produce symmetry in some duplicated structures, while actual patterns depend on the organism and developmental context.",
+  "mechanism": [
+    "Developing tissues respond to local positional and polarity information rather than merely copying a completed organ.",
+    "Discontinuities or changes in patterning fields can generate new organizing boundaries and mirror-image structures."
+  ],
+  "examples": [
+    {
+      "title": "Paired duplicated digits",
+      "description": "A schematic duplication can place two lateral structures with opposite orientation around a central axis, rather than two identically oriented copies."
+    },
+    {
+      "title": "Animal appendages",
+      "description": "Duplicated arthropod appendages can exhibit reflected arrangements; the position and orientation provide clues about how developmental patterning was perturbed."
+    }
+  ],
+  "limitations": [
+    "This is a historical generalization about some abnormalities, not a universal rule of congenital development.",
+    "Morphological symmetry cannot identify a unique molecular cause or support clinical inference without specific evidence."
+  ],
+  "applications": [
+    "Compare developmental duplications using orientation and polarity as well as part count."
+  ],
+  "questions": [
+    "Why is a reflected duplication different from simply repeating the same shape?"
+  ],
+  "visualizationId": "biology-batesons-rule"
 }

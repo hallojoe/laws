@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Life is ultimately self-destructive, repeatedly poisoning its own world rather than nurturing it.",
+  "statement": "Peter Ward's Medea hypothesis proposes that biological activity can amplify environmental disruptions and undermine long-term biosphere habitability, rather than always regulating conditions beneficially.",
   "origin": {
     "year": 2009,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "disputed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-medea-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The hypothesis is a provocative alternative emphasis to strongly self-regulating interpretations of Gaia. Biotic activity can create both stabilizing and destabilizing feedbacks, and effects may advantage some lineages while harming others; it is not an established prediction of life's inevitable destruction.",
+  "mechanism": [
+    "Organisms transform atmospheric, oceanic and geochemical conditions through metabolism and ecosystem processes.",
+    "Positive feedback can amplify environmental changes whereas negative feedback can damp them; interactions vary across timescales."
+  ],
+  "examples": [
+    {
+      "title": "Oxygenation",
+      "description": "Ancient atmospheric oxygenation changed the chemical environment, enabling aerobic metabolisms while creating challenges for organisms adapted to oxygen-poor conditions."
+    },
+    {
+      "title": "Countervailing feedback",
+      "description": "Biological carbon cycling can remove or release carbon depending on ecosystem and environmental conditions, illustrating that biological feedbacks are not uniformly destabilizing."
+    }
+  ],
+  "limitations": [
+    "The hypothesis is broad and debated; individual historical events do not prove an inevitable global outcome.",
+    "Geological drivers, feedback direction, timescale and uncertainty matter; neither a self-regulating nor self-destructive metaphor is a complete Earth-system model."
+  ],
+  "applications": [
+    "Compare proposed positive and negative biosphere feedbacks against paleoclimate and geochemical evidence."
+  ],
+  "questions": [
+    "How could the same environmental transformation benefit one lineage and destabilize another?"
+  ],
+  "visualizationId": "biology-the-medea-hypothesis"
 }

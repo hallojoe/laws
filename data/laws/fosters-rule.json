@@ -5,13 +5,13 @@
   "aliases": [
     "The island rule"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "biology"
   ],
   "themes": [],
-  "statement": "On islands, big animals tend to shrink and small animals tend to grow.",
+  "statement": "Island populations may experience size shifts, with some large-bodied mainland relatives becoming smaller and some small-bodied relatives becoming larger.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -50,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fosters-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The island rule is a broad comparative tendency, not a fixed threshold for dwarfism or gigantism. Isolation can alter food supply, predation, competition, life history and the balance of energetic costs and benefits of body size.",
+  "mechanism": [
+    "Ecological release from competitors or predators can permit changes in size and resource use.",
+    "Resource limitation and restricted habitats can favor different body sizes from those favored in mainland environments."
+  ],
+  "examples": [
+    {
+      "title": "Island dwarfism",
+      "description": "Extinct island elephants in the Mediterranean included dwarf descendants of much larger mainland relatives, consistent with the tendency."
+    },
+    {
+      "title": "Island gigantism",
+      "description": "Some island rodents or birds evolved large body sizes relative to mainland relatives, although ancestry and ecology influence each comparison."
+    }
+  ],
+  "limitations": [
+    "Comparative strength differs among taxa and depends on how mainland relatives and body size are measured.",
+    "Not all islands are resource-poor or predator-free; climate, history and colonization filter matter."
+  ],
+  "applications": [
+    "Compare island and mainland relatives while testing multiple mechanisms behind size change."
+  ],
+  "questions": [
+    "What might cause a large-bodied island species to grow larger rather than become dwarfed?"
+  ],
+  "visualizationId": "biology-fosters-rule"
 }

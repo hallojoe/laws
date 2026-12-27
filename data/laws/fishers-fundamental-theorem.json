@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Selection lifts a population's fitness at a rate equal to the additive genetic variance in fitness it has to work with.",
+  "statement": "The part of the change in mean fitness attributable to natural selection, in Fisher's specified sense, is related to additive genetic variance in fitness; total mean fitness need not increase.",
   "origin": {
     "year": 1930,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-20c437e71b27ec11",
-    "src-c0e5f50f21c1a341"
+    "src-c0e5f50f21c1a341",
+    "src-38c080a362de9332",
+    "src-cbdca6f5d69222b9",
+    "src-cf7cfe198307c0da"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fishers-fundamental-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Fisher's theorem is a statement about a particular component of fitness change, not a promise of continual adaptation or improvement. Environmental shifts, density dependence, frequency dependence and other processes can change fitness values while selection alters gene frequencies.",
+  "mechanism": [
+    "Selection changes genotype and allele frequencies when heritable differences contribute to reproductive success.",
+    "Additive genetic variance measures the component represented by average allele effects under the current population and environment."
+  ],
+  "examples": [
+    {
+      "title": "Simple viability model",
+      "description": "With two inherited types in equal proportions and relative fitnesses 1 and 2, mean fitness is 1.5; offspring weighted by fitness have mean 5/3 if the values stay fixed."
+    },
+    {
+      "title": "Environmental shift",
+      "description": "Even as selection favors a type in one generation, a subsequent change in resources can reduce absolute reproductive output of both types, lowering mean fitness overall."
+    }
+  ],
+  "limitations": [
+    "The exact relationship depends on continuous or discrete time, fitness definition, reproductive value and treatment of the environment.",
+    "The teaching example is a simple fixed-type selection identity, not a derivation of the general theorem or a universal increase in fitness."
+  ],
+  "applications": [
+    "Distinguish selection's contribution to fitness change from environmental and demographic changes."
+  ],
+  "questions": [
+    "Why is a decline in population mean fitness not necessarily a counterexample to Fisher's theorem?"
+  ],
+  "formula": {
+    "notation": "Δw̄_selection=Var(w)/w̄",
+    "description": "Special discrete fixed-type selection example; Fisher's general theorem concerns additive genetic variance and partial change."
+  },
+  "visualizationId": "biology-fishers-fundamental-theorem"
 }

@@ -11,7 +11,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Growth is capped by the scarcest resource, not the total supply.",
+  "statement": "Under a simple limiting-resource model, growth is constrained by the resource that is least available relative to biological demand, even if other resources are abundant.",
   "origin": {
     "year": 1840,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -52,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/liebigs-law-of-the-minimum/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Liebig's law is a framework for resource limitation, not a claim that the smallest absolute amount is decisive. A resource's effective availability must be compared with its required amount and interactions with the organism's physiology.",
+  "mechanism": [
+    "Growth requires multiple essential resources in suitable relative amounts, so unusable surplus cannot necessarily replace a shortage.",
+    "Adding a currently limiting resource can shift limitation to another resource, causing diminishing gains or co-limitation."
+  ],
+  "examples": [
+    {
+      "title": "Resource ratios",
+      "description": "If normalized supplies meet 40% of nitrogen demand, 80% of phosphorus demand and 100% of water demand, the simple minimum model predicts 40% of potential growth."
+    },
+    {
+      "title": "Shift of limitation",
+      "description": "Increasing normalized nitrogen supply to 90% in that model makes phosphorus at 80% the bottleneck, even though water is sufficient."
+    }
+  ],
+  "limitations": [
+    "Resources can interact, substitute partly, become toxic at excess or limit simultaneously; the minimum model is deliberately simplified.",
+    "Demand, soil conditions, species, life stage and environmental stress alter effective availability; this is not fertilizer dosing guidance."
+  ],
+  "applications": [
+    "Identify likely constraints and design observations to test whether growth is limited by one or several resources."
+  ],
+  "questions": [
+    "What happens when the most limiting resource is improved beyond the next most limiting one?"
+  ],
+  "formula": {
+    "notation": "G/G_max=min_i(S_i/D_i,1)",
+    "description": "Toy essential-resource availability model, not a calibrated plant-growth equation."
+  },
+  "visualizationId": "biology-liebigs-law-of-the-minimum"
 }

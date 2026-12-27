@@ -12,7 +12,7 @@
     "biology"
   ],
   "themes": [],
-  "statement": "Push a replicator's mutation rate past a critical threshold and its genetic information dissolves into noise.",
+  "statement": "Some theoretical mutation–selection models predict a loss of localization around favored sequences when copying errors overwhelm the ability of selection to maintain inherited sequence information.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -26,12 +26,13 @@
   },
   "evidence": {
     "type": "unknown",
-    "status": "unreviewed",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b40c557732b4bab9",
-    "src-0af6f23e72601884"
+    "src-0af6f23e72601884",
+    "src-cf7cfe198307c0da"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-error-catastrophe/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Eigen's error threshold illustrates a balance between accurate information transmission and differential reproduction in abstract replicator models. It is not a universal biological cliff or synonymous with every form of population decline or extinction.",
+  "mechanism": [
+    "Copying errors distribute descendants across different sequence states instead of preserving the same sequence.",
+    "A favored sequence may cease to dominate the model distribution when fidelity and relative reproductive advantage no longer sustain its frequency."
+  ],
+  "examples": [
+    {
+      "title": "Abstract state model",
+      "description": "Consider an abstract symbolic string and many other strings: if copying rarely preserves the favored string, its share can decline even with a relative reproduction advantage."
+    },
+    {
+      "title": "Landscape contrast",
+      "description": "With several similarly favored string states, increasing copying error may spread probability among them rather than yield one sharp transition of the same kind."
+    }
+  ],
+  "limitations": [
+    "Threshold existence and location depend on model assumptions, population size, landscape, recombination and definitions of persistence.",
+    "This conceptual explanation is not an estimate of mutation tolerance or a method to alter any real organism, pathogen or replicating biological system."
+  ],
+  "applications": [
+    "Understand information preservation as a mutation–selection problem and distinguish mathematical transitions from measured biological outcomes."
+  ],
+  "questions": [
+    "Why might an ensemble of many approximately equivalent sequences behave differently from a single favored sequence?"
+  ],
+  "visualizationId": "biology-the-error-catastrophe"
 }
