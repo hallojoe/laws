@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A cell's voltage depends on the concentrations of its reactants, not just the standard value.",
+  "statement": "The reversible electrode or cell potential at specified temperature and activities equals its standard potential minus RT divided by electron stoichiometry times Faraday's constant, multiplied by the natural logarithm of its reaction quotient.",
   "origin": {
     "year": 1889,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5a8f26f1203d66df",
     "src-ed342afad5f28064",
-    "src-a7f2a59448e4d29e"
+    "src-a7f2a59448e4d29e",
+    "src-5be7a61f2f2324f4",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/nernst-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Nernst equation connects electrochemical potential with the free energy of a balanced redox reaction outside standard conditions. Changes in activities shift equilibrium voltage; the formula predicts a reversible thermodynamic potential, not loaded-cell performance.",
+  "mechanism": [
+    "The reaction Gibbs energy satisfies Δ_rG=Δ_rG°+RT lnQ.",
+    "For a reversible cell reaction transferring z moles of electrons per mole of extent, Δ_rG=−zFE."
+  ],
+  "examples": [
+    {
+      "title": "Two-electron example",
+      "description": "At 298.15 K, E°=1.10 V, z=2 and Q=10, the reversible predicted potential is approximately 1.0704 V."
+    },
+    {
+      "title": "Reaction quotient comparison",
+      "description": "At the same temperature, changing Q from 1 to 0.10 raises the hypothetical standard-reference potential by about 29.6 mV for z=2; increasing Q to 10 lowers it by the same amount."
+    }
+  ],
+  "limitations": [
+    "The reaction quotient must match the balanced cell reaction and consistent dimensionless activities; concentration approximations may fail.",
+    "Real terminal voltage differs under load because of ohmic drops, overpotentials, transport and side reactions; the equation is not a battery operation or construction guide."
+  ],
+  "applications": [
+    "Calculate theoretical reversible potential changes and interpret concentration-cell or equilibrium data."
+  ],
+  "questions": [
+    "Why does changing the sign or direction of the balanced redox reaction require changing both Q and E° consistently?"
+  ],
+  "formula": {
+    "notation": "E=E°−(RT/zF)lnQ",
+    "description": "Reversible cell potential for the specified balanced reaction and activity-based quotient."
+  },
+  "visualizationId": "chemistry-nernst-equation"
 }

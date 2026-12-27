@@ -812,6 +812,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-5be7a61f2f2324f4",
+    "citation": "OpenStax (Rice University). Chemistry 2e. General chemistry textbook: matter, atomic structure, bonding, gas laws, equilibrium, kinetics and electrochemistry.",
+    "url": "https://openstax.org/details/books/chemistry-2e",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-5c0457f2a38115b4",
     "citation": "Rayleigh-Taylor instability and mixing, Scholarpedia. — the instability arising when the density gradient opposes the pressure gradient, Rayleigh's 1883 static analysis and Taylor's 1950 accelerating case, and the turbulent mixing it drives.",
     "url": "http://www.scholarpedia.org/article/Rayleigh-Taylor_instability_and_mixing",
@@ -838,6 +845,13 @@
     "url": "https://en.wikipedia.org/wiki/Sleeper_effect",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-5c5c587b81a642d0",
+    "citation": "Kansas State University Extension. The Maillard Reaction. Reducing sugars and amino-compound browning chemistry.",
+    "url": "https://www.k-state.edu/news/wild-west-district/articles/2022/08/the-maillard-reaction.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-5c5daf393a0d0cda",

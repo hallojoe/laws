@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Fractional surface coverage equals K·p divided by (1 + K·p), describing monolayer gas adsorption on a uniform surface with equivalent, independent sites.",
+  "statement": "In the ideal Langmuir adsorption model, equilibrium fractional site coverage is Kp/(1+Kp) for a gas at pressure p, with an analogous concentration form for solutions under specified conventions.",
   "origin": {
     "year": 1918,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5bdecc3f9c533af9",
-    "src-e1caa136dbf9c9f4"
+    "src-e1caa136dbf9c9f4",
+    "src-2af7c03eae4e7c15"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-langmuir-adsorption-isotherm/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Langmuir isotherm models a finite population of identical, independent adsorption sites that each accept at most one adsorbate. At equilibrium, adsorption onto vacant sites and desorption from occupied sites balance; coverage approaches one rather than growing without bound.",
+  "mechanism": [
+    "An ideal adsorption rate is proportional to gas pressure and the vacant fraction 1−θ; desorption is proportional to θ.",
+    "Equating rates at equilibrium yields the saturating site-coverage expression."
+  ],
+  "examples": [
+    {
+      "title": "Half coverage",
+      "description": "With K=2 bar⁻¹, the ideal coverage at p=0.5 bar is 0.50 because Kp=1."
+    },
+    {
+      "title": "Higher pressure",
+      "description": "At 2 bar and the same K, coverage is 4/(1+4)=0.80, while at very high pressure the model approaches complete coverage."
+    }
+  ],
+  "limitations": [
+    "Equivalent independent sites, monolayer occupancy and absence of lateral interactions are idealizations; real surfaces can exhibit multiple site classes, multilayers or cooperative behavior.",
+    "K and units depend on the chosen pressure/activity convention and temperature; equilibrium coverage does not provide adsorption rate constants separately."
+  ],
+  "applications": [
+    "Compare finite-capacity adsorption data with empirical nonsaturating isotherms and estimate half-coverage conditions."
+  ],
+  "questions": [
+    "Why does doubling pressure near saturation produce a smaller coverage increase than in the low-pressure region?"
+  ],
+  "formula": {
+    "notation": "θ=Kp/(1+Kp); q=q_max θ",
+    "description": "Ideal one-site Langmuir isotherm; Kp dimensionless and q_max saturation loading."
+  },
+  "visualizationId": "chemistry-the-langmuir-adsorption-isotherm"
 }

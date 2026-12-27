@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "For reactions among condensed phases, the entropy change approaches zero as the temperature approaches absolute zero.",
+  "statement": "The Nernst heat theorem states that the entropy change of suitable equilibrium transformations of condensed phases tends toward zero as absolute temperature approaches zero, under the theorem's assumptions.",
   "origin": {
     "year": 1906,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2e01bf1cf0a4e40e",
-    "src-0683eeca1df43ae0"
+    "src-0683eeca1df43ae0",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-nernst-heat-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The heat theorem is an early form of the third-law connection between temperature and entropy near absolute zero. It concerns limiting entropy differences between equilibrium states, distinct from assuming every physical system has zero entropy at zero temperature. The stronger Planck convention assigns zero entropy to a perfect crystal with a unique ground state.",
+  "mechanism": [
+    "The temperature derivative of Gibbs free energy at fixed pressure is negative entropy, linking low-temperature slopes to entropy changes.",
+    "For suitable equilibrium transformations, the entropy difference approaches zero in the low-temperature limit, so Gibbs and enthalpy changes converge with appropriate limiting behavior."
+  ],
+  "examples": [
+    {
+      "title": "Two perfect crystalline phases",
+      "description": "If both equilibrated phases have unique accessible ground states, their individual entropy limits vanish, so their entropy difference also vanishes as temperature tends to zero."
+    },
+    {
+      "title": "Illustrative model",
+      "description": "If ΔS(T)=aT³ with a=10⁻⁴ J/(mol·K⁴), then at 10 K the difference is 0.1 J/(mol·K), and at 1 K it is 0.0001 J/(mol·K); this is a toy low-temperature law, not universal data."
+    }
+  ],
+  "limitations": [
+    "Residual entropy, degenerate ground states, frozen disorder and nonequilibrium glasses call for careful distinctions; the theorem is not a blanket rule for arbitrary configurations.",
+    "The theorem specifies a limiting relationship, not an actual method for reaching absolute zero or a universal power-law temperature exponent."
+  ],
+  "applications": [
+    "Interpret low-temperature thermodynamic extrapolations and distinguish entropy differences from absolute entropy conventions."
+  ],
+  "questions": [
+    "Why does a model with residual ground-state degeneracy require more care when applying the third law?"
+  ],
+  "formula": {
+    "notation": "lim_(T→0) ΔS(T)=0",
+    "description": "Nernst heat theorem for suitable equilibrium transformations of condensed systems."
+  },
+  "visualizationId": "chemistry-the-nernst-heat-theorem"
 }

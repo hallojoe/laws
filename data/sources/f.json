@@ -784,6 +784,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-f9f712a1eb4bf8c5",
+    "citation": "McDermott et al. (2024). A solution to the anti-Bredt olefin synthesis problem. Science. Experimental evidence of access to and capture of transient anti-Bredt olefins.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39480919/",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-f9fc265e409dc320",
     "citation": "Experience machine, Wikipedia. — Nozick's 1974 thought experiment, the tank-and-electrodes setup, the argument against hedonism, the reasons not to plug in, and the status-quo-bias objection.",
     "url": "https://en.wikipedia.org/wiki/Experience_machine",
@@ -866,6 +873,13 @@
     "url": "https://nickbostrom.com/papers/where-are-they/",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-fb4d4b756e52478a",
+    "citation": "University of Florida IFAS Extension. Publication FS281. Oil heating, smoke point and composition.",
+    "url": "https://ask.ifas.ufl.edu/publication/FS281",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-fb7dc0ce22ae532c",
@@ -1006,6 +1020,13 @@
     "url": "https://langsci-press.org/catalog/book/270",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-fda25032963addfc",
+    "citation": "OpenStax. Chemistry 2e, Chapter 12 Summary. Rate laws, activation energy and temperature dependence.",
+    "url": "https://openstax.org/books/chemistry-2e/pages/12-summary",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-fdaa577f3dfd6265",

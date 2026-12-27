@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Mendeleev arranged the elements so their properties repeated, and left gaps that predicted undiscovered ones.",
+  "statement": "Mendeleev's periodic table organized elements by recurring chemical properties, using approximate atomic-weight order and leaving gaps for elements not yet discovered.",
   "origin": {
     "year": 1869,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ab0f1f44a6df7276",
-    "src-f45f9ea95c461caf"
+    "src-f45f9ea95c461caf",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mendeleev-periodic-table/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Mendeleev's 1869 and later arrangements aligned families of elements with recurring properties and used chemical consistency to make predictions, sometimes overriding atomic-weight ordering. The modern table orders by atomic number and explains periodicity through electronic structure, preserving the predictive logic while refining its basis.",
+  "mechanism": [
+    "Recurring valence and chemical patterns supported arrangement into families rather than a list of unrelated substances.",
+    "Gaps and corrections made the system testable through predictions of element properties; atomic structure later explained the repeating pattern."
+  ],
+  "examples": [
+    {
+      "title": "Eka-aluminum",
+      "description": "Mendeleev forecast properties of an element below aluminum, later identified with gallium after its discovery in 1875, providing a successful test of the periodic arrangement."
+    },
+    {
+      "title": "Mass-order anomaly",
+      "description": "Tellurium and iodine fit chemical families in an order that is reversed relative to their standard atomic weights; atomic numbers 52 and 53 explain the modern ordering."
+    }
+  ],
+  "limitations": [
+    "Mendeleev's original table was not the complete modern one; later noble gases, atomic number and quantum theory changed its structure.",
+    "Periodic trends have exceptions and depend on property, oxidation state and chemical environment; extrapolation does not guarantee precise predictions."
+  ],
+  "applications": [
+    "Use periodic position to organize chemical similarities and identify trends for experimental testing."
+  ],
+  "questions": [
+    "Why is atomic number a better organizing variable than atomic weight?"
+  ],
+  "formula": {
+    "notation": "Modern ordering: Z = proton number",
+    "description": "Elements are ordered by atomic number, with recurring patterns linked to electronic configurations."
+  },
+  "visualizationId": "chemistry-mendeleev-periodic-table"
 }

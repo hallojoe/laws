@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A buffer's pH equals the acid's pKa plus the log of the base-to-acid ratio.",
+  "statement": "For a weak acid and its conjugate base in equilibrium, pH equals pKa plus the base-ten logarithm of their activity ratio; concentration ratios are a common dilute-solution approximation.",
   "origin": {
     "year": 1916,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8706f79a873a2608",
-    "src-17ee09e51b7db37f"
+    "src-17ee09e51b7db37f",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-henderson-hasselbalch-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The equation rearranges the acid dissociation equilibrium expression. A buffer with substantial quantities of weak acid and conjugate base moderates changes in pH as acid or base is added within its capacity; the ratio determines pH in the model while total loading affects buffer capacity.",
+  "mechanism": [
+    "The acid dissociation constant relates hydrogen-ion activity to acid and conjugate-base activities.",
+    "Taking base-ten logarithms gives pH as pKa plus log ratio, with concentration substitution only under appropriate activity assumptions."
+  ],
+  "examples": [
+    {
+      "title": "Equal species",
+      "description": "For pKa=4.76 and equal acid/base activities, the equilibrium pH is 4.76 by the ideal relationship."
+    },
+    {
+      "title": "Ratio comparison",
+      "description": "A conjugate-base-to-acid activity ratio of 10 gives pH=5.76 for that same pKa; a ratio of 0.1 gives pH=3.76."
+    }
+  ],
+  "limitations": [
+    "Concentrations may approximate activities only in suitable solutions; highly concentrated or extreme-pH systems need fuller equilibrium calculations.",
+    "A ratio alone does not specify buffer capacity, suitability for a biological system, or safe formulation."
+  ],
+  "applications": [
+    "Interpret buffer equilibrium data and compare acid/base ratios without mistaking pH for resistance to added acid or base."
+  ],
+  "questions": [
+    "Why can buffers with equal acid-to-base ratio have equal pH but different capacities?"
+  ],
+  "formula": {
+    "notation": "pH=pK_a+log₁₀(a_A−/a_HA)",
+    "description": "Activity form of acid dissociation identity; dilute concentration ratio is approximate."
+  },
+  "visualizationId": "chemistry-the-henderson-hasselbalch-equation"
 }

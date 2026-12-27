@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "When two elements form several compounds, the mass ratios are small whole numbers.",
+  "statement": "When two elements form multiple stoichiometric compounds, the masses of one combined with a fixed mass of the other are often in ratios of small whole numbers corresponding to different atomic proportions.",
   "origin": {
     "year": 1803,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8ca279040f1c7ed6",
-    "src-a772efb1453498a3"
+    "src-a772efb1453498a3",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-multiple-proportions/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of multiple proportions was an early quantitative clue to atoms and integer chemical formulas. Holding the amount of one element fixed converts mass comparisons into differences in atom counts of the other; for simple compounds those ratios are small rational numbers.",
+  "mechanism": [
+    "Each compound has a stoichiometric ratio of the two atomic species.",
+    "Dividing elemental mass by the same reference mass cancels the scale and compares integer formulas."
+  ],
+  "examples": [
+    {
+      "title": "Carbon oxides",
+      "description": "For 12 g of carbon using rounded atomic masses, CO contains about 16 g of oxygen while CO₂ contains about 32 g; the oxygen masses are in the ratio 1:2."
+    },
+    {
+      "title": "Nitrogen oxides",
+      "description": "For a fixed two nitrogen atoms, N₂O contains one oxygen and N₂O₃ contains three oxygen atoms, so the oxygen amounts for fixed nitrogen are in a 1:3 ratio in the stoichiometric comparison."
+    }
+  ],
+  "limitations": [
+    "Large or variable stoichiometries need not produce a very small whole-number ratio; mixtures and nonstoichiometric solids may produce nonfixed values.",
+    "Isotope variation and measurement precision affect exact mass ratios; the law is a historical generalization for definite stoichiometric compounds."
+  ],
+  "applications": [
+    "Compare empirical formulas from composition data and explain why atomic ratios can yield simple mass-number relationships."
+  ],
+  "questions": [
+    "Why normalize the quantity of one element before comparing the two compounds?"
+  ],
+  "formula": {
+    "notation": "m_B/m_A=(ν_B M_B)/(ν_A M_A)",
+    "description": "Elemental mass ratio for a defined formula; compare ratios for fixed m_A."
+  },
+  "visualizationId": "chemistry-the-law-of-multiple-proportions"
 }

@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "On a heterogeneous surface, the amount adsorbed grows as an empirical power law of gas pressure or solute concentration, without a saturation limit.",
+  "statement": "At a fixed temperature, the Freundlich isotherm empirically represents equilibrium adsorbed amount as a power of fluid concentration or gas pressure over a calibrated range.",
   "origin": {
     "year": 1909,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b105c3e7df65d099",
-    "src-bed56fd75957c9dd"
+    "src-bed56fd75957c9dd",
+    "src-2af7c03eae4e7c15"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-freundlich-adsorption-isotherm/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Freundlich relation often fits adsorption data over heterogeneous surfaces where adsorption energies and accessible sites vary. It gives a flexible power-law response, commonly sublinear, but lacks an intrinsic finite saturation plateau.",
+  "mechanism": [
+    "Surface heterogeneity can produce a range of effective adsorption affinities.",
+    "A power-law fit summarizes the measured equilibrium loading over a finite concentration or pressure interval."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative adsorption",
+      "description": "For an empirical coefficient K_F=2 in units chosen for q in mg/g and c in mg/L, with exponent 0.5, concentration 9 mg/L gives q=6 mg/g."
+    },
+    {
+      "title": "Concentration change",
+      "description": "At fixed fitted parameters, increasing c from 4 to 16 mg/L increases q from 4 to 8 mg/g; a fourfold concentration change doubles loading for exponent 0.5."
+    }
+  ],
+  "limitations": [
+    "K_F has units that depend on the chosen concentration units and exponent; it is not generally a dimensionless thermodynamic constant.",
+    "The equation diverges as concentration grows and cannot predict finite site saturation; real data may require other isotherms and competitive adsorption models."
+  ],
+  "applications": [
+    "Fit equilibrium adsorption data in its measured range and compare against a finite-capacity model."
+  ],
+  "questions": [
+    "Why is extrapolating a Freundlich fit toward arbitrarily large concentration physically suspect for a finite adsorbent?"
+  ],
+  "formula": {
+    "notation": "q=K_F c^a",
+    "description": "Empirical isotherm at fixed temperature with a=1/n and consistent fitted units."
+  },
+  "visualizationId": "chemistry-the-freundlich-adsorption-isotherm"
 }

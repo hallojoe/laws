@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Lighter gases escape through a tiny hole faster, at a rate set by one over the square root of their molar mass.",
+  "statement": "For ideal gases at equal temperature and comparable pressure conditions effusing through a sufficiently small aperture, molar effusion rate is inversely proportional to the square root of molar mass.",
   "origin": {
     "year": 1848,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-78094f9f9cdfcddd",
-    "src-d62a74afe02b8dcd"
+    "src-d62a74afe02b8dcd",
+    "src-5be7a61f2f2324f4",
+    "src-373bede6ffecaddb"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/grahams-law-of-effusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Effusion is escape through a hole small relative to the mean free path so particles pass largely independently. At equal temperature the average molecular speed is larger for lighter molecules, resulting in a higher escape rate at equal number density.",
+  "mechanism": [
+    "The Maxwell–Boltzmann speed scale varies as the inverse square root of molecular mass at fixed temperature.",
+    "Effusive molecular flux is proportional to number density and mean speed for an ideal aperture."
+  ],
+  "examples": [
+    {
+      "title": "Helium comparison",
+      "description": "At equal temperature and partial pressure, helium with molar mass about 4 g/mol effuses about √(28/4)=2.65 times as rapidly in molar amount as nitrogen of about 28 g/mol."
+    },
+    {
+      "title": "Neon comparison",
+      "description": "Neon with molar mass about 20 g/mol has an ideal effusion-rate ratio about √(40/20)=1.41 relative to argon of 40 g/mol under equivalent conditions."
+    }
+  ],
+  "limitations": [
+    "The aperture must be in the molecular-flow regime; viscous jet or bulk diffusion rates need different models.",
+    "Actual mixtures, pressure differences, temperature differences and mass-versus-molar rate definitions affect comparisons."
+  ],
+  "applications": [
+    "Compare ideal molecular fluxes and clarify the difference between effusion and ordinary gas flow."
+  ],
+  "questions": [
+    "Why does halving molar mass increase the molar effusion rate by √2 rather than two?"
+  ],
+  "formula": {
+    "notation": "r₁/r₂=√(M₂/M₁)",
+    "description": "Equal-T, equal-partial-pressure ideal molecular effusion comparison."
+  },
+  "visualizationId": "chemistry-grahams-law-of-effusion"
 }

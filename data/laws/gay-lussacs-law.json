@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "At constant volume, a gas's pressure rises in proportion to its absolute temperature.",
+  "statement": "At fixed amount and volume of an ideal gas, its absolute pressure is directly proportional to absolute temperature.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8539b3ce45aab2dc",
-    "src-e8a38637de40ca3d"
+    "src-e8a38637de40ca3d",
+    "src-5be7a61f2f2324f4",
+    "src-373bede6ffecaddb"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gay-lussacs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For a rigid closed ideal-gas volume, increasing temperature increases the average kinetic energy of the particles and thus pressure on the walls. The pressure-to-kelvin ratio remains constant for a given amount and volume.",
+  "mechanism": [
+    "Molecular thermal speeds and momentum transfer change with absolute temperature.",
+    "With number density held fixed, the ideal-gas equation gives pressure proportional to T."
+  ],
+  "examples": [
+    {
+      "title": "Temperature comparison",
+      "description": "An ideal gas at 100 kPa and 300 K in a fixed volume has calculated pressure 120 kPa at 360 K."
+    },
+    {
+      "title": "Lower-temperature state",
+      "description": "At 240 K and fixed amount and volume, the same ideal initial gas has pressure 80 kPa, provided it remains gaseous."
+    }
+  ],
+  "limitations": [
+    "Real gases and phase changes cause departures; a flexible or leaking container does not preserve volume and amount.",
+    "This ratio is not a pressure-vessel safety assessment; equipment has ratings and thermal stresses independent of ideal calculations."
+  ],
+  "applications": [
+    "Compare states of an ideal fixed-volume gas in theoretical calculations."
+  ],
+  "questions": [
+    "Why are constant volume and fixed amount essential to interpreting a pressure-versus-temperature plot?"
+  ],
+  "formula": {
+    "notation": "P₁/T₁=P₂/T₂",
+    "description": "Fixed ideal gas amount and volume using absolute temperature and pressure."
+  },
+  "visualizationId": "chemistry-gay-lussacs-law"
 }

@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A cut apple browns not from heat but from an enzyme reacting with air on the exposed flesh.",
+  "statement": "Enzymatic browning occurs when enzymes such as polyphenol oxidase catalyze oxidation of suitable phenolic compounds, producing intermediates that contribute to brown pigments.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2a12efd52da2cfdb",
-    "src-abd3605b64f75285"
+    "src-abd3605b64f75285",
+    "src-b44af2b578dd9247"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/enzymatic-browning/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Damage to fruit or vegetable cells can bring enzymes, substrates and oxygen together that were previously separated. Oxidation generates reactive quinones that undergo further reactions, which can create brown pigments without the high-temperature chemistry of caramelization or Maillard browning.",
+  "mechanism": [
+    "Cutting or bruising changes tissue compartmentation and exposure to oxygen.",
+    "Polyphenol oxidase catalyzes oxidation of phenolics; subsequent nonenzymatic reactions form colored products."
+  ],
+  "examples": [
+    {
+      "title": "Apple surface",
+      "description": "A newly exposed apple surface may brown over time under air as cellular disruption permits enzyme, phenolic substrate and oxygen to interact."
+    },
+    {
+      "title": "Comparison",
+      "description": "A cut apple browning at room conditions and a toasted bread crust browning under heat can look similar but involve different dominant reaction pathways."
+    }
+  ],
+  "limitations": [
+    "Different produce, enzyme levels, phenolic compounds, acidity and oxygen accessibility yield different rates.",
+    "Browning is a quality change, not a standalone measure of microbial spoilage or food safety."
+  ],
+  "applications": [
+    "Distinguish enzyme-mediated surface changes from thermal browning and design controlled comparisons of exposure."
+  ],
+  "questions": [
+    "Why might intact fruit tissue remain pale while a damaged region browns?"
+  ],
+  "visualizationId": "chemistry-enzymatic-browning"
 }

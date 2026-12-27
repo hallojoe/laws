@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Marcus theory gives the rate of outer-sphere electron transfer from reorganization energy and free-energy change, predicting a rate-slowing \"inverted region\" at high driving force.",
+  "statement": "Classical Marcus theory relates an electron-transfer activation free energy to driving force and reorganization energy, predicting a maximum rate near activationless transfer and an inverted region under appropriate conditions.",
   "origin": {
     "year": 1956,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8a3e76fc1e283bfa",
-    "src-8e5aec350751561f"
+    "src-8e5aec350751561f",
+    "src-ab40bc8c9ccb2448"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/marcus-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For outer-sphere electron transfer, energy is required to reorganize molecules and solvent around changed charge distributions. In the simple parabolic free-energy model, the intersection between donor and acceptor surfaces determines the barrier; making transfer more favorable can first reduce and then raise that barrier.",
+  "mechanism": [
+    "Reorganization energy λ measures nuclear and environmental adjustment without the electron transfer itself.",
+    "Two idealized equal-curvature free-energy surfaces give the barrier (λ+ΔG°)²/(4λ), minimized when ΔG°=−λ."
+  ],
+  "examples": [
+    {
+      "title": "Barrier comparison",
+      "description": "With λ=0.8 eV and ΔG°=−0.4 eV, classical barrier is 0.05 eV; at ΔG°=−0.8 eV, the ideal barrier vanishes."
+    },
+    {
+      "title": "Inverted region",
+      "description": "With the same λ but ΔG°=−1.2 eV, the calculated barrier rises to 0.05 eV again, illustrating why greater driving force need not always increase transfer rate."
+    }
+  ],
+  "limitations": [
+    "The simple expression assumes an appropriate classical harmonic and outer-sphere model; quantum vibrational effects, coupling, adiabaticity and solvent dynamics can modify it.",
+    "The inverted-region prediction is not universal for every reaction or electrode geometry; prefactors and mechanisms matter."
+  ],
+  "applications": [
+    "Interpret electron-transfer trends and compare barrier sensitivity without assuming that more exergonic always means faster."
+  ],
+  "questions": [
+    "Why do both insufficient and excessive driving force raise the ideal Marcus barrier away from its minimum?"
+  ],
+  "formula": {
+    "notation": "ΔG‡=(λ+ΔG°)²/(4λ); k∝exp(−ΔG‡/k_BT)",
+    "description": "Classical barrier with energies per molecule; fixed coupling and prefactor for normalized rate comparison."
+  },
+  "visualizationId": "chemistry-marcus-theory"
 }

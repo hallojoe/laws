@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Equal volumes of gases at the same temperature and pressure hold equal numbers of molecules.",
+  "statement": "At the same absolute temperature and pressure, equal volumes of ideal gases contain equal amounts of substance and thus equal numbers of constituent particles.",
   "origin": {
     "year": 1811,
     "yearPrecision": "reported",
@@ -22,13 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ca1a13702a86052a",
-    "src-b4dee0dd0b3f1607"
+    "src-b4dee0dd0b3f1607",
+    "src-5be7a61f2f2324f4",
+    "src-373bede6ffecaddb",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/avogadros-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Avogadro's law connects the microscopic number of gas particles with a macroscopic volume. For a fixed temperature and pressure, adding gas particles requires a proportional volume increase to preserve the same number density under ideal-gas behavior.",
+  "mechanism": [
+    "Ideal gas pressure results from particle momentum transfer to the container walls.",
+    "At fixed pressure and temperature, the ideal-gas equation fixes the number of particles per unit volume independently of gas identity."
+  ],
+  "examples": [
+    {
+      "title": "Molar volume",
+      "description": "One mole of ideal gas at 298.15 K and 100 kPa occupies about 24.79 L, whether the particles are helium atoms or nitrogen molecules."
+    },
+    {
+      "title": "Amount comparison",
+      "description": "At the same temperature and pressure, 0.5 mol occupies about 12.39 L and 2 mol occupies about 49.58 L; doubling amount doubles volume."
+    }
+  ],
+  "limitations": [
+    "Real gases deviate at high densities or near condensation; gas identity then affects the molar volume.",
+    "Equal particle counts do not imply equal mass, because molar masses can differ; temperature and pressure must both be fixed."
+  ],
+  "applications": [
+    "Convert gas volume to amount of substance under explicitly stated conditions."
+  ],
+  "questions": [
+    "Why can equal volumes of helium and nitrogen have equal particle counts but different masses?"
+  ],
+  "formula": {
+    "notation": "V/n=RT/P; N=nN_A",
+    "description": "Ideal gas at fixed absolute temperature T and pressure P; N is particle count and N_A is Avogadro's constant."
+  },
+  "visualizationId": "chemistry-avogadros-law"
 }

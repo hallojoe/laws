@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "The lattice parameter of a solid solution varies approximately linearly with the composition of its two constituents at constant temperature.",
+  "statement": "For some substitutional solid solutions with the same crystal structure, lattice parameter varies approximately linearly with composition at fixed temperature.",
   "origin": {
     "year": 1921,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/vegards-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Vegard's law is an empirical reference for lattice-spacing trends in mixed crystals. Interpolation between pure endmembers can be useful when constituents substitute on the same crystallographic sites without major changes in structure; deviations contain information about local strain and interactions.",
+  "mechanism": [
+    "Random or approximately uniform substitution changes the average lattice spacing with composition.",
+    "For some structurally similar endmembers, the first-order composition dependence is close to linear, while relaxation and interactions can introduce curvature."
+  ],
+  "examples": [
+    {
+      "title": "Binary example",
+      "description": "For same-structure illustrative endmembers a_A=4.00 Å and a_B=4.20 Å, a mixture with x_B=0.25 predicts a≈4.05 Å."
+    },
+    {
+      "title": "Composition estimate",
+      "description": "An observed lattice parameter 4.12 Å corresponds to x_B≈0.60 if the interpolation is valid and temperature, phase and strain are controlled."
+    }
+  ],
+  "limitations": [
+    "The relation is approximate; disorder, phase separation, pressure, composition-dependent relaxation or different crystal structures can invalidate interpolation.",
+    "A lattice parameter varies with temperature and stress; an inferred composition needs calibration and structural evidence."
+  ],
+  "applications": [
+    "Use diffraction-derived lattice parameters to estimate composition of suitable single-phase materials and examine deviations."
+  ],
+  "questions": [
+    "Why can a measured lattice parameter differ from the linear prediction even for a homogeneous sample?"
+  ],
+  "formula": {
+    "notation": "a(x)≈(1−x)a_A+xa_B",
+    "description": "Binary same-phase lattice-parameter interpolation at fixed temperature and pressure."
+  },
+  "visualizationId": "chemistry-vegards-law"
 }

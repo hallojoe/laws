@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Heat amino acids and sugars together and they brown into the flavors of searing and toasting.",
+  "statement": "The Maillard reaction is a family of nonenzymatic reactions initiated by interactions of reducing sugars with amino groups, producing a diverse set of flavor-active and colored products.",
   "origin": {
     "year": 1912,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2de17855f0053d67",
-    "src-4f270d4b3c8899e9"
+    "src-4f270d4b3c8899e9",
+    "src-5c5c587b81a642d0"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-maillard-reaction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In foods and other materials, reducing carbohydrate carbonyl groups can react with amino groups to form early intermediates that rearrange, fragment and participate in later reaction networks. Temperature, water activity, pH, reactant identity and time influence which products dominate.",
+  "mechanism": [
+    "Carbonyl–amine interactions form initial intermediates, followed by rearrangements and degradation reactions.",
+    "Subsequent pathways create volatile aroma molecules and complex colored compounds, including melanoidins in many contexts."
+  ],
+  "examples": [
+    {
+      "title": "Toast comparison",
+      "description": "A browning bread crust contains Maillard-derived products because carbohydrates and amino-containing components interact under heating; caramelization and other reactions may also contribute."
+    },
+    {
+      "title": "Different starting materials",
+      "description": "Two foods that contain different reducing sugars or available amino groups may develop different colors and aroma profiles even when held at the same nominal temperature for the same time."
+    }
+  ],
+  "limitations": [
+    "There is no universal threshold temperature or single rate law for the full network; reactions can also occur slowly at lower temperatures.",
+    "Darkening is not a measure of food safety, and some products can be undesirable; the chemistry does not justify excessive heating or a cooking safety schedule."
+  ],
+  "applications": [
+    "Distinguish amino–sugar browning from sugar-only caramelization and reason about starting composition and conditions."
+  ],
+  "questions": [
+    "Why does a more intensely brown product not necessarily have the same flavor chemistry as another brown product?"
+  ],
+  "visualizationId": "chemistry-the-maillard-reaction"
 }

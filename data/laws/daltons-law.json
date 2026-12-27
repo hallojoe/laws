@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "The pressure of a gas mixture is the sum of the pressures each gas would exert alone.",
+  "statement": "For an ideal mixture of nonreacting gases, total pressure is the sum of the component partial pressures, with each partial pressure equal to its mole fraction times total pressure.",
   "origin": {
     "year": 1801,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-8081d07afa047780",
-    "src-0ade93e82ecd8ace"
+    "src-0ade93e82ecd8ace",
+    "src-5be7a61f2f2324f4",
+    "src-373bede6ffecaddb"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/daltons-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Dalton's law follows the independent pressure contributions of gas particles in the ideal-mixture approximation. Each component's partial pressure is the pressure it would exert if it alone occupied the mixture volume at the same temperature.",
+  "mechanism": [
+    "The pressure contributions of ideal gas particles add through their momentum transfer to walls.",
+    "The amount of each species determines its contribution at the shared temperature and volume."
+  ],
+  "examples": [
+    {
+      "title": "Air-like mixture",
+      "description": "An illustrative ideal mixture of 21 mol% oxygen and 79 mol% nitrogen at 100 kPa has partial pressures 21 kPa and 79 kPa respectively."
+    },
+    {
+      "title": "Wet-gas accounting",
+      "description": "If a gas sample at 100 kPa includes 3 kPa of water-vapor partial pressure under specified conditions, the dry-gas contribution is 97 kPa, assuming no other gas."
+    }
+  ],
+  "limitations": [
+    "Nonideal mixtures and reactive systems need activity, fugacity or equilibrium corrections.",
+    "Composition must be mole fraction, not mass fraction, and total pressure must be absolute."
+  ],
+  "applications": [
+    "Calculate component partial pressures for gas mixtures and interpret vapor-pressure corrections."
+  ],
+  "questions": [
+    "Why can a small mass fraction of a light gas correspond to a larger mole fraction?"
+  ],
+  "formula": {
+    "notation": "P_total=Σp_i; p_i=x_i P_total",
+    "description": "Ideal gas mixture, x_i=n_i/n_total."
+  },
+  "visualizationId": "chemistry-daltons-law"
 }

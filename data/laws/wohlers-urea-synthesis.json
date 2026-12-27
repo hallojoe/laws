@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Wöhler made urea, a compound of living things, from an inorganic salt, unsettling the idea of a vital force.",
+  "statement": "Wöhler's 1828 observation that urea could be produced from a nonliving chemical precursor became an important example that organic compounds can be formed through ordinary chemistry.",
   "origin": {
     "year": 1828,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b51c2e2655315e24",
-    "src-e55115b91e6b0647"
+    "src-e55115b91e6b0647",
+    "src-a771be9ea7e51b3d"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wohlers-urea-synthesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Urea was known as a substance associated with animal metabolism. Wöhler's result showed that material classified as inorganic could be transformed into a compound previously associated with living systems, challenging some vitalist expectations and illustrating isomerism; it did not alone end all vitalist thought.",
+  "mechanism": [
+    "The starting material and urea can share the same elemental formula while differing in their arrangement and bonding.",
+    "An observed chemical transformation demonstrated that biological origin was not a necessary condition for the formation of that organic compound."
+  ],
+  "examples": [
+    {
+      "title": "Formula comparison",
+      "description": "The elemental formula CH₄N₂O corresponds to one carbon, four hydrogens, two nitrogens and one oxygen in urea and in the composition of its historically related ammonium cyanate species."
+    },
+    {
+      "title": "Historical consequence",
+      "description": "The result weakened the claim that organic compounds require an exclusively biological origin; later synthetic chemistry and biochemical research established a much larger body of evidence."
+    }
+  ],
+  "limitations": [
+    "A historical example of synthesis does not reproduce the biological urea cycle or prove every contemporary version of vitalism wrong by itself.",
+    "Same molecular formula does not identify a substance; bonding, charge distribution and structure distinguish species. No experimental procedure is inferred from this history."
+  ],
+  "applications": [
+    "Discuss how a reproducible counterexample can change scientific classifications and explanatory theories."
+  ],
+  "questions": [
+    "Why is molecular formula alone insufficient to distinguish urea from a substance with the same elemental composition?"
+  ],
+  "formula": {
+    "notation": "CH₄N₂O",
+    "description": "Shared elemental composition in the historical isomerism example, not a structural identity or synthesis procedure."
+  },
+  "visualizationId": "chemistry-wohlers-urea-synthesis"
 }

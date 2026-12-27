@@ -3,13 +3,13 @@
   "slug": "the-woodward-hoffmann-rules",
   "name": "The Woodward–Hoffmann Rules",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "A pericyclic reaction is thermally symmetry-allowed only if the total number of electron pairs plus antarafacial components is odd.",
+  "statement": "The Woodward–Hoffmann rules classify concerted pericyclic pathways as orbital-symmetry allowed or forbidden for a specified electron count, topology and thermal or photochemical electronic state.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-185dad118743eb87",
-    "src-4e90c528ff6ecfde"
+    "src-4e90c528ff6ecfde",
+    "src-2e8ba44ad8256450"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-woodward-hoffmann-rules/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Pericyclic reactions involve a coordinated redistribution of electrons along a cyclic interaction pathway. Symmetry conservation of interacting orbitals gives selection rules that constrain favorable stereochemical routes; allowed describes orbital symmetry, not a guarantee of reaction rate or yield.",
+  "mechanism": [
+    "Reactant and product orbitals correlate along a concerted transformation, preserving relevant symmetry when conditions permit.",
+    "Electron count, supra/antarafacial interaction and electronic excitation change the phase relationships and therefore the allowed stereochemistry."
+  ],
+  "examples": [
+    {
+      "title": "Electrocyclic comparison",
+      "description": "In the ordinary ground-state thermal electrocyclic model, a 4π system has symmetry-allowed conrotatory closure, while a 6π system has symmetry-allowed disrotatory closure."
+    },
+    {
+      "title": "Cycloaddition comparison",
+      "description": "A thermal concerted suprafacial–suprafacial [4+2] process with six participating electrons is symmetry-allowed; the corresponding simple [2+2] four-electron topology is thermally symmetry-forbidden, though other mechanisms exist."
+    }
+  ],
+  "limitations": [
+    "Symmetry allowed does not ensure kinetic accessibility, suitable geometry, or absence of competition; forbidden refers to the specified concerted orbital pathway.",
+    "Excited-state processes, stepwise reactions and distorted or alternative topologies may behave differently; do not apply one counting mnemonic to every mechanism."
+  ],
+  "applications": [
+    "Predict stereochemical constraints for concerted pathways and separate symmetry from energetics and mechanism."
+  ],
+  "questions": [
+    "Why can changing from a thermal to an electronically excited state reverse a simple electrocyclic stereochemical preference?"
+  ],
+  "formula": {
+    "notation": "Thermal electrocyclic closure: 4n conrotatory, 4n+2 disrotatory",
+    "description": "Ground-state rules for simple conjugated electrocyclic systems; photochemical rules reverse in the standard model."
+  },
+  "visualizationId": "chemistry-the-woodward-hoffmann-rules"
 }

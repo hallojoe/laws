@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Pressure times volume equals amount times temperature, tied by one constant.",
+  "statement": "An ideal gas obeys the equation of state P V = n R T, relating absolute pressure, volume, amount of substance and absolute temperature.",
   "origin": {
     "year": 1834,
     "yearPrecision": "reported",
@@ -25,14 +25,17 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-025da6e167311c37",
     "src-4d37e83c2973a63e",
-    "src-46bb195090776aae"
+    "src-46bb195090776aae",
+    "src-5be7a61f2f2324f4",
+    "src-373bede6ffecaddb",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -52,7 +55,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-ideal-gas-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The ideal-gas law combines several elementary gas laws in one macroscopic relationship. It models particles as effectively pointlike and noninteracting except through elastic collisions, which makes pressure proportional to amount and temperature and inversely proportional to volume.",
+  "mechanism": [
+    "Random thermal motion produces momentum transfer and macroscopic pressure.",
+    "The kinetic model gives PV=Nk_BT, equivalent to nRT with N=nN_A."
+  ],
+  "examples": [
+    {
+      "title": "Room-temperature example",
+      "description": "At 298.15 K, one mole at 100 kPa has ideal volume about 24.79 L, equivalent to using R=8.31446 kPa·L/(mol·K)."
+    },
+    {
+      "title": "Number-density comparison",
+      "description": "At 300 K, 0.50 mol in 10 L gives ideal pressure about 124.7 kPa; doubling amount at unchanged V and T gives about 249.4 kPa."
+    }
+  ],
+  "limitations": [
+    "Real gases deviate when molecular volume and interactions are important, especially near condensation or high density.",
+    "Use compatible units, kelvin and absolute pressure; the equation is not by itself a real equipment design or safety assessment."
+  ],
+  "applications": [
+    "Calculate ideal-gas state relationships before checking if real-gas corrections are needed."
+  ],
+  "questions": [
+    "Which variables can be changed independently for a fixed amount of ideal gas?"
+  ],
+  "formula": {
+    "notation": "PV=nRT; R=8.314462618 J/(mol·K)",
+    "description": "Equation of state for the ideal gas model; Pa·m³ and kPa·L both equal joules."
+  },
+  "visualizationId": "chemistry-the-ideal-gas-law"
 }

@@ -12,7 +12,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "A sample absorbs light in proportion to its concentration and thickness.",
+  "statement": "For a homogeneous dilute absorbing sample under suitable monochromatic optical conditions, absorbance is proportional to path length and absorber concentration.",
   "origin": {
     "year": 1852,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6b876eadfecb3e73",
     "src-970a06058ecdf29b",
-    "src-49865d5f2f8353b1"
+    "src-49865d5f2f8353b1",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/beer-lambert-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Light is attenuated through a sample as absorbing species remove a fraction of the incoming beam. The logarithm of intensity ratio yields absorbance, which is linear with concentration and distance when absorbers act independently and instrumental conditions are appropriate.",
+  "mechanism": [
+    "Differential attenuation is proportional to local intensity and number of absorbing entities.",
+    "Integrating uniform attenuation yields exponential transmission and linear logarithmic absorbance."
+  ],
+  "examples": [
+    {
+      "title": "Calibration example",
+      "description": "For molar absorptivity 200 L/(mol·cm), concentration 0.002 mol/L and path length 1 cm, absorbance is 0.40 and transmission is about 39.8%."
+    },
+    {
+      "title": "Path-length change",
+      "description": "At the same concentration and wavelength, doubling optical path to 2 cm gives A=0.80 and about 15.8% transmission; transmission does not decrease linearly."
+    }
+  ],
+  "limitations": [
+    "High concentrations, scattering, aggregation, chemical speciation, stray light and broad bandwidth can cause nonlinear behavior.",
+    "Absorbance is dimensionless, and absorptivity depends on wavelength, solvent and substance; calibration must match conditions."
+  ],
+  "applications": [
+    "Estimate concentration from calibrated absorbance and detect departure from a linear range."
+  ],
+  "questions": [
+    "Why is it absorbance, rather than percentage transmission, that is linear in concentration?"
+  ],
+  "formula": {
+    "notation": "A=εlc=−log₁₀(I/I₀); T=10^(−A)",
+    "description": "Decadic absorbance, path l, concentration c and molar absorptivity ε at specified wavelength."
+  },
+  "visualizationId": "chemistry-beer-lambert-law"
 }

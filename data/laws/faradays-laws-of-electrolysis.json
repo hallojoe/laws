@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "The amount of substance deposited in electrolysis is proportional to the charge passed.",
+  "statement": "In an ideal specified electrode reaction, the amount transformed is proportional to electric charge divided by the number of electrons required per chemical transformation.",
   "origin": {
     "year": 1834,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0b275e22e7a3b528",
     "src-931aab81af5847a3",
-    "src-23479facf22cd89a"
+    "src-23479facf22cd89a",
+    "src-5be7a61f2f2324f4",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/faradays-laws-of-electrolysis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Current transfers charge through an electrochemical circuit. Faraday's laws relate the charge passed to moles of electrons and then to chemical extent using the balanced half-reaction; real current efficiency may be less than unity because of competing reactions.",
+  "mechanism": [
+    "Integrating current over time gives total electrical charge, and F converts charge to moles of electrons.",
+    "The electron stoichiometry of a specified half-reaction determines the maximum chemical amount for the charge passed."
+  ],
+  "examples": [
+    {
+      "title": "Copper-ion accounting",
+      "description": "For the formal reaction Cu²⁺+2e⁻→Cu, 1,000 C corresponds to 0.00518 mol or about 0.329 g of copper at 100% current efficiency."
+    },
+    {
+      "title": "Efficiency",
+      "description": "If only 80% of the same hypothetical charge contributes to the specified copper transformation, the accounted deposited mass is approximately 0.263 g, not 0.329 g."
+    }
+  ],
+  "limitations": [
+    "Side reactions, current efficiency, electrode chemistry and changing oxidation states affect real amounts.",
+    "Charge balance alone does not specify a cell's voltage, operating setup or practical reaction conditions."
+  ],
+  "applications": [
+    "Use balanced half-reactions for theoretical mass and charge accounting without treating a calculator as an operating procedure."
+  ],
+  "questions": [
+    "Why does a two-electron transformation produce half as many moles as a one-electron transformation for the same charge?"
+  ],
+  "formula": {
+    "notation": "n=ηQ/(zF); m=nM",
+    "description": "η is current efficiency, Q charge, z electron stoichiometry, F≈96485.33 C/mol and M molar mass."
+  },
+  "visualizationId": "chemistry-faradays-laws-of-electrolysis"
 }

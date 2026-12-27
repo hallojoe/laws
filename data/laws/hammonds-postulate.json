@@ -3,13 +3,13 @@
   "slug": "hammonds-postulate",
   "name": "Hammond's Postulate",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "In a reaction step, the transition state structurally resembles whichever nearby species (reactant or product) is closer to it in energy.",
+  "statement": "For a reaction step, a transition state often resembles the nearby reactant, intermediate or product state to which it is closest in energy and structure along the relevant reaction coordinate.",
   "origin": {
     "year": 1955,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4b3e03ac98fca2ce",
-    "src-a95130e52ccc838b"
+    "src-a95130e52ccc838b",
+    "src-2e8ba44ad8256450",
+    "src-1ab076de03898e4c"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hammonds-postulate/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hammond's postulate links an energy profile with structural intuition. Strongly exergonic elementary steps often have an early, reactant-like transition state; strongly endergonic steps often have a late, product-like transition state. It is a qualitative mechanistic guide rather than a way to calculate exact geometry.",
+  "mechanism": [
+    "The transition state is a saddle point separating neighboring configurations on a suitable energy surface.",
+    "When an adjacent species and the transition state are close in energy, relatively small structural reorganization may connect them; changes in reaction energetics can move transition-state character."
+  ],
+  "examples": [
+    {
+      "title": "Exergonic illustration",
+      "description": "An elementary step whose product is much lower on a schematic energy profile may have a transition structure closer to the reactant than to the product along the depicted coordinate."
+    },
+    {
+      "title": "Endergonic illustration",
+      "description": "A step leading to a high-energy intermediate can have a transition state resembling that intermediate, so stabilizing it may also stabilize the transition state in a related reaction series."
+    }
+  ],
+  "limitations": [
+    "Energy closeness alone does not uniquely determine structure across multidimensional surfaces or unrelated mechanisms.",
+    "Solvent effects, coupled coordinates, tunneling and changes of mechanism can complicate early-versus-late intuition."
+  ],
+  "applications": [
+    "Compare plausible transition-state character in related reaction steps and identify predictions needing computation or experiment."
+  ],
+  "questions": [
+    "Why might stabilizing a high-energy intermediate influence the activation barrier of the step that produces it?"
+  ],
+  "visualizationId": "chemistry-hammonds-postulate"
 }

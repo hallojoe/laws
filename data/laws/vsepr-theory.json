@@ -9,7 +9,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Valence electron pairs around a central atom arrange themselves to minimize mutual repulsion, determining molecular geometry.",
+  "statement": "Valence-shell electron-pair repulsion theory predicts common molecular shapes by arranging electron domains around a central atom to reduce repulsion, then distinguishing electron-domain and atomic geometry.",
   "origin": {
     "year": 1957,
     "yearPrecision": "reported",
@@ -17,13 +17,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-5498d6506c8144fe",
-    "src-4987671efe38484c"
+    "src-4987671efe38484c",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/vsepr-theory/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "VSEPR is a qualitative model for many main-group species. Each bonding direction, including multiple bonds, is counted as one electron domain and each lone pair as one domain; geometry and repulsion differences explain common deviations from ideal angles.",
+  "mechanism": [
+    "Electron density domains around a center favor spatial arrangements with reduced competing interactions.",
+    "Lone pairs occupy regions of electron density without a terminal atom and can shift observed bond angles relative to ideal domain geometry."
+  ],
+  "examples": [
+    {
+      "title": "Methane",
+      "description": "Four bonding domains and no lone pair around carbon yield tetrahedral molecular geometry with ideal angles about 109.47°."
+    },
+    {
+      "title": "Water",
+      "description": "Four domains around oxygen include two bonding and two lone-pair domains, giving a bent molecular geometry; its observed gas-phase H–O–H angle is about 104.5°."
+    }
+  ],
+  "limitations": [
+    "VSEPR is not a quantitative electronic-structure calculation; multiple bonds and different ligands have unequal repulsions.",
+    "Transition-metal complexes, delocalized species and unusual bonding may require ligand-field or quantum-chemical models; exact angles must be measured or computed."
+  ],
+  "applications": [
+    "Predict common molecular shapes from Lewis electron domains and identify where the model is only qualitative."
+  ],
+  "questions": [
+    "Why do methane and water have similar electron-domain geometry but different atomic geometry?"
+  ],
+  "formula": {
+    "notation": "AX_mE_n notation; domains=m+n",
+    "description": "A central atom A, m bonding domains X and n lone-pair domains E in common VSEPR models."
+  },
+  "visualizationId": "chemistry-vsepr-theory"
 }

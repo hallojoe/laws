@@ -3,13 +3,13 @@
   "slug": "hofmanns-rule",
   "name": "Hofmann's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "With a bulky base or bulky leaving group, elimination gives mainly the less substituted, least stable alkene, the Hofmann product.",
+  "statement": "In some elimination reactions, especially those with sterically demanding environments, the less substituted alkene can be favored over the generally more substituted Zaitsev product.",
   "origin": {
     "year": 1851,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-ddeb336fd5a31901",
-    "src-bb3c2ac7f12571b9"
+    "src-bb3c2ac7f12571b9",
+    "src-2e8ba44ad8256450"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hofmanns-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hofmann selectivity describes an observed regioselectivity trend, not an invariant reaction rule. Abstraction of a more accessible β hydrogen can dominate under certain mechanisms and steric constraints; competing stereoelectronic effects, product stability and leaving-group type may alter the outcome.",
+  "mechanism": [
+    "Elimination requires a suitable β position and, for typical E2 mechanisms, a favorable alignment of the reacting bonds.",
+    "Steric accessibility and electronic effects influence relative transition-state barriers, sometimes favoring the less substituted product."
+  ],
+  "examples": [
+    {
+      "title": "Conceptual four-carbon substrate",
+      "description": "An elimination with two accessible β positions can give a terminal alkene or an internal alkene. The terminal alkene is the less substituted Hofmann option in this comparison."
+    },
+    {
+      "title": "Stereochemical contrast",
+      "description": "If one β hydrogen lacks the required anti-periplanar alignment, steric accessibility alone cannot ensure that pathway; molecular conformation may determine the product preference."
+    }
+  ],
+  "limitations": [
+    "The rule does not predict yields, and the less substituted product need not always be the least stable where conjugation or other effects dominate.",
+    "Mechanism, leaving group, solvent, substrate geometry, base and product equilibration can reverse or suppress the trend."
+  ],
+  "applications": [
+    "Identify competing elimination regioisomers and the limitations of purely substitution-based prediction."
+  ],
+  "questions": [
+    "Why might changing steric demand change product ratios without changing the product energies?"
+  ],
+  "visualizationId": "chemistry-hofmanns-rule"
 }

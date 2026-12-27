@@ -5,13 +5,13 @@
   "aliases": [
     "Hund's rule of maximum multiplicity"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "chemistry"
   ],
   "themes": [],
-  "statement": "Fill each empty orbital of a shell singly, with parallel spins, before pairing any up.",
+  "statement": "Within a set of degenerate orbitals, the lowest-energy configuration often maximizes total spin by occupying different orbitals with parallel spins before pairing electrons, subject to the full Hund rules and exclusion principle.",
   "origin": {
     "year": 1925,
     "yearPrecision": "reported",
@@ -24,14 +24,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7381ba983257f522",
     "src-29ee57901883f10a",
-    "src-85a5f5ef99d49e7d"
+    "src-85a5f5ef99d49e7d",
+    "src-5be7a61f2f2324f4"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hunds-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hund's first rule concerns the relative energies of electronic states within a configuration. For the common introductory orbital-box model, electrons occupy degenerate orbitals singly with parallel spin labels before double occupation is required, rather than pairing prematurely.",
+  "mechanism": [
+    "Pauli exclusion permits at most two electrons with opposite spins in a given spatial orbital.",
+    "Electron–electron interactions and exchange affect multiplet energies; maximum spin is favored under the relevant Hund regime."
+  ],
+  "examples": [
+    {
+      "title": "Carbon example",
+      "description": "The two 2p electrons in an idealized carbon ground-state configuration occupy two distinct p orbitals with parallel spin labels in the introductory box diagram."
+    },
+    {
+      "title": "Nitrogen example",
+      "description": "Three 2p electrons fill the three equivalent p orbitals singly; for four 2p electrons, one spatial orbital must acquire an opposite-spin partner in the simple picture."
+    }
+  ],
+  "limitations": [
+    "Hund's first rule applies to degenerate or comparably energetic orbitals within a specified configuration, not arbitrary orbitals across shells.",
+    "Strong crystal-field splitting, spin–orbit coupling and electron correlations may alter simple filling; other Hund rules concern total orbital and angular momentum."
+  ],
+  "applications": [
+    "Construct qualitative orbital occupation diagrams and infer number of unpaired electrons in the appropriate model."
+  ],
+  "questions": [
+    "Why do electron pairs in one spatial orbital require opposite spin labels while singly occupied degenerate orbitals may share spin alignment?"
+  ],
+  "formula": {
+    "notation": "S=(N_↑−N_↓)/2",
+    "description": "Spin projection in the simple maximal-spin orbital filling (maximum M_S=S); full state coupling is more general."
+  },
+  "visualizationId": "chemistry-hunds-rule"
 }

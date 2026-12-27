@@ -13,7 +13,7 @@
     "chemistry"
   ],
   "themes": [],
-  "statement": "Salt and nitrites draw the water from meat and starve its microbes, preserving it for months.",
+  "statement": "Food curing uses controlled ingredient and process effects, including salt-driven water activity changes and, in some products, regulated curing agents, to change preservation, flavor and color.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6752ac1c5d1aae8e",
-    "src-e2c389ecd4f4d06e"
+    "src-e2c389ecd4f4d06e",
+    "src-aa052bce62cc97ba"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/curing/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Curing modifies both the physical availability of water and the chemical environment of food. Salt dissolves into aqueous regions, alters water activity and migrates through the matrix; where used, nitrite has specific antimicrobial and color-forming roles. It is not a universal substitute for validated preservation or refrigeration.",
+  "mechanism": [
+    "Dissolved solutes can reduce the chemical potential of water, limiting the growth of some microorganisms.",
+    "Formulation, diffusion, packaging, pH, temperature and validated microbial controls together determine product performance and safety."
+  ],
+  "examples": [
+    {
+      "title": "Water-activity comparison",
+      "description": "Two foods can have similar total moisture but different measured water activity because one contains more dissolved or bound solutes; microbial behavior cannot be inferred from total moisture alone."
+    },
+    {
+      "title": "Commercial product",
+      "description": "Some cured meats require refrigerated storage even when they have undergone curing; the label and validated manufacturing process, not the word cured, determine storage requirements."
+    }
+  ],
+  "limitations": [
+    "Curing does not automatically destroy pathogens, prevent all toxin formation or make food shelf-stable.",
+    "Nitrite and other curing agents require regulated formulations and appropriate validated processes; this entry is chemistry education, not home-curing, dosing or storage instructions."
+  ],
+  "applications": [
+    "Understand how food chemistry contributes to multiple preservation hurdles without treating any one hurdle as proof of safety."
+  ],
+  "questions": [
+    "Why can a cured product still require refrigeration or cooking under its labeled conditions?"
+  ],
+  "formula": {
+    "notation": "a_w=p_water/p_water,pure",
+    "description": "Water activity at the same temperature, a dimensionless measure of water chemical potential; not a food-safety certification."
+  },
+  "visualizationId": "chemistry-curing"
 }
