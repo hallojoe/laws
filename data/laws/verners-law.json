@@ -6,12 +6,12 @@
     "Verner's exception"
   ],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "linguistics"
   ],
   "themes": [],
-  "statement": "Grimm's law's exceptions dissolve once you know where the ancient word-accent fell.",
+  "statement": "Verner's Law accounts for the historical voicing of certain noninitial Germanic fricatives, including inherited s, when the preceding syllable nucleus did not bear the earlier Indo-European accent and the surrounding sounds permitted voicing.",
   "origin": {
     "year": 1875,
     "yearPrecision": "reported",
@@ -24,13 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9a9a8ee611312a08",
-    "src-314d7ad8e6023a06"
+    "src-314d7ad8e6023a06",
+    "src-a23928eed58823a8",
+    "src-661433442c11c261",
+    "src-16a551e2bb2bdd0c"
   ],
   "externalLinks": [
     {
@@ -50,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/verners-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Some correspondences expected under Grimm's Law instead show voiced consonants in Germanic. Verner identified an earlier accent condition that explains many such cases: the relevant accent is reconstructed for Proto-Indo-European, not the current accent on a modern English word. In the conventional account, voiceless f, þ, h, hw and s could correspond to voiced fricatives, including ð and z, when noninitial, not adjacent to a voiceless sound, and not following an accented nucleus. The Germanic shift to initial stress later obscured the original conditioning, but related forms preserve evidence of it. The precise relative chronology of the shifts is debated.",
+  "mechanism": [
+    "The earlier consonant correspondence and its surrounding sounds define whether the fricative is eligible for the voicing rule.",
+    "Compare the reconstructed accent immediately preceding the eligible noninitial consonant. Earlier accent on that syllable preserves the voiceless result; absence of that accent permits voicing in the specified environment.",
+    "The later stress shift and further sound changes can hide the original condition in surviving words."
+  ],
+  "examples": [
+    {
+      "title": "Gothic fadar, father",
+      "description": "The reconstructed Indo-European kinship term *ph₂tér- had its accent on the later vowel. The noninitial *t corresponded to a voiced dental fricative in Proto-Germanic and Gothic fadar. The initial f is not voiced by the same condition."
+    },
+    {
+      "title": "Gothic broþar, brother",
+      "description": "In reconstructed *bʰréh₂ter-, the earlier nucleus carried the accent, so the dental fricative remained voiceless, reflected by þ in Gothic broþar. Compare fadar; the different ancient accent patterns explain the contrasting dental consonants."
+    }
+  ],
+  "limitations": [
+    "The rule applies to eligible historical noninitial fricatives and their environment, not every voiceless consonant or the stress of modern words; adjacent voiceless sounds may block voicing.",
+    "The traditional staged representation follows Grimm's Law for teaching, but the relative chronology, later analogy and other Germanic changes require careful historical analysis."
+  ],
+  "applications": [
+    "Use accent-conditioned correspondence sets to investigate apparent exceptions, and connect Grimm's Law with the comparative method."
+  ],
+  "questions": [
+    "Why would knowing only the modern pronunciation of father and brother be insufficient to infer the original accent condition?"
+  ],
+  "formula": {
+    "notation": "*f, *þ, *h, *hw, *s → voiced counterparts / eligible noninitial context after an unaccented nucleus",
+    "description": "Traditional schematic of Verner's Law; nearby voiceless segments and the historical conditioning constrain the mapping, which is not a rule of modern English."
+  },
+  "visualizationId": "linguistics-verners-law"
 }

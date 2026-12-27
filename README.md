@@ -6,7 +6,7 @@ A structured, extensible catalog of named laws, principles, effects, paradoxes, 
 
 ## Website v1.1
 
-The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and fully expanded technology, software, management, engineering, planning, statistics, economics, psychology and sociology collections.
+The static editorial website reads the canonical knowledge base instead of maintaining a second data source. It includes a searchable and filterable library, permanent concept pages with source and evidence metadata, a focused relationship explorer, curated collections, daily and random discoveries, local bookmarks, light/dark themes, interactive experiments (including Brooks's Law and Amdahl's Law), and expanded concept material throughout all 21 disciplines.
 
 Build and serve the site locally with Node.js 22+:
 
@@ -16,6 +16,12 @@ npm run serve:site
 ```
 
 Open http://localhost:4173. The generated website is in `site-dist/`. Do not edit or commit this directory; modify `web/`, `scripts/site-build.mjs`, or the canonical data and rebuild. The site works without an API, account, runtime npm dependencies, or external fonts. Search is lexical with a small synonym list; it is not semantic AI search. Bookmark and theme preferences are stored in the user's browser.
+
+### Linguistics collection enrichment — all disciplines completed
+
+The six remaining historical sound-law entries (Dahl, Grimm, Verner, Grassmann, Bartholomae and Sievers) now have substantive explanations, 12 historical examples, limitations, applications, reflective questions, and six silent interactive correspondence diagrams. The examples distinguish attested forms from reconstructed or analytical notation and describe the relevant languages and conditioning environments. The evidence classification distinguishes documented sound patterns from disputed reconstruction, chronology and mechanisms; Sievers’s wider interpretation remains mixed, and the traditional account of Bartholomae’s mechanism remains supported rather than settled. Three relationship rationales now clarify the connections among sound laws, including the distinction between analogous dissimilation processes (Dahl and Grassmann); all original relationship evidence and identifiers remain intact.
+
+This completes the first editorial enrichment pass: all 1,116 imported concepts and 30 original additions (1,146 in total) across 21 domains have explanations, at least two examples, mechanisms, limitations, applications, reflective questions, sources and teaching visuals or dedicated experiments. Content is still draft pending independent editorial review, rather than a claim of exhaustive coverage or scientific validation. Desktop base font size remains 16px with responsive typography unchanged.
 
 ### Law collection enrichment
 

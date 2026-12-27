@@ -6,12 +6,12 @@
     "The First Germanic Consonant Shift"
   ],
   "type": "law",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "linguistics"
   ],
   "themes": [],
-  "statement": "The Germanic languages shifted their consonants in a regular chain away from their Indo-European roots.",
+  "statement": "Grimm's Law, also called the First Germanic Consonant Shift, describes regular historical correspondences between the Proto-Indo-European stop series and their Germanic reflexes.",
   "origin": {
     "year": 1822,
     "yearPrecision": "reported",
@@ -24,14 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f7ec9273381d8e6d",
     "src-8a143487416ba4b5",
-    "src-e31bec56819d27ec"
+    "src-e31bec56819d27ec",
+    "src-a23928eed58823a8",
+    "src-661433442c11c261"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,38 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/grimms-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the conventional reconstruction, inherited voiceless stops developed into voiceless fricatives, plain voiced stops became voiceless stops, and voiced aspirated stops became voiced obstruents. A stop interrupts the airflow and a fricative produces turbulent airflow through a constriction. The three historical sets help identify Germanic as a distinct branch and explain systematic similarities among related words. Rasmus Rask identified important correspondences before Jacob Grimm's formulation. The shift is a historical reconstruction from comparative evidence; its relative chronology and interaction with other sound changes require care.",
+  "mechanism": [
+    "Compare inherited cognates, focusing on corresponding consonants rather than superficially similar spelling.",
+    "The three conventional mappings distinguish the voiceless, plain voiced and voiced aspirated stop series; later Germanic developments can change their reflexes further.",
+    "Clusters and the accent-conditioned voicing described by Verner's Law qualify the first mapping; loans and analogy must be distinguished from inherited correspondences."
+  ],
+  "examples": [
+    {
+      "title": "Three across language branches",
+      "description": "Latin trēs and Gothic þreis are inherited cognates, alongside English three. The initial Indo-European *t corresponds to Germanic *þ, the voiceless dental fricative often represented by th in English."
+    },
+    {
+      "title": "Two across language branches",
+      "description": "Latin duo and Gothic twai, alongside English two, illustrate the plain voiced stop *d corresponding to Germanic *t. Neither Latin nor Gothic is the ancestor of modern English; the forms are compared as relatives."
+    }
+  ],
+  "limitations": [
+    "Not every consonant in a word can be treated as an isolated case: a preceding obstruent can inhibit the fricativization, and Verner's Law explains a further conditioned pattern.",
+    "Borrowings, analogy, independent later changes and the difference between written forms and reconstructed sounds prevent the shift from serving as an automatic word-translation or etymology tool."
+  ],
+  "applications": [
+    "Use consonant correspondences among cognate sets to recognize Germanic sound changes and understand why historical linguistics studies regular conditioning rather than random resemblance."
+  ],
+  "questions": [
+    "Why is it important to compare three and two together, and not assume that modern spelling directly preserves the ancestral pronunciation?"
+  ],
+  "formula": {
+    "notation": "*p, *t, *k → *f, *þ, *h; *b, *d, *g → *p, *t, *k; *bʰ, *dʰ, *gʰ → voiced obstruents",
+    "description": "Simplified conventional correspondence map; * marks reconstructed sounds, þ is the voiceless dental fricative, and ʰ marks aspiration. Velar distinctions, labiovelars and conditioning exceptions are omitted."
+  },
+  "visualizationId": "linguistics-grimms-law"
 }

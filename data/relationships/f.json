@@ -689,7 +689,7 @@
     "from": "law-1172",
     "to": "law-554",
     "type": "related_to",
-    "reviewStatus": "imported",
+    "reviewStatus": "draft",
     "legacyEdges": [
       {
         "fromSlug": "bartholomaes-law",
@@ -697,7 +697,11 @@
         "kind": "kindred"
       }
     ],
-    "sourceIds": []
+    "sourceIds": [
+      "src-cb5382e19dc33af6",
+      "src-6d263bbb03d06bde"
+    ],
+    "rationale": "Both rules help account for Sanskrit aspiration alternations, but Grassmann’s Law concerns nonadjacent dissimilation whereas Bartholomae’s Law concerns adjacent cluster correspondences. The rules can interact in a derivation."
   },
   {
     "id": "rel-f68826144c94ec62",
