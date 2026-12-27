@@ -1,16 +1,17 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {PLANNING_VISUALS} from "../web/planning-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("planning"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("planning"));
 const compute=(slug,values)=>computeTechnologyVisualization("planning-"+slug,values);
 test("all 28 Planning concepts have complete editorial content and accessible teaching visuals",()=>{
  assert.equal(entries.length,28);
  const fresh=entries.filter(l=>l.visualizationId?.startsWith("planning-"));
  assert.equal(fresh.length,19);
- assert.deepEqual(Object.keys(PLANNING_VISUALS).sort(),fresh.map(l=>l.visualizationId).sort());
+ assert.deepEqual(Object.keys(firstPassRegistry(PLANNING_VISUALS,entries)).sort(),fresh.map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);
@@ -21,8 +22,8 @@ test("all 28 Planning concepts have complete editorial content and accessible te
   assert.ok(getTechnologyVisualization(l.visualizationId),l.slug);
   assert.ok(technologyVisualizationMarkup(l.visualizationId).includes("data-technology-visual"));
  }
- assert.equal(Object.values(PLANNING_VISUALS).filter(m=>m.kind==="interactive").length,6);
- assert.equal(Object.values(PLANNING_VISUALS).filter(m=>m.kind==="conceptual").length,13);
+ assert.equal(Object.values(firstPassRegistry(PLANNING_VISUALS,entries)).filter(m=>m.kind==="interactive").length,6);
+ assert.equal(Object.values(firstPassRegistry(PLANNING_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,13);
 });
 test("Planning model arithmetic preserves units and handles limiting cases",()=>{
  const values=r=>r.metrics.map(m=>m.value);

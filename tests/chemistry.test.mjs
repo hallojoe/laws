@@ -1,26 +1,27 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {CHEMISTRY_VISUALS} from "../web/chemistry-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
-const {data}=await verify(), entries=data.laws.filter(l=>l.domains.includes("chemistry"));
+const {data}=await verify(), entries=firstPassRecords(data).filter(l=>l.domains.includes("chemistry"));
 const compute=(slug,v={})=>computeTechnologyVisualization("chemistry-"+slug,v);
 const value=(slug,v={},j=1)=>compute(slug,v).metrics[j].value;
 const numerical=(slug,v={},j=1)=>parseFloat(value(slug,v,j).replaceAll(",",""));
 const close=(a,b,tol=.005)=>assert.ok(Math.abs(a-b)<=tol, a+" != "+b);
 test("all 55 Chemistry concepts are individually enriched with teaching visuals and source links",()=>{
  assert.equal(entries.length,55);
- assert.equal(Object.keys(CHEMISTRY_VISUALS).length,55);
- assert.equal(Object.values(CHEMISTRY_VISUALS).filter(m=>m.kind==="interactive").length,37);
- assert.equal(Object.values(CHEMISTRY_VISUALS).filter(m=>m.kind==="conceptual").length,18);
- assert.deepEqual(Object.keys(CHEMISTRY_VISUALS).sort(),entries.map(l=>l.visualizationId).sort());
+ assert.equal(Object.keys(firstPassRegistry(CHEMISTRY_VISUALS,entries)).length,55);
+ assert.equal(Object.values(firstPassRegistry(CHEMISTRY_VISUALS,entries)).filter(m=>m.kind==="interactive").length,37);
+ assert.equal(Object.values(firstPassRegistry(CHEMISTRY_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,18);
+ assert.deepEqual(Object.keys(firstPassRegistry(CHEMISTRY_VISUALS,entries)).sort(),entries.map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);
   assert.ok(l.examples.length>=2&&l.examples.every(e=>e.description.length>=60),l.slug);
   assert.ok(l.limitations.length>=2&&l.applications.length&&l.questions.length,l.slug);
   assert.ok(l.sourceIds.length>=1,l.slug);
-  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(l.editorial.status),l.slug);
   assert.equal(l.visualizationId,"chemistry-"+l.slug);
   assert.ok(getTechnologyVisualization(l.visualizationId)&&technologyVisualizationMarkup(l.visualizationId).includes("data-technology-visual"),l.slug);
  }

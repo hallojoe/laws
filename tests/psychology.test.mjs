@@ -1,29 +1,30 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {PSYCHOLOGY_VISUALS} from "../web/psychology-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("psychology"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("psychology"));
 const compute=(slug,values)=>computeTechnologyVisualization("psychology-"+slug,values);
 const values=(slug,inputs={})=>compute(slug,inputs).metrics.map(m=>m.value);
 test("all 151 Psychology concepts have complete editorial material and relevant teaching visuals",()=>{
  assert.equal(entries.length,151);
  const newEntries=entries.filter(l=>l.visualizationId?.startsWith("psychology-"));
  assert.equal(newEntries.length,144);
- assert.deepEqual(Object.keys(PSYCHOLOGY_VISUALS).sort(),newEntries.map(l=>l.visualizationId).sort());
+ assert.deepEqual(Object.keys(firstPassRegistry(PSYCHOLOGY_VISUALS,entries)).sort(),newEntries.map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);
   assert.ok(l.examples.length>=2&&l.examples.every(e=>e.description.length>=60),l.slug);
   assert.ok(l.limitations.length>=2&&l.applications.length&&l.questions.length,l.slug);
   assert.ok(l.sourceIds.length>=1,l.slug);
-  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(l.editorial.status),l.slug);
   assert.ok(getTechnologyVisualization(l.visualizationId),l.slug);
   assert.ok(technologyVisualizationMarkup(l.visualizationId).includes("data-technology-visual"),l.slug);
  }
- assert.equal(Object.values(PSYCHOLOGY_VISUALS).filter(m=>m.kind==="interactive").length,46);
- assert.equal(Object.values(PSYCHOLOGY_VISUALS).filter(m=>m.kind==="conceptual").length,98);
+ assert.equal(Object.values(firstPassRegistry(PSYCHOLOGY_VISUALS,entries)).filter(m=>m.kind==="interactive").length,46);
+ assert.equal(Object.values(firstPassRegistry(PSYCHOLOGY_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,98);
 });
 test("Psychology teaching models give exact conditional arithmetic and keep geometry fixed",()=>{
  assert.equal(values("the-base-rate-fallacy",{base:5})[2],"32.14%");

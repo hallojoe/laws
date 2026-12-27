@@ -29,6 +29,19 @@ Version 1.1 deliberately uses GitHub issues rather than a separate contributor d
 8. Set new/editorially modified material to `draft`; change to `reviewed` or `verified` only after review. Evidence and attribution statuses are independent.
 9. Run `npm run validate`, `npm test`, `npm run build`, and `npm run build:site` before opening a PR. Address alias collision warnings by adding disambiguation or removing incorrect aliases.
 
+## Work through a review batch
+
+Run `npm run audit -- --domain <discipline> --limit 25` (for example, `economics`), or inspect the `editorial-audit` CI artifact for the full concept and relationship queues.
+
+1. Choose one discipline or a specific small set of stable IDs. Treat P1/P2/P3 as an ordering for work, not a judgment of scientific merit. Check the original citations against the actual claim and seek better supporting or critical sources where needed. A Wikipedia-only or inherited-only signal calls for review, not immediate deletion; primary is a reference type, not a quality grade.
+2. Update the statement, examples, limits, type, evidence or attribution only when evidence warrants it. Preserve legitimate uncertainty and distinguish editorial drafting from assessment of scientific or legal evidence. Correct an inherited relationship only with a rationale and sources; keep its original edge records and endpoints.
+3. Preserve the original imported source evidence (citation, URL and type) and legacy classification. When an imported citation is misleading or outdated, register a corrected or supplementary citation; do not silently overwrite the original provenance. Two records may use the same URL for distinct claims.
+4. Ensure new concepts have an original explanation, mechanisms, at least two examples, limitations, applications, a reflective question, references and a relevant teaching visual (a qualitative diagram is acceptable). Add meaningful controlled themes only where applicable, and leave evidence/attribution unknown when that is the supported conclusion.
+5. Keep changes in draft until an independent reviewer has checked the claims, citations and examples. A human editor may then deliberately promote the editorial status to reviewed or verified; that status is independent of evidence and origin statuses. Re-run the audit to compare the remaining queue. Record review decisions and source changes in the pull request.
+6. Run validation, tests and both builds. Discipline regression suites cover the original enrichment cohort by stable ID; add regression tests for new models or changes to existing model behavior. Review the browser check before merge.
+
+The audit is intentionally offline; it does not fetch links, infer credibility, automatically approve evidence, or require every concept to have a primary citation. Correcting a flag is not equivalent to a full review.
+
 ## Review checklist
 
 - [ ] Name and aliases are distinct and accurate.
@@ -38,7 +51,7 @@ Version 1.1 deliberately uses GitHub issues rather than a separate contributor d
 - [ ] Primary references are identified when possible and support the relevant claims.
 - [ ] Examples are clearly hypothetical or documented; limits and counterexamples are present when useful.
 - [ ] Graph edges have the correct direction and support.
-- [ ] Imported provenance and original snapshots remain intact.
+- [ ] Imported provenance, original source evidence, original relationship endpoints, reliability labels and both original snapshots remain intact.
 - [ ] Third-party rights and attribution have been respected.
 
 A contributor may correct canonical statements or historical claims after checking evidence; preserve the immutable original snapshot, original identity and provenance, and explain the correction in the PR. The migration test separately proves fidelity of the initial import, rather than freezing every canonical statement forever.

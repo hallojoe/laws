@@ -1,15 +1,16 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {ENGINEERING_VISUALS,braessEquilibria} from "../web/engineering-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("engineering"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("engineering"));
 const id="engineering-braess-paradox";
 const close=(a,b,tol=1e-8)=>Math.abs(a-b)<tol;
 test("all seven Engineering concepts retain complete teaching content, including the Braess model",()=>{
  assert.equal(entries.length,7);
- assert.deepEqual(Object.keys(ENGINEERING_VISUALS),[id]);
+ assert.deepEqual(Object.keys(firstPassRegistry(ENGINEERING_VISUALS,entries)),[id]);
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);

@@ -1,15 +1,16 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {SOFTWARE_VISUALS} from "../web/software-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("software"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("software"));
 const get=(slug,v)=>computeTechnologyVisualization("software-"+slug,v);
 test("all 73 software concepts have individually drafted teaching material and a visual",()=>{
  assert.equal(entries.length,73);
- assert.equal(Object.keys(SOFTWARE_VISUALS).length,71);
- assert.equal(Object.values(SOFTWARE_VISUALS).filter(x=>x.kind==="interactive").length,14);
+ assert.equal(Object.keys(firstPassRegistry(SOFTWARE_VISUALS,entries)).length,71);
+ assert.equal(Object.values(firstPassRegistry(SOFTWARE_VISUALS,entries)).filter(x=>x.kind==="interactive").length,14);
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);

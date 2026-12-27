@@ -1,26 +1,27 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {verify} from "../scripts/catalog.mjs";
 import {LAW_VISUALS} from "../web/law-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
-const {data}=await verify(), entries=data.laws.filter(l=>l.domains.includes("law"));
+const {data}=await verify(), entries=firstPassRecords(data).filter(l=>l.domains.includes("law"));
 const compute=(slug,i)=>computeTechnologyVisualization("law-"+slug,{i});
 test("all eleven Law concepts are enriched and distinguish legal authority from empirical evidence",()=>{
  assert.equal(entries.length,11);
- assert.equal(Object.keys(LAW_VISUALS).length,11);
- assert.equal(Object.values(LAW_VISUALS).filter(m=>m.kind==="interactive").length,3);
- assert.equal(Object.values(LAW_VISUALS).filter(m=>m.kind==="conceptual").length,8);
- assert.deepEqual(Object.keys(LAW_VISUALS).sort(),entries.map(l=>l.visualizationId).sort());
+ assert.equal(Object.keys(firstPassRegistry(LAW_VISUALS,entries)).length,11);
+ assert.equal(Object.values(firstPassRegistry(LAW_VISUALS,entries)).filter(m=>m.kind==="interactive").length,3);
+ assert.equal(Object.values(firstPassRegistry(LAW_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,8);
+ assert.deepEqual(Object.keys(firstPassRegistry(LAW_VISUALS,entries)).sort(),entries.map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120&&l.mechanism.length>=2,l.slug);
-  assert.ok(l.examples.length===2&&l.examples.every(e=>e.description.length>=60),l.slug);
+  assert.ok(l.examples.length>=2&&l.examples.every(e=>e.description.length>=60),l.slug);
   assert.ok(l.limitations.length>=2&&l.applications.length&&l.questions.length,l.slug);
   assert.ok(l.sourceIds.length>=2,l.slug);
   assert.equal(l.evidence.type,"legal-authority",l.slug);
   assert.equal(l.evidence.status,"established",l.slug);
   assert.equal(l.typeStatus,"editorial",l.slug);
-  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(l.editorial.status),l.slug);
   assert.ok(!l.formula,l.slug+" must not suggest a numerical legal test");
   assert.ok(getTechnologyVisualization(l.visualizationId),l.slug);
  }

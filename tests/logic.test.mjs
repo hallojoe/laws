@@ -1,29 +1,30 @@
+import {firstPassRecords,firstPassRegistry} from "./enrichment-cohort.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {verify} from "../scripts/catalog.mjs";
 import {LOGIC_VISUALS} from "../web/logic-visuals.mjs";
 import {computeTechnologyVisualization,getTechnologyVisualization,technologyVisualizationMarkup} from "../web/technology-visuals.mjs";
 const {data}=await verify();
-const entries=data.laws.filter(l=>l.domains.includes("logic"));
+const entries=firstPassRecords(data).filter(l=>l.domains.includes("logic"));
 const compute=(slug,values)=>computeTechnologyVisualization("logic-"+slug,values);
 const values=(slug,inputs={})=>compute(slug,inputs).metrics.map(m=>m.value);
 test("all 41 Logic concepts have complete editorial material and relevant teaching visuals",()=>{
  assert.equal(entries.length,41);
  const newEntries=entries.filter(l=>l.visualizationId?.startsWith("logic-"));
  assert.equal(newEntries.length,41);
- assert.deepEqual(Object.keys(LOGIC_VISUALS).sort(),newEntries.map(l=>l.visualizationId).sort());
+ assert.deepEqual(Object.keys(firstPassRegistry(LOGIC_VISUALS,entries)).sort(),newEntries.map(l=>l.visualizationId).sort());
  for(const l of entries){
   assert.ok(l.summary.length>=120,l.slug);
   assert.ok(l.mechanism.length>=2,l.slug);
   assert.ok(l.examples.length>=2&&l.examples.every(e=>e.description.length>=60),l.slug);
   assert.ok(l.limitations.length>=2&&l.applications.length&&l.questions.length,l.slug);
   assert.ok(l.sourceIds.length>=1,l.slug);
-  assert.equal(l.editorial.status,"draft",l.slug);
+  assert.ok(["draft","reviewed","verified"].includes(l.editorial.status),l.slug);
   assert.ok(getTechnologyVisualization(l.visualizationId),l.slug);
   assert.ok(technologyVisualizationMarkup(l.visualizationId).includes("data-technology-visual"),l.slug);
  }
- assert.equal(Object.values(LOGIC_VISUALS).filter(m=>m.kind==="interactive").length,30);
- assert.equal(Object.values(LOGIC_VISUALS).filter(m=>m.kind==="conceptual").length,11);
+ assert.equal(Object.values(firstPassRegistry(LOGIC_VISUALS,entries)).filter(m=>m.kind==="interactive").length,30);
+ assert.equal(Object.values(firstPassRegistry(LOGIC_VISUALS,entries)).filter(m=>m.kind==="conceptual").length,11);
 });
 test("Logic truth tables, conditional updates and worked models match their stipulated reasoning",()=>{
  const russell=compute("russells-paradox",{member:1});

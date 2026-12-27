@@ -130,7 +130,7 @@ function modelFactory() {
       }
       check(data.laws.filter(l=>l.provenance.kind==="imported").length===legacy.laws.length,"Imported record count differs");
     }
-    return {errors,warnings,counts:{laws:data.laws.length,imported:data.laws.filter(l=>l.provenance.kind==="imported").length,added:data.laws.filter(l=>l.provenance.kind==="original-expansion").length,enriched:data.laws.filter(l=>l.provenance.kind==="imported"&&l.editorial.status==="draft").length,sources:data.sources.length,people:data.people.length,relationships:data.relationships.length,legacyDirectedEdges:data.relationships.reduce((n,e)=>n+e.legacyEdges.length,0),domains:data.domains.length,themes:data.themes.length,collections:data.collections.length}};
+    return {errors,warnings,counts:{laws:data.laws.length,imported:data.laws.filter(l=>l.provenance.kind==="imported").length,added:data.laws.filter(l=>l.provenance.kind==="original-expansion").length,enriched:data.laws.filter(l=>l.provenance.kind==="imported"&&l.editorial.status!=="imported").length,sources:data.sources.length,people:data.people.length,relationships:data.relationships.length,legacyDirectedEdges:data.relationships.reduce((n,e)=>n+e.legacyEdges.length,0),domains:data.domains.length,themes:data.themes.length,collections:data.collections.length}};
   }
   function shard(rows){const out={};for(const row of rows){const key=row.id.split("-").at(-1)[0];(out[key]??=[]).push(row);}return out;}
   function canonicalFiles(data){

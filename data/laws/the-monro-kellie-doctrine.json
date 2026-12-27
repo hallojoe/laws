@@ -30,7 +30,8 @@
   },
   "sourceIds": [
     "src-7562ae815b4869db",
-    "src-8bb03ad4b8acdc8e"
+    "src-8bb03ad4b8acdc8e",
+    "src-b483be3370d0d999"
   ],
   "externalLinks": [
     {
@@ -70,7 +71,8 @@
   ],
   "limitations": [
     "The skull is not identically rigid in every context, including infants and after certain surgical procedures; buffering varies and real pressure–volume dynamics are complex.",
-    "A volume balance cannot measure intracranial pressure or establish a diagnosis, and the model must not be used to guide emergency or neurosurgical decisions."
+    "A volume balance cannot measure intracranial pressure or establish a diagnosis, and the model must not be used to guide emergency or neurosurgical decisions.",
+    "An intact adult skull is a useful near-rigid approximation over short intervals, not a perfectly fixed boundary at every time scale; a 2023 review discusses evidence of skull remodeling in chronic pressure dysregulation."
   ],
   "applications": [
     "Understand the difference between compartment volume constraints and pressure response to changing compliance."

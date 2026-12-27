@@ -65,6 +65,17 @@ with sync_playwright() as p:
  assert page.locator("html").get_attribute("data-theme") in ["light","dark"]
  page.goto(base+"about/",wait_until="networkidle")
  assert page.get_by_role("heading",name="Sources & attribution").count()==1
+ # Distinguish current evidence from inherited classification and editorial review.
+ page.goto(base+"library/?domain=linguistics&evidence=status:established",wait_until="networkidle")
+ assert page.locator("#evidence").input_value()=="status:established"
+ page.locator(".law-card").first.wait_for()
+ assert all(x=="Evidence: Established" for x in page.locator(".law-card .evidence-status").all_inner_texts())
+ assert all(x.startswith("Editorial: ") for x in page.locator(".law-card .editorial-status").all_inner_texts())
+ page.goto(base+"laws/grimms-law/",wait_until="networkidle")
+ summary=page.locator(".detail-header .chip-row").inner_text()
+ assert "Evidence: Established" in summary and "Editorial:" in summary
+ assert "Imported: Empirical" not in summary
+ assert "Imported classification: Empirical" in page.locator(".meta-list").inner_text()
  # V1.1: validate drafts without actually submitting issues to GitHub.
  page.locator(".desktop-nav").get_by_role("link",name="Contribute",exact=True).click()
  page.locator("#contribution-form").wait_for()
@@ -117,8 +128,15 @@ with sync_playwright() as p:
  assert page.locator("#contribution-preview pre").inner_text().count("界")==2000
  page.goto(base+"contribute/",wait_until="networkidle")
  shot("contribute")
+ # The first-pass visual regression suites retain their original scope while
+ # new concepts may be added without rewriting their exact historical counts.
+ original=json.loads(Path("imports/law-tome-original.json").read_text())
+ seed=json.loads(Path("imports/editorial-seed.json").read_text())
+ baseline_ids={"law-"+l["no"] for l in original["laws"]}|{"law-ext-"+l["slug"] for l in seed["additions"]}
+ all_records=page.request.get(base+"assets/data/index.json").json()["records"]
+ baseline_records=[r for r in all_records if r["id"] in baseline_ids]
  # Technology collection: every visual renders, and interactive controls update their outputs.
- technology=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "technology" in r["domains"] and r.get("visualizationId")]
+ technology=[r for r in baseline_records if "technology" in r["domains"] and r.get("visualizationId")]
  assert len(technology)>=24
  page.goto(base+"library/?domain=technology",wait_until="networkidle")
  assert page.locator("#domain").input_value()=="technology"
@@ -154,7 +172,7 @@ with sync_playwright() as p:
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Software collection: every expanded entry and teaching model renders.
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="16px"
- software=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "software" in r["domains"]]
+ software=[r for r in baseline_records if "software" in r["domains"]]
  assert len(software)==73
  Path("site-screenshots/software").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=software",wait_until="networkidle")
@@ -193,7 +211,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/software/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Management collection: check every newly expanded entry and its model.
- management=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "management" in r["domains"]]
+ management=[r for r in baseline_records if "management" in r["domains"]]
  assert len(management)==41
  Path("site-screenshots/management").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=management",wait_until="networkidle")
@@ -233,7 +251,7 @@ with sync_playwright() as p:
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Engineering: the existing six entries were checked in Software/Management;
  # verify the Engineering filter and the new network supplement separately.
- engineering=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "engineering" in r["domains"]]
+ engineering=[r for r in baseline_records if "engineering" in r["domains"]]
  assert len(engineering)==7
  Path("site-screenshots/engineering").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=engineering",wait_until="networkidle")
@@ -265,7 +283,7 @@ with sync_playwright() as p:
  page.locator("[data-theme-toggle]").click()
  panel.screenshot(path="site-screenshots/engineering/braess-alternate-theme.png")
  # Planning collection: nine overlaps were tested above; check the 19 new entries.
- planning=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "planning" in r["domains"]]
+ planning=[r for r in baseline_records if "planning" in r["domains"]]
  assert len(planning)==28
  Path("site-screenshots/planning").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=planning",wait_until="networkidle")
@@ -305,7 +323,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/planning/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Statistics collection: check all 49 new entries.
- statistics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "statistics" in r["domains"]]
+ statistics=[r for r in baseline_records if "statistics" in r["domains"]]
  assert len(statistics)==49
  Path("site-screenshots/statistics").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=statistics",wait_until="networkidle")
@@ -345,7 +363,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/statistics/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Economics collection: check the 110 new entries; six overlaps were checked earlier.
- economics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "economics" in r["domains"]]
+ economics=[r for r in baseline_records if "economics" in r["domains"]]
  assert len(economics)==116
  Path("site-screenshots/economics").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=economics",wait_until="networkidle")
@@ -385,7 +403,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/economics/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Psychology collection: check the 144 new entries; seven overlaps were checked earlier.
- psychology=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "psychology" in r["domains"]]
+ psychology=[r for r in baseline_records if "psychology" in r["domains"]]
  assert len(psychology)==151
  Path("site-screenshots/psychology").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=psychology",wait_until="networkidle")
@@ -426,7 +444,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/psychology/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Sociology collection: check the 33 new entries; seventeen overlaps were checked earlier.
- sociology=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "sociology" in r["domains"]]
+ sociology=[r for r in baseline_records if "sociology" in r["domains"]]
  assert len(sociology)==50
  Path("site-screenshots/sociology").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=sociology",wait_until="networkidle")
@@ -467,7 +485,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/sociology/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Philosophy collection: check the 150 new entries; two overlaps were checked earlier.
- philosophy=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "philosophy" in r["domains"]]
+ philosophy=[r for r in baseline_records if "philosophy" in r["domains"]]
  assert len(philosophy)==152
  Path("site-screenshots/philosophy").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=philosophy",wait_until="networkidle")
@@ -512,7 +530,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/philosophy/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Logic collection: check all 41 newly enriched entries.
- logic=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "logic" in r["domains"]]
+ logic=[r for r in baseline_records if "logic" in r["domains"]]
  assert len(logic)==41
  Path("site-screenshots/logic").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=logic",wait_until="networkidle")
@@ -560,7 +578,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/logic/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Mathematics collection: check the 51 new entries; two overlaps were checked earlier.
- mathematics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "mathematics" in r["domains"]]
+ mathematics=[r for r in baseline_records if "mathematics" in r["domains"]]
  assert len(mathematics)==53
  Path("site-screenshots/mathematics").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=mathematics",wait_until="networkidle")
@@ -605,7 +623,7 @@ with sync_playwright() as p:
    panel.screenshot(path=f"site-screenshots/mathematics/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  # Physics: verify complete scope, every panel, control updates, and rendered chart accessibility.
- physics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "physics" in r["domains"]]
+ physics=[r for r in baseline_records if "physics" in r["domains"]]
  assert len(physics)==129
  Path("site-screenshots/physics").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=physics",wait_until="networkidle")
@@ -641,7 +659,7 @@ with sync_playwright() as p:
   if slug in {"additive-color","archimedes-principle","beats","bells-theorem","brewsters-angle","capillary-action","cherenkov-radiation","heisenbergs-uncertainty-principle","huygens-principle","lenzs-law","metamerism","noethers-theorem","plancks-law","self-organized-criticality","snells-law","the-butterfly-effect","the-casimir-effect","the-double-slit-experiment","the-equivalence-principle","the-hagen-poiseuille-equation","the-law-of-reflection","the-pauli-exclusion-principle","the-stern-gerlach-experiment","the-twin-paradox","mpemba-effect","the-unruh-effect"}:
    panel.screenshot(path=f"site-screenshots/physics/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- chemistry=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "chemistry" in r["domains"]]
+ chemistry=[r for r in baseline_records if "chemistry" in r["domains"]]
  assert len(chemistry)==55
  Path("site-screenshots/chemistry").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=chemistry",wait_until="networkidle")
@@ -677,7 +695,7 @@ with sync_playwright() as p:
   if slug in {"avogadros-law","boyles-law","bredts-rule","curing","hesss-law","hunds-rule","huckels-rule","marcus-theory","mendeleev-periodic-table","raoults-law","the-aufbau-principle","the-jahn-teller-effect","the-langmuir-adsorption-isotherm","vsepr-theory"}:
    panel.screenshot(path=f"site-screenshots/chemistry/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- biology=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "biology" in r["domains"]]
+ biology=[r for r in baseline_records if "biology" in r["domains"]]
  assert len(biology)==79
  Path("site-screenshots/biology").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=biology",wait_until="networkidle")
@@ -713,7 +731,7 @@ with sync_playwright() as p:
   if slug in {"allens-rule","batesian-mimicry","chargaffs-rules","fishers-fundamental-theorem","genetic-drift","hardy-weinberg-principle","island-biogeography","lotka-volterra-equations","mendelian-inheritance","michaelis-menten-kinetics","the-adjacent-possible","the-biogenetic-law","the-hill-equation","the-meselson-stahl-experiment","the-price-equation","the-species-area-relationship"}:
    panel.screenshot(path=f"site-screenshots/biology/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- medicine=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "medicine" in r["domains"]]
+ medicine=[r for r in baseline_records if "medicine" in r["domains"]]
  assert len(medicine)==29
  Path("site-screenshots/medicine").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=medicine",wait_until="networkidle")
@@ -749,7 +767,7 @@ with sync_playwright() as p:
   if slug in {"color-blindness","courvoisiers-law","farrs-law","herd-immunity","knudsons-two-hit-hypothesis","starlings-principle","the-bohr-effect","the-bradford-hill-criteria","the-french-paradox","the-hodgkin-huxley-model","the-monro-kellie-doctrine","the-oxygen-hemoglobin-dissociation-curve","the-sodium-potassium-pump","wallaces-rule-of-nines","the-therapeutic-index"}:
    panel.screenshot(path=f"site-screenshots/medicine/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- earth_science=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "earth-science" in r["domains"]]
+ earth_science=[r for r in baseline_records if "earth-science" in r["domains"]]
  assert len(earth_science)==24
  Path("site-screenshots/earth-science").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=earth-science",wait_until="networkidle")
@@ -785,7 +803,7 @@ with sync_playwright() as p:
   if slug in {"bowens-reaction-series","isostasy","omoris-law","plate-tectonics","stenos-laws","the-el-nino-southern-oscillation","the-gaia-hypothesis","the-hadley-cell","the-keeling-curve","the-koppen-climate-classification","the-mohorovicic-discontinuity","the-wadati-benioff-zone","walthers-law"}:
    panel.screenshot(path=f"site-screenshots/earth-science/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- astronomy=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "astronomy" in r["domains"]]
+ astronomy=[r for r in baseline_records if "astronomy" in r["domains"]]
  assert len(astronomy)==36
  Path("site-screenshots/astronomy").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=astronomy",wait_until="networkidle")
@@ -821,7 +839,7 @@ with sync_playwright() as p:
   if slug in {"drake-equation","eratosthenes-measurement-of-the-earth","fermi-paradox","gravity-assist","hubbles-law","keplers-laws-of-planetary-motion","lagrange-points","orbital-resonance","the-chandrasekhar-limit","the-faint-young-sun-paradox","the-great-filter","the-hohmann-transfer-orbit","the-jeans-instability","the-roche-lobe","titius-bode-law"}:
    panel.screenshot(path=f"site-screenshots/astronomy/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- media=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "media" in r["domains"]]
+ media=[r for r in baseline_records if "media" in r["domains"]]
  assert len(media)==49
  Path("site-screenshots/media").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=media",wait_until="networkidle")
@@ -858,7 +876,7 @@ with sync_playwright() as p:
   if slug in {"agenda-setting-theory","brandolinis-law","brevity-law","consonance-and-dissonance","diffusion-of-innovations","equal-temperament","godwins-law","just-intonation","the-circle-of-fifths","the-filter-bubble","the-knowledge-gap-hypothesis","the-rule-of-thirds","the-sonority-hierarchy","the-spiral-of-silence","the-werther-effect"}:
    panel.screenshot(path=f"site-screenshots/media/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- law=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "law" in r["domains"]]
+ law=[r for r in baseline_records if "law" in r["domains"]]
  assert len(law)==11
  Path("site-screenshots/law").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=law",wait_until="networkidle")
@@ -894,7 +912,7 @@ with sync_playwright() as p:
    assert panel.locator(".tech-diagram-card").count()==3
   panel.screenshot(path=f"site-screenshots/law/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
- linguistics=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "linguistics" in r["domains"]]
+ linguistics=[r for r in baseline_records if "linguistics" in r["domains"]]
  assert len(linguistics)==6
  Path("site-screenshots/linguistics").mkdir(exist_ok=True)
  page.goto(base+"library/?domain=linguistics",wait_until="networkidle")
@@ -923,6 +941,26 @@ with sync_playwright() as p:
   page.wait_for_function("""() => { const c=document.querySelector('[data-linguistics-canvas]'); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
   controls.first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
   panel.screenshot(path=f"site-screenshots/linguistics/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ # Later contributions: generic desktop visual and content coverage.
+ for record in [r for r in all_records if r["id"] not in baseline_ids]:
+  slug=record["slug"]
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  panel=page.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert panel.get_attribute("data-technology-visual")==record["visualizationId"],slug
+  controls=panel.locator("[data-tech-control]")
+  if controls.count():
+   assert panel.locator(".tech-metric").count()>=1,slug
+   before=panel.locator(".tech-metrics").inner_text()
+   first=controls.first
+   first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   assert panel.locator(".tech-metrics").inner_text()!=before,slug
+  else:
+   assert panel.locator(".tech-diagram-card").count()>=2,slug
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
@@ -1148,6 +1186,12 @@ with sync_playwright() as p:
   canvas.wait_for()
   assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390,slug+" mobile canvas"
   panel.screenshot(path=f"site-screenshots/linguistics/mobile-{slug}.png")
+ for record in [r for r in all_records if r["id"] not in baseline_ids]:
+  slug=record["slug"]
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  mobile.locator("[data-technology-visual]").wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
  assert not errors,errors
  print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, 53 mathematics, 129 physics, 55 chemistry, 79 biology, 29 medicine, 24 earth science, 36 astronomy, 47 new media, 11 law, and 6 linguistics visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()
