@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "No heat engine between two temperatures can beat the efficiency of a reversible one, set only by those two temperatures.",
+  "statement": "No cyclic heat engine operating between two thermal reservoirs can be more efficient than a reversible engine between the same reservoirs.",
   "origin": {
     "year": 1824,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f8e87dd24acb4c10",
-    "src-62aa7d337b9c8df9"
+    "src-62aa7d337b9c8df9",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-carnot-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Carnot's theorem follows from the second law: if a more efficient engine existed, coupling it to a reversible refrigerator could violate that law. The ideal efficiency depends on absolute reservoir temperatures, not a particular working substance.",
+  "mechanism": [
+    "A reversible cycle generates no net entropy.",
+    "Reservoir entropy balance requires Q_c/T_c=Q_h/T_h in magnitude, yielding the maximal fraction of heat converted to work."
+  ],
+  "examples": [
+    {
+      "title": "Power plant",
+      "description": "For hot and cold reservoirs at 600 K and 300 K, maximal efficiency is 50%; a real engine at those temperatures achieves less."
+    },
+    {
+      "title": "Temperature improvement",
+      "description": "At 800 K and 300 K, the reversible limit rises to 62.5%, but material, transfer and cycle losses still matter."
+    }
+  ],
+  "limitations": [
+    "Temperatures must be absolute kelvin and reservoirs idealized.",
+    "The bound is not a prediction of finite-rate power output or actual machine efficiency."
+  ],
+  "applications": [
+    "Compare thermodynamic ceilings for energy-conversion concepts before detailed loss analysis."
+  ],
+  "questions": [
+    "Why would an engine approaching reversible operation not necessarily maximize power?"
+  ],
+  "formula": {
+    "notation": "η_max = 1 − T_c/T_h",
+    "description": "Reversible two-reservoir heat-engine efficiency with T_h>T_c>0."
+  },
+  "visualizationId": "physics-the-carnot-theorem"
 }

@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Electrons circle the nucleus only in fixed, quantized orbits, jumping between them by emitting or absorbing a single photon.",
+  "statement": "Bohr's model assigns discrete energies to hydrogen-like atoms using quantized angular momentum in an historical semiclassical orbit picture.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0c7c7c72abf9fd50",
-    "src-95fcc3699b7fbf4b"
+    "src-95fcc3699b7fbf4b",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bohr-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model reproduces the leading hydrogen spectrum by restricting allowed orbit energies and associating transitions with photons. Modern quantum mechanics replaces definite classical trajectories with quantum states and orbitals, while retaining quantized bound-state energies.",
+  "mechanism": [
+    "Coulomb attraction and the historical angular momentum condition produce energies proportional to −1/n².",
+    "Photon energy equals the difference between two allowed energy levels."
+  ],
+  "examples": [
+    {
+      "title": "Ground-state hydrogen",
+      "description": "The approximate hydrogen energy at n=1 is −13.6 eV; at n=2 it is −3.40 eV."
+    },
+    {
+      "title": "Balmer transition",
+      "description": "From n=3 to n=2, the predicted emitted photon energy is about 1.89 eV, corresponding to wavelength near 656 nm."
+    }
+  ],
+  "limitations": [
+    "Classical circular orbits are not the modern description of electrons in atoms.",
+    "The simple model fails for multi-electron structure, transition intensities and fine or hyperfine detail."
+  ],
+  "applications": [
+    "Use the energy ladder as a historical introduction to discrete atomic spectra."
+  ],
+  "questions": [
+    "Which prediction survives in Schrödinger's hydrogen model, and which assumption does not?"
+  ],
+  "formula": {
+    "notation": "E_n ≈ −13.6 Z²/n² eV",
+    "description": "Leading hydrogen-like energies, neglecting reduced-mass and higher-order corrections."
+  },
+  "visualizationId": "physics-the-bohr-model"
 }

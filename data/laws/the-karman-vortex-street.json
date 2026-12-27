@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Flow past a blunt body sheds spinning eddies from alternating sides in a staggered trailing wake.",
+  "statement": "Under appropriate flow conditions, vortices can shed alternately from the two sides of a bluff body, forming an oscillatory staggered wake.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-karman-vortex-street/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Flow separating from a bluff body creates shear layers. Over a range of Reynolds numbers, their instability leads to periodic asymmetric vortex shedding, resulting in alternating lateral forces and a characteristic frequency.",
+  "mechanism": [
+    "Separated shear layers roll up and interact in the wake.",
+    "Periodic shedding gives a frequency characterized by the Strouhal number for a specified body and regime."
+  ],
+  "examples": [
+    {
+      "title": "Circular cylinder",
+      "description": "For an illustrative Strouhal number 0.2, flow speed 5 m/s and cylinder diameter 0.10 m, predicted shedding frequency is about 10 Hz."
+    },
+    {
+      "title": "Scaling comparison",
+      "description": "If speed doubles at unchanged diameter and approximately unchanged Strouhal number, shedding frequency doubles; flow regime and structural dynamics still matter."
+    }
+  ],
+  "limitations": [
+    "Strouhal number is not universal; Reynolds number, shape, surface conditions and flow confinement affect shedding.",
+    "At other regimes the wake may be steady, three-dimensional or irregular; resonance requires coupling to structural modes."
+  ],
+  "applications": [
+    "Estimate characteristic wake frequency and compare with structural or acoustic response."
+  ],
+  "questions": [
+    "Why cannot vortex shedding vibration be inferred from frequency alone?"
+  ],
+  "formula": {
+    "notation": "St = fD/U",
+    "description": "Dimensionless shedding frequency for characteristic width D and flow speed U."
+  },
+  "visualizationId": "physics-the-karman-vortex-street"
 }

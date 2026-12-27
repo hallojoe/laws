@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Every mass pulls every other, harder for bigger masses and much weaker with distance.",
+  "statement": "Two point masses attract along their connecting line with force proportional to the product of masses and inversely proportional to squared distance.",
   "origin": {
     "year": 1687,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-69d6607409598afa",
-    "src-20b9d4178e03c0ed"
+    "src-20b9d4178e03c0ed",
+    "src-1df7d92357eb28a8",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/newtons-law-of-universal-gravitation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Newtonian gravity is a central inverse-square attraction between masses. For a spherical mass distribution, the external field is the same as if mass were concentrated at its center, making the law useful for many orbital calculations.",
+  "mechanism": [
+    "Spherical symmetry distributes radial gravitational flux over area proportional to r².",
+    "Each mass experiences an equal and opposite force; acceleration depends on the other mass and separation."
+  ],
+  "examples": [
+    {
+      "title": "Lab mass pair",
+      "description": "Two 1 kg point masses separated by 1 m attract with about 6.67×10⁻¹¹ N, a very small measurable force in suitable experiments."
+    },
+    {
+      "title": "Altitude",
+      "description": "At twice the radius from Earth's center, Newtonian gravitational acceleration is one quarter of its surface value in a spherical approximation."
+    }
+  ],
+  "limitations": [
+    "Extended nonspherical masses require integration rather than center-distance substitution.",
+    "Relativity is needed for strong fields, high precision or relativistic speeds; the Newtonian law neglects finite propagation of gravitational changes."
+  ],
+  "applications": [
+    "Estimate gravitational fields and compare orbital scales in the Newtonian regime."
+  ],
+  "questions": [
+    "Why does the gravitational acceleration of a test body not depend on its own mass in this model?"
+  ],
+  "formula": {
+    "notation": "F = Gm₁m₂/r²",
+    "description": "Attractive force magnitude for point masses, with G≈6.6743×10⁻¹¹ N·m²/kg²."
+  },
+  "visualizationId": "physics-newtons-law-of-universal-gravitation"
 }

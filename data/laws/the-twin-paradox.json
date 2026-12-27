@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A twin who travels at relativistic speed and returns has aged less than the twin who stayed on Earth, due to time dilation.",
+  "statement": "Two clocks that reunite after traveling different spacetime paths can accumulate different proper times, including a traveling twin aging less in the standard idealized round-trip scenario.",
   "origin": {
     "year": 1911,
     "yearPrecision": "reported",
@@ -17,13 +17,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-759ed2940e47126e",
-    "src-7a34be2445e1da4e"
+    "src-7a34be2445e1da4e",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-twin-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Special relativity measures elapsed time along each clock's actual worldline. A traveler changing direction is not in the same inertial reference frame throughout the trip; integrating proper time along both paths resolves the apparent symmetry.",
+  "mechanism": [
+    "Each clock accumulates dτ=dt√(1−v²/c²) in an inertial frame.",
+    "The reunion compares proper times at shared start and end events; different worldlines can have unequal lengths in spacetime."
+  ],
+  "examples": [
+    {
+      "title": "Ideal round trip",
+      "description": "A stationary twin measures 10 years between departure and reunion while the traveler moves at constant speed magnitude 0.8c for both legs with negligible turnaround duration. Traveler elapsed proper time is 6 years."
+    },
+    {
+      "title": "Slower comparison",
+      "description": "With the same 10-year coordinate duration and speed 0.6c, traveler proper time is 8 years, demonstrating the dependence on velocity history."
+    }
+  ],
+  "limitations": [
+    "The simple formula assumes flat spacetime, specified velocities and negligible turnaround duration; gravitational time dilation can also affect real clocks.",
+    "Acceleration distinguishes the paths but proper-time accumulation depends on the full worldline, not just acceleration magnitude."
+  ],
+  "applications": [
+    "Compare relativistic clock histories without confusing coordinate time with proper time."
+  ],
+  "questions": [
+    "Why does comparing clocks at reunion avoid relying on each twin's distant simultaneity convention?"
+  ],
+  "formula": {
+    "notation": "τ = ∫√(1−v(t)²/c²) dt",
+    "description": "Proper time along a timelike path in an inertial coordinate system in flat spacetime."
+  },
+  "visualizationId": "physics-the-twin-paradox"
 }

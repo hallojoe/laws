@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "As temperature approaches absolute zero, a perfect crystal's entropy approaches zero.",
+  "statement": "The entropy of an ideal perfect crystal with a unique ground state approaches zero as absolute temperature approaches zero; related formulations constrain reaching zero in finite processes.",
   "origin": {
     "year": 1906,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9ee514fb46c1d4d5",
     "src-b54592f82b4bdbc6",
-    "src-523e444bf9148f75"
+    "src-523e444bf9148f75",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-third-law-of-thermodynamics/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The third law provides a reference for absolute entropy and characterizes low-temperature behavior. If only one ground-state configuration remains accessible at equilibrium, its entropy vanishes in the standard ideal limit; residual degeneracy or frozen disorder can complicate that limit.",
+  "mechanism": [
+    "Thermal occupation of excited states vanishes as temperature falls for a system with a positive energy gap.",
+    "A unique lowest-energy configuration contributes no statistical degeneracy entropy; residual configurations may retain entropy."
+  ],
+  "examples": [
+    {
+      "title": "Two-level example",
+      "description": "An equilibrated system with unique ground state and excited-state gap Δ has excited population tending to zero as k_BT becomes much smaller than Δ; its entropy tends to zero."
+    },
+    {
+      "title": "Degenerate ground states",
+      "description": "For an illustrative system with two equally accessible ground states and no splitting, canonical residual entropy can approach k_B ln2 per independent system."
+    }
+  ],
+  "limitations": [
+    "Perfect crystal, equilibrium and unique ground state matter in the Planck formulation; real glasses can freeze nonequilibrium disorder.",
+    "Unattainability is a related formulation with process assumptions, not a claim that ordinary cooling curves alone prove it."
+  ],
+  "applications": [
+    "Interpret low-temperature entropy measurements and the role of ground-state degeneracy."
+  ],
+  "questions": [
+    "Why might an imperfect or degenerate system retain residual entropy at low temperature?"
+  ],
+  "formula": {
+    "notation": "S = k_B lnΩ",
+    "description": "For equally probable microstates; unique ground state gives Ω=1 and zero limiting entropy."
+  },
+  "visualizationId": "physics-the-third-law-of-thermodynamics"
 }

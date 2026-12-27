@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Fluid escapes a hole at the speed it would reach falling from the surface above it.",
+  "statement": "An ideal liquid jets from a small opening at a speed equal to free-fall speed through the height difference between free surface and opening.",
   "origin": {
     "year": 1643,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1b683c278ee2ad49",
-    "src-fd1ade971f5a0f11"
+    "src-fd1ade971f5a0f11",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/torricellis-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Torricelli's result follows from Bernoulli's equation when a large reservoir supplies a small outlet and pressures at both free surface and jet are equal. Gravitational potential is converted into kinetic energy of escaping fluid.",
+  "mechanism": [
+    "A large reservoir's surface velocity is negligible compared with outlet velocity.",
+    "Equal atmospheric pressures cancel in an energy balance from free surface to outlet, yielding square-root head scaling."
+  ],
+  "examples": [
+    {
+      "title": "Tank outlet",
+      "description": "At head 2 m, ideal water exit speed is √(2×9.81×2)≈6.26 m/s."
+    },
+    {
+      "title": "Falling head",
+      "description": "If water height above the outlet falls to 0.5 m, ideal speed is about 3.13 m/s, half the original speed because head is one quarter."
+    }
+  ],
+  "limitations": [
+    "Contraction and friction reduce actual discharge; use measured discharge coefficients and a full area balance for finite tanks.",
+    "Different pressures, viscosity-dominated small openings and unsteady flow require broader energy or flow models."
+  ],
+  "applications": [
+    "Estimate ideal gravity-driven discharge and interpret changes with liquid level."
+  ],
+  "questions": [
+    "Why does quadrupling head double ideal exit speed rather than quadruple it?"
+  ],
+  "formula": {
+    "notation": "v=√(2gh); Q≈C_d A√(2gh)",
+    "description": "Ideal speed and approximate corrected discharge through area A under stated assumptions."
+  },
+  "visualizationId": "physics-torricellis-law"
 }

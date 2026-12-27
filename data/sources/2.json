@@ -392,6 +392,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-24dce3b968d7c75d",
+    "citation": "OpenStax (Rice University). University Physics, Volume 2. Thermodynamics, electrostatics, circuits and electromagnetism.",
+    "url": "https://openstax.org/details/books/university-physics-volume-2",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-24f930447c009d12",
     "citation": "Muller, H. J. \"The relation of recombination to mutational advance,\" Mutation Research 1(1):2-9 (1964), PubMed. — the original argument.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/14195748/",
@@ -845,6 +852,13 @@
     "url": "https://en.wikipedia.org/wiki/Verdoorn%27s_law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-2c7d0a2115074965",
+    "citation": "NASA Science. 10 Questions You Might Have About Black Holes. Question 10 discusses the predicted Hawking loss and long evaporation times for astrophysical black holes.",
+    "url": "https://science.nasa.gov/universe/10-questions-you-might-have-about-black-holes/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-2c7d7ff033310ce6",

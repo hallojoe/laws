@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Some systems tune themselves to the brink of a phase transition, where a single grain can trigger an avalanche of any size.",
+  "statement": "Some slowly driven dissipative systems evolve toward states with intermittent events spanning many scales without fine-tuning a conventional external control parameter.",
   "origin": {
     "year": 1987,
     "yearPrecision": "reported",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/self-organized-criticality/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Self-organized criticality is a framework for understanding avalanche-like activity in selected models. A drive builds local stress, threshold rules redistribute it, and dissipation prevents unlimited accumulation; the resulting distributions can show critical scaling.",
+  "mechanism": [
+    "Slow driving separates accumulation time from fast redistribution events.",
+    "Local thresholds, interactions and boundary dissipation can organize some models toward scale-free-like avalanche statistics."
+  ],
+  "examples": [
+    {
+      "title": "Sandpile model",
+      "description": "Adding single grains to a lattice with threshold toppling can produce events ranging from no topplings to large cascades; grains may leave through open boundaries."
+    },
+    {
+      "title": "Finite-size comparison",
+      "description": "Simulating larger versions of the same model can shift the largest observed cascade size; finite-size scaling is a more informative diagnostic than one visually large event."
+    }
+  ],
+  "limitations": [
+    "Empirical power-law-like data do not establish self-organized criticality; competing stochastic mechanisms can yield heavy tails.",
+    "Real granular piles, ecosystems and markets need specific evidence and may not meet the timescale or conservation assumptions."
+  ],
+  "applications": [
+    "Test threshold-driven models using avalanche distributions, controls and finite-size comparisons."
+  ],
+  "questions": [
+    "What observations would distinguish critical avalanche scaling from an ordinary heavy-tailed process?"
+  ],
+  "formula": {
+    "notation": "P(s) ∝ s^(−τ) f(s/s_c)",
+    "description": "Illustrative finite-size scaling form in some SOC models, not a universal exponent or diagnostic alone."
+  },
+  "visualizationId": "physics-self-organized-criticality"
 }

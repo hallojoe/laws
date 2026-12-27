@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A body in a fluid is buoyed up by the weight of the fluid it displaces.",
+  "statement": "A body immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6d3f4786e89739a8",
-    "src-abe19af8d55c167a"
+    "src-abe19af8d55c167a",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/archimedes-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hydrostatic pressure increases with depth, so the vertical pressure force on the underside exceeds the downward force on the top. The integrated difference is the displaced fluid's weight, whether the object is floating or fully submerged.",
+  "mechanism": [
+    "Pressure gradients in a stationary fluid arise from gravity.",
+    "Integrating the pressure over the object's submerged boundary yields the buoyancy force."
+  ],
+  "examples": [
+    {
+      "title": "Submerged block",
+      "description": "A fully immersed 2 L object in water of density 1,000 kg/m³ experiences about 19.6 N buoyancy at g=9.81 m/s²."
+    },
+    {
+      "title": "Floating wood",
+      "description": "A uniform block averaging 600 kg/m³ floats in freshwater with about 60% of its volume below the surface."
+    }
+  ],
+  "limitations": [
+    "In accelerating or nonuniform fluids the relevant pressure distribution and effective gravity must be accounted for.",
+    "Surface tension can support small objects; floating equilibrium additionally requires force and torque balance."
+  ],
+  "applications": [
+    "Estimate displacement, floatation and apparent weight of submerged components."
+  ],
+  "questions": [
+    "What changes in the buoyant force if a sealed rigid object is moved deeper into approximately incompressible water?"
+  ],
+  "formula": {
+    "notation": "F_b = ρ_f g V_displaced",
+    "description": "For a uniform fluid in hydrostatic equilibrium, with upward force opposite gravity."
+  },
+  "visualizationId": "physics-archimedes-principle"
 }

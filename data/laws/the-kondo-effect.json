@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Dilute magnetic impurities in a metal cause conduction-electron scattering that makes electrical resistivity rise, not fall, as temperature drops toward absolute zero.",
+  "statement": "Magnetic impurities in certain conductors can cause a low-temperature resistivity upturn associated with many-body spin scattering and screening.",
   "origin": {
     "year": 1964,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1eb88bfda71851b7",
-    "src-e5e53c07b56cab5d"
+    "src-e5e53c07b56cab5d",
+    "src-4caf0c6d32e6345f"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-kondo-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A localized magnetic moment interacts with conduction electrons through exchange coupling. Above the characteristic Kondo temperature, perturbative scattering can grow logarithmically as temperature falls; at lower temperatures screening and strong-coupling behavior change the trend, often saturating impurity resistance.",
+  "mechanism": [
+    "Exchange interactions allow spin-dependent scattering from localized moments.",
+    "Many-body correlations grow as temperature decreases, forming a screened state in the conventional single-channel case."
+  ],
+  "examples": [
+    {
+      "title": "Resistivity minimum",
+      "description": "An alloy with dilute magnetic impurities may show decreasing phonon resistivity on cooling followed by an impurity-driven upturn, rather than a monotonic metallic decrease."
+    },
+    {
+      "title": "Temperature comparison",
+      "description": "A logarithmic resistivity contribution might increase between 100 K and 10 K in an appropriate regime, but cannot be extrapolated without limit toward absolute zero."
+    }
+  ],
+  "limitations": [
+    "The perturbative logarithmic form fails near or below the Kondo temperature.",
+    "Different impurity spin, channels, lattice effects and material interactions can yield other low-temperature behavior."
+  ],
+  "applications": [
+    "Interpret temperature-dependent transport and identify signatures requiring many-body models."
+  ],
+  "questions": [
+    "Why would extrapolating a logarithmic resistivity divergence all the way to zero kelvin be misleading?"
+  ],
+  "formula": {
+    "notation": "Δρ ≈ A ln(T_ref/T)",
+    "description": "Illustrative perturbative temperature dependence for an applicable regime above the Kondo scale, not a universal full curve."
+  },
+  "visualizationId": "physics-the-kondo-effect"
 }

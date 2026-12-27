@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Using a delicate torsion balance, Cavendish measured the faint gravitational pull between lead spheres and so weighed the Earth.",
+  "statement": "A torsion balance measures gravitational attraction between laboratory masses, allowing a determination of Earth's mean density and, in modern interpretation, the gravitational constant.",
   "origin": {
     "year": 1798,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6b196d912addc64f",
-    "src-a39bfe641d0413a2"
+    "src-a39bfe641d0413a2",
+    "src-1df7d92357eb28a8",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cavendish-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Cavendish's historical experiment used the tiny torque produced by nearby masses acting on a suspended horizontal balance. Calibration of the wire's torsional stiffness relates deflection to force; reversing the source masses helps separate the signal from drift.",
+  "mechanism": [
+    "Newtonian attraction between known masses produces torque around the suspension axis.",
+    "The fiber's restoring torque is proportional to twist in its linear regime, enabling inference of gravitational attraction."
+  ],
+  "examples": [
+    {
+      "title": "Small force",
+      "description": "An ideal pair of 1 kg masses separated center-to-center by 0.10 m attracts with about 6.67×10⁻⁹ N, illustrating the scale of laboratory gravity."
+    },
+    {
+      "title": "Torque calibration",
+      "description": "With effective lever arm 0.10 m and one perpendicular force of 6.67 nN, a torsion stiffness of 10⁻⁶ N·m/rad gives equilibrium twist about 6.67×10⁻⁴ rad in a simplified single-force model."
+    }
+  ],
+  "limitations": [
+    "The actual multi-mass geometry requires full torque integration and careful distance calibration.",
+    "Thermal drift, vibrations, electrostatic effects and fiber properties can dominate the signal; the original goal was Earth density, not the modern notation G."
+  ],
+  "applications": [
+    "Understand precision force measurement and how laboratory gravity enters geophysical inference."
+  ],
+  "questions": [
+    "Why does reversing the source-mass configuration help isolate a tiny gravitational torque?"
+  ],
+  "formula": {
+    "notation": "κθ = τ_g; F = GmM/r²",
+    "description": "Equilibrium torsion balance with linear stiffness κ and modeled gravitational torque."
+  },
+  "visualizationId": "physics-the-cavendish-experiment"
 }

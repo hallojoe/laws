@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The angle a ray strikes a surface equals the angle it leaves.",
+  "statement": "For specular reflection at a smooth stationary interface, the reflected ray makes the same angle with the normal as the incident ray, in the plane of incidence.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -17,14 +17,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-84a2eb9b737e7f89",
     "src-a2365f06900abcf0",
-    "src-a817aa5635d75a5c"
+    "src-a817aa5635d75a5c",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -44,7 +45,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-law-of-reflection/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Reflection changes the component of a ray's direction perpendicular to the surface while retaining the parallel component. Surface smoothness relative to wavelength determines whether a well-defined specular direction is appropriate.",
+  "mechanism": [
+    "Phase matching along a planar boundary preserves the tangential wavevector.",
+    "The outgoing reflected wave has reversed normal propagation component, giving equal angles."
+  ],
+  "examples": [
+    {
+      "title": "Mirror example",
+      "description": "A ray arriving at 35° to a plane mirror's normal leaves at 35° to the normal on the opposite side of the normal in the incidence plane."
+    },
+    {
+      "title": "Rotation",
+      "description": "If a mirror rotates by 10° about an axis perpendicular to the incidence plane while the incident direction stays fixed, reflected direction rotates by 20° in that plane."
+    }
+  ],
+  "limitations": [
+    "Diffuse and rough surfaces scatter into many directions; reflection fractions depend on material, polarization and angle.",
+    "A moving interface or strongly structured surface can produce frequency shifts or diffraction orders."
+  ],
+  "applications": [
+    "Construct ray paths in mirror and measurement systems."
+  ],
+  "questions": [
+    "Why must both angles be measured from the normal rather than the surface?"
+  ],
+  "formula": {
+    "notation": "θ_i = θ_r",
+    "description": "Specular law for ray directions measured from the local surface normal."
+  },
+  "visualizationId": "physics-the-law-of-reflection"
 }

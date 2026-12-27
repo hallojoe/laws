@@ -8,13 +8,13 @@
     "The Hagen-Poiseuille equation",
     "The law of laminar pipe flow"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "law",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "Flow through a tube depends on the fourth power of its radius.",
+  "statement": "For steady fully developed laminar Newtonian flow in a circular pipe, volume flow is proportional to pressure drop and the fourth power of radius.",
   "origin": {
     "year": 1840,
     "yearPrecision": "reported",
@@ -27,14 +27,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9155bddb14cdb175",
     "src-75073b8ab646f554",
-    "src-d4abf233d0968031"
+    "src-d4abf233d0968031",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -54,7 +55,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hagen-poiseuille-equation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Viscous shearing produces a parabolic axial velocity profile in a long straight circular tube. Integrating that profile gives the strong radius dependence of volumetric flow and the corresponding linear hydraulic resistance.",
+  "mechanism": [
+    "Pressure gradient drives flow against viscous stress.",
+    "No slip at the wall and cylindrical symmetry yield a parabolic velocity profile that integrates to the fourth-power flow law."
+  ],
+  "examples": [
+    {
+      "title": "Water capillary",
+      "description": "With radius 0.5 mm, length 0.1 m, viscosity 0.001 Pa·s and drop 100 Pa, ideal flow is about 0.0245 mL/s and Reynolds number is about 31."
+    },
+    {
+      "title": "Radius comparison",
+      "description": "With the same conditions except radius reduced by half, flow falls by a factor of 16, to about 0.00153 mL/s."
+    }
+  ],
+  "limitations": [
+    "Entrance effects, turbulence, pulsation, compliance and non-Newtonian rheology invalidate the simple relation.",
+    "Pressure loss elsewhere in a network means fixed pressure across a given tube cannot always be assumed."
+  ],
+  "applications": [
+    "Compare hydraulic resistance of capillaries and diagnose why small radius changes matter."
+  ],
+  "questions": [
+    "If radius doubles while flow rate is held fixed, what happens to required pressure drop?"
+  ],
+  "formula": {
+    "notation": "Q = πr⁴Δp/(8μL)",
+    "description": "Steady laminar fully developed Newtonian flow with no slip in a rigid circular tube."
+  },
+  "visualizationId": "physics-the-hagen-poiseuille-equation"
 }

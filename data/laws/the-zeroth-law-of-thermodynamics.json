@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Two things each in equilibrium with a third are in equilibrium with each other.",
+  "statement": "If two systems individually are in thermal equilibrium with a third, they are in thermal equilibrium with each other.",
   "origin": {
     "year": 1939,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4d633292827f3c70",
-    "src-17cdbe3c22ee734a"
+    "src-17cdbe3c22ee734a",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-zeroth-law-of-thermodynamics/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The zeroth law establishes thermal equilibrium as a transitive relation, enabling temperature as a consistent state variable. A thermometer can first equilibrate with one body and then another to compare their temperatures without placing the two bodies in direct contact.",
+  "mechanism": [
+    "Thermal equilibrium implies no net heat flow through an allowed thermal contact.",
+    "Transitivity enables assignment of a common temperature to equilibrium classes."
+  ],
+  "examples": [
+    {
+      "title": "Thermometer example",
+      "description": "If a calibrated thermometer equilibrates at 25 °C with both baths A and B, ideal thermal contact between A and B gives no net heat flow due to a temperature difference."
+    },
+    {
+      "title": "Checking mismatch",
+      "description": "If A equilibrates at 20 °C and B at 30 °C with the same instrument, the temperatures are distinct; direct contact permits net heat transfer from warmer to cooler initially."
+    }
+  ],
+  "limitations": [
+    "Thermal equilibrium need not imply mechanical, chemical or other kinds of equilibrium.",
+    "Systems far from equilibrium or with poorly defined uniform temperatures may not admit one scalar indication; measurement can perturb small samples."
+  ],
+  "applications": [
+    "Use reference thermometers and define when systems share a temperature."
+  ],
+  "questions": [
+    "Why is thermal equilibrium transitivity necessary for a consistent temperature scale?"
+  ],
+  "formula": {
+    "notation": "T_A=T_C and T_B=T_C ⇒ T_A=T_B",
+    "description": "Thermodynamic equilibrium comparison through a common reference."
+  },
+  "visualizationId": "physics-the-zeroth-law-of-thermodynamics"
 }

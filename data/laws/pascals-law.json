@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Pressure applied to a confined fluid is transmitted undiminished throughout it.",
+  "statement": "A pressure increment applied to a confined fluid at rest is transmitted throughout the fluid in the ideal hydrostatic limit.",
   "origin": {
     "year": 1653,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e27f05883affbfa2",
-    "src-73f2af147b6940de"
+    "src-73f2af147b6940de",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/pascals-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Static fluids transmit pressure changes rather than retaining shear stress. In hydraulic devices, equal pressure increments on different piston areas imply different forces, with displacement changing inversely to area under ideal volume conservation.",
+  "mechanism": [
+    "A confined fluid at mechanical equilibrium transmits the imposed pressure increment.",
+    "Force equals pressure times piston area; conserved displacement volume trades force for travel."
+  ],
+  "examples": [
+    {
+      "title": "Hydraulic pistons",
+      "description": "An input force of 100 N on 2 cm² produces a pressure change of 500 kPa; on 20 cm² the corresponding ideal output force is 1,000 N."
+    },
+    {
+      "title": "Travel tradeoff",
+      "description": "Moving the smaller piston 10 cm displaces 20 cm³ of fluid and moves the larger piston 1 cm, so ideal work remains 10 J."
+    }
+  ],
+  "limitations": [
+    "Absolute pressure includes hydrostatic elevation differences; the ideal relation concerns transmitted increments.",
+    "Fluid compressibility, seal friction, line losses and transients reduce or delay actual performance."
+  ],
+  "applications": [
+    "Compare ideal hydraulic force amplification and displacement tradeoffs."
+  ],
+  "questions": [
+    "Why can a hydraulic device multiply force without multiplying work?"
+  ],
+  "formula": {
+    "notation": "Δp = F₁/A₁ = F₂/A₂",
+    "description": "Ideal pressure increment for pistons at comparable elevation in equilibrium."
+  },
+  "visualizationId": "physics-pascals-law"
 }

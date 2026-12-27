@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "No two identical fermions can occupy the same quantum state at once.",
+  "statement": "Identical fermions cannot occupy the same complete single-particle quantum state in a system described by the applicable fermionic formalism.",
   "origin": {
     "year": 1925,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-fb0c8135d79afbdf",
     "src-32d9e3a394b85bb9",
-    "src-822e867cf264eb06"
+    "src-822e867cf264eb06",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-pauli-exclusion-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "For identical fermions, exchange antisymmetry of the total state enforces zero amplitude for duplicate occupation of an identical state. This principle shapes atomic shells, electron degeneracy and many material properties; it is not a literal repulsive force.",
+  "mechanism": [
+    "Exchanging identical fermions changes the sign of their state amplitude.",
+    "If both occupied exactly the same state, exchange would leave the state unchanged and also reverse its sign, forcing zero amplitude."
+  ],
+  "examples": [
+    {
+      "title": "Atomic orbital",
+      "description": "A spatial orbital can contain two electrons with opposite spins because their complete spin-orbital states differ; a third cannot occupy either already filled state."
+    },
+    {
+      "title": "State filling",
+      "description": "Three identical noninteracting spin-½ electrons in an ideal set of discrete spatial orbitals must occupy at least two spatial orbitals if only two spin states are available per orbital."
+    }
+  ],
+  "limitations": [
+    "The restriction applies to identical fermions and complete quantum states, not all particles or merely spatial position.",
+    "Interacting systems require antisymmetric many-body states; simple independent-orbital pictures may be approximate."
+  ],
+  "applications": [
+    "Understand electron-shell filling, Fermi statistics and why matter's electronic structure cannot be described by unrestricted occupancy."
+  ],
+  "questions": [
+    "Why can two electrons be in the same spatial orbital without violating exclusion?"
+  ],
+  "formula": {
+    "notation": "n_i ∈ {0,1}",
+    "description": "Occupation of a complete fermionic single-particle mode in an occupation-number description."
+  },
+  "visualizationId": "physics-the-pauli-exclusion-principle"
 }

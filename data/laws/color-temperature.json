@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Light's colour is rated in kelvins, where, oddly, low numbers are warm and high numbers cool.",
+  "statement": "The color temperature of a thermal emitter is its blackbody temperature; correlated color temperature describes a near-blackbody chromaticity by reference to that locus.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a114e0f81b62e5ce",
-    "src-11d9abb7e01c0b3d"
+    "src-11d9abb7e01c0b3d",
+    "src-b475ef39c13a758d"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/color-temperature/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A warm-looking incandescent emitter has a lower color temperature than a bluer high-temperature one. Real lamps can have nonthermal spectra, so correlated color temperature is a color-matching descriptor, not necessarily their physical temperature.",
+  "mechanism": [
+    "Blackbody spectra change systematically with absolute temperature.",
+    "Correlated color temperature relates chromaticity near the Planckian locus to a reference blackbody."
+  ],
+  "examples": [
+    {
+      "title": "Incandescent lamp",
+      "description": "A 2,700 K blackbody has its spectral-energy peak per wavelength near 1.07 µm, yet its visible tail looks warm white."
+    },
+    {
+      "title": "Daylight-like LED",
+      "description": "A lamp specified at 6,500 K may have separate spectral peaks and a much cooler physical emitter; the label is a correlated chromaticity descriptor."
+    }
+  ],
+  "limitations": [
+    "CCT is not a complete description of spectral composition, tint or color rendering.",
+    "Chromaticities far from the Planckian locus are poorly represented by CCT; screen colors are illustrative only."
+  ],
+  "applications": [
+    "Compare lighting appearance while also considering spectral fidelity and tint."
+  ],
+  "questions": [
+    "How could two 4,000 K lamps make a colored object look different?"
+  ],
+  "formula": {
+    "notation": "λ_max T ≈ 2.898×10⁻³ m·K",
+    "description": "Wien wavelength maximum for an actual ideal blackbody, not an arbitrary source with the same CCT."
+  },
+  "visualizationId": "physics-color-temperature"
 }

@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Diffusive flux flows down the concentration gradient, with a magnitude proportional to that gradient's steepness: J = -D dφ/dx.",
+  "statement": "Diffusive flux is driven down concentration gradients, and concentration evolves according to continuity combined with the flux law.",
   "origin": {
     "year": 1855,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/ficks-laws-of-diffusion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Fick's first law describes a local flux proportional to the concentration gradient. With constant diffusivity and no sources, conservation gives a diffusion equation that smooths concentration variations over time.",
+  "mechanism": [
+    "Random thermal motion produces net transport from higher to lower concentration in an ideal dilute mixture.",
+    "Mass conservation relates divergence of flux to the local accumulation rate."
+  ],
+  "examples": [
+    {
+      "title": "Membrane estimate",
+      "description": "For D=10⁻⁹ m²/s and a concentration difference of 1 mol/m³ across 1 mm, the steady one-dimensional flux magnitude is 10⁻⁶ mol/(m²·s)."
+    },
+    {
+      "title": "Diffusion time",
+      "description": "The typical one-dimensional diffusion length √(2Dt) is about 0.45 mm after 100 s at D=10⁻⁹ m²/s, not a sharp diffusion front."
+    }
+  ],
+  "limitations": [
+    "D can vary with concentration, temperature and medium; multicomponent mixtures need more general chemical-potential descriptions.",
+    "Advection, reactions and boundaries change concentration evolution; Fickian diffusion is a continuum approximation."
+  ],
+  "applications": [
+    "Estimate transport through layers and the timescale for concentration equilibration."
+  ],
+  "questions": [
+    "Why does doubling diffusion distance require roughly four times the diffusion time?"
+  ],
+  "formula": {
+    "notation": "J = −D∇c; ∂c/∂t = D∇²c",
+    "description": "First law and constant-D source-free diffusion equation."
+  },
+  "visualizationId": "physics-ficks-laws-of-diffusion"
 }

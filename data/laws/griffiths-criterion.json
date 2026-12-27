@@ -3,13 +3,13 @@
   "slug": "griffiths-criterion",
   "name": "Griffith's Criterion",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "A crack in a brittle solid propagates catastrophically once its length exceeds a critical value set by the balance of released strain energy and new surface energy.",
+  "statement": "A brittle crack can advance when its elastic energy release per unit new crack area reaches the material's critical fracture energy.",
   "origin": {
     "year": 1921,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/griffiths-criterion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Griffith's energy criterion balances stored elastic energy liberated by a growing crack against the energy required for additional fracture surfaces. A larger flaw reduces the tensile stress necessary to initiate growth in an ideal brittle plate.",
+  "mechanism": [
+    "Crack extension relaxes stresses and releases stored elastic strain energy.",
+    "Growth becomes energetically favorable when the release rate equals or exceeds fracture resistance."
+  ],
+  "examples": [
+    {
+      "title": "Ideal thin plate",
+      "description": "For an infinite plate with a through crack of half-length 1 mm, plane-stress E=70 GPa and G_c=10 J/m², the critical remote stress is about 14.9 MPa."
+    },
+    {
+      "title": "Flaw size",
+      "description": "Increasing that half-length to 4 mm reduces critical stress to approximately 7.46 MPa with all other assumptions unchanged."
+    }
+  ],
+  "limitations": [
+    "The simple formula assumes linear elasticity, ideal geometry and brittle fracture; yielding and toughening need other models.",
+    "Unstable growth depends on loading and geometry as well as initiation; laboratory fracture data are required for design."
+  ],
+  "applications": [
+    "Interpret how defects and fracture toughness influence material strength."
+  ],
+  "questions": [
+    "How does a fourfold increase in crack length affect the predicted critical stress?"
+  ],
+  "formula": {
+    "notation": "G = πaσ²/E′; G ≥ G_c",
+    "description": "Ideal infinite through-cracked plate, half-length a; E′ depends on plane stress or plane strain."
+  },
+  "visualizationId": "physics-griffiths-criterion"
 }

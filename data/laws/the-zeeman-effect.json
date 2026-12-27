@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Put an atom in a magnetic field and its single spectral line splits into several.",
+  "statement": "A magnetic field shifts or splits atomic and molecular energy levels through magnetic moment coupling, altering spectral transition frequencies.",
   "origin": {
     "year": 1896,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-38eefca652faca54",
-    "src-56e1632211342400"
+    "src-56e1632211342400",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-zeeman-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The external magnetic field removes some degeneracies associated with angular momentum projections. In a weak-field regime, level shifts are linear in field and proportional to the effective magnetic moment; spectral components depend on allowed transitions.",
+  "mechanism": [
+    "Magnetic coupling adds energy associated with magnetic moment and field alignment.",
+    "Quantized angular momentum projections produce distinct shifts and polarization selection rules."
+  ],
+  "examples": [
+    {
+      "title": "Weak-field scale",
+      "description": "A level with g_J=1 and m_J=1 in a 1 T field shifts by one Bohr magneton, about 5.79×10⁻⁵ eV or 14.0 GHz in frequency-equivalent units."
+    },
+    {
+      "title": "Transition splitting",
+      "description": "If two allowed transitions differ in their effective magnetic-moment shift by one Bohr magneton, increasing field from 0.5 to 1 T doubles their ideal separation from about 7 to 14 GHz."
+    }
+  ],
+  "limitations": [
+    "Transition shifts are differences of level shifts; selection rules and polarization affect observed lines.",
+    "Strong-field mixing, hyperfine interactions and anomalous g factors can invalidate a simple normal Zeeman triplet."
+  ],
+  "applications": [
+    "Interpret magnetic-field-sensitive spectra in laboratories and astronomy."
+  ],
+  "questions": [
+    "Why doesn't every spectral line split into exactly three identical components?"
+  ],
+  "formula": {
+    "notation": "ΔE = g_J μ_B m_J B",
+    "description": "Weak-field level shift with Landé factor and magnetic projection; spectral photon shift is the difference."
+  },
+  "visualizationId": "physics-the-zeeman-effect"
 }

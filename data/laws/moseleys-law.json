@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The square root of a characteristic X-ray emission frequency varies linearly with atomic number, √ν ∝ (Z − b).",
+  "statement": "The square root of frequency of a characteristic X-ray transition varies approximately linearly with atomic number across elements for a fixed line family.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7428bd862f7d91d0",
     "src-43aadd5c7090191a",
-    "src-0e9420cff570625d"
+    "src-0e9420cff570625d",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/moseleys-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Inner-shell transition energies rise with effective nuclear charge. Moseley's measured spectral regularity established atomic number as a physical ordering variable, while a screened hydrogenic approximation explains the trend.",
+  "mechanism": [
+    "Inner electrons experience an attraction from nuclear charge partly screened by other electrons.",
+    "For a given transition series, hydrogen-like energy differences are approximately proportional to squared effective charge."
+  ],
+  "examples": [
+    {
+      "title": "Kα approximation",
+      "description": "Using effective charge Z−1, going from Z=21 to Z=41 doubles effective charge from 20 to 40 and approximately quadruples line frequency."
+    },
+    {
+      "title": "Element identification",
+      "description": "A measured characteristic X-ray line can be compared with calibrated element-specific energies to identify the emitting species rather than using atomic mass alone."
+    }
+  ],
+  "limitations": [
+    "Screening is approximate and depends on shell and element; relativistic and many-electron corrections are important for high Z.",
+    "Different line families have different constants and fine structure."
+  ],
+  "applications": [
+    "Interpret characteristic X-ray spectra and why element identification uses atomic number."
+  ],
+  "questions": [
+    "Why is plotting √ν against Z more revealing than plotting frequency directly?"
+  ],
+  "formula": {
+    "notation": "√ν ≈ A(Z−b)",
+    "description": "Empirical line-family relation with fitted A and screening constant b."
+  },
+  "visualizationId": "physics-moseleys-law"
 }

@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "By balancing gravity against an electric field on tiny oil droplets, the experiment measured the charge of a single electron.",
+  "statement": "Millikan's oil-drop measurements found charges clustered at integer multiples of an elementary charge by comparing motion under gravity, buoyancy, drag and electric force.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f80b24e4528c50e2",
-    "src-d33fc4121a1cfd90"
+    "src-d33fc4121a1cfd90",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-millikan-oil-drop-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Tiny charged drops in an adjustable field can rise, fall or reach a stationary balance. Estimating effective weight from terminal speeds and comparing electric force allows charge estimates; aggregating measurements reveals quantization.",
+  "mechanism": [
+    "Terminal motion without field constrains the droplet radius through viscous drag and effective weight.",
+    "Balancing effective gravitational force with electric force gives the charge magnitude, with corrections for small droplets."
+  ],
+  "examples": [
+    {
+      "title": "Stationary force balance",
+      "description": "For effective weight 3.204×10⁻¹⁵ N and electric field 10,000 V/m, inferred charge magnitude is 3.204×10⁻¹⁹ C, equal to about two elementary charges."
+    },
+    {
+      "title": "Repeated droplets",
+      "description": "Illustrative estimates near 1.6, 3.2 and 4.8×10⁻¹⁹ C are consistent with one, two and three elementary charge units, allowing measurement uncertainty."
+    }
+  ],
+  "limitations": [
+    "Buoyancy, viscosity calibration and slip correction are important for small drops; charge can change during observation.",
+    "The numerical example assumes known effective weight and uniform field; the original apparatus measured many drops, not isolated single electrons directly."
+  ],
+  "applications": [
+    "Understand how experimental quantization emerges from repeated noisy charge measurements."
+  ],
+  "questions": [
+    "Why must size and buoyancy be accounted for before inferring droplet charge?"
+  ],
+  "formula": {
+    "notation": "abs(q)E = (ρ_oil−ρ_air)Vg",
+    "description": "Stationary balance in a uniform vertical field with polarity opposing effective weight."
+  },
+  "visualizationId": "physics-the-millikan-oil-drop-experiment"
 }

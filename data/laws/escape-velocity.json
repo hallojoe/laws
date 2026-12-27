@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Fling something upward fast enough and gravity never wins it back; for Earth that is 11 km/s.",
+  "statement": "The minimum speed for an unpowered test particle to reach arbitrarily far from an isolated spherical body with zero speed at infinity is determined by gravitational potential energy.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3d932a5e98746938",
-    "src-02d3ebb8258c5a82"
+    "src-02d3ebb8258c5a82",
+    "src-1df7d92357eb28a8",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/escape-velocity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Escape speed follows by setting the total Newtonian mechanical energy to zero. A particle above the threshold can escape with surplus kinetic energy, provided its path avoids collision and no other forces remove energy.",
+  "mechanism": [
+    "Gravitational potential per unit mass is −GM/r outside a spherical body.",
+    "Setting kinetic plus potential energy to zero yields the threshold speed at radius r."
+  ],
+  "examples": [
+    {
+      "title": "Earth idealization",
+      "description": "With GM≈3.986×10¹⁴ m³/s² and radius 6,371 km, surface escape speed is approximately 11.2 km/s, neglecting rotation and atmosphere."
+    },
+    {
+      "title": "Altitude",
+      "description": "At twice the planet's radius, escape speed is lower by √2; it is independent of test-particle mass under the approximation."
+    }
+  ],
+  "limitations": [
+    "Real trajectories involve atmosphere, rotation, other bodies, geometry and propulsion.",
+    "Newtonian escape speed is not an adequate description near relativistic compact objects."
+  ],
+  "applications": [
+    "Reason about gravitational binding and compare escape thresholds at different radii."
+  ],
+  "questions": [
+    "Why is escape velocity not the same as the velocity needed to enter a circular orbit?"
+  ],
+  "formula": {
+    "notation": "v_esc = √(2GM/r)",
+    "description": "Newtonian escape speed from a spherical mass M at radius r."
+  },
+  "visualizationId": "physics-escape-velocity"
 }

@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "By deflecting cathode rays with electric and magnetic fields, Thomson found particles far lighter than any atom: the electron.",
+  "statement": "Deflection of cathode rays by electric and magnetic fields supported their identification as negatively charged particles with a large charge-to-mass ratio.",
   "origin": {
     "year": 1897,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-91d93013b893a1fd",
-    "src-bf92fa84086628f6"
+    "src-bf92fa84086628f6",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-cathode-ray-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "J. J. Thomson's experiments treated the rays as moving charged carriers and measured their response to known fields. The inferred charge-to-mass ratio was far larger than that of known ions, supporting a subatomic constituent of matter.",
+  "mechanism": [
+    "Electric and magnetic fields deflect a charged beam according to the Lorentz force.",
+    "Balancing crossed fields gives speed; measured curvature in a magnetic field gives charge-to-mass ratio in the nonrelativistic approximation."
+  ],
+  "examples": [
+    {
+      "title": "Crossed fields",
+      "description": "For E=1,000 V/m and B=0.001 T oriented to cancel transverse forces, the undeflected selected speed is E/B=10⁶ m/s."
+    },
+    {
+      "title": "Charge-to-mass ratio",
+      "description": "If that speed in a 0.001 T field gives orbit radius 5.69 mm, inferred abs(q)/m≈1.76×10¹¹ C/kg, close to the modern electron value."
+    }
+  ],
+  "limitations": [
+    "The historical work inferred charge-to-mass ratio, not the elementary charge separately; later experiments measured charge.",
+    "Relativistic speeds, field nonuniformity and beam interactions require corrections."
+  ],
+  "applications": [
+    "Understand how independent field measurements constrain particle properties."
+  ],
+  "questions": [
+    "Why does crossed-field cancellation reveal speed but not charge magnitude by itself?"
+  ],
+  "formula": {
+    "notation": "v=E/B; abs(q)/m=v/(Br)",
+    "description": "Ideal perpendicular crossed-field selector and subsequent circular motion in a uniform magnetic field."
+  },
+  "visualizationId": "physics-the-cathode-ray-experiment"
 }

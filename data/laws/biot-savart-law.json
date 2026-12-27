@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Each element of a current adds a magnetic field that fades with the square of distance.",
+  "statement": "For steady currents, the magnetic field contribution of a current element is proportional to current and the cross product of its directed length with the displacement direction, divided by squared distance.",
   "origin": {
     "year": 1820,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-64bd67f7eb299f29",
-    "src-2a5333bca3af644a"
+    "src-2a5333bca3af644a",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/biot-savart-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Biot–Savart law builds a magnetostatic field by integrating over current sources. The cross product determines the contribution's direction and angular dependence, while superposition combines all source elements.",
+  "mechanism": [
+    "A directed current element produces a field perpendicular to both element and source-to-field direction.",
+    "Integrating contributions for a complete steady circuit gives the magnetic field."
+  ],
+  "examples": [
+    {
+      "title": "Circular loop",
+      "description": "At the center of a single circular loop carrying 2 A with radius 0.10 m, B=μ₀I/(2R)≈12.6 µT."
+    },
+    {
+      "title": "Distance comparison",
+      "description": "A sufficiently long straight wire carrying 5 A gives B≈10 µT at 0.10 m; doubling radius halves the integrated field, not quarters it."
+    }
+  ],
+  "limitations": [
+    "The element formula belongs to magnetostatics; a physical isolated finite current element cannot sustain steady current by itself.",
+    "Time-varying currents require retarded-field treatments; magnetic materials need appropriate source and boundary models."
+  ],
+  "applications": [
+    "Calculate fields of coils and conductors when symmetry or integration permits."
+  ],
+  "questions": [
+    "Why does the infinite-wire field fall as 1/r even though an element contribution falls as 1/r²?"
+  ],
+  "formula": {
+    "notation": "dB = (μ₀/(4π)) I dl × r̂/r²",
+    "description": "Magnetic field element for steady current in vacuum."
+  },
+  "visualizationId": "physics-biot-savart-law"
 }

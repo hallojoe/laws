@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A paramagnet's magnetisation grows with the field and weakens as it heats.",
+  "statement": "In an ideal weak-field paramagnet at sufficiently high temperature, magnetic susceptibility is inversely proportional to absolute temperature.",
   "origin": {
     "year": 1895,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/curies-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Thermally agitated magnetic moments partially align in a weak applied field. Raising temperature increases disorder relative to the alignment energy, reducing the linear magnetic response.",
+  "mechanism": [
+    "Moment energies favor alignment with the applied field.",
+    "Thermal averaging yields a response proportional to field and approximately inversely proportional to temperature in the weak-field limit."
+  ],
+  "examples": [
+    {
+      "title": "Temperature comparison",
+      "description": "If χ=0.003 at 300 K and Curie's law applies, the same material has χ≈0.006 at 150 K."
+    },
+    {
+      "title": "Field response",
+      "description": "In the linear regime, doubling the applied magnetic field at fixed temperature doubles magnetization; doubling temperature halves that response."
+    }
+  ],
+  "limitations": [
+    "Interacting magnetic moments can require Curie–Weiss or more complex models.",
+    "Low temperatures or strong fields may cause ordering, saturation and quantum effects that invalidate the inverse law."
+  ],
+  "applications": [
+    "Analyze paramagnetic susceptibility versus temperature and departures from ideal behavior."
+  ],
+  "questions": [
+    "What pattern would suggest interactions rather than independent magnetic moments?"
+  ],
+  "formula": {
+    "notation": "χ = C/T",
+    "description": "Dimensionless volume susceptibility with Curie constant C in kelvin for the stated regime."
+  },
+  "visualizationId": "physics-curies-law"
 }

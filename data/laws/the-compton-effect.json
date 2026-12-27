@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "An X-ray bouncing off an electron comes away with a longer wavelength, as if two particles had collided.",
+  "statement": "Scattering of a photon by a free electron initially at rest changes the photon's wavelength by an amount determined by scattering angle.",
   "origin": {
     "year": 1923,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2c0da36962e8d703",
-    "src-ca891d4e9e768060"
+    "src-ca891d4e9e768060",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-compton-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Compton scattering demonstrates momentum and energy exchange between photons and electrons. Conservation of relativistic energy and momentum gives a wavelength shift independent of initial wavelength for the ideal free-electron geometry.",
+  "mechanism": [
+    "Photon momentum is h/λ and photon energy is hc/λ.",
+    "Recoil transfers energy and momentum to the electron, increasing the scattered wavelength except at zero scattering angle."
+  ],
+  "examples": [
+    {
+      "title": "Right angle",
+      "description": "For a photon scattered through 90° by a stationary free electron, the wavelength increases by approximately 2.426 pm, the electron Compton wavelength."
+    },
+    {
+      "title": "Backscatter limit",
+      "description": "At 180° the ideal shift is 4.852 pm; the corresponding energy change depends on the incident photon energy."
+    }
+  ],
+  "limitations": [
+    "Bound-electron momenta and binding energies modify the ideal free and stationary electron line.",
+    "The classical wavelength-shift formula does not describe the probability of scattering or all competing interactions."
+  ],
+  "applications": [
+    "Interpret X-ray scattering spectra and infer photon momentum transfer."
+  ],
+  "questions": [
+    "Why does the same wavelength shift correspond to different energy changes for different incident wavelengths?"
+  ],
+  "formula": {
+    "notation": "Δλ = h/(m_ec)(1−cosθ)",
+    "description": "Free initially stationary electron and photon scattering angle θ."
+  },
+  "visualizationId": "physics-the-compton-effect"
 }

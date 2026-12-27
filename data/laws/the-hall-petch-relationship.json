@@ -3,13 +3,13 @@
   "slug": "the-hall-petch-relationship",
   "name": "The Hall-Petch Relationship",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "law",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "A polycrystalline metal's yield strength rises as its grain size shrinks, in proportion to the inverse square root of the average grain diameter.",
+  "statement": "For many polycrystalline materials over an applicable grain-size range, yield strength increases approximately linearly with inverse square root of mean grain diameter.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hall-petch-relationship/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Grain boundaries can obstruct dislocation motion and reduce effective slip lengths. The Hall–Petch relation is an empirical scaling with a material-dependent baseline and slope, frequently useful for conventional grain sizes.",
+  "mechanism": [
+    "Plastic flow proceeds through dislocation motion and interactions.",
+    "Boundaries and associated stress-transfer mechanisms make finer grain structures harder to yield in many regimes."
+  ],
+  "examples": [
+    {
+      "title": "Grain refinement",
+      "description": "With σ₀=100 MPa and k=0.5 MPa√m, 100 µm grains predict σ_y≈150 MPa; 25 µm grains predict 200 MPa."
+    },
+    {
+      "title": "Slope comparison",
+      "description": "Plotting measured yield stress versus d⁻¹/² can estimate a Hall–Petch coefficient; two alloys need not share the same slope or intercept."
+    }
+  ],
+  "limitations": [
+    "Very fine nanocrystalline grains can display different or inverse scaling, and mechanisms are material dependent.",
+    "Texture, heat treatment, precipitates, measurement method and grain-size distribution affect strength."
+  ],
+  "applications": [
+    "Compare measured microstructure and mechanical response within calibrated processing ranges."
+  ],
+  "questions": [
+    "Why cannot the relation be extrapolated to infinitely small grains and infinite strength?"
+  ],
+  "formula": {
+    "notation": "σ_y = σ₀ + k_y d^(−1/2)",
+    "description": "Empirical grain-size-dependent yield stress with consistent units."
+  },
+  "visualizationId": "physics-the-hall-petch-relationship"
 }

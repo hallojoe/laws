@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A spinning ball curves, because its spin pushes the air and the air pushes back sideways.",
+  "statement": "A rotating body in a relative fluid flow can experience a transverse force associated with circulation and asymmetric pressure and wake behavior.",
   "origin": {
     "year": 1852,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/magnus-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Rotation changes fluid motion around a body and can shift boundary-layer separation, yielding a force perpendicular to the relative flow. The sign and magnitude depend on spin, flow regime, geometry and surface conditions.",
+  "mechanism": [
+    "Rotation and viscous coupling can establish circulation or alter asymmetric separation.",
+    "The resulting pressure and momentum distribution gives a transverse lift-like force."
+  ],
+  "examples": [
+    {
+      "title": "Spinning ball",
+      "description": "A spinning ball with suitable orientation can curve relative to a nonspinning trajectory; reversing the spin can reverse the common lift direction in an ordinary regime."
+    },
+    {
+      "title": "Cylinder idealization",
+      "description": "For ρ=1.2 kg/m³, flow speed 10 m/s and circulation magnitude 0.5 m²/s, the ideal two-dimensional lift magnitude is 6 N per metre of cylinder length."
+    }
+  ],
+  "limitations": [
+    "The inviscid circulation formula does not predict actual circulation from spin by itself.",
+    "Separation, surface roughness, Reynolds number and spin ratio can produce nonlinear or even reversed effects."
+  ],
+  "applications": [
+    "Interpret rotating-body aerodynamics and compare measured transverse force data."
+  ],
+  "questions": [
+    "Why can't a single pressure-versus-speed sketch determine the force for all spinning balls?"
+  ],
+  "formula": {
+    "notation": "L′ = ρUΓ",
+    "description": "Kutta–Joukowski ideal lift per unit span for specified circulation Γ; sign follows orientation."
+  },
+  "visualizationId": "physics-magnus-effect"
 }

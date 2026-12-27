@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "At one special angle, light reflecting off glass or water comes back fully polarized.",
+  "statement": "For light incident from one transparent nonmagnetic dielectric onto another, p-polarized reflection vanishes at the Brewster angle.",
   "origin": {
     "year": 1815,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-b891dba4ba347546",
     "src-34bdc286fdfe1a24",
-    "src-0660afe5779240a3"
+    "src-0660afe5779240a3",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/brewsters-angle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "At the Brewster angle, reflected and refracted rays are perpendicular. The Fresnel reflection coefficient for electric field in the incidence plane is zero for ideal dielectric media, so reflected unpolarized light becomes s-polarized.",
+  "mechanism": [
+    "Refraction obeys Snell's law.",
+    "The p-polarized Fresnel amplitude cancels at the angle with tanθ_B=n₂/n₁."
+  ],
+  "examples": [
+    {
+      "title": "Air to glass",
+      "description": "For refractive indices 1 and 1.5, θ_B≈56.3° from the normal; ideal p-polarized reflection is zero there."
+    },
+    {
+      "title": "Glare",
+      "description": "Light reflected from a smooth water surface is preferentially horizontally polarized at angles near Brewster's angle; polarizing filters can reduce that glare."
+    }
+  ],
+  "limitations": [
+    "Absorbing, magnetic or anisotropic media can modify the condition; rough surfaces and multiple reflections complicate polarization.",
+    "The s-polarized component generally does not vanish at this angle."
+  ],
+  "applications": [
+    "Align polarization-selective optical components or reduce unwanted reflected light."
+  ],
+  "questions": [
+    "What happens to Brewster's angle when light travels from glass into air?"
+  ],
+  "formula": {
+    "notation": "tan θ_B = n₂/n₁",
+    "description": "Angle of incidence measured from the normal for lossless isotropic nonmagnetic dielectrics."
+  },
+  "visualizationId": "physics-brewsters-angle"
 }

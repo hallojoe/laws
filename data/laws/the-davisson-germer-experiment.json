@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Electrons fired at a nickel crystal diffracted like waves, confirming that matter itself has a wavelength.",
+  "statement": "Electron diffraction from a crystalline nickel target provided experimental evidence for the wave behavior of electrons and de Broglie's relation.",
   "origin": {
     "year": 1927,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-cbe1144307f4dc45",
-    "src-3dbe94252134e3df"
+    "src-3dbe94252134e3df",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022",
+    "src-c463b9925c8096dc"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-davisson-germer-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Electrons accelerated through a potential produce a characteristic momentum. Scattering by the periodic nickel lattice yields angle-dependent intensity maxima, consistent with wave interference rather than a simple collection of independent classical impacts.",
+  "mechanism": [
+    "The electron momentum is set by its kinetic energy after acceleration.",
+    "Periodic atomic structure scatters matter waves coherently; peak positions depend on wavelength and crystal geometry."
+  ],
+  "examples": [
+    {
+      "title": "54 eV electrons",
+      "description": "Nonrelativistically, electrons accelerated through 54 V from rest have wavelength about 0.167 nm, comparable with atomic spacings."
+    },
+    {
+      "title": "Voltage change",
+      "description": "Increasing acceleration voltage fourfold reduces de Broglie wavelength by a factor of two in the nonrelativistic regime, changing diffraction angles for fixed lattice planes."
+    }
+  ],
+  "limitations": [
+    "Surface structure, electron scattering geometry and multiple scattering complicate a direct one-plane interpretation of historical data.",
+    "Relativistic momentum is needed at higher kinetic energies; diffraction does not mean particles have classical extended trajectories."
+  ],
+  "applications": [
+    "Connect electron diffraction measurements to matter-wave wavelength."
+  ],
+  "questions": [
+    "Why must the accelerated electrons have wavelengths comparable to lattice scales for useful diffraction angles?"
+  ],
+  "formula": {
+    "notation": "λ = h/√(2m_e eV)",
+    "description": "Free electron accelerated from rest across potential magnitude V, nonrelativistic approximation."
+  },
+  "visualizationId": "physics-the-davisson-germer-experiment"
 }

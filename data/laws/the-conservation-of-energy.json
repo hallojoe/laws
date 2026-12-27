@@ -5,13 +5,13 @@
   "aliases": [
     "The first law of thermodynamics"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "Energy is never created or destroyed, only changed from one form to another.",
+  "statement": "Total energy is conserved in an isolated system under the relevant time-translation symmetry, while energy can transfer and change form within or across a chosen boundary.",
   "origin": {
     "year": 1847,
     "yearPrecision": "reported",
@@ -19,13 +19,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7d6a2be79b76d605",
-    "src-d679f3494d10294b"
+    "src-d679f3494d10294b",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -45,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-conservation-of-energy/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Energy accounting tracks kinetic, potential, thermal, chemical, field and other contributions. In ordinary mechanics and thermodynamics, losses from one subsystem are gains elsewhere; an open-system budget must include transfers through its boundaries.",
+  "mechanism": [
+    "For time-invariant dynamics, Noether's theorem connects time translation to a conserved energy.",
+    "The first law tracks internal energy changes through heat and work; system boundaries identify transfers."
+  ],
+  "examples": [
+    {
+      "title": "Frictionless fall",
+      "description": "A 2 kg object descending 5 m loses about 98.1 J gravitational potential energy and gains that amount of kinetic energy in the ideal isolated object–Earth description."
+    },
+    {
+      "title": "Dissipative slide",
+      "description": "If 30 J of mechanical energy becomes internal thermal energy through friction, the mechanical subtotal decreases while the complete isolated-system energy remains conserved."
+    }
+  ],
+  "limitations": [
+    "Mechanical energy alone is not generally conserved when dissipative forces act.",
+    "Global energy definitions in arbitrary dynamical curved spacetimes require care; everyday isolated-system bookkeeping remains appropriate in its domain."
+  ],
+  "applications": [
+    "Make energy budgets and identify missing transfer or storage mechanisms."
+  ],
+  "questions": [
+    "When a braking object slows, where does the kinetic energy go within a larger system?"
+  ],
+  "formula": {
+    "notation": "ΔE_system = E_in − E_out",
+    "description": "Energy balance for a specified boundary; isolated systems have zero net transfer."
+  },
+  "visualizationId": "physics-the-conservation-of-energy"
 }

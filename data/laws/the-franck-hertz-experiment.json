@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Electrons driven through mercury vapour lost energy only in fixed jumps, proving atoms absorb energy in discrete quanta.",
+  "statement": "Electrons colliding with atoms show discrete inelastic energy losses corresponding to atomic excitation energies.",
   "origin": {
     "year": 1914,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-09db58f2816c2338",
-    "src-8f2f75f9687fcf83"
+    "src-8f2f75f9687fcf83",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-franck-hertz-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In the Franck–Hertz experiment, accelerated electrons traverse low-pressure vapor. Above a threshold, collisions can transfer a specific excitation energy to an atom, reducing electron energy reaching a collector and producing repeated dips in current as voltage increases.",
+  "mechanism": [
+    "Electrons gain kinetic energy from the accelerating field.",
+    "Inelastic collisions become possible at discrete atomic excitation energies; the retarding region distinguishes lower-energy electrons."
+  ],
+  "examples": [
+    {
+      "title": "Mercury excitation",
+      "description": "A prominent mercury excitation energy in the historical experiment is near 4.9 eV, producing roughly 4.9 V spacing between successive features in a simplified voltage scan."
+    },
+    {
+      "title": "Associated photon",
+      "description": "A 4.9 eV energy difference corresponds to wavelength about 253 nm; de-excitation can emit ultraviolet light, consistent with quantized energy differences."
+    }
+  ],
+  "limitations": [
+    "Contact potentials, collisions at different positions, vapor temperature and several excitation channels modify observed peak positions.",
+    "Not every atomic transition appears equally strongly; the collector curve is not a direct perfectly sharp level list."
+  ],
+  "applications": [
+    "Use electron-impact spectroscopy to connect discrete excitation energies with spectral lines."
+  ],
+  "questions": [
+    "Why do repeated current features appear rather than steady current increase alone?"
+  ],
+  "formula": {
+    "notation": "ΔE ≈ eΔV",
+    "description": "Approximate spacing of repeated energy-loss features for singly charged electrons."
+  },
+  "visualizationId": "physics-the-franck-hertz-experiment"
 }

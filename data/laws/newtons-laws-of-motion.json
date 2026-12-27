@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Bodies keep still or coasting unless pushed; a push changes motion in proportion to force; every push has an equal push back.",
+  "statement": "In inertial frames, bodies retain their velocity without net force, the net force equals the rate of change of momentum, and interacting bodies exert equal opposite forces in Newtonian mechanics.",
   "origin": {
     "year": 1687,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1f6e7fc4671b7b6a",
     "src-2882c2639e32858d",
-    "src-a320c466ab451348"
+    "src-a320c466ab451348",
+    "src-1df7d92357eb28a8",
+    "src-54555244e5896ed8"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/newtons-laws-of-motion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Newton's three laws connect motion and forces. The first identifies inertial behavior, the second quantifies momentum change, and the third pairs interaction forces on different bodies—not forces that cancel on one body.",
+  "mechanism": [
+    "Unbalanced net force changes a body's momentum; at fixed mass a=F_net/m.",
+    "An interaction exchanges momentum between the interacting bodies through equal and opposite forces in the Newtonian regime."
+  ],
+  "examples": [
+    {
+      "title": "Cart example",
+      "description": "A 2 kg cart experiencing 6 N net force accelerates at 3 m/s²; with zero net force it maintains its current velocity."
+    },
+    {
+      "title": "Action and reaction",
+      "description": "A person pushing a wall exerts force on the wall, and the wall exerts an equal opposite force on the person; the two forces belong to different free-body diagrams."
+    }
+  ],
+  "limitations": [
+    "Noninertial frames require inertial-force terms; relativity and quantum mechanics require different formulations in their regimes.",
+    "For systems exchanging mass, careful momentum-flux accounting is needed; elementary action–reaction form is more subtle for fields."
+  ],
+  "applications": [
+    "Construct free-body diagrams and predict acceleration under known forces."
+  ],
+  "questions": [
+    "Why do the third-law forces on two bodies not make each body individually unaccelerated?"
+  ],
+  "formula": {
+    "notation": "ΣF = dp/dt = ma (constant m)",
+    "description": "Newton's second law in an inertial frame, with constant-mass simplification."
+  },
+  "visualizationId": "physics-newtons-laws-of-motion"
 }

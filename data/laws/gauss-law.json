@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The electric flux out of any closed surface equals the charge trapped inside it, divided by a constant.",
+  "statement": "The net electric flux through any closed surface equals its enclosed electric charge divided by vacuum permittivity.",
   "origin": {
     "year": 1835,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-46a0696905e00e2b",
-    "src-e634badb87c9d87d"
+    "src-e634badb87c9d87d",
+    "src-24dce3b968d7c75d",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/gauss-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gauss's law connects the divergence of electric field to local charge. It is valid beyond electrostatic symmetry, but simple closed-form electric fields follow when the symmetry makes flux integrals easy to evaluate.",
+  "mechanism": [
+    "Field lines from positive charges contribute outward flux and those into negative charges contribute inward flux.",
+    "External charges can affect the field on the surface but contribute zero net flux through it."
+  ],
+  "examples": [
+    {
+      "title": "Enclosed charge",
+      "description": "A surface enclosing +2 nC has net flux about 226 N·m²/C, regardless of its shape."
+    },
+    {
+      "title": "Neutral enclosure",
+      "description": "A dipole fully inside a closed surface gives zero net flux even though the electric field over that surface need not vanish."
+    }
+  ],
+  "limitations": [
+    "Zero net flux does not imply zero local field.",
+    "For a material system, total charge including bound charge enters the E-field formulation; attention to surface orientation is essential."
+  ],
+  "applications": [
+    "Exploit spherical, cylindrical and planar symmetry to calculate electric fields."
+  ],
+  "questions": [
+    "Can an external charge alter the electric field at the surface without changing its total flux?"
+  ],
+  "formula": {
+    "notation": "∮ E·dA = Q_enc/ε₀",
+    "description": "Flux through a closed outward-oriented surface in SI units."
+  },
+  "visualizationId": "physics-gauss-law"
 }

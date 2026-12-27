@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The force a spring exerts is proportional to how far it is stretched.",
+  "statement": "Within the linear elastic regime, a spring's restoring force is proportional to displacement and opposes it.",
   "origin": {
     "year": 1678,
     "yearPrecision": "reported",
@@ -22,12 +22,13 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
-    "src-2009f594fe4ff082"
+    "src-2009f594fe4ff082",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hookes-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The proportionality between force and extension describes small elastic deformation about equilibrium. Spring stiffness determines how much the spring deflects and how much elastic energy it stores; other geometries can obey analogous linear stress–strain laws.",
+  "mechanism": [
+    "Displacing the spring from equilibrium generates a restoring force.",
+    "Integrating this linear force over displacement gives quadratic stored elastic energy."
+  ],
+  "examples": [
+    {
+      "title": "Spring scale",
+      "description": "For k=100 N/m and extension 5 cm, the restoring-force magnitude is 5 N and elastic energy is 0.125 J."
+    },
+    {
+      "title": "Stiffer spring",
+      "description": "A spring of 200 N/m supporting the same 5 N load stretches 2.5 cm, assuming no other force or constraint."
+    }
+  ],
+  "limitations": [
+    "Large deflections, plastic deformation, hysteresis and viscoelasticity can invalidate linearity.",
+    "The stiffness of an assembly depends on geometry, loading direction and connections."
+  ],
+  "applications": [
+    "Estimate deflections and elastic energy before validating a material's linear range."
+  ],
+  "questions": [
+    "How does doubling extension affect force and stored energy?"
+  ],
+  "formula": {
+    "notation": "F = −kx; U = ½kx²",
+    "description": "Ideal conservative linear spring measured from equilibrium."
+  },
+  "visualizationId": "physics-hookes-law"
 }

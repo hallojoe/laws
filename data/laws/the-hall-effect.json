@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Push current through a conductor in a magnetic field and a sideways voltage appears across it.",
+  "statement": "A transverse electric field develops in a current-carrying conductor or semiconductor when a perpendicular magnetic field deflects charge carriers.",
   "origin": {
     "year": 1879,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a13a49db5b59d2f1",
     "src-0862286811f6b98a",
-    "src-f37d8038f454e7c2"
+    "src-f37d8038f454e7c2",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hall-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The magnetic Lorentz force moves carriers toward one edge until the resulting electric field balances transverse deflection. In the simple single-carrier model the Hall coefficient reveals carrier sign and concentration.",
+  "mechanism": [
+    "Moving charged carriers experience magnetic deflection across the current path.",
+    "Charge separation produces a balancing transverse electric field and measurable voltage."
+  ],
+  "examples": [
+    {
+      "title": "Semiconductor slab",
+      "description": "For a one-carrier density 10²² m⁻³, current 10 mA, thickness 0.5 mm and perpendicular field 0.5 T, Hall voltage magnitude is about 6.24 mV."
+    },
+    {
+      "title": "Reversed field",
+      "description": "Reversing the magnetic field reverses the Hall voltage sign for unchanged current and carrier properties, helping isolate it from offset voltages."
+    }
+  ],
+  "limitations": [
+    "Multiple carrier types, band structure and anomalous Hall contributions can invalidate the one-carrier formula.",
+    "Geometry, temperature, contact placement and measurement noise matter; orientation determines voltage sign."
+  ],
+  "applications": [
+    "Use calibrated Hall sensors and infer carrier density in appropriate transport regimes."
+  ],
+  "questions": [
+    "How could the Hall voltage distinguish electron-like and hole-like majority transport?"
+  ],
+  "formula": {
+    "notation": "V_H = IB/(nqt)",
+    "description": "Single-carrier signed Hall voltage with specified geometry; magnitude uses abs(q) and thickness t."
+  },
+  "visualizationId": "physics-the-hall-effect"
 }

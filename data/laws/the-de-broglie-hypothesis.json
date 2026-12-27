@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "All matter has a wavelength, inversely proportional to its momentum.",
+  "statement": "Matter exhibits wave properties characterized by a wavelength equal to Planck's constant divided by momentum, as proposed by de Broglie and supported experimentally.",
   "origin": {
     "year": 1924,
     "yearPrecision": "reported",
@@ -22,14 +22,17 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4808319a7a45d0c8",
     "src-7188c5c5be7fde83",
-    "src-51cb400a1ecbe640"
+    "src-51cb400a1ecbe640",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022",
+    "src-c463b9925c8096dc"
   ],
   "externalLinks": [
     {
@@ -49,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-de-broglie-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "De Broglie's hypothesis anticipated that quantum particles have spatial phase behavior connected to momentum. Electron diffraction and later matter-wave interferometry confirmed effects predicted by this relation, beyond the original historical proposal.",
+  "mechanism": [
+    "A momentum eigenstate has wavevector k=p/ℏ.",
+    "Interference between momentum-dependent amplitudes predicts diffraction when the wavelength is comparable to structural spacings."
+  ],
+  "examples": [
+    {
+      "title": "Electron waves",
+      "description": "A nonrelativistic electron with kinetic energy 100 eV has wavelength about 0.123 nm, comparable to interatomic distances."
+    },
+    {
+      "title": "Macroscopic object",
+      "description": "A 1 g body moving at 1 m/s has formal de Broglie wavelength about 6.63×10⁻³¹ m; environmental decoherence and tiny wavelength make ordinary wave interference impractical."
+    }
+  ],
+  "limitations": [
+    "A general quantum state may not have a single well-defined momentum or wavelength.",
+    "The relation is not a classical wave trajectory; relativistic particles require relativistic momentum."
+  ],
+  "applications": [
+    "Understand why microscopic matter diffraction is observable and macroscopic interference is difficult."
+  ],
+  "questions": [
+    "Why does the relation h/p not imply that an ordinary object visibly diffracts around a doorway?"
+  ],
+  "formula": {
+    "notation": "λ = h/p",
+    "description": "Matter-wave wavelength for a momentum eigenstate of magnitude p."
+  },
+  "visualizationId": "physics-the-de-broglie-hypothesis"
 }

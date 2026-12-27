@@ -13,7 +13,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Two tones a little apart in pitch throb together, waxing and waning at their frequency difference.",
+  "statement": "Two waves of close frequencies produce interference with a slowly varying amplitude envelope at their frequency difference.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -21,13 +21,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0da7c50d4f90ac3f",
-    "src-7658f64f8734fc7d"
+    "src-7658f64f8734fc7d",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -47,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/beats/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "When two coherent oscillations of similar amplitude superpose, their phase relationship slides from reinforcement to cancellation and back. The carrier oscillates near their mean frequency while the magnitude of the envelope repeats at the beat frequency.",
+  "mechanism": [
+    "Linear superposition adds oscillatory displacements.",
+    "The relative phase accumulates at the frequency difference, periodically producing constructive and destructive interference."
+  ],
+  "examples": [
+    {
+      "title": "Tuning forks",
+      "description": "A 440 Hz tone and 442 Hz tone yield two loudness peaks per second when their amplitudes are similar."
+    },
+    {
+      "title": "Radio signals",
+      "description": "Mixing two nearby oscillatory frequencies can create a difference-frequency signal in an appropriate detector; this is related to but not identical to linear acoustic beating."
+    }
+  ],
+  "limitations": [
+    "Unequal amplitudes prevent complete cancellation.",
+    "Rapidly separated frequencies may be perceived as distinct pitches rather than slow beats; detector response matters."
+  ],
+  "applications": [
+    "Tune instruments or infer small frequency differences using envelope timing."
+  ],
+  "questions": [
+    "How often does the envelope magnitude peak for 256 Hz and 260 Hz oscillations?"
+  ],
+  "formula": {
+    "notation": "f_beat = abs(f₁ − f₂)",
+    "description": "The repetition rate of the amplitude magnitude for two close frequencies."
+  },
+  "visualizationId": "physics-beats"
 }

@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Light ejects electrons only above a threshold frequency, however bright it is.",
+  "statement": "In single-photon photoemission, an absorbed photon can release an electron if its energy exceeds the material's effective work-function threshold.",
   "origin": {
     "year": 1905,
     "yearPrecision": "reported",
@@ -22,15 +22,17 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-67ee8d3c8f273c42",
     "src-4eaaed371df87af9",
     "src-8f8800a726dd83dd",
-    "src-be8febc92381e0bf"
+    "src-be8febc92381e0bf",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -50,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-photoelectric-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Light transfers energy in quanta hf. In the ideal photoelectric experiment, maximum emitted-electron kinetic energy grows linearly with frequency above threshold; at fixed frequency increasing intensity generally changes the event rate rather than the maximum energy.",
+  "mechanism": [
+    "An absorbed photon supplies energy hf to the electron–material system.",
+    "Energy required to leave the surface is represented by work function Φ, leaving excess energy as kinetic energy."
+  ],
+  "examples": [
+    {
+      "title": "Threshold calculation",
+      "description": "For work function 2.0 eV, light at 3.0 eV photon energy gives maximum kinetic energy 1.0 eV in the simple model and stopping potential magnitude 1 V."
+    },
+    {
+      "title": "Intensity comparison",
+      "description": "Doubling intensity at the same above-threshold frequency can approximately double emitted current under nonsaturated conditions without changing the ideal maximum kinetic energy."
+    }
+  ],
+  "limitations": [
+    "Surface contamination, work-function variation and electron energy distributions affect real spectra.",
+    "At very high intensities multiphoton emission is possible, so a single-photon frequency threshold is not an absolute prohibition."
+  ],
+  "applications": [
+    "Interpret stopping-voltage measurements and semiconductor or surface photoemission."
+  ],
+  "questions": [
+    "Why is frequency, not intensity, the critical threshold variable in the single-photon model?"
+  ],
+  "formula": {
+    "notation": "K_max = hf−Φ; f₀=Φ/h",
+    "description": "Single-photon energy balance when hf≥Φ."
+  },
+  "visualizationId": "physics-the-photoelectric-effect"
 }

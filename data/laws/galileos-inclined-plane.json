@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "By rolling balls down a ramp to slow their fall, Galileo found the distance grows as the square of the time.",
+  "statement": "An inclined plane reduces the acceleration of a falling object along its path, allowing constant-acceleration motion to be studied over longer times.",
   "origin": {
     "year": 1638,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-5eed8d5a245f5ffc",
-    "src-1da3ef90474e9b66"
+    "src-1da3ef90474e9b66",
+    "src-1df7d92357eb28a8",
+    "src-54555244e5896ed8"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/galileos-inclined-plane/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Gravity's component along an incline is g sinθ. An ideal sliding object accelerates uniformly on a frictionless straight slope; a rolling object also converts energy into rotation, so its acceleration is smaller.",
+  "mechanism": [
+    "Resolve gravity into components normal and parallel to the slope.",
+    "With constant angle and negligible resistive forces, constant acceleration gives distance proportional to elapsed time squared from rest."
+  ],
+  "examples": [
+    {
+      "title": "Frictionless slide",
+      "description": "A 10° slope gives acceleration g sin10°≈1.70 m/s²; in 2 s from rest the object travels about 3.41 m."
+    },
+    {
+      "title": "Rolling sphere",
+      "description": "A rigid solid sphere rolling without slipping down the same incline accelerates at 5g sinθ/7≈1.22 m/s², because some potential energy becomes rotational kinetic energy."
+    }
+  ],
+  "limitations": [
+    "Rolling and sliding are different models; friction or air resistance can change acceleration.",
+    "The ideal relationship assumes a straight uniform slope and constant gravity."
+  ],
+  "applications": [
+    "Design controlled classroom kinematics comparisons and distinguish rolling from sliding."
+  ],
+  "questions": [
+    "What graph of distance versus time would reveal constant acceleration from rest?"
+  ],
+  "formula": {
+    "notation": "a_slide = g sinθ; s = ½at²",
+    "description": "Frictionless slide starting from rest; rolling bodies require rotational inertia."
+  },
+  "visualizationId": "physics-galileos-inclined-plane"
 }

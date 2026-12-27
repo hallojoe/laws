@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A jet of fluid tends to cling to a nearby surface and follow it instead of flying straight.",
+  "statement": "A fluid jet can attach to and follow an adjacent curved surface under suitable flow and geometry conditions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-coanda-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Jet attachment involves momentum exchange, entrainment of surrounding fluid and pressure differences that turn the flow. A nearby wall restricts entrainment on one side and can help establish a pressure field supporting attachment.",
+  "mechanism": [
+    "The jet entrains surrounding fluid and a nearby surface modifies the entrainment pattern.",
+    "A transverse pressure gradient supplies the centripetal acceleration needed for curved streamlines."
+  ],
+  "examples": [
+    {
+      "title": "Flow visualization",
+      "description": "A light jet directed tangentially near a curved wall may turn along it rather than continue straight, as shown by suitable tracers in a controlled demonstration."
+    },
+    {
+      "title": "Ventilation",
+      "description": "A ceiling supply jet may attach along the ceiling, changing how air mixes into an occupied room; diffuser geometry and buoyancy affect how far it remains attached."
+    }
+  ],
+  "limitations": [
+    "Not all jets attach; curvature, velocity, Reynolds number, pressure gradient and separation govern behavior.",
+    "A single Bernoulli argument or simple universal angle law cannot predict attachment limits."
+  ],
+  "applications": [
+    "Interpret jet turning in ventilation, fluidic devices and aerodynamic flow analysis."
+  ],
+  "questions": [
+    "What changes might cause an attached jet to separate from a curved wall?"
+  ],
+  "formula": {
+    "notation": "∂p/∂n ∼ ρv²/R",
+    "description": "Magnitude of required normal pressure gradient for a curved streamline; not a universal attachment criterion."
+  },
+  "visualizationId": "physics-the-coanda-effect"
 }

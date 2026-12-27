@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Tiny suspended particles jiggle at random, kicked about by the unseen molecules of the fluid.",
+  "statement": "Small particles in a fluid undergo fluctuating motion driven by thermal molecular collisions, with diffusion statistics emerging over time.",
   "origin": {
     "year": 1827,
     "yearPrecision": "reported",
@@ -25,14 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-f1a2a3a93f8de4b3",
     "src-a78eefc4a617b5e6",
-    "src-1ce019a44a2406d6"
+    "src-1ce019a44a2406d6",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/brownian-motion/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Random forces from microscopic degrees of freedom give particles irregular trajectories. At sufficiently long times, the net displacement has a mean square proportional to time; the diffusion coefficient reflects thermal energy and mobility.",
+  "mechanism": [
+    "Microscopic impulses fluctuate without a preferred direction in equilibrium.",
+    "Viscous drag and thermal fluctuations are related; repeated displacement increments produce diffusion."
+  ],
+  "examples": [
+    {
+      "title": "Tracer particle",
+      "description": "For D=0.5 µm²/s, the one-dimensional root-mean-square displacement after 4 s is 2 µm, although an individual trajectory can travel more or less."
+    },
+    {
+      "title": "Timing comparison",
+      "description": "In two dimensions with the same D, the rms radial displacement after 4 s is √8≈2.83 µm; quadrupling time doubles rms displacement."
+    }
+  ],
+  "limitations": [
+    "Very short times can be ballistic; confinement, flows and active particles may change the scaling.",
+    "The Stokes–Einstein relation assumes equilibrium, a spherical particle and continuum low-Reynolds-number drag."
+  ],
+  "applications": [
+    "Estimate diffusion times and infer microscopic mobility from trajectories."
+  ],
+  "questions": [
+    "Why can average signed displacement vanish while mean squared displacement grows?"
+  ],
+  "formula": {
+    "notation": "⟨r²⟩ = 2dDt; D = k_BT/(6πηa)",
+    "description": "Free diffusion in d dimensions; second relation for a sphere of radius a in the Stokes regime."
+  },
+  "visualizationId": "physics-brownian-motion"
 }

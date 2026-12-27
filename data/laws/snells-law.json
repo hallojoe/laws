@@ -13,7 +13,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Light bends when crossing between media by an amount set by their refractive indices.",
+  "statement": "At an interface between isotropic media, the sines of incidence and refraction angles are inversely proportional to their refractive indices.",
   "origin": {
     "year": 1621,
     "yearPrecision": "reported",
@@ -26,13 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-a5fcd1e2b6262cd4",
-    "src-388dbdadba0fae3b"
+    "src-388dbdadba0fae3b",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/snells-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The law of refraction follows from phase matching parallel to an interface. Light bends toward the normal when entering a medium of higher index, and can undergo total internal reflection when traveling from higher to lower index above a critical angle.",
+  "mechanism": [
+    "Tangential wavevector components match across a stationary planar interface.",
+    "The phase velocity changes with index, determining the refracted direction."
+  ],
+  "examples": [
+    {
+      "title": "Air to glass",
+      "description": "A 30° incidence angle from air into glass of n=1.5 gives θ₂≈19.5° from the normal."
+    },
+    {
+      "title": "Critical angle",
+      "description": "From glass n=1.5 into air n=1.0, the critical angle is arcsin(1/1.5)≈41.8°; above it there is no propagating transmitted ray in the ideal case."
+    }
+  ],
+  "limitations": [
+    "Angles are from the interface normal; negative-index or anisotropic materials require broader wavevector treatment.",
+    "The law gives directions, not transmission fractions; Fresnel coefficients, absorption and evanescent fields matter."
+  ],
+  "applications": [
+    "Design simple ray paths, prisms and optical-fiber intuition."
+  ],
+  "questions": [
+    "Why is total internal reflection possible only when the incident index exceeds the transmitted index?"
+  ],
+  "formula": {
+    "notation": "n₁ sinθ₁ = n₂ sinθ₂",
+    "description": "Refraction at an ideal stationary isotropic interface using phase refractive indices."
+  },
+  "visualizationId": "physics-snells-law"
 }

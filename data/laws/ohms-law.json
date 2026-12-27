@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The current through a conductor is proportional to the voltage across it.",
+  "statement": "For an ohmic conductor at fixed physical conditions, current is proportional to applied potential difference, with resistance as the proportionality coefficient relating voltage to current.",
   "origin": {
     "year": 1827,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-644804516306bedb",
     "src-c75c8c5d2a77cb1b",
-    "src-d95e052cda6646ba"
+    "src-d95e052cda6646ba",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/ohms-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Ohm's law describes linear electrical response. The electric field drives charge carriers, while scattering produces resistance; a constant-resistance element has a straight current–voltage characteristic.",
+  "mechanism": [
+    "A potential difference establishes an electric field and carrier drift.",
+    "In the linear regime, resistance is constant for fixed geometry, temperature and material state."
+  ],
+  "examples": [
+    {
+      "title": "Resistor",
+      "description": "A 12 V potential difference across 6 Ω gives current 2 A and dissipation 24 W."
+    },
+    {
+      "title": "Resistance comparison",
+      "description": "Replacing it with 12 Ω at the same voltage gives 1 A and 12 W; halving current also changes the power dissipated."
+    }
+  ],
+  "limitations": [
+    "Diodes, superconductors and other nonlinear or state-changing devices do not in general obey a constant R law.",
+    "Joule heating can change material resistance, so the linear relation may fail at higher currents."
+  ],
+  "applications": [
+    "Compute circuit current, voltage and power for appropriately rated ohmic elements."
+  ],
+  "questions": [
+    "How can you tell from an I–V curve whether resistance is constant?"
+  ],
+  "formula": {
+    "notation": "V = IR; P = VI = I²R",
+    "description": "Linear resistor at fixed conditions; electrical power dissipated."
+  },
+  "visualizationId": "physics-ohms-law"
 }

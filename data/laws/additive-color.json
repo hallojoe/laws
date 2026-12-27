@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Mix red, green, and blue light and you build up every colour, ending in white.",
+  "statement": "Superimposing light of different spectral compositions adds their contributions to the visual stimulus, producing additive color mixtures.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-d063a58c6e9a0a4a",
-    "src-56c1a3aedae5c95c"
+    "src-56c1a3aedae5c95c",
+    "src-93e5f68243e5b82f"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/additive-color/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Additive mixing describes light arriving at an observer, rather than pigment absorbing light. A display varies red, green and blue emission to stimulate the three classes of cone cells; different spectra can produce the same perceived color.",
+  "mechanism": [
+    "Independent light intensities add at each wavelength.",
+    "Three primaries span a device-dependent range of possible color stimuli."
+  ],
+  "examples": [
+    {
+      "title": "Screen pixel",
+      "description": "In an ideal linear RGB display, equal red and green at full intensity produce yellow, while all three at full intensity produce white relative to its chosen white point."
+    },
+    {
+      "title": "Stage lighting",
+      "description": "A red and blue spotlight overlapping on a neutral white surface can yield magenta; the mixture has both spectral contributions rather than a new single wavelength."
+    }
+  ],
+  "limitations": [
+    "RGB values need linearization before physically meaningful addition; encoded display values often have a nonlinear transfer function.",
+    "The perceived match depends on observer, environment, primary spectra and display gamut."
+  ],
+  "applications": [
+    "Choose light primaries and calibrate displays using linear intensity values."
+  ],
+  "questions": [
+    "Why does shining green light onto red light differ from mixing green and red paint?"
+  ],
+  "formula": {
+    "notation": "Linear stimulus: C = C₁ + C₂",
+    "description": "Add spectral powers or linear tristimulus components for independent beams, not gamma-encoded RGB numbers."
+  },
+  "visualizationId": "physics-additive-color"
 }

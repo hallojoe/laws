@@ -13,7 +13,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The more precisely you fix a particle's position, the less its momentum can be defined.",
+  "statement": "For a quantum state, the product of position and momentum standard deviations obeys ΔxΔp≥ℏ/2.",
   "origin": {
     "year": 1927,
     "yearPrecision": "reported",
@@ -26,14 +26,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7eac8832f1d1df68",
     "src-6f91d257ca55cc9d",
-    "src-2479129d2b73bbd3"
+    "src-2479129d2b73bbd3",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -53,7 +55,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/heisenbergs-uncertainty-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Quantum observables that do not commute cannot in general have arbitrarily small simultaneous spreads in the same state. The position–momentum bound concerns intrinsic ensemble statistics, not merely instrument disturbance or limited experimental skill.",
+  "mechanism": [
+    "The canonical operators satisfy [x,p]=iℏ.",
+    "The Cauchy–Schwarz inequality for state vectors gives the lower bound on the product of standard deviations."
+  ],
+  "examples": [
+    {
+      "title": "Localized electron",
+      "description": "If Δx=1 nm, then Δp≥5.27×10⁻²⁶ kg·m/s, irrespective of how cleverly the state is measured."
+    },
+    {
+      "title": "Wave packet",
+      "description": "An ideal Gaussian packet can saturate the bound; halving its position spread doubles its minimum momentum spread."
+    }
+  ],
+  "limitations": [
+    "The relation is a lower bound, not a requirement that every state achieves equality.",
+    "Measurement error–disturbance relations are distinct; standard deviations must exist for this form."
+  ],
+  "applications": [
+    "Reason about localization, diffraction and limitations of state preparation."
+  ],
+  "questions": [
+    "Why is the bound not simply a statement about poor microscopes?"
+  ],
+  "formula": {
+    "notation": "Δx Δp ≥ ℏ/2",
+    "description": "Standard deviations of canonical position and momentum in the same state."
+  },
+  "visualizationId": "physics-heisenbergs-uncertainty-principle"
 }

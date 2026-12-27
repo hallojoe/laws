@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "As a thing grows, its volume outruns its surface: bulk beats strength.",
+  "statement": "For geometrically similar objects scaled by a length factor s, surface areas scale as s² and volumes and masses at fixed density scale as s³.",
   "origin": {
     "year": 1638,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0d7f140c4775bbaa",
     "src-1e55531238e0e408",
-    "src-01b50c83c54ca341"
+    "src-01b50c83c54ca341",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-square-cube-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Geometric scaling changes ratios of area to volume, weight to cross-sectional area, and surface exchange to stored material. The law is an exact similarity relation but physical performance depends on material, shape and transport mechanisms.",
+  "mechanism": [
+    "Lengths scale by s along each dimension, areas multiply two factors, and volumes multiply three.",
+    "At fixed density, weight grows with volume; equal-material supporting cross sections scale as area."
+  ],
+  "examples": [
+    {
+      "title": "Scaled cube",
+      "description": "A cube's side length doubling from 1 to 2 m increases surface area from 6 to 24 m² and volume from 1 to 8 m³; area per volume halves."
+    },
+    {
+      "title": "Structural scaling",
+      "description": "A geometrically similar structure at twice linear scale and constant density has eight times weight but four times nominal supporting cross-sectional area, doubling average self-weight stress in a simple comparison."
+    }
+  ],
+  "limitations": [
+    "Real structures change proportions, materials, supports or architecture; strength is not always proportional only to area.",
+    "Transport can depend on internal structure, turbulence, exchange coefficients and diffusion distances rather than surface area alone."
+  ],
+  "applications": [
+    "Diagnose scale effects and adjust designs rather than merely resize them."
+  ],
+  "questions": [
+    "Which ratios change when an object is enlarged while maintaining exact geometric similarity?"
+  ],
+  "formula": {
+    "notation": "A′=s²A; V′=s³V; A′/V′=(A/V)/s",
+    "description": "Exact scaling for geometrically similar shapes."
+  },
+  "visualizationId": "physics-the-square-cube-law"
 }

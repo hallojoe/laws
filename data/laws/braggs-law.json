@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "X-rays reflect strongly off crystal planes only at angles set by their spacing.",
+  "statement": "Waves reflected from successive equally spaced crystal planes interfere constructively when the path difference is an integer multiple of wavelength.",
   "origin": {
     "year": 1913,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-279fdd503a13840e",
     "src-113019c095f2e51e",
-    "src-fd8d9e29a88b59f3"
+    "src-fd8d9e29a88b59f3",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/braggs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A crystalline lattice provides periodic scattering centers. Diffraction peaks occur when wave phases from a family of planes align; the relation identifies lattice spacing from wavelength and angle.",
+  "mechanism": [
+    "A wave scattered from the next plane travels an extra distance 2d sinθ.",
+    "Constructive interference occurs at integral multiples of the wavelength; structure factors determine which peaks have intensity."
+  ],
+  "examples": [
+    {
+      "title": "X-ray diffraction",
+      "description": "For d=0.20 nm and λ=0.154 nm, first-order diffraction occurs at θ≈22.6°, so a conventional 2θ scan peaks near 45.3°."
+    },
+    {
+      "title": "Second order",
+      "description": "With the same planes and wavelength, n=2 requires sinθ=0.77 and θ≈50.4°; n=3 is not geometrically possible."
+    }
+  ],
+  "limitations": [
+    "The angle is measured from the planes, not from their normal.",
+    "The relation alone cannot predict intensities, peak widths, systematic absences or complex multiple scattering."
+  ],
+  "applications": [
+    "Infer crystal lattice spacing and interpret diffraction patterns."
+  ],
+  "questions": [
+    "Why is a diffraction order impossible when nλ exceeds 2d?"
+  ],
+  "formula": {
+    "notation": "nλ = 2d sinθ",
+    "description": "n is positive diffraction order, d plane spacing and θ the Bragg angle."
+  },
+  "visualizationId": "physics-braggs-law"
 }

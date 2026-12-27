@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A few alpha particles fired at a thin gold foil bounced almost straight back, revealing the atom's tiny dense nucleus.",
+  "statement": "Large-angle scattering of positively charged probes from thin metal foils supported an atomic model with a tiny concentrated positive nucleus rather than diffuse positive charge.",
   "origin": {
     "year": 1911,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-7a24c89a9e030e2c",
-    "src-8e377fb10624c8a7"
+    "src-8e377fb10624c8a7",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rutherford-gold-foil-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Geiger and Marsden's scattering measurements, interpreted by Rutherford, showed that rare large angle deflections were incompatible with the expected small deflections from a diffuse positive-charge model. Coulomb repulsion from a compact nucleus explains the large-angle tail.",
+  "mechanism": [
+    "A concentrated charged center produces a strong Coulomb interaction at small impact parameters.",
+    "The angular cross section for ideal nonrelativistic Coulomb scattering strongly favors small deflections but permits rare large-angle events."
+  ],
+  "examples": [
+    {
+      "title": "Angular comparison",
+      "description": "For the ideal Rutherford angular dependence, cross section per solid angle at 60° is 16 times the 180° value because sin⁻⁴(30°)=16."
+    },
+    {
+      "title": "Structural inference",
+      "description": "Most probes deflect only modestly, while a minority scatter through large angles; this combination supports mostly empty atomic volume with concentrated charge, not a uniformly hard atom."
+    }
+  ],
+  "limitations": [
+    "The ideal scattering law assumes pointlike charges, elastic Coulomb interaction and suitable energy range; screening and nuclear interactions modify it.",
+    "The apparatus counted distributions and did not directly image an individual nucleus."
+  ],
+  "applications": [
+    "Connect scattering distributions to internal structure and test models against rare outcomes."
+  ],
+  "questions": [
+    "Why were the rare large deflections so informative even though most events were small-angle?"
+  ],
+  "formula": {
+    "notation": "dσ/dΩ ∝ sin⁻⁴(θ/2)",
+    "description": "Ideal Rutherford Coulomb differential cross section at fixed energy and charge; angular dependence only."
+  },
+  "visualizationId": "physics-the-rutherford-gold-foil-experiment"
 }

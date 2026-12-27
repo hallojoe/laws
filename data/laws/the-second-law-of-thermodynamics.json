@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Left alone, things run down: disorder increases and heat flows only from hot to cold.",
+  "statement": "The entropy of an isolated thermodynamic system cannot decrease in ordinary macroscopic evolution; reversible processes produce no net entropy, and irreversible ones produce positive entropy.",
   "origin": {
     "year": 1865,
     "yearPrecision": "reported",
@@ -17,13 +17,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-24fb248cfb8544d6",
-    "src-b5ee62bc48b0fff6"
+    "src-b5ee62bc48b0fff6",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -43,7 +44,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-second-law-of-thermodynamics/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The second law constrains directional transformations, including heat flow and cyclic heat-engine efficiency. Entropy is a thermodynamic state function, not merely subjective disorder; a subsystem can decrease its entropy while increasing the total surroundings-plus-system entropy.",
+  "mechanism": [
+    "Energy dispersal and microscopic statistics lead to overwhelmingly probable macroscopic evolution toward equilibrium.",
+    "Irreversible transport or dissipation creates entropy, while reversible ideal processes transfer entropy without production."
+  ],
+  "examples": [
+    {
+      "title": "Heat transfer",
+      "description": "Moving 100 J from a 400 K reservoir to a 300 K reservoir increases total reservoir entropy by 100/300−100/400≈0.0833 J/K."
+    },
+    {
+      "title": "Refrigeration",
+      "description": "A refrigerator can transfer heat from cold to warm using external work; the complete cycle including reservoirs and work dissipation must satisfy nonnegative total entropy production."
+    }
+  ],
+  "limitations": [
+    "Small fluctuating systems can exhibit transient entropy-production fluctuations; macroscopic statistical and thermodynamic laws require appropriate interpretation.",
+    "Entropy changes depend on chosen system and state; the law does not prohibit local organization in open systems."
+  ],
+  "applications": [
+    "Evaluate cycle feasibility and identify irreversibility from entropy balances."
+  ],
+  "questions": [
+    "Why can a refrigerator cool its interior without violating the second law?"
+  ],
+  "formula": {
+    "notation": "ΔS_total ≥ 0; ΔS_rev = ∫δQ_rev/T",
+    "description": "Nonnegative isolated total entropy change and reversible heat-transfer definition."
+  },
+  "visualizationId": "physics-the-second-law-of-thermodynamics"
 }

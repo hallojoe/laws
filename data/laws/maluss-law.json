@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Light through a polariser dims with the square of the angle's cosine.",
+  "statement": "For linearly polarized light passing through an ideal linear polarizer, transmitted intensity equals incident intensity times the squared cosine of the angle between polarization and transmission axis.",
   "origin": {
     "year": 1809,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1d37b3edbcf0699b",
-    "src-c58d3fc4b99b0ade"
+    "src-c58d3fc4b99b0ade",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/maluss-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A polarizer projects the incident electric-field amplitude onto its preferred direction. Intensity is proportional to amplitude squared, giving the cosine-squared dependence for an ideal device.",
+  "mechanism": [
+    "Resolve the electric field into parallel and perpendicular components.",
+    "The transmitted amplitude is the parallel projection; intensity follows its square."
+  ],
+  "examples": [
+    {
+      "title": "Thirty degrees",
+      "description": "For 10 W/m² of linearly polarized light and analyzer angle 30°, transmitted intensity is 7.5 W/m²."
+    },
+    {
+      "title": "Crossed polarizers",
+      "description": "At 90° the ideal direct transmission is zero; inserting an ideal analyzer at 45° between crossed polarizers transmits one quarter of the already polarized input."
+    }
+  ],
+  "limitations": [
+    "Unpolarized light incident on a first ideal polarizer transmits half on average, not the direct cosine-squared result.",
+    "Real polarizers have finite extinction, wavelength dependence, losses and possible depolarization."
+  ],
+  "applications": [
+    "Calculate analyzer transmission and interpret polarization experiments."
+  ],
+  "questions": [
+    "Why does a 45° rotation halve intensity rather than reducing it by 45%?"
+  ],
+  "formula": {
+    "notation": "I = I₀ cos²θ",
+    "description": "Ideal analyzer with incident linear polarization at relative angle θ."
+  },
+  "visualizationId": "physics-maluss-law"
 }

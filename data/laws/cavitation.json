@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Drop a liquid's pressure enough and it boils cold into bubbles that implode with violent force.",
+  "statement": "Vapor cavities can form in a liquid where local pressure falls sufficiently and can collapse when carried into higher-pressure regions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,8 +20,8 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -46,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/cavitation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A decrease in absolute pressure can make vapor bubbles grow from microscopic nuclei when the liquid approaches vapor pressure. Their subsequent collapse can create intense local pressures, noise, vibration and surface damage.",
+  "mechanism": [
+    "Pressure reductions and nucleation permit cavities to grow.",
+    "Restored pressure drives collapse; nearby boundaries can produce asymmetric jets and localized stress."
+  ],
+  "examples": [
+    {
+      "title": "Pump inlet",
+      "description": "At 20 °C, water vapor pressure is approximately 2.34 kPa absolute. An inlet region near that pressure is susceptible to vapor cavitation subject to nuclei and dynamics."
+    },
+    {
+      "title": "Propeller",
+      "description": "Local blade suction can generate vapor cavities; collapse downstream may produce noise and repeated surface erosion even if ambient pressure is higher."
+    }
+  ],
+  "limitations": [
+    "Vapor pressure is temperature dependent; inception also depends on nuclei, dissolved gas, turbulence and transient pressure.",
+    "A simple pressure threshold does not determine collapse intensity, erosion or pump performance."
+  ],
+  "applications": [
+    "Compare local absolute pressure with vapor pressure and use equipment-specific cavitation margins."
+  ],
+  "questions": [
+    "Why is using gauge pressure alone misleading for predicting cavitation?"
+  ],
+  "formula": {
+    "notation": "σ = (p_ref − p_v)/(½ρv²)",
+    "description": "Cavitation number for chosen reference pressure, vapor pressure and flow speed; inception thresholds depend on geometry."
+  },
+  "visualizationId": "physics-cavitation"
 }

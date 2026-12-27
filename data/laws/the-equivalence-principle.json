@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Gravity and acceleration are locally indistinguishable; all bodies fall alike.",
+  "statement": "Locally freely falling test bodies follow the same motion independently of composition, and sufficiently local nongravitational experiments in free fall obey special relativity.",
   "origin": {
     "year": 1907,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-40712d5266d05c40",
     "src-1d8f47f96ded85bf",
-    "src-a21cf8a098553082"
+    "src-a21cf8a098553082",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-equivalence-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The equivalence principle links gravitational free fall and inertial motion. The weak version concerns universality of free fall; the Einstein version includes local Lorentz invariance and position independence of nongravitational laws. Gravity can be locally transformed away, but tidal effects remain over extended regions.",
+  "mechanism": [
+    "In general relativity, unforced small test bodies follow spacetime geodesics.",
+    "A locally freely falling frame eliminates first-order gravitational acceleration at a point, but curvature produces relative acceleration between neighboring trajectories."
+  ],
+  "examples": [
+    {
+      "title": "Falling elevator",
+      "description": "Objects released inside an ideal freely falling small enclosure have no relative weight due to uniform gravitational acceleration; tidal differences can remain."
+    },
+    {
+      "title": "Accelerating frame",
+      "description": "A sealed laboratory accelerating upward at 9.81 m/s² in flat spacetime has a local apparent weight similar to a stationary small laboratory in a corresponding gravitational field."
+    }
+  ],
+  "limitations": [
+    "Equivalence is local; tidal curvature distinguishes an extended gravitational region from uniform acceleration in flat spacetime.",
+    "Air drag, electromagnetic forces and finite-body self-gravity can affect comparisons; different formulations have distinct test scopes."
+  ],
+  "applications": [
+    "Interpret free-fall experiments and the motivation for spacetime geometry."
+  ],
+  "questions": [
+    "What could a sufficiently sensitive extended laboratory measure to distinguish curvature from uniform acceleration?"
+  ],
+  "formula": {
+    "notation": "a_test ≈ g (independent of test mass/composition)",
+    "description": "Weak equivalence principle for uncharged test bodies under specified free-fall conditions, ignoring nongravitational forces."
+  },
+  "visualizationId": "physics-the-equivalence-principle"
 }

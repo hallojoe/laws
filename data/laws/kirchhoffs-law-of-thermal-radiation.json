@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "At equilibrium, a good absorber of a wavelength is an equally good emitter.",
+  "statement": "At thermal equilibrium, a body's directional spectral emissivity equals its absorptivity at the same wavelength, direction and polarization under the standard reciprocal conditions.",
   "origin": {
     "year": 1859,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-948641397f04e243",
     "src-1f0c1df20856c39c",
-    "src-4a36f73d766ace77"
+    "src-4a36f73d766ace77",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/kirchhoffs-law-of-thermal-radiation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A surface that couples strongly to a particular radiation mode both absorbs and emits efficiently into its corresponding equilibrium mode. The comparison concerns thermal emission at a specified temperature, not arbitrary total brightness.",
+  "mechanism": [
+    "Detailed balance prevents a net exchange between a body and equilibrium radiation at the same temperature.",
+    "Emission relative to a blackbody equals absorption fraction for the matching spectral and angular mode."
+  ],
+  "examples": [
+    {
+      "title": "Dark surface",
+      "description": "A reciprocal opaque surface with absorptivity 0.9 at a specified infrared wavelength and direction has emissivity 0.9 there at the relevant equilibrium condition."
+    },
+    {
+      "title": "Polished metal",
+      "description": "If absorptivity is 0.05 in an infrared band, the matched emissivity is also 0.05; visible appearance alone does not determine infrared emission."
+    }
+  ],
+  "limitations": [
+    "Directional, spectral and polarization dependence matters; total averaged quantities need appropriate weighting.",
+    "Nonreciprocal materials or nonequilibrium emission require more careful formulations."
+  ],
+  "applications": [
+    "Select surfaces for radiative exchange and distinguish spectral absorptivity from visible color."
+  ],
+  "questions": [
+    "Why is a shiny visible surface not necessarily a poor thermal infrared emitter?"
+  ],
+  "formula": {
+    "notation": "ε_λ,θ = α_λ,θ",
+    "description": "Matched-mode equality for a reciprocal body in thermal equilibrium."
+  },
+  "visualizationId": "physics-kirchhoffs-law-of-thermal-radiation"
 }

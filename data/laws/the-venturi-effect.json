@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Squeeze a flow through a narrow throat and it speeds up while its pressure drops.",
+  "statement": "In a constriction of a steady incompressible flow, continuity increases local speed; Bernoulli's ideal relation predicts a corresponding static-pressure decrease at equal height.",
   "origin": {
     "year": 1797,
     "yearPrecision": "reported",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ffc2126e06be0fcc",
-    "src-e135d8e3f661d821"
+    "src-e135d8e3f661d821",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-venturi-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A converging passage reduces available flow area. For fixed volume flow, mean speed increases; mechanical energy balance relates velocity and static pressure, while real passages incur losses and may partially recover pressure downstream.",
+  "mechanism": [
+    "Continuity requires Av to remain constant for incompressible steady flow.",
+    "The rise in kinetic energy density is supplied by pressure work in the ideal horizontal lossless case."
+  ],
+  "examples": [
+    {
+      "title": "Area ratio",
+      "description": "Water flowing at 1 m/s through an upstream area that is twice the throat area speeds to 2 m/s; ideal pressure reduction is 1.5 kPa at equal height."
+    },
+    {
+      "title": "Flow measurement",
+      "description": "A calibrated Venturi meter can infer flow from the pressure difference between its upstream and throat sections, using a correction for nonideal discharge."
+    }
+  ],
+  "limitations": [
+    "Losses, compressibility, elevation changes and cavitation alter the ideal result.",
+    "Pressure recovery downstream is incomplete in reality; the supply system may not maintain fixed flow when geometry changes."
+  ],
+  "applications": [
+    "Interpret differential-pressure meters and compare ideal pressure–velocity exchange."
+  ],
+  "questions": [
+    "What would change if the throat velocity were so high that liquid vapor cavities began forming?"
+  ],
+  "formula": {
+    "notation": "A₁v₁=A₂v₂; p₁−p₂=½ρ(v₂²−v₁²)",
+    "description": "Ideal horizontal steady incompressible constriction."
+  },
+  "visualizationId": "physics-the-venturi-effect"
 }

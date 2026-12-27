@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Two colours built from different spectra can look identical, then diverge under different light.",
+  "statement": "Distinct spectral distributions can produce matching color stimuli for a specified observer and illumination but need not match under changed viewing conditions.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-11911d08c722d382",
-    "src-6ef42ceaf160ce28"
+    "src-6ef42ceaf160ce28",
+    "src-93e5f68243e5b82f"
   ],
   "externalLinks": [
     {
@@ -46,7 +47,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/metamerism/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Human trichromatic color vision maps many different spectra to three cone responses. Object colors depend on the product of illuminant spectra and reflectance, so samples that match under one light may differ under another.",
+  "mechanism": [
+    "Cone responses integrate spectral power against wavelength-dependent sensitivities.",
+    "Changing the illuminant reweights the reflectances, or changing the observer changes the matching functions."
+  ],
+  "examples": [
+    {
+      "title": "Textile match",
+      "description": "Two fabric swatches can match under a store illuminant but diverge under daylight because their reflectance spectra differ despite the original color match."
+    },
+    {
+      "title": "Display match",
+      "description": "Two separately calibrated broadband mixtures can have matching tristimulus values for a standard observer while having different spectral power distributions."
+    }
+  ],
+  "limitations": [
+    "A match is observer-, illuminant- and field-dependent; not every pair of spectra can be matched at chosen intensities.",
+    "Simple RGB sketches cannot predict real material metamers without measured spectral data and color matching functions."
+  ],
+  "applications": [
+    "Evaluate color critical materials under multiple standardized illuminants."
+  ],
+  "questions": [
+    "What additional data beyond an RGB triplet are needed to predict a match under another light?"
+  ],
+  "formula": {
+    "notation": "X,Y,Z = integrals of S(λ) R(λ) × color-matching functions",
+    "description": "Tristimulus values for an object under illuminant S and reflectance R, with normalization."
+  },
+  "visualizationId": "physics-metamerism"
 }

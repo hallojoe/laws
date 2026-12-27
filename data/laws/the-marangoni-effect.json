@@ -13,7 +13,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A difference in surface tension drives liquid to flow from the slack surface toward the taut one.",
+  "statement": "A gradient of surface tension creates interfacial shear stress that drives surface flow toward greater surface tension, with return flow governed by the bulk fluid.",
   "origin": {
     "year": 1865,
     "yearPrecision": "reported",
@@ -26,8 +26,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -52,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-marangoni-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Temperature, composition or surfactant variations can make tension nonuniform along a liquid interface. Greater surface tension pulls more strongly, driving interfacial motion and sometimes vigorous circulation without a large externally imposed pressure difference.",
+  "mechanism": [
+    "Surface tension gradients impose a tangential stress at the interface.",
+    "Viscous shear and other fluid forces balance that stress, creating surface and subsurface motion."
+  ],
+  "examples": [
+    {
+      "title": "Solute example",
+      "description": "A surface tension difference of 0.002 N/m across 1 cm yields a tangential stress magnitude of 0.2 Pa, directed toward greater tension."
+    },
+    {
+      "title": "Temperature example",
+      "description": "For a liquid whose tension decreases with temperature, a warmer surface region typically drives surface motion toward cooler, higher-tension regions, if other gradients are absent."
+    }
+  ],
+  "limitations": [
+    "Surfactants can change or reverse surface-tension gradients; evaporation and bulk buoyancy may interact.",
+    "The stress relation alone does not determine flow velocity without geometry, viscosity and boundary conditions."
+  ],
+  "applications": [
+    "Interpret coatings, droplets and microfluidic interfacial transport."
+  ],
+  "questions": [
+    "Why might surface flow and deeper return flow move in opposite directions?"
+  ],
+  "formula": {
+    "notation": "τ_t = ∂γ/∂s",
+    "description": "Tangential stress jump associated with the surface tension gradient along coordinate s."
+  },
+  "visualizationId": "physics-the-marangoni-effect"
 }

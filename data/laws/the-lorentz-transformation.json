@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Space and time coordinates transform between inertial frames by the Lorentz transformation, mixing them so light's speed stays constant for all observers.",
+  "statement": "Space and time coordinates in inertial frames in standard relative motion transform linearly so that the speed of light and spacetime interval are invariant.",
   "origin": {
     "year": 1905,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3868a9114cba2f67",
-    "src-d95b9c6f131d7c79"
+    "src-d95b9c6f131d7c79",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-lorentz-transformation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Special relativity replaces the Galilean transformation at relativistic speeds. Relative motion mixes time and longitudinal position, so simultaneity depends on frame while physical spacetime intervals remain invariant.",
+  "mechanism": [
+    "Homogeneity and the invariant vacuum light speed constrain transformations between inertial frames.",
+    "The Lorentz factor γ relates coordinates and ensures invariance of c²t²−x² for one-dimensional boosts."
+  ],
+  "examples": [
+    {
+      "title": "Event example",
+      "description": "For an event at x=0 and t=10 s in one frame, a frame moving at 0.6c assigns t′=12.5 s and x′=−7.5 light-seconds from the common origin."
+    },
+    {
+      "title": "Light event",
+      "description": "For x=ct in the first frame, x′=ct′ in the second, showing the invariant speed of light."
+    }
+  ],
+  "limitations": [
+    "The standard formula assumes axes aligned, common origin event and constant relative velocity.",
+    "Accelerating coordinates and curved spacetime need broader treatments; coordinate time is distinct from proper time along arbitrary paths."
+  ],
+  "applications": [
+    "Transform events and compare simultaneity, elapsed coordinate times and invariant intervals."
+  ],
+  "questions": [
+    "Which combination of space and time coordinates remains invariant when each changes?"
+  ],
+  "formula": {
+    "notation": "x′=γ(x−vt); t′=γ(t−vx/c²); γ=1/√(1−v²/c²)",
+    "description": "Standard one-dimensional Lorentz boost between inertial frames."
+  },
+  "visualizationId": "physics-the-lorentz-transformation"
 }

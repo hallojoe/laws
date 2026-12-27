@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Mass is a form of energy; a body's rest energy is its mass times the speed of light squared.",
+  "statement": "The rest energy of an isolated system equals its invariant mass multiplied by the square of the vacuum speed of light.",
   "origin": {
     "year": 1905,
     "yearPrecision": "reported",
@@ -24,14 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-3a82ef34f768a55a",
     "src-516376f7737541a5",
-    "src-8b900af6c52aa514"
+    "src-8b900af6c52aa514",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mass-energy-equivalence/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Relativity identifies mass with the energy measured in a system's rest frame. Binding, internal motion and thermal energy contribute to invariant mass; nuclear and particle processes conserve total energy and momentum while rest masses of products can differ.",
+  "mechanism": [
+    "Relativistic energy and momentum satisfy an invariant relation.",
+    "At zero total momentum that relation reduces to E₀=mc²."
+  ],
+  "examples": [
+    {
+      "title": "Mass difference",
+      "description": "A rest mass difference of 1 milligram corresponds to about 8.99×10¹⁰ J of energy, without implying a practical conversion method."
+    },
+    {
+      "title": "Binding energy",
+      "description": "If two bound components form a lower-energy system and release energy outward, the bound system's rest mass decreases by the released rest-frame energy divided by c²."
+    }
+  ],
+  "limitations": [
+    "Not all rest energy is necessarily extractable; conservation laws and allowed processes constrain transformations.",
+    "For moving systems, total energy includes momentum and is not generally equal to mc²."
+  ],
+  "applications": [
+    "Relate measured mass differences to energy accounting in spectroscopy and nuclear physics."
+  ],
+  "questions": [
+    "Why can an object gain mass when energy is stored in it without adding material?"
+  ],
+  "formula": {
+    "notation": "E₀ = mc²; E² = p²c² + m²c⁴",
+    "description": "Rest energy and relativistic energy–momentum relation for invariant mass m."
+  },
+  "visualizationId": "physics-mass-energy-equivalence"
 }

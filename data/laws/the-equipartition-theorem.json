@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "In a system at temperature T, every way of holding energy that counts quadratically gets the same average share, half of kT.",
+  "statement": "In classical thermal equilibrium, each independent quadratic energy term under the usual canonical conditions contributes an average of k_BT/2.",
   "origin": {
     "year": 1876,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "mathematical-proof",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-eaa5e8b684d2f878",
-    "src-adc2bc33aa39f88d"
+    "src-adc2bc33aa39f88d",
+    "src-24dce3b968d7c75d",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-equipartition-theorem/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Equipartition connects thermal energy with the structure of the classical Hamiltonian. For a monatomic ideal gas, three translational momentum terms yield mean kinetic energy 3k_BT/2; a classical harmonic oscillator has both quadratic kinetic and potential terms.",
+  "mechanism": [
+    "Canonical probabilities weight configurations by Boltzmann factors.",
+    "Gaussian integration of an unconstrained quadratic degree of freedom yields the mean energy k_BT/2."
+  ],
+  "examples": [
+    {
+      "title": "Ideal gas",
+      "description": "At 300 K a monatomic gas particle has average translational kinetic energy about 6.21×10⁻²¹ J in three dimensions."
+    },
+    {
+      "title": "Oscillator",
+      "description": "A classical harmonic oscillator at 300 K has mean total energy k_BT≈4.14×10⁻²¹ J, half in its quadratic kinetic term and half in potential."
+    }
+  ],
+  "limitations": [
+    "Quantum energy spacing can freeze out degrees of freedom at low temperatures.",
+    "Nonquadratic terms, constrained coordinates, nonequilibrium and diverging integrals require care."
+  ],
+  "applications": [
+    "Estimate classical heat capacity contributions and identify where quantization matters."
+  ],
+  "questions": [
+    "Why does a classical harmonic oscillator contribute k_BT rather than k_BT/2?"
+  ],
+  "formula": {
+    "notation": "⟨E_quad⟩ = ½k_BT",
+    "description": "One independent quadratic energy term in an appropriate classical canonical ensemble."
+  },
+  "visualizationId": "physics-the-equipartition-theorem"
 }

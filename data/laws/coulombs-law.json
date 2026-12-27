@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The force between two charges grows with their product and falls with the square of their distance.",
+  "statement": "The electrostatic force between two point charges is proportional to their charge product and inversely proportional to squared separation, directed along their connecting line.",
   "origin": {
     "year": 1785,
     "yearPrecision": "reported",
@@ -22,13 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-0d914278733737fa",
-    "src-23c0a34c9c9f835a"
+    "src-23c0a34c9c9f835a",
+    "src-24dce3b968d7c75d",
+    "src-eb4ca8d4a7b88022"
   ],
   "externalLinks": [
     {
@@ -48,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/coulombs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Coulomb's law describes the force in static vacuum electrostatics. Charges of the same sign repel and opposite signs attract; the vector forces from multiple sources add by superposition.",
+  "mechanism": [
+    "A point charge produces a radial electric field falling as 1/r².",
+    "A second charge experiences force qE, with its sign determining the direction."
+  ],
+  "examples": [
+    {
+      "title": "Microcoulomb pair",
+      "description": "Two charges of +1 µC each separated by 0.1 m repel with force approximately 0.899 N."
+    },
+    {
+      "title": "Changing distance",
+      "description": "Doubling their separation to 0.2 m reduces force to about 0.225 N; reversing one charge changes attraction versus repulsion, not magnitude."
+    }
+  ],
+  "limitations": [
+    "Point charge or spherically symmetric electrostatic approximations are required for the simple pair formula.",
+    "Material polarization, moving charges and retardation can require Maxwell's equations and boundary conditions."
+  ],
+  "applications": [
+    "Estimate static forces and fields before modeling distributed conductors or dielectrics."
+  ],
+  "questions": [
+    "Why does doubling distance reduce the force by a factor of four?"
+  ],
+  "formula": {
+    "notation": "F = (1/(4πε₀)) q₁q₂/r²",
+    "description": "Signed radial Coulomb force in vacuum, positive outward for like-signed charges."
+  },
+  "visualizationId": "physics-coulombs-law"
 }

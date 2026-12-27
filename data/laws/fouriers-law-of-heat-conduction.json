@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Heat flux through a material is proportional to the negative of the local temperature gradient, with thermal conductivity as the constant: q = -k∇T.",
+  "statement": "Conductive heat flux is proportional to the negative temperature gradient, with thermal conductivity as the proportionality coefficient.",
   "origin": {
     "year": 1822,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/fouriers-law-of-heat-conduction/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "In ordinary continuum materials, microscopic energy exchanges carry heat from warmer toward cooler regions. A slab's steady one-dimensional heat transfer rate depends on thermal conductivity, area, thickness and temperature difference.",
+  "mechanism": [
+    "Local conduction transports energy down a temperature gradient.",
+    "Energy conservation and thermal storage determine how temperature subsequently changes."
+  ],
+  "examples": [
+    {
+      "title": "Insulation",
+      "description": "A slab with k=0.04 W/(m·K), area 2 m², thickness 0.10 m and temperature drop 20 K conducts 16 W in the ideal steady state."
+    },
+    {
+      "title": "Thickness comparison",
+      "description": "Doubling thickness to 0.20 m halves heat flow to 8 W for the same temperature difference and material."
+    }
+  ],
+  "limitations": [
+    "Convection, radiation and contact resistance contribute additional heat-transfer paths.",
+    "Conductivity can depend on temperature and direction; very short time or length scales can violate the local continuum model."
+  ],
+  "applications": [
+    "Estimate insulation losses and compare thermal resistances."
+  ],
+  "questions": [
+    "Why can adding insulation reduce conduction while leaving other heat-loss paths largely unchanged?"
+  ],
+  "formula": {
+    "notation": "q = −k∇T; Q̇ = kAΔT/L",
+    "description": "Local heat flux and steady uniform-slab heat-transfer rate."
+  },
+  "visualizationId": "physics-fouriers-law-of-heat-conduction"
 }

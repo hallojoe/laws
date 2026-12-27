@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The famous failed search for the aether found no change in the speed of light whichever way the Earth moved.",
+  "statement": "Michelson and Morley's optical interferometry found no expected ether-wind fringe shift of the magnitude predicted by a simple stationary luminiferous-ether model.",
   "origin": {
     "year": 1887,
     "yearPrecision": "reported",
@@ -19,13 +19,14 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4dc584c5f5cebae3",
-    "src-baca567190c0ed23"
+    "src-baca567190c0ed23",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -45,7 +46,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-michelson-morley-experiment/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The historical experiment compared round-trip light travel along perpendicular paths and looked for orientation-dependent changes as the apparatus rotated. Its null result constrained a simple preferred-medium theory and became important to the development of relativity.",
+  "mechanism": [
+    "A classical stationary ether model predicted a direction-dependent round-trip travel time due to motion through the ether.",
+    "Interference converts path-time differences to fringe displacements; rotation exchanges the arms' orientations."
+  ],
+  "examples": [
+    {
+      "title": "Classical prediction",
+      "description": "For equal arm length L, speed v much less than c and vacuum wavelength λ, rotating the idealized interferometer by 90° predicts fringe-shift magnitude approximately 2Lv²/(λc²) under the simple ether model."
+    },
+    {
+      "title": "Relativistic comparison",
+      "description": "For equal proper arms in the interferometer rest frame, special relativity predicts equal vacuum round-trip times absent other disturbances; modern precision tests tighten isotropy bounds."
+    }
+  ],
+  "limitations": [
+    "The historical result was consistent with no predicted large shift within sensitivity, not a direct measurement of every one-way speed convention.",
+    "Modern analyses account for apparatus geometry, environmental effects and alternative test frameworks."
+  ],
+  "applications": [
+    "Understand how interferometry tests competing physical predictions."
+  ],
+  "questions": [
+    "Why compare round-trip phases rather than infer a one-way speed directly from the original setup?"
+  ],
+  "formula": {
+    "notation": "ΔN_classical ≈ 2Lv²/(λc²)",
+    "description": "Historical simple ether-wind prediction for a 90° rotation of equal effective arms, v≪c; not an observed shift."
+  },
+  "visualizationId": "physics-the-michelson-morley-experiment"
 }

@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Every particle has a wavelength, equal to Planck's constant divided by its momentum.",
+  "statement": "For a free quantum particle in a state of definite momentum magnitude p, its spatial wavelength is λ=h/p.",
   "origin": {
     "year": 1924,
     "yearPrecision": "reported",
@@ -25,13 +25,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-74133046b5129348",
-    "src-57541696d8499498"
+    "src-57541696d8499498",
+    "src-3d103b3cb25b1462",
+    "src-eb4ca8d4a7b88022",
+    "src-c463b9925c8096dc"
   ],
   "externalLinks": [
     {
@@ -51,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-de-broglie-wavelength/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The wavelength sets the spatial phase period associated with momentum, not the particle's physical size. For massive particles at low speeds p≈mv; for relativistic particles use the appropriate momentum relation.",
+  "mechanism": [
+    "The de Broglie relation p=ℏk connects momentum to wavevector.",
+    "Spatial interference depends on phase difference and thus on wavelength relative to the apparatus."
+  ],
+  "examples": [
+    {
+      "title": "Slow neutron",
+      "description": "A neutron of mass 1.675×10⁻²⁷ kg moving at 1,000 m/s has approximate wavelength 0.396 nm."
+    },
+    {
+      "title": "Electron microscope scale",
+      "description": "A 1 keV electron has nonrelativistic wavelength about 0.0388 nm; real imaging resolution depends on optics and aberrations as well as wavelength."
+    }
+  ],
+  "limitations": [
+    "The wavelength of a wave packet depends on its momentum distribution, not just a single exact number.",
+    "The formula λ=h/(mv) is only the nonrelativistic special case; a wavelength does not set particle diameter."
+  ],
+  "applications": [
+    "Choose particle energies and wavelength scales for diffraction and microscopy calculations."
+  ],
+  "questions": [
+    "Why does increasing particle momentum decrease wavelength without necessarily improving an instrument's actual resolution?"
+  ],
+  "formula": {
+    "notation": "λ=h/p; λ≈h/√(2mK)",
+    "description": "Exact momentum relation; second form for low-speed kinetic energy K."
+  },
+  "visualizationId": "physics-the-de-broglie-wavelength"
 }

@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "A freely swinging pendulum slowly turns its plane of swing, visibly proving the Earth rotates beneath it.",
+  "statement": "A freely swinging sufficiently long pendulum exhibits a rotation of its swing plane relative to Earth's surface at a rate set by latitude.",
   "origin": {
     "year": 1851,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-fc283b68d033a302",
-    "src-9ee7481b3747ca89"
+    "src-9ee7481b3747ca89",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-foucault-pendulum/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "A nearly horizontal swing plane tends to preserve its orientation in an inertial frame. Earth's rotation changes the underlying local frame, producing apparent precession whose sign reverses between hemispheres and whose magnitude varies with latitude.",
+  "mechanism": [
+    "The horizontal component of Earth's rotation relative to local vertical contributes the precession through Coriolis dynamics.",
+    "The swing-plane orientation shifts by Ω_E sinφ per unit time in the ideal small-angle approximation."
+  ],
+  "examples": [
+    {
+      "title": "Copenhagen latitude",
+      "description": "At approximately 55.7° N, the ideal precession period is about 29.0 hours, using a sidereal day near 23.934 h."
+    },
+    {
+      "title": "Poles and equator",
+      "description": "At either pole the plane completes a relative rotation in one sidereal day, in opposite senses; the ideal precession rate vanishes at the equator."
+    }
+  ],
+  "limitations": [
+    "Air resistance, asymmetric suspension, large amplitudes and driving torques can modify observed precession.",
+    "The period formula diverges at zero latitude and is a local small-amplitude approximation."
+  ],
+  "applications": [
+    "Estimate latitude-dependent precession and distinguish inertial from ground-fixed frames."
+  ],
+  "questions": [
+    "Why does the precession period increase as the pendulum approaches the equator?"
+  ],
+  "formula": {
+    "notation": "Ω_p = Ω_E sinφ; P = P_sidereal/abs(sinφ)",
+    "description": "Signed precession rate up to orientation convention, and positive ideal period for nonzero latitude."
+  },
+  "visualizationId": "physics-the-foucault-pendulum"
 }

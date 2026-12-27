@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "An induced current flows so as to oppose the change that created it.",
+  "statement": "The direction of an induced emf and resulting current is such that its magnetic response opposes the change of magnetic flux that produced it.",
   "origin": {
     "year": 1834,
     "yearPrecision": "reported",
@@ -22,14 +22,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-05375946e7a07a98",
     "src-e42fc6307d534626",
-    "src-a360897feaf2d3f9"
+    "src-a360897feaf2d3f9",
+    "src-24dce3b968d7c75d",
+    "src-77aad3c4205849ad"
   ],
   "externalLinks": [
     {
@@ -49,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/lenzs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Lenz's law fixes the sign in Faraday's law. It reflects energy conservation: in passive induction the response resists change rather than reinforcing it without an energy source.",
+  "mechanism": [
+    "Flux change generates an induced circulation of electric field.",
+    "If a closed circuit conducts, its induced magnetic field opposes the change in linked flux, with dynamics governed by circuit impedance."
+  ],
+  "examples": [
+    {
+      "title": "Approaching magnet",
+      "description": "As a north pole approaches a closed loop, the loop's induced field tends to oppose the increasing flux; withdrawing reverses the induced direction."
+    },
+    {
+      "title": "Eddy current braking",
+      "description": "Relative motion between a conductor and nonuniform magnetic field induces circulating currents whose magnetic forces can oppose motion, dissipating mechanical energy as heat."
+    }
+  ],
+  "limitations": [
+    "The response opposes flux change, not necessarily the existing field; open circuits can have emf but no closed-loop current.",
+    "Inductance, resistance, driving sources and transients determine the actual current magnitude and phase."
+  ],
+  "applications": [
+    "Predict direction of induced current and energy transfer in inductive systems."
+  ],
+  "questions": [
+    "What happens to the induced current direction when the same magnet moves away?"
+  ],
+  "formula": {
+    "notation": "ε = −dΦ_B/dt",
+    "description": "Negative sign for consistent loop and flux orientation; N turns multiply linkage."
+  },
+  "visualizationId": "physics-lenzs-law"
 }

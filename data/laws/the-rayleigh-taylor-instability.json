@@ -12,7 +12,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "Rest a heavy fluid on a light one and the boundary breaks into fingers and mushrooming plumes.",
+  "statement": "An interface can be unstable when a dense fluid is accelerated toward a less dense fluid, as when a heavier fluid rests above a lighter one in gravity.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,8 +25,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -51,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-rayleigh-taylor-instability/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Small interfacial disturbances grow because the arrangement can reduce potential energy by moving heavier material downward and lighter material upward. Nonlinear growth produces interpenetrating fingers and plumes; surface tension and viscosity modify the pattern.",
+  "mechanism": [
+    "At an unstable displaced interface, density contrast generates a pressure imbalance that amplifies deformation.",
+    "Surface tension penalizes curvature and can stabilize sufficiently short wavelengths; viscosity changes growth rates."
+  ],
+  "examples": [
+    {
+      "title": "Ideal gravity example",
+      "description": "For Atwood number A=0.5, wavelength 0.1 m and g=9.81 m/s², inviscid zero-tension growth rate √(Agk)≈17.6 s⁻¹."
+    },
+    {
+      "title": "Density ordering",
+      "description": "Swapping the heavy and light fluid to stable stratification reverses the driving arrangement; small perturbations can become oscillatory rather than exponentially growing in the ideal gravity model."
+    }
+  ],
+  "limitations": [
+    "The simplest growth formula assumes planar deep inviscid fluids and no surface tension or other forcing.",
+    "Finite layers, viscosity, miscibility and nonlinear mixing change growth and morphology."
+  ],
+  "applications": [
+    "Assess unstable density arrangements and compare characteristic growth times in ideal models."
+  ],
+  "questions": [
+    "Why is the direction of effective acceleration relative to the density gradient essential?"
+  ],
+  "formula": {
+    "notation": "γ = √(A g k), A=(ρ_h−ρ_l)/(ρ_h+ρ_l)",
+    "description": "Ideal unstable inviscid zero-surface-tension linear growth with k=2π/λ."
+  },
+  "visualizationId": "physics-the-rayleigh-taylor-instability"
 }

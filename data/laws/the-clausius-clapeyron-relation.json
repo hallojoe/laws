@@ -3,13 +3,13 @@
   "slug": "the-clausius-clapeyron-relation",
   "name": "The Clausius-Clapeyron Relation",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "law",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "The slope of a phase-boundary line is set by the latent heat and the volume change.",
+  "statement": "The slope of a first-order phase-equilibrium boundary equals latent heat divided by absolute temperature times the change in specific or molar volume.",
   "origin": {
     "year": 1834,
     "yearPrecision": "reported",
@@ -22,14 +22,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-9d60b70d1a7e71a7",
     "src-044d60c8d97698a2",
-    "src-2a2b4309d56042e7"
+    "src-2a2b4309d56042e7",
+    "src-24dce3b968d7c75d"
   ],
   "externalLinks": [
     {
@@ -49,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-clausius-clapeyron-relation/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "At coexistence the chemical potentials of the two phases are equal. Differentiating that balance with temperature and pressure gives the Clapeyron equation; for vaporization with an ideal vapor and negligible condensed-phase volume it reduces to the Clausius–Clapeyron approximation.",
+  "mechanism": [
+    "Coexisting phases have equal chemical potential and differential dμ=−s dT+v dp.",
+    "Their entropy difference is latent heat divided by coexistence temperature, determining the phase-boundary slope."
+  ],
+  "examples": [
+    {
+      "title": "Water vaporization",
+      "description": "At 373 K, with molar latent heat ≈40.7 kJ/mol and Δv≈0.0306 m³/mol, the slope is about 3.56 kPa/K near atmospheric pressure."
+    },
+    {
+      "title": "Ice melting",
+      "description": "Ordinary ice has larger specific volume than liquid water near atmospheric pressure; fusion has positive latent heat and negative Δv, giving a negative melting-line slope."
+    }
+  ],
+  "limitations": [
+    "Latent heat and volume change vary with state; a constant-latent-heat ideal-vapor integration is approximate.",
+    "Near critical points or for nonideal vapors, use measured thermodynamic properties and phase-equilibrium equations."
+  ],
+  "applications": [
+    "Estimate phase-boundary sensitivity with pressure and temperature."
+  ],
+  "questions": [
+    "Why can one phase boundary slope downward even when latent heat is positive?"
+  ],
+  "formula": {
+    "notation": "dp/dT = L/(TΔv)",
+    "description": "Exact coexistence relation for a first-order transition with consistent molar or mass-specific quantities."
+  },
+  "visualizationId": "physics-the-clausius-clapeyron-relation"
 }

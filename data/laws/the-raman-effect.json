@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "In the Raman effect, a small fraction of scattered light shifts in wavelength because photons exchange energy with molecular vibrations.",
+  "statement": "Inelastic scattering of light can change photon energy by a molecular or lattice excitation energy, producing Raman-shifted spectral features.",
   "origin": {
     "year": 1928,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-4ed9c22885a0c63e",
-    "src-2dd0e0a505967a43"
+    "src-2dd0e0a505967a43",
+    "src-3d103b3cb25b1462"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-raman-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Most scattered photons are elastically scattered. In Raman scattering, a photon exchanges energy with a vibrational or other allowed excitation; Stokes shifts reduce photon energy and anti-Stokes shifts increase it from an initially excited state.",
+  "mechanism": [
+    "Incident electromagnetic fields interact with the system's polarizability.",
+    "Transitions involving excitation or de-excitation create shifted scattered frequencies, subject to selection rules."
+  ],
+  "examples": [
+    {
+      "title": "Stokes shift",
+      "description": "For incident light at 532 nm and an excitation of 1,000 cm⁻¹, the Stokes wavelength is about 561.9 nm, using subtraction of wavenumbers."
+    },
+    {
+      "title": "Anti-Stokes shift",
+      "description": "For the same excitation and laser, anti-Stokes light has wavelength about 505.1 nm; its intensity depends in part on the population of excited states."
+    }
+  ],
+  "limitations": [
+    "A vibration need not be Raman-active; polarizability selection rules apply.",
+    "Heating, fluorescence and overlapping bands complicate analysis; intensity ratios depend on instrument and frequency factors as well as populations."
+  ],
+  "applications": [
+    "Interpret molecular vibrational fingerprints and infer shifts using consistent wavenumber units."
+  ],
+  "questions": [
+    "Why is the Raman shift usually expressed in wavenumbers rather than as a fixed wavelength difference?"
+  ],
+  "formula": {
+    "notation": "Δν̃ = ν̃_in−ν̃_scattered",
+    "description": "Stokes Raman shift in reciprocal length; anti-Stokes gives opposite sign."
+  },
+  "visualizationId": "physics-the-raman-effect"
 }

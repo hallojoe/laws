@@ -11,7 +11,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "On a spinning Earth, moving air and water veer right in the north and left in the south.",
+  "statement": "In a rotating reference frame, a moving body experiences an apparent acceleration proportional to the cross product of frame angular velocity and its relative velocity.",
   "origin": {
     "year": 1835,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-2bdf34181a29693e",
-    "src-785e0f5f350d8a05"
+    "src-785e0f5f350d8a05",
+    "src-1df7d92357eb28a8"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/coriolis-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Coriolis acceleration appears when Newtonian dynamics is expressed in a rotating frame rather than an inertial one. It acts perpendicular to relative motion and rotation axis; the horizontal component on Earth deflects moving air or water according to hemisphere and direction.",
+  "mechanism": [
+    "Rotating coordinate axes change their orientation as a body moves.",
+    "The apparent acceleration is −2Ω×v and does no work on the relative motion directly."
+  ],
+  "examples": [
+    {
+      "title": "Midlatitude flow",
+      "description": "For horizontal motion at latitude 45° and speed 10 m/s, horizontal Coriolis acceleration magnitude is about 0.00103 m/s², small but important over long times."
+    },
+    {
+      "title": "Equator and poles",
+      "description": "For horizontal north/east motion the traditional horizontal Coriolis parameter is zero at the equator and largest in magnitude at the poles; the full three-dimensional effect can still be nonzero."
+    }
+  ],
+  "limitations": [
+    "Local everyday draining direction is usually dominated by geometry and initial flow, not Earth's rotation.",
+    "Centrifugal and other inertial terms may also be required; the traditional horizontal approximation omits vertical coupling."
+  ],
+  "applications": [
+    "Estimate rotational effects in atmosphere and ocean dynamics."
+  ],
+  "questions": [
+    "Why does the Coriolis force alter direction rather than directly increase speed?"
+  ],
+  "formula": {
+    "notation": "a_C = −2Ω×v; f = 2Ω_E sinφ",
+    "description": "Rotating-frame acceleration and traditional local horizontal Coriolis parameter."
+  },
+  "visualizationId": "physics-coriolis-effect"
 }

@@ -9,7 +9,7 @@
     "physics"
   ],
   "themes": [],
-  "statement": "The flow rate of a fluid through a porous medium is directly proportional to the pressure (hydraulic head) gradient driving it.",
+  "statement": "For slow viscous flow through a saturated porous medium, volumetric flux is proportional to hydraulic driving gradient and permeability and inversely proportional to viscosity.",
   "origin": {
     "year": 1856,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -48,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/darcys-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Darcy's law represents averaged flow through many pores rather than individual streamlines. Pressure and gravity provide the driving potential, while permeability describes the medium's ability to transmit fluid.",
+  "mechanism": [
+    "Viscous resistance in the pore network balances the driving gradient at low pore Reynolds number.",
+    "A representative volume gives an effective permeability, possibly a directional tensor."
+  ],
+  "examples": [
+    {
+      "title": "Filter sample",
+      "description": "A layer of area 0.01 m², length 0.1 m, permeability 10⁻¹² m² and liquid viscosity 0.001 Pa·s under 10 kPa pressure difference passes about 1 mL/s ideally."
+    },
+    {
+      "title": "Viscosity comparison",
+      "description": "With geometry, permeability and pressure unchanged, doubling viscosity halves the predicted flow rate."
+    }
+  ],
+  "limitations": [
+    "Inertial, unsaturated, multiphase or non-Newtonian flows can require different laws.",
+    "Permeability can vary spatially and directionally, and pressure head must include gravity where relevant."
+  ],
+  "applications": [
+    "Estimate filtration or groundwater flux based on measured porous-medium properties."
+  ],
+  "questions": [
+    "Why are hydraulic conductivity and intrinsic permeability not the same quantity?"
+  ],
+  "formula": {
+    "notation": "Q = kA Δp/(μL)",
+    "description": "One-dimensional horizontal pressure-driven flow, constant permeability k and dynamic viscosity μ."
+  },
+  "visualizationId": "physics-darcys-law"
 }

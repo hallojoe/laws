@@ -3,13 +3,13 @@
   "slug": "matthiessens-rule",
   "name": "Matthiessen's Rule",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "law",
+  "typeStatus": "editorial",
   "domains": [
     "physics"
   ],
   "themes": [],
-  "statement": "The total electrical resistivity of a metal is the sum of contributions from independent, additive scattering mechanisms.",
+  "statement": "In a regime with approximately independent scattering processes, a metal's resistivity can be approximated as a sum of residual and temperature-dependent contributions.",
   "origin": {
     "year": 1864,
     "yearPrecision": "reported",
@@ -22,8 +22,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -49,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/matthiessens-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Electrical transport is limited by scattering of charge carriers. Independent scattering rates can often be added, so defects provide a roughly temperature-independent residual term and phonons a varying term.",
+  "mechanism": [
+    "Elastic scattering from impurities and defects adds residual resistance.",
+    "Thermal vibrations and other independent scattering mechanisms contribute temperature-dependent rates."
+  ],
+  "examples": [
+    {
+      "title": "Illustrative alloy",
+      "description": "A residual resistivity of 2 µΩ·cm plus phonon resistivity of 8 µΩ·cm gives total approximately 10 µΩ·cm."
+    },
+    {
+      "title": "Purity comparison",
+      "description": "Reducing the residual contribution to 0.5 µΩ·cm while retaining the same phonon term lowers the estimate to 8.5 µΩ·cm; the relative improvement is larger at low temperature."
+    }
+  ],
+  "limitations": [
+    "Scattering processes can interfere or have different momentum dependence; resistivity contributions are not always additive.",
+    "Carrier density, band structure and phase transitions can change with temperature or composition."
+  ],
+  "applications": [
+    "Separate residual and temperature-dependent trends in measured metal transport."
+  ],
+  "questions": [
+    "Why might an impurity contribution dominate at low temperature but not at room temperature?"
+  ],
+  "formula": {
+    "notation": "ρ ≈ ρ₀ + ρ_ph(T) + …",
+    "description": "Approximate additive resistivity for independent scattering mechanisms in the appropriate regime."
+  },
+  "visualizationId": "physics-matthiessens-rule"
 }
