@@ -13,7 +13,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "When one neuron repeatedly helps fire another, the connection between them strengthens.",
+  "statement": "Hebbian learning proposes that appropriately correlated presynaptic and postsynaptic activity can strengthen the functional connections between neurons under suitable conditions.",
   "origin": {
     "year": 1949,
     "yearPrecision": "reported",
@@ -26,14 +26,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-6623e1dafc338cac",
     "src-4f1785d50011e807",
-    "src-543e48b923549ec3"
+    "src-543e48b923549ec3",
+    "src-622416b72ac14af7"
   ],
   "externalLinks": [
     {
@@ -53,7 +54,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hebbs-rule/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hebb's theory offered a way to relate repeated coactivity to changes in synaptic efficacy. Modern synaptic plasticity research includes timing-dependent strengthening and weakening, homeostasis, neuromodulation and many distinct mechanisms; the simplified slogan is not a universal rule that all coactive neurons strengthen.",
+  "mechanism": [
+    "Activity on both sides of some synapses can trigger biochemical signaling that changes subsequent synaptic efficacy.",
+    "The timing, type of synapse, local state and broader regulation can determine whether a connection strengthens, weakens or remains unchanged."
+  ],
+  "examples": [
+    {
+      "title": "Abstract connection",
+      "description": "In a toy model with starting weight 0.2 and gain coefficient 0.06, one paired event with pre- and postsynaptic activity both equal to 1 increases the weight to 0.26."
+    },
+    {
+      "title": "Noncoactive comparison",
+      "description": "In the same toy model, presynaptic activity 1 and postsynaptic activity 0 produce no weight increment, illustrating dependence on their product."
+    }
+  ],
+  "limitations": [
+    "Simple correlation-based Hebbian updates can grow without bound unless constrained; real synapses have multiple forms of regulation.",
+    "This mathematical analogy is not a neurological measurement, memory improvement method or stimulation protocol."
+  ],
+  "applications": [
+    "Use activity-dependent learning rules as models while distinguishing them from the diverse mechanisms of biological plasticity."
+  ],
+  "questions": [
+    "What would happen if every repeatedly coactive connection strengthened indefinitely?"
+  ],
+  "formula": {
+    "notation": "Δw=ηxy",
+    "description": "Minimal abstract Hebbian weight update with nonnegative activity x,y and gain η, not a universal biological law."
+  },
+  "visualizationId": "medicine-hebbs-rule"
 }

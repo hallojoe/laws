@@ -3,13 +3,13 @@
   "slug": "courvoisiers-law",
   "name": "Courvoisier's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "A painless, palpably enlarged gallbladder with jaundice is unlikely to be due to gallstones.",
+  "statement": "Courvoisier's sign describes the observation that jaundice together with a palpable, enlarged, typically nontender gallbladder is less commonly attributable to gallstone disease than to certain other causes of biliary obstruction.",
   "origin": {
     "year": 1890,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-503dfe5811c787c2",
-    "src-b550b94edf097fac"
+    "src-b550b94edf097fac",
+    "src-b5991249e5c37e12"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/courvoisiers-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The classical observation is an anatomical and clinical association, not a diagnostic rule. Slowly progressive distal obstruction may distend a gallbladder when the cystic duct is patent, whereas longstanding gallstone-related inflammation can leave it less distensible. Important exceptions occur in both directions.",
+  "mechanism": [
+    "Obstruction downstream of a patent cystic duct can cause accumulation of bile and gallbladder distension.",
+    "Repeated inflammation and fibrosis may reduce the ability of a gallbladder to distend, altering what is detectable on examination."
+  ],
+  "examples": [
+    {
+      "title": "Anatomical scenario",
+      "description": "In a hypothetical illustration of slowly developing distal biliary obstruction, a relatively compliant gallbladder can enlarge; this does not establish a specific cause."
+    },
+    {
+      "title": "Exception",
+      "description": "Gallstones can coexist with gallbladder enlargement and jaundice, and other causes of obstruction may produce no palpable gallbladder. The sign cannot exclude either category."
+    }
+  ],
+  "limitations": [
+    "This is a suggestive sign with exceptions, not a reliable stand-alone test for stones or cancer; anatomy, symptoms, imaging and laboratory evaluation matter.",
+    "The absence of the sign does not rule out serious disease. Jaundice warrants prompt clinical assessment rather than using this entry for self-diagnosis."
+  ],
+  "applications": [
+    "Teach the distinction between an examination finding, its possible mechanism and diagnostic evidence."
+  ],
+  "questions": [
+    "Why can two people with the same cause of biliary obstruction have different gallbladder findings?"
+  ],
+  "visualizationId": "medicine-courvoisiers-law"
 }

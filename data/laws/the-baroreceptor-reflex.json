@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Stretch sensors in the arteries detect blood-pressure changes and trigger reflex corrections within seconds.",
+  "statement": "Arterial baroreceptors detect changes in stretch and drive autonomic feedback responses that help stabilize arterial pressure over short timescales.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -25,13 +25,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e28130fb848bd645",
-    "src-7adcf1ff207dac61"
+    "src-7adcf1ff207dac61",
+    "src-0e779894962027a6"
   ],
   "externalLinks": [
     {
@@ -51,7 +52,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-baroreceptor-reflex/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The reflex links mechanosensory signals from regions including the carotid sinus and aortic arch to brainstem circuits that influence cardiac activity and vascular tone. This rapid feedback helps buffer perturbations while other mechanisms participate in longer-term blood pressure regulation.",
+  "mechanism": [
+    "Increased arterial stretch generally increases afferent baroreceptor activity; reduced stretch decreases signaling under ordinary functional conditions.",
+    "Central processing alters sympathetic and parasympathetic output, modifying cardiac function and vascular resistance in directions that tend to oppose the perturbation."
+  ],
+  "examples": [
+    {
+      "title": "Routine physiological change",
+      "description": "When someone moves to an upright posture, changes in circulatory filling can challenge pressure; the baroreflex is one of several compensating mechanisms."
+    },
+    {
+      "title": "Feedback analogy",
+      "description": "A schematic normalized deviation of +0.4 with correction gain 0.75 produces an opposing correction of −0.3 and a residual of +0.1 in a simple one-step model."
+    }
+  ],
+  "limitations": [
+    "The real reflex has timing, nonlinearities, saturation, resetting and interactions with other control systems; it cannot be inferred from one pressure measurement.",
+    "This model is an educational sign-of-feedback abstraction, not an assessment of dizziness, pressure or cardiovascular disease; do not use it to alter treatment."
+  ],
+  "applications": [
+    "Study homeostatic negative feedback and its limits across different timescales."
+  ],
+  "questions": [
+    "Why can an effective short-term baroreflex coexist with a long-term change in average arterial pressure?"
+  ],
+  "formula": {
+    "notation": "e_next=(1−g)e",
+    "description": "Toy one-step feedback correction of normalized deviation e with gain g, not calibrated cardiovascular physiology."
+  },
+  "visualizationId": "medicine-the-baroreceptor-reflex"
 }

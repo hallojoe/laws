@@ -11,7 +11,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Knudson's two-hit hypothesis holds that cancer arises from a tumor suppressor gene only after both of its alleles have been inactivated by separate mutational hits.",
+  "statement": "Knudson's two-hit model, originally developed for retinoblastoma, explains how loss of function of both copies of a particular tumour-suppressor gene can contribute to tumour development.",
   "origin": {
     "year": 1971,
     "yearPrecision": "reported",
@@ -24,14 +24,16 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-ccb1efbb185b8a55",
     "src-adb0ed931b411c75",
-    "src-05ccd8ee6aa6ca04"
+    "src-05ccd8ee6aa6ca04",
+    "src-a23b10a2710eb283",
+    "src-bf85e66ef2fbe037"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/knudsons-two-hit-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The classic model explains why an inherited alteration in one copy of a tumour-suppressor gene can predispose cells to cancer if the remaining functional copy is subsequently lost or inactivated. It describes an important pathway in cancer genetics, not a universal number of changes sufficient to cause any cancer.",
+  "mechanism": [
+    "A functional tumour-suppressor gene product can restrain processes that would otherwise promote inappropriate cell proliferation.",
+    "A second loss-of-function event in the same cellular lineage can abolish remaining activity; events can include genomic or regulatory changes."
+  ],
+  "examples": [
+    {
+      "title": "Historical retinoblastoma",
+      "description": "Knudson's analysis of age patterns distinguished inherited predisposition, with one pre-existing altered copy, from a model in which both relevant alterations occur in a somatic cell lineage."
+    },
+    {
+      "title": "Different genetic models",
+      "description": "Some tumour suppressors show dosage sensitivity or dominant-negative effects, so losing or altering one copy can influence tumour fitness without the classic complete two-copy inactivation."
+    }
+  ],
+  "limitations": [
+    "Many cancers require additional changes and not every tumour suppressor follows a strict two-hit model; cell context and other genes matter.",
+    "An inherited predisposition does not automatically mean cancer will occur. Genetic interpretation and individual risk assessment require specialist evaluation."
+  ],
+  "applications": [
+    "Explain the distinction between inherited predisposition, somatic changes and conditional tumour-suppressor models."
+  ],
+  "questions": [
+    "Why may inheritance of one altered tumour-suppressor allele increase risk even though both copies have not yet been lost?"
+  ],
+  "visualizationId": "medicine-knudsons-two-hit-hypothesis"
 }

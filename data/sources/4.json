@@ -14,6 +14,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-4010b25665b2744f",
+    "citation": "OpenStax. Anatomy and Physiology 2e, §19.4 Cardiac Physiology. Filling, preload, stroke volume, contractility and afterload.",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-401a2defb12ae755",
     "citation": "Stare Decisis, Legal Information Institute, Cornell Law School. — the definition, its centrality to common law, and that it is not an inexorable command, with Brown overruling Plessy.",
     "url": "https://www.law.cornell.edu/wex/stare_decisis",
@@ -334,6 +341,13 @@
     "url": "https://en.wikipedia.org/wiki/Moseley%27s_law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-43b04041c3a6745d",
+    "citation": "Stock, J. T. (2018). Wolff's law (bone functional adaptation). The International Encyclopedia of Biological Anthropology. Scope of functional adaptation and limits of original mathematics.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781118584538.ieba0521",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-43b17f806ca4e802",

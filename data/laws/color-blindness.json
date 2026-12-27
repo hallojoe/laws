@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "When a cone type is missing or altered, some colours become hard to tell apart, most often red and green.",
+  "statement": "Colour vision deficiency is a group of conditions in which discrimination of some colours, or rarely colour vision more generally, is reduced or altered.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e117a383e5a181c1",
-    "src-63bc49c375243ca5"
+    "src-63bc49c375243ca5",
+    "src-18a4d3b6e35b7c5e",
+    "src-187d4d23f1181247"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/color-blindness/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Most inherited colour vision deficiencies affect the function or spectral sensitivities of one of the cone photoreceptor classes. The common red–green forms differ from blue–yellow deficiencies and from rare conditions with very little colour vision; colour perception also depends on illumination and processing beyond the retina.",
+  "mechanism": [
+    "Usually three cone classes respond to overlapping wavelength ranges, and the nervous system compares their relative signals.",
+    "Altered cone pigments, reduced cone function or changes elsewhere in the visual pathway can reduce discrimination between some stimuli."
+  ],
+  "examples": [
+    {
+      "title": "Information design",
+      "description": "A red and green status indicator may become difficult to distinguish for some users; adding labels, different symbols and adequate lightness contrast preserves the meaning."
+    },
+    {
+      "title": "Different forms",
+      "description": "A person with a red–green deficiency may have difficulty distinguishing some reds, greens and related shades, whereas blue–yellow forms have different patterns of confusion."
+    }
+  ],
+  "limitations": [
+    "Simulated colour palettes are approximations, not a way to diagnose or reproduce an individual's experience.",
+    "Inherited and acquired deficiencies differ; sudden or new changes in colour perception require professional assessment rather than inference from a screen."
+  ],
+  "applications": [
+    "Design accessible charts, signs and interfaces that communicate information without relying on colour alone."
+  ],
+  "questions": [
+    "How could a map communicate the same categories if a reader cannot distinguish the chosen colours?"
+  ],
+  "visualizationId": "medicine-color-blindness"
 }

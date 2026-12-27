@@ -3,13 +3,13 @@
   "slug": "wolffs-law",
   "name": "Wolff's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "Healthy bone adapts its internal and external structure to the mechanical loads placed upon it, strengthening under increased stress and weakening under reduced stress.",
+  "statement": "Living bone can adapt its architecture and material properties in response to its mechanical environment, within limits determined by biology, history and the nature of loading.",
   "origin": {
     "year": 1892,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-d4789692c86a9fb0",
-    "src-9325dc8a6a37b068"
+    "src-9325dc8a6a37b068",
+    "src-43b04041c3a6745d"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wolffs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Wolff's law is a historical framework for bone functional adaptation rather than an exact formula that more load always produces stronger bone. Cells sense aspects of mechanical deformation and coordinate formation, resorption and remodeling; the response is influenced by age, health, recovery and other signaling.",
+  "mechanism": [
+    "Osteocytes and other bone cells help convert mechanical and fluid-flow cues into biochemical responses affecting remodeling.",
+    "Bone formation and resorption can alter architecture, mass and material quality over time; excessive or unusual loads can instead produce damage."
+  ],
+  "examples": [
+    {
+      "title": "Mechanical environment",
+      "description": "Bone tissue can adapt structurally in areas experiencing recurring functional forces, although the response depends on strain history and biological conditions."
+    },
+    {
+      "title": "Reduced loading",
+      "description": "Bone changes observed during prolonged unloading, including spaceflight, illustrate the relationship between the mechanical environment and skeletal maintenance."
+    }
+  ],
+  "limitations": [
+    "Loading responses are nonlinear and vary with site, maturity, disease, nutrition, medications and recovery; high loads can cause injury rather than benefit.",
+    "This is not an exercise, rehabilitation or fracture-healing prescription, nor a prediction of bone density or injury risk."
+  ],
+  "applications": [
+    "Explain why skeletal morphology can reflect loading history while accounting for other influences."
+  ],
+  "questions": [
+    "Why does increasing mechanical load not necessarily lead to proportionally increasing bone strength?"
+  ],
+  "visualizationId": "medicine-wolffs-law"
 }

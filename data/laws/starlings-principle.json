@@ -13,7 +13,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Fluid crosses a capillary wall according to the balance of hydrostatic and oncotic pressures.",
+  "statement": "Starling's principle relates microvascular fluid flux to hydrostatic and effective oncotic pressure differences across a permeable endothelial barrier; the revised model includes the endothelial glycocalyx and subglycocalyx environment.",
   "origin": {
     "year": 1896,
     "yearPrecision": "reported",
@@ -26,13 +26,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-bb0bf6d92786f2db",
-    "src-b22d52e0c5f9ba3e"
+    "src-b22d52e0c5f9ba3e",
+    "src-b9da83fe7270a551"
   ],
   "externalLinks": [
     {
@@ -52,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/starlings-principle/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Classical Starling forces described fluid exchange using capillary and interstitial pressures. Modern revisions emphasize the endothelial glycocalyx and the local protein concentration beneath it; in many continuous capillaries, steady net filtration is returned largely by lymphatics rather than routine sustained reabsorption at the venous end.",
+  "mechanism": [
+    "Hydrostatic pressure differences tend to drive fluid across the endothelial barrier, while excluded proteins produce an effective opposing oncotic force.",
+    "Barrier properties, glycocalyx integrity, local subglycocalyx protein concentration and lymphatic drainage influence fluid balance and the response to changes in pressure."
+  ],
+  "examples": [
+    {
+      "title": "Teaching calculation",
+      "description": "Across a hypothetical barrier with effective hydrostatic difference 25 arbitrary pressure units, effective oncotic difference 20 and reflection coefficient 0.8, the model driving term is 9 pressure units."
+    },
+    {
+      "title": "Revised interpretation",
+      "description": "A continuous capillary can filter a small amount of fluid along much of its length at steady state, with lymphatic transport returning filtered fluid to circulation rather than obligatory venous-end absorption."
+    }
+  ],
+  "limitations": [
+    "Different tissues, specialized capillaries and acute changes in pressure can show different flows; the revised steady-state principle does not exclude transient reabsorption.",
+    "Net driving pressure alone is not net volume flux without barrier conductance, and the toy model cannot guide fluids, oedema assessment or clinical treatment."
+  ],
+  "applications": [
+    "Distinguish the classic illustration of opposing forces from the revised glycocalyx and lymphatic model of microvascular exchange."
+  ],
+  "questions": [
+    "Why does knowing the hydrostatic pressure difference alone not determine fluid flux?"
+  ],
+  "formula": {
+    "notation": "J_v=K_f[(P_c−P_i)−σ(π_c−π_g)]",
+    "description": "Revised schematic Starling equation; π_g is subglycocalyx oncotic pressure and σ is reflection coefficient."
+  },
+  "visualizationId": "medicine-starlings-principle"
 }

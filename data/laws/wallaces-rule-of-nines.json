@@ -3,13 +3,13 @@
   "slug": "wallaces-rule-of-nines",
   "name": "Wallace's Rule of Nines",
   "aliases": [],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "In adults each arm is 9%, each leg 18%, the front and back torso 18% each, and the head 9% of total body surface area.",
+  "statement": "Wallace's rule of nines is a rapid approximate mapping of adult body-surface regions expressed in multiples of nine percent, used in professional assessment of the surface extent of relevant burns.",
   "origin": {
     "year": 1951,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-d73eb505faabaf0b",
-    "src-a53603dcd6acc84e"
+    "src-a53603dcd6acc84e",
+    "src-173cf8894e1eb2da"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/wallaces-rule-of-nines/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The adult mapping assigns 9% each to the head and neck and each entire arm, 18% each to the anterior trunk, posterior trunk and each entire leg, and 1% to the perineum. It is a standardized approximation of adult anatomy, not a severity score or treatment formula.",
+  "mechanism": [
+    "Partitioning the surface into predefined regions permits a rough additive estimate of relative covered area.",
+    "Body proportions differ by age, shape and body size, so more detailed or age-adjusted approaches can improve professional estimates."
+  ],
+  "examples": [
+    {
+      "title": "Whole-map check",
+      "description": "The adult reference allocation sums to 9+9+9+18+18+18+18+1=100%; this illustrates partition arithmetic rather than evaluation of an injury."
+    },
+    {
+      "title": "Age-dependent anatomy",
+      "description": "A young child's head represents a greater proportion of total body surface than an adult's, so the standard adult map does not transfer directly to children."
+    }
+  ],
+  "limitations": [
+    "Clinical burn assessment also depends on depth, location, inhalation injury, associated conditions and other factors; superficial erythema is not included in the partial/full-thickness TBSA measure.",
+    "Age-adjusted Lund–Browder charts and professional assessments are distinct from this educational reference. Do not use the entry to triage, prescribe fluids or delay care for a burn."
+  ],
+  "applications": [
+    "Understand the anatomy and limitations of a standard surface-area partition without making individual severity or treatment estimates."
+  ],
+  "questions": [
+    "Why does an age-adjusted surface-area chart differ from the adult rule?"
+  ],
+  "formula": {
+    "notation": "9+2×9+2×18+2×18+1=100%",
+    "description": "Reference adult body-region partition; educational only, not clinical injury estimation."
+  },
+  "visualizationId": "medicine-wallaces-rule-of-nines"
 }

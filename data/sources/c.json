@@ -189,6 +189,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-c37b7c4e42a785c5",
+    "citation": "Canadian Society of Pharmacology and Therapeutics. Glossary of Pharmacology: Therapeutic index. Median endpoints and limitations.",
+    "url": "https://pharmacologycanada.org/Therapeutic-Index",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-c39ada20347ab046",
     "citation": "Fundamental theorem of Galois theory, Wikipedia. — the inclusion-reversing bijection, the Galois-group definition, normal-subgroup to normal-extension, and the Krull topology for the infinite case.",
     "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_Galois_theory",
@@ -705,6 +712,13 @@
     "url": "https://en.wikipedia.org/wiki/Darcy%27s_law",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-cb4ddbc4c5b0bda0",
+    "citation": "Physiology, Cardiac Output. NCBI Bookshelf (StatPearls). Fick mass-balance relationship for oxygen content and flow.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470455/",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-cb565e6f8faa4a3d",

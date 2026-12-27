@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "The French ate rich, fatty food yet had low heart-disease rates, seeming to defy the fat-heart link.",
+  "statement": "The French paradox is a historical ecological observation of comparatively low recorded coronary heart disease mortality in France despite some reported dietary patterns considered risk factors; explanations and interpretations remain contested.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-d5e9da58cf6062c6",
-    "src-bd8aca4e3f113364"
+    "src-bd8aca4e3f113364",
+    "src-93a74ecfd23f667e",
+    "src-9e44e062e557fc3b"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-french-paradox/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The observation generated hypotheses about dietary patterns, time lags, measurement methods, lifestyle and alcohol. Comparing aggregate national data cannot by itself establish the effect of any specific food or beverage on an individual; contemporary evidence does not justify starting alcohol consumption for cardiovascular benefit.",
+  "mechanism": [
+    "Population comparisons may differ in age structure, earlier exposures, recording practices, diagnostic definitions and other confounders.",
+    "Dietary and behavioral exposures occur together, so observed correlations may not identify an independent causal factor."
+  ],
+  "examples": [
+    {
+      "title": "Synthetic comparison",
+      "description": "Two hypothetical countries each report 10 events among 1,000 people, yet differences in age composition and event classification can make crude rates misleading as causal evidence."
+    },
+    {
+      "title": "Time-lag explanation",
+      "description": "Disease outcomes may reflect cumulative exposure over decades, while a survey describes more recent habits; comparing the two without accounting for timing can yield a seeming paradox."
+    }
+  ],
+  "limitations": [
+    "The observation is not a controlled experiment, and different datasets, periods and definitions may give different patterns.",
+    "Alcohol has known health harms and is not recommended as a preventive measure; the paradox is not evidence to start drinking or to adopt a particular diet."
+  ],
+  "applications": [
+    "Analyze ecological inference, confounding and time lag when interpreting population-level health observations."
+  ],
+  "questions": [
+    "How could adjusting the comparison for age distribution change an apparent national mortality difference?"
+  ],
+  "visualizationId": "medicine-the-french-paradox"
 }

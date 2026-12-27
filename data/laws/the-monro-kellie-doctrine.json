@@ -5,13 +5,13 @@
   "aliases": [
     "The Monro-Kellie hypothesis"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "principle",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "The skull holds a fixed volume, so more of one thing inside means less of another or the pressure rises.",
+  "statement": "In an intact rigid adult cranium, the volumes of brain tissue, blood, cerebrospinal fluid and other intracranial contents are constrained; increases must be compensated by other volume changes or intracranial pressure can rise.",
   "origin": {
     "year": 1783,
     "yearPrecision": "reported",
@@ -24,8 +24,8 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
@@ -50,7 +50,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-monro-kellie-doctrine/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The doctrine provides a pressure–volume framework for understanding limited intracranial compliance. Displacement of cerebrospinal fluid and changes in venous blood volume can initially compensate for an increase in another compartment; pressure may rise steeply as compensatory capacity is reduced.",
+  "mechanism": [
+    "In a nearly rigid enclosure, a volume increase in one compartment must be offset by other compartments or accommodated through limited compliance.",
+    "Once compensatory reserves become small, additional volume can produce disproportionately large pressure changes; dynamics also depend on vascular and fluid regulation."
+  ],
+  "examples": [
+    {
+      "title": "Volume bookkeeping",
+      "description": "A purely abstract container of 100 volume units could initially contain 80 tissue, 10 fluid and 10 blood units; adding 4 units of another component requires reducing other contents by 4 to preserve the same total."
+    },
+    {
+      "title": "Nonlinear response",
+      "description": "A conceptual curve with decreasing compliance can show a small pressure change from an early increment and a larger change from the same increment later, without providing clinical pressure values."
+    }
+  ],
+  "limitations": [
+    "The skull is not identically rigid in every context, including infants and after certain surgical procedures; buffering varies and real pressure–volume dynamics are complex.",
+    "A volume balance cannot measure intracranial pressure or establish a diagnosis, and the model must not be used to guide emergency or neurosurgical decisions."
+  ],
+  "applications": [
+    "Understand the difference between compartment volume constraints and pressure response to changing compliance."
+  ],
+  "questions": [
+    "Why does a fixed total intracranial volume not imply pressure changes linearly with each added volume increment?"
+  ],
+  "formula": {
+    "notation": "V_total≈V_brain+V_blood+V_CSF+V_other",
+    "description": "Ideal intact-cranium volume accounting; pressure additionally depends on compliance and dynamics."
+  },
+  "visualizationId": "medicine-the-monro-kellie-doctrine"
 }

@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "The nerve impulse arises from voltage-gated sodium and potassium currents, captured in a set of equations.",
+  "statement": "The Hodgkin–Huxley model describes excitable membrane voltage through capacitance and voltage- and time-dependent ionic conductances; the original quantitative model was developed for the squid giant axon.",
   "origin": {
     "year": 1952,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-1298aadb0add4441",
-    "src-59d4cf3dfc27dc43"
+    "src-59d4cf3dfc27dc43",
+    "src-3e53e0487b7098c3",
+    "src-a17c06f66fd8551e"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hodgkin-huxley-model/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The model explains how regenerative sodium current, slower potassium activation and other current components interact to produce action potentials. Its gating variables describe the changing probabilities of permissive channel states in a phenomenological model rather than literally tracking individual channels.",
+  "mechanism": [
+    "Increasing depolarization can activate sodium conductance, which in turn further alters membrane voltage; sodium inactivation and potassium activation help end the regenerative phase.",
+    "Gating variables relax toward voltage-dependent steady-state values at characteristic rates, and the sum of ionic currents determines the voltage change of the capacitive membrane."
+  ],
+  "examples": [
+    {
+      "title": "Steady-state gates",
+      "description": "In the conventional squid-model parameterization, at −65 mV the steady-state activation variables are roughly m=0.053 and n=0.318, while sodium availability h≈0.596; these are model probabilities."
+    },
+    {
+      "title": "Time-dependence distinction",
+      "description": "A gate can move toward its new steady-state value after a voltage change without reaching it instantaneously. Instantaneous voltage alone therefore does not determine the ionic current."
+    }
+  ],
+  "limitations": [
+    "Parameters vary with species, cell type, temperature and conventions; the historical squid model is not a generic model of all human neurons.",
+    "The visual illustrates steady-state gating only, not a full time-domain simulation, medical test, stimulation protocol or settings for any real tissue."
+  ],
+  "applications": [
+    "Understand the distinct mathematical roles of activation, inactivation, conductance and membrane capacitance."
+  ],
+  "questions": [
+    "Why can a membrane with the same voltage have different sodium current depending on its recent history?"
+  ],
+  "formula": {
+    "notation": "C_m dV/dt=I_ext−g_Na m³h(V−E_Na)−g_K n⁴(V−E_K)−g_L(V−E_L); dx/dt=α_x(V)(1−x)−β_x(V)x",
+    "description": "Standard conductance form and first-order gate kinetics; x=m,h,n, with original model-specific parameters."
+  },
+  "visualizationId": "medicine-the-hodgkin-huxley-model"
 }

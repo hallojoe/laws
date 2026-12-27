@@ -713,6 +713,42 @@ with sync_playwright() as p:
   if slug in {"allens-rule","batesian-mimicry","chargaffs-rules","fishers-fundamental-theorem","genetic-drift","hardy-weinberg-principle","island-biogeography","lotka-volterra-equations","mendelian-inheritance","michaelis-menten-kinetics","the-adjacent-possible","the-biogenetic-law","the-hill-equation","the-meselson-stahl-experiment","the-price-equation","the-species-area-relationship"}:
    panel.screenshot(path=f"site-screenshots/biology/{slug}.png")
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
+ medicine=[r for r in page.request.get(base+"assets/data/index.json").json()["records"] if "medicine" in r["domains"]]
+ assert len(medicine)==29
+ Path("site-screenshots/medicine").mkdir(exist_ok=True)
+ page.goto(base+"library/?domain=medicine",wait_until="networkidle")
+ assert page.locator("#domain").input_value()=="medicine"
+ page.screenshot(path="site-screenshots/medicine/library.png")
+ for record in medicine:
+  slug=record["slug"]
+  assert (record.get("visualizationId") or "").startswith("medicine-"),slug
+  page.goto(base+"laws/"+slug+"/",wait_until="domcontentloaded")
+  page.get_by_role("heading",name="What it means",exact=True).wait_for()
+  assert page.get_by_role("heading",name="Examples",exact=True).count()==1
+  assert page.get_by_role("heading",name="Limitations",exact=True).count()==1
+  panel=page.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert panel.get_attribute("data-technology-visual")==record["visualizationId"]
+  controls=panel.locator("[data-tech-control]")
+  if controls.count():
+   assert panel.locator(".tech-metric").count()>=1
+   before=panel.locator(".tech-metrics").inner_text()
+   first=controls.first
+   first.evaluate("(el) => { el.value = Number(el.value) === Number(el.min) ? el.max : el.min; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   assert panel.locator(".tech-metrics").inner_text()!=before,slug+" metric did not update"
+   first.evaluate("(el) => { el.value = el.defaultValue; el.dispatchEvent(new Event('input',{bubbles:true})); }")
+   canvas=panel.locator(".tech-chart canvas")
+   if not canvas.is_visible(): canvas=panel.locator("[data-medicine-canvas]")
+   if canvas.is_visible():
+    page.wait_for_function("""() => { const c=Array.from(document.querySelectorAll('[data-technology-visual] canvas')).find(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().height>0); if(!c||!c.width||!c.height)return false; const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data; for(let i=3;i<a.length;i+=4)if(a[i])return true; return false; }""")
+    assert canvas.get_attribute("aria-label"),slug+" missing accessible canvas description"
+   else:
+    assert panel.locator(".tech-bar").count()>=1,slug+" no chart, diagram, or bar visual"
+  else:
+   assert panel.locator(".tech-diagram-card").count()==3
+  if slug in {"color-blindness","courvoisiers-law","farrs-law","herd-immunity","knudsons-two-hit-hypothesis","starlings-principle","the-bohr-effect","the-bradford-hill-criteria","the-french-paradox","the-hodgkin-huxley-model","the-monro-kellie-doctrine","the-oxygen-hemoglobin-dissociation-curve","the-sodium-potassium-pump","wallaces-rule-of-nines","the-therapeutic-index"}:
+   panel.screenshot(path=f"site-screenshots/medicine/{slug}.png")
+  assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" desktop overflow"
  page.set_viewport_size({"width":1000,"height":800})
  assert page.evaluate("getComputedStyle(document.documentElement).fontSize")=="15.5px"
  page.close()
@@ -872,6 +908,17 @@ with sync_playwright() as p:
   if canvas.is_visible():
    assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390,slug+" mobile canvas"
   panel.screenshot(path=f"site-screenshots/biology/mobile-{slug}.png")
+ for slug in ["color-blindness","courvoisiers-law","knudsons-two-hit-hypothesis","starlings-principle","the-bohr-effect","the-hodgkin-huxley-model","the-monro-kellie-doctrine","the-sodium-potassium-pump","wallaces-rule-of-nines","the-therapeutic-index"]:
+  mobile.goto(base+"laws/"+slug+"/",wait_until="networkidle")
+  panel=mobile.locator("[data-technology-visual]")
+  panel.wait_for()
+  assert mobile.evaluate("getComputedStyle(document.documentElement).fontSize")=="15px"
+  assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug+" mobile overflow"
+  canvas=panel.locator("[data-medicine-canvas]")
+  if not canvas.is_visible(): canvas=panel.locator(".tech-chart canvas")
+  if canvas.is_visible():
+   assert canvas.get_attribute("aria-label") and canvas.bounding_box()["width"]<=390,slug+" mobile canvas"
+  panel.screenshot(path=f"site-screenshots/medicine/mobile-{slug}.png")
  assert not errors,errors
- print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, 53 mathematics, 129 physics, 55 chemistry, and 79 biology visualizations, responsive typography, mobile overflow","errors":errors}))
+ print(json.dumps({"status":"passed","checks":"home search, detail, sliders, bookmarks, graph, collection, discover, filters, theme, about, contribution drafts, contextual links, long draft fallback, 24 technology, 73 software, 41 management, seven engineering, 28 planning, 49 statistics, 116 economics, 151 psychology, 50 sociology, 152 philosophy, 41 logic, 53 mathematics, 129 physics, 55 chemistry, 79 biology, and 29 medicine visualizations, responsive typography, mobile overflow","errors":errors}))
  browser.close()

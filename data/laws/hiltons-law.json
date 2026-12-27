@@ -3,13 +3,13 @@
   "slug": "hiltons-law",
   "name": "Hilton's Law",
   "aliases": [],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "The nerve supplying a joint also supplies the muscles that move the joint and the skin over them.",
+  "statement": "Hilton's anatomical law is the generalization that nerves supplying muscles that move a joint also tend to provide articular branches to the joint and cutaneous branches to related skin regions.",
   "origin": {
     "year": 1863,
     "yearPrecision": "reported",
@@ -22,13 +22,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-ddb334d98973bfbf",
-    "src-2269795cc359b716"
+    "src-2269795cc359b716",
+    "src-7126cb27ff120bc8"
   ],
   "externalLinks": [
     {
@@ -48,7 +49,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/hiltons-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The rule helps organize the relationships among peripheral nerve branches, joint innervation and muscular control. It highlights shared patterns of sensory and motor supply without implying that one nerve exclusively or completely supplies every associated structure.",
+  "mechanism": [
+    "A peripheral nerve can contain motor and sensory fibers and branch to muscle, joint and skin.",
+    "Shared segmental innervation and branching support coordinated movement, joint sensation and protective reflexes."
+  ],
+  "examples": [
+    {
+      "title": "Knee example",
+      "description": "The femoral nerve supplies anterior thigh muscles including knee extensors and contributes articular and cutaneous branches in related regions; the knee also receives other nerve contributions."
+    },
+    {
+      "title": "Anatomical overlap",
+      "description": "A joint may receive articular branches from multiple nerves, and skin sensation can overlap, so a simple one-to-one anatomical diagram is insufficient."
+    }
+  ],
+  "limitations": [
+    "Interpretation depends on the nerve, joint and precise definition of its related muscles and skin; detailed anatomical maps supersede the rule.",
+    "It is not a reliable self-test of a nerve lesion or a procedural guide for nerve blocks, injections or surgery."
+  ],
+  "applications": [
+    "Use the generalization as a starting point for studying joint sensation and peripheral innervation."
+  ],
+  "questions": [
+    "Why does a shared nerve contribution not mean all pain around a joint comes from one nerve?"
+  ],
+  "visualizationId": "medicine-hiltons-law"
 }

@@ -6,13 +6,13 @@
     "Hill's criteria",
     "Hill's viewpoints on causation"
   ],
-  "type": "concept",
-  "typeStatus": "inferred",
+  "type": "framework",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "Nine viewpoints help judge whether an observed association is truly a cause, not just a correlation.",
+  "statement": "Bradford Hill's nine viewpoints help evaluate whether an observed association might reflect causation; they are not a mandatory checklist, proof or numerical score.",
   "origin": {
     "year": 1965,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "professional-observation",
+    "status": "supported",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-2623bd6323a2ad11",
-    "src-7126c14aa3d32600"
+    "src-7126c14aa3d32600",
+    "src-7171b867ac140b6a",
+    "src-def4e85f3a60f6a6"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-bradford-hill-criteria/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Hill's original 1965 discussion proposed strength, consistency, specificity, temporality, biological gradient, plausibility, coherence, experiment and analogy as useful perspectives. Causal interpretation depends on the evidence, its limitations, study design and plausible explanations for apparent associations.",
+  "mechanism": [
+    "A causal interpretation requires the relevant exposure to precede the outcome and must account for alternative pathways, bias and confounding.",
+    "Evidence from different methods, populations, mechanisms and credible interventions can strengthen or weaken a proposed causal explanation."
+  ],
+  "examples": [
+    {
+      "title": "Confounding illustration",
+      "description": "Suppose a hypothetical observational association between a workplace exposure and an outcome weakens after appropriately accounting for a common cause; strength alone did not establish causality."
+    },
+    {
+      "title": "Convergent evidence",
+      "description": "Consistent observations, temporal ordering, relevant mechanisms and well-designed interventions can together support a causal hypothesis even if some of Hill's viewpoints are inapplicable."
+    }
+  ],
+  "limitations": [
+    "Hill did not intend all nine considerations to be necessary or sufficient, and missing evidence for a viewpoint does not automatically disprove causation.",
+    "Modern causal analysis also requires explicit questions, counterfactual assumptions, bias assessment and suitable methods; no mechanical criteria score can resolve a clinical or policy decision."
+  ],
+  "applications": [
+    "Structure a transparent causal evidence assessment that states assumptions and uncertainties rather than counting boxes."
+  ],
+  "questions": [
+    "Which of Hill's viewpoints is essential to temporal causal ordering, and why is it insufficient on its own?"
+  ],
+  "visualizationId": "medicine-the-bradford-hill-criteria"
 }

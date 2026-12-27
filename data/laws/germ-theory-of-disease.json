@@ -11,7 +11,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Many diseases are caused by microorganisms that invade the body, not by bad air.",
+  "statement": "Germ theory establishes that particular microorganisms and other infectious agents can cause particular diseases, through mechanisms involving the agent, host and environment.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -19,13 +19,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e9f8c3d53f02ebfb",
-    "src-613f4a6d30c20857"
+    "src-613f4a6d30c20857",
+    "src-d1766149390f1fd2",
+    "src-7171b867ac140b6a"
   ],
   "externalLinks": [
     {
@@ -45,7 +47,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/germ-theory-of-disease/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The theory replaced explanations based only on bad air or spontaneous generation with evidence for infectious causation. It underpins microbiology, epidemiology and infection prevention, while recognizing that not all diseases are infectious and that the presence of a microorganism does not by itself establish disease.",
+  "mechanism": [
+    "Infectious agents can alter normal host function directly or through responses such as inflammation and tissue injury.",
+    "Host immunity, exposure context, susceptibility and microbial characteristics influence whether an infection leads to disease."
+  ],
+  "examples": [
+    {
+      "title": "Historical interpretation",
+      "description": "The discovery that microorganisms were responsible for specific infections changed the interpretation of disease patterns and supported evidence-based prevention."
+    },
+    {
+      "title": "Colonization distinction",
+      "description": "A healthy person may carry microorganisms without disease; comparing a microbe's presence with evidence of tissue injury and causation distinguishes colonization from infection-related illness."
+    }
+  ],
+  "limitations": [
+    "Many conditions arise from genetic, metabolic, environmental or other noninfectious causes; multiple factors can contribute to one disease.",
+    "Detection of a microorganism is not automatically proof of causation or a clinical diagnosis. This overview supplies no pathogen-handling procedures."
+  ],
+  "applications": [
+    "Distinguish infectious causation from association and use the host–agent–environment framework for interpretation."
+  ],
+  "questions": [
+    "Why can two people be exposed to the same infectious agent but have different outcomes?"
+  ],
+  "visualizationId": "medicine-germ-theory-of-disease"
 }

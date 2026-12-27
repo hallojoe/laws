@@ -6,13 +6,13 @@
     "Farr's law of epidemics",
     "The law of epidemic rise and fall"
   ],
-  "type": "law",
-  "typeStatus": "inferred",
+  "type": "heuristic",
+  "typeStatus": "editorial",
   "domains": [
     "medicine"
   ],
   "themes": [],
-  "statement": "Epidemics tend to rise and fall in a roughly symmetric bell-shaped curve over time.",
+  "statement": "William Farr observed that some epidemic time series rise and fall in an approximately symmetric, bell-shaped pattern; the pattern is an empirical approximation rather than a universal epidemic law.",
   "origin": {
     "year": 1840,
     "yearPrecision": "reported",
@@ -25,13 +25,15 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-e247ad9650885970",
-    "src-43b17f806ca4e802"
+    "src-43b17f806ca4e802",
+    "src-17b5875477f19dd3",
+    "src-76414f2cdf00cc58"
   ],
   "externalLinks": [
     {
@@ -51,7 +53,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/farrs-law/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Farr's historical observations helped introduce mathematical descriptions of epidemic curves. A single symmetric peak can describe certain outbreaks in retrospect, but changes in transmission, susceptibility, reporting and interventions can produce asymmetric or overlapping waves.",
+  "mechanism": [
+    "At different stages of an epidemic, the balance between the creation of new infections and factors limiting onward transmission can change.",
+    "Incidence records are also affected by data collection, reporting delays and the aggregation of distinct populations or outbreaks."
+  ],
+  "examples": [
+    {
+      "title": "Synthetic curve",
+      "description": "A toy curve with height 100 arbitrary incidence units and width 4 time units peaks at time zero and has equal heights at times −4 and +4, about 60.7 units."
+    },
+    {
+      "title": "Multiple waves",
+      "description": "A time series formed by two overlapping local outbreaks may have two peaks or a long shoulder; fitting one symmetric curve can conceal both features."
+    }
+  ],
+  "limitations": [
+    "A symmetric Gaussian teaching curve is not Farr's original complete formula or a mechanistic epidemic forecast.",
+    "Real outbreaks can depart substantially from the pattern; current surveillance, uncertainty and appropriate public health models are needed for prediction."
+  ],
+  "applications": [
+    "Compare descriptive epidemic curves with mechanistic models and assess where a simple one-peak fit fails."
+  ],
+  "questions": [
+    "Why might an epidemic decline much more slowly than it rose?"
+  ],
+  "formula": {
+    "notation": "y=A exp(−(t−μ)²/(2σ²))",
+    "description": "Symmetric Gaussian illustration of the bell shape only; not a universal epidemic model."
+  },
+  "visualizationId": "medicine-farrs-law"
 }

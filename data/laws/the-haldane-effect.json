@@ -11,7 +11,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Deoxygenated blood carries more carbon dioxide, so unloading oxygen helps the blood pick up carbon dioxide.",
+  "statement": "At a given carbon dioxide partial pressure and relevant equilibrium conditions, deoxygenated haemoglobin and blood generally carry more total carbon dioxide than more oxygenated blood.",
   "origin": {
     "year": 1914,
     "yearPrecision": "reported",
@@ -24,13 +24,14 @@
     ]
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-274731e42d90c3e6",
-    "src-3d2b304b968fcd5d"
+    "src-3d2b304b968fcd5d",
+    "src-7a465c24030d8bd1"
   ],
   "externalLinks": [
     {
@@ -50,7 +51,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-haldane-effect/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The Haldane effect describes how oxygen binding changes carbon dioxide transport. Deoxygenated haemoglobin can buffer protons more effectively and can bind more carbon dioxide in carbamino form, supporting carbon dioxide uptake in tissues; oxygenation in the lungs promotes carbon dioxide release.",
+  "mechanism": [
+    "Haemoglobin oxygenation changes proton buffering and carbamino binding, influencing carbon dioxide carriage and bicarbonate chemistry.",
+    "Deoxygenation at tissue oxygen pressures can increase capacity for carrying carbon dioxide, whereas oxygenation during gas exchange can shift the equilibrium toward release."
+  ],
+  "examples": [
+    {
+      "title": "Fixed-pressure comparison",
+      "description": "For two otherwise comparable abstract blood samples at the same carbon dioxide partial pressure, the less oxygenated sample can carry greater total carbon dioxide content."
+    },
+    {
+      "title": "Exchange distinction",
+      "description": "The Haldane effect concerns oxygenation's influence on carbon dioxide carriage, while the Bohr effect concerns carbon dioxide and pH's influence on oxygen affinity."
+    }
+  ],
+  "limitations": [
+    "Actual gas exchange depends on blood flow, pulmonary ventilation, chloride shifts, pH, haemoglobin concentration and other conditions.",
+    "Carbon dioxide content is not its partial pressure. This conceptual example is not a respiratory diagnostic test, gas target or instruction to manipulate breathing."
+  ],
+  "applications": [
+    "Compare the complementary roles of the Bohr and Haldane effects in respiratory physiology."
+  ],
+  "questions": [
+    "Why is comparing carbon dioxide content at the same carbon dioxide partial pressure informative?"
+  ],
+  "visualizationId": "medicine-the-haldane-effect"
 }

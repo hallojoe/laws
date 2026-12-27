@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "When enough of a population is immune, a contagious disease cannot spread, sheltering even the non-immune.",
+  "statement": "Population immunity can indirectly lower the risk of infection to susceptible people when enough contacts are protected against infection and transmission, without guaranteeing that transmission ceases.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "established",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-456fe97741b91271",
-    "src-06fed3d19a7ac01f"
+    "src-06fed3d19a7ac01f",
+    "src-76414f2cdf00cc58",
+    "src-e885ed222d4f6379"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/herd-immunity/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Herd immunity describes a population-level reduction in onward transmission. Immunity that reduces infection or infectiousness can interrupt chains of transmission; the degree of indirect protection varies with contact patterns, the agent and the durability and nature of immune protection.",
+  "mechanism": [
+    "Fewer susceptible or transmitting contacts can reduce the average number of subsequent infections.",
+    "The distribution of immunity across contact networks matters, so clusters of susceptible people may sustain outbreaks even when the average protection is high."
+  ],
+  "examples": [
+    {
+      "title": "Idealized illustration",
+      "description": "If a stipulated homogeneous model has base reproduction number 2 and a fully protected fraction 0.6, the effective number in that model is 0.8, below one."
+    },
+    {
+      "title": "Uneven distribution",
+      "description": "Two hypothetical communities with the same average immune fraction can experience different transmission patterns when one contains a closely connected group with much lower protection."
+    }
+  ],
+  "limitations": [
+    "The simple threshold assumes perfect protection against transmission, homogeneous mixing and stable conditions; vaccine effectiveness, waning, age and contact patterns matter.",
+    "Thresholds do not ensure individual safety or instant elimination. Public health vaccination guidance, not deliberate exposure or a toy calculation, should guide decisions."
+  ],
+  "applications": [
+    "Explain indirect protection and the distinction between an average threshold and the behavior of actual communities."
+  ],
+  "questions": [
+    "Why could outbreaks still occur in a community whose average immunity exceeds an idealized threshold?"
+  ],
+  "formula": {
+    "notation": "R_eff=R₀(1−p); p*=1−1/R₀",
+    "description": "Homogeneous ideal model with fully transmission-blocking immunity fraction p and R₀>1."
+  },
+  "visualizationId": "medicine-herd-immunity"
 }

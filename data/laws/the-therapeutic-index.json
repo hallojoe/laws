@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "A drug's safety is the gap between the dose that helps and the dose that harms.",
+  "statement": "The therapeutic index is a ratio comparing a specified toxic-effect dose with a specified effective-effect dose, often TD₅₀/ED₅₀ in a defined population and endpoint framework.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "supported",
     "legacyClassification": "Empirical"
   },
   "sourceIds": [
     "src-fd16ea0326cf0631",
-    "src-6898e68098f7979e"
+    "src-6898e68098f7979e",
+    "src-e4663cc64a693bf4",
+    "src-c37b7c4e42a785c5"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,37 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-therapeutic-index/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The ratio provides one description of the separation of population dose–response curves for effectiveness and toxicity. It does not specify a universally safe dose, the therapeutic window of a specific person, or the probability of all possible adverse effects; drug safety requires many other kinds of evidence.",
+  "mechanism": [
+    "Different people or model organisms may respond at different exposures, allowing effective and toxic response distributions to overlap.",
+    "The index can change with the chosen endpoint, population, route and conditions, while exposure, interactions and individual variability influence clinical risk."
+  ],
+  "examples": [
+    {
+      "title": "Synthetic ratio",
+      "description": "If an abstract example defines a toxic response median of 20 index units and effective response median of 4 index units, their ratio is 5, with no implications for any real medicine."
+    },
+    {
+      "title": "Overlapping curves",
+      "description": "Two hypothetical response distributions can have the same median ratio while differing in spread and overlap, so the ratio alone does not determine safety for a particular person."
+    }
+  ],
+  "limitations": [
+    "Median effective and toxic endpoints do not establish safe boundaries; individual adverse effects, interactions and pharmacokinetics matter.",
+    "This abstract ratio is not a dosing calculator, drug comparison recommendation, prescription or basis for changing medication. Real decisions need professional prescribing guidance."
+  ],
+  "applications": [
+    "Interpret pharmacological safety-margin concepts and distinguish an aggregate ratio from patient-specific risk."
+  ],
+  "questions": [
+    "Why could two substances with the same therapeutic-index ratio have different adverse-event probabilities at comparable effective exposures?"
+  ],
+  "formula": {
+    "notation": "TI=TD₅₀/ED₅₀",
+    "description": "Ratio of specified median toxic and effective response doses; hypothetical examples use dimensionless normalized indices only."
+  },
+  "visualizationId": "medicine-the-therapeutic-index"
 }

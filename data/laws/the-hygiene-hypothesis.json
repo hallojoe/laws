@@ -12,7 +12,7 @@
     "medicine"
   ],
   "themes": [],
-  "statement": "Too little microbial exposure in early childhood may leave the immune system prone to allergies.",
+  "statement": "The hygiene hypothesis and related microbial-diversity hypotheses propose that differences in early-life microbial exposures and immune development may contribute to patterns of allergic disease.",
   "origin": {
     "year": 1989,
     "yearPrecision": "reported",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "empirical-research",
+    "status": "mixed",
     "legacyClassification": "Contested"
   },
   "sourceIds": [
     "src-b5cf4c960091f668",
-    "src-9728a262c60704d0"
+    "src-9728a262c60704d0",
+    "src-dcfed7c5d3201e8b",
+    "src-60a69631497e6d78"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,33 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/the-hygiene-hypothesis/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "The original hypothesis associated smaller families and altered childhood exposure patterns with allergy. Modern research examines microbiota diversity, epithelial barriers, immune regulation and environmental context rather than treating cleanliness or infection itself as a single beneficial or harmful variable.",
+  "mechanism": [
+    "Developing immune systems interact with the microbiome and environmental microbial signals, which can affect immune regulation and tolerance pathways.",
+    "Environmental exposures covary with many factors, including diet, genetics, antibiotics, housing and social conditions, complicating causal attribution."
+  ],
+  "examples": [
+    {
+      "title": "Association example",
+      "description": "Observational research has found differing allergy rates in some farm-exposed and other childhood populations, motivating study of microbial diversity and immune development alongside many confounders."
+    },
+    {
+      "title": "Alternative explanation",
+      "description": "Two environments can differ in air pollution, housing, diet and microbial diversity at the same time; an allergy difference cannot be attributed to hygiene alone without further evidence."
+    }
+  ],
+  "limitations": [
+    "Evidence varies by exposure, timing, outcome and population; association is not a universal preventive intervention.",
+    "The hypothesis does not imply that deliberately acquiring infections, neglecting hand hygiene, avoiding vaccination or exposing children to unsafe environments is beneficial."
+  ],
+  "applications": [
+    "Distinguish research about immune development from recommendations about infection prevention and healthy environments."
+  ],
+  "questions": [
+    "Why is microbial diversity a different concept from failing to prevent exposure to a disease-causing organism?"
+  ],
+  "visualizationId": "medicine-the-hygiene-hypothesis"
 }
