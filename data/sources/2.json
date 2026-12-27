@@ -357,11 +357,25 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-242f197be97fdf28",
+    "citation": "Cornell Legal Information Institute, Wex. Strict liability. Distinction from culpability requirements.",
+    "url": "https://www.law.cornell.edu/wex/strict_liability",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-243d80b11be1d693",
     "citation": "Inverted spectrum, Wikipedia. — the Locke antecedent, the systematic and behaviourally undetectable inversion, the anti-functionalism argument about qualia, and the color-space asymmetry objection.",
     "url": "https://en.wikipedia.org/wiki/Inverted_spectrum",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-246f0338669ceef1",
+    "citation": "Murray v. United States, 487 U.S. 533 (1988). Independent-source doctrine.",
+    "url": "https://supreme.justia.com/cases/federal/us/487/533/",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-24787914830164e2",
@@ -721,6 +735,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-29e5de74a40822ce",
+    "citation": "In re Winship, 397 U.S. 358 (1970). U.S. constitutional burden of proof beyond a reasonable doubt.",
+    "url": "https://www.law.cornell.edu/supremecourt/text/397/358",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-29ee57901883f10a",
     "citation": "Hund's rule of maximum multiplicity, Wikipedia. — the singly-fill-with-parallel-spins statement, multiplicity as 2S+1, and the corrected mechanism.",
     "url": "https://en.wikipedia.org/wiki/Hund's_rule_of_maximum_multiplicity",
@@ -1027,6 +1048,13 @@
     "url": "https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing",
     "type": "secondary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-2e484b8f364fa8a3",
+    "citation": "Denezpi v. United States, 596 U.S. 591 (2022). Fifth Amendment and the separate-sovereigns doctrine.",
+    "url": "https://www.supremecourt.gov/opinions/21pdf/20-7622_ljgm.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-2e4ec7e3ce81b9b9",

@@ -567,6 +567,13 @@
     "reviewStatus": "draft"
   },
   {
+    "id": "src-57904282cb51afd1",
+    "citation": "Constitution Annotated. Suspension Clause and Writ of Habeas Corpus. U.S. constitutional background.",
+    "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-9/clause-2/suspension-clause-and-writ-of-habeas-corpus",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-579e6a36b16bcf08",
     "citation": "Freedman and Fraser, Compliance without pressure: The foot-in-the-door technique, Journal of Personality and Social Psychology (1966). — the original demonstration of the effect.",
     "url": "https://psycnet.apa.org/record/1967-00344-001",
@@ -707,6 +714,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-592c138f0a224c23",
+    "citation": "United Nations. International Covenant on Civil and Political Rights (1966), Articles 9(4), 14(2), 14(7). Detention review, presumption of innocence and final adjudication.",
+    "url": "https://www.ohchr.org/sites/default/files/ccpr.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-596b5b16b2bca4ec",
     "citation": "Starch retrogradation, ScienceDirect Topics. — the recrystallization of gelatinized starch on cooling, distinct from gelatinization, and its role in bread staling and gel firming.",
     "url": "https://www.sciencedirect.com/topics/food-science/starch-retrogradation",
@@ -829,6 +843,13 @@
     "id": "src-5b122975bb82608b",
     "citation": "Weisstein, E. W. MathWorld. Riemann Zeta Function Zeros. Critical strip, trivial and nontrivial zeros and formal-proof developments.",
     "url": "https://mathworld.wolfram.com/RiemannZetaFunctionZeros.html",
+    "type": "secondary",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "src-5b21a9a86445ef8d",
+    "citation": "European Court of Human Rights. Guide on Article 6 of the European Convention on Human Rights (criminal limb), Art. 6(2). Presumption of innocence.",
+    "url": "https://ks.echr.coe.int/documents/d/echr-ks/guide_art_6_criminal_eng-pdf",
     "type": "secondary",
     "reviewStatus": "draft"
   },

@@ -371,6 +371,13 @@
     "reviewStatus": "imported"
   },
   {
+    "id": "src-43def1357466f584",
+    "citation": "United States Constitution, Article I §9 and Amendments IV and V. Suspension Clause and constitutional protections.",
+    "url": "https://constitution.congress.gov/static/files/Literal_Print_of_Constitution_MCT_1.9.26.pdf",
+    "type": "primary",
+    "reviewStatus": "draft"
+  },
+  {
     "id": "src-43eb1859c0b561d3",
     "citation": "Capital asset pricing model, Wikipedia. — the formula, independent development, 1990 Nobel Prize, and Roll and Fama-French critiques.",
     "url": "https://en.wikipedia.org/wiki/Capital_asset_pricing_model",
@@ -467,6 +474,13 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/13640824/",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-456294bbac61e274",
+    "citation": "Constitution Annotated. Exclusionary Rule and Evidence. Scope and derivative evidence in U.S. law.",
+    "url": "https://www.law.cornell.edu/constitution-conan/amendment-4/exclusionary-rule-and-evidence",
+    "type": "secondary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-456526f5f4c95fe7",
@@ -1181,6 +1195,13 @@
     "url": "https://lamport.azurewebsites.net/pubs/byz.pdf",
     "type": "primary",
     "reviewStatus": "imported"
+  },
+  {
+    "id": "src-4d96f25bcb6c3a08",
+    "citation": "Manchester Building Society v Grant Thornton UK LLP [2021] UKSC 20. UK Supreme Court, scope of duty in professional negligence.",
+    "url": "https://www.supremecourt.uk/cases/uksc-2019-0040",
+    "type": "primary",
+    "reviewStatus": "draft"
   },
   {
     "id": "src-4d982e79642df263",

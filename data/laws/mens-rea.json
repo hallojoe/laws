@@ -7,12 +7,12 @@
     "Criminal intent"
   ],
   "type": "concept",
-  "typeStatus": "inferred",
+  "typeStatus": "editorial",
   "domains": [
     "law"
   ],
   "themes": [],
-  "statement": "A crime usually requires not just a guilty act but a guilty mind behind it.",
+  "statement": "Mens rea refers to the mental state or culpability required for one or more elements of a criminal offense, as defined by the applicable law.",
   "origin": {
     "year": null,
     "yearPrecision": "unknown",
@@ -20,13 +20,15 @@
     "contributors": []
   },
   "evidence": {
-    "type": "unknown",
-    "status": "unreviewed",
+    "type": "legal-authority",
+    "status": "established",
     "legacyClassification": "Heuristic"
   },
   "sourceIds": [
     "src-8085e956573726a4",
-    "src-d22e64c14fa186d7"
+    "src-d22e64c14fa186d7",
+    "src-c0f4fb671c6311ae",
+    "src-242f197be97fdf28"
   ],
   "externalLinks": [
     {
@@ -46,7 +48,34 @@
     "originalPermalink": "https://www.conyso.com/lawtome/laws/mens-rea/"
   },
   "editorial": {
-    "status": "imported",
+    "status": "draft",
     "language": "en"
-  }
+  },
+  "summary": "Common-law systems often distinguish the prohibited conduct and circumstances from the required mental state. In U.S. criminal-law teaching, the Model Penal Code distinguishes purpose, knowledge, recklessness and negligence, but actual legislation may use different terms, definitions or structures. A mental state may relate to a particular circumstance, action or result and need not be the same for every element of an offense. The phrase guilty mind does not mean moral character, bad motive, or necessarily awareness that an act is illegal.",
+  "mechanism": [
+    "The governing definition identifies the elements of the offense and the required culpability for each relevant element.",
+    "Mental state is assessed through admissible evidence and relevant factual inferences, not assumed solely from a result.",
+    "Some provisions omit a culpability requirement for particular elements or impose strict liability; other provisions require a specified mental state."
+  ],
+  "examples": [
+    {
+      "title": "Knowledge in a fictional rule",
+      "description": "An invented regulation distinguishes knowing possession of a specially marked item from possession without awareness of the relevant marking. Two identical acts of possession therefore raise different questions about the knowledge element."
+    },
+    {
+      "title": "Purpose and foreseeable risk",
+      "description": "In a fictional classroom illustration, one person aims to produce a particular result and another recognizes a substantial risk of that result but has another purpose. The scenarios illustrate distinct culpability concepts, not findings of guilt."
+    }
+  ],
+  "limitations": [
+    "Definitions of intention, knowledge, recklessness, negligence and strict liability differ across statutes and jurisdictions, and mistake or defenses may matter.",
+    "The labels are not a universal ladder of moral blame or an automatic criminal-liability test; evidence, all other elements and applicable protections remain essential."
+  ],
+  "applications": [
+    "Read legal definitions element by element and keep mental-state evidence separate from moral judgments or assumptions based only on outcomes."
+  ],
+  "questions": [
+    "Why could two identical physical actions raise different legal questions if a rule requires knowledge of a particular circumstance?"
+  ],
+  "visualizationId": "law-mens-rea"
 }
